@@ -1,0 +1,1 @@
+Set `NOTY` to your notifier to draw some start/stop **stl** messages
