@@ -58,3 +58,34 @@ Using the option 'dl' the corresponding platform source is updated before the ac
 
 **Depending on the platform stl filters several original configuration options.
 If you think something important is missing please open an issue!**
+
+#### ProtonFixes
+Some [protonfixes](https://github.com/simons-public/protonfixes) gamefixes are marked as deprecated inside protonfixes.
+Those and a handful more (mostly those copying/changing files) are skipped automatically.
+When run from terminal those skipped will be listed.
+To see how Auto Tweak files are created read general describtion from above [here](# Creating Auto Tweaks)
+
+Currently, the following options are imported into the Auto Tweak file:
+
+- winetricks packages
+- alternative executables
+- env variables
+- dll overrides
+- game command line arguments
+
+#### Lutris
+[Lutris](https://github.com/lutris/lutris) is pretty huge and supports many different platforms.
+**stl** uses multiple filters to extract the following options into the Auto Tweak file:
+
+- winetricks packages
+- commandline arguments
+- env variables
+- dll overrides
+- pulseaudio latency
+- xlive
+- mfplat
+- basic script creation *(`TWEAKCMD`)*
+- downloads and their extraction will be added commented out in the autotweak file
+
+To see how Auto Tweak files are created read general describtion from above [here](# Creating Auto Tweaks)
+
