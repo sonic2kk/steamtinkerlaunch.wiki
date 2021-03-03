@@ -1,0 +1,3 @@
+Literally every env variable can be set for example in [Game Config](#Game-Config) or [Global Config](#Global-Config),
+making it pretty easy to tinker with important ones *(f.e `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)*
+The Possibilities Are Endless...
