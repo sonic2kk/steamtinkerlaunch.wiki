@@ -30,8 +30,9 @@ All external 3rd party programs which can be enabled for game launch can be foun
 ### Misc
 All configuration options which can't be put into a generic category usually can be found here.
 
+* [Desktop Files](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher#desktop-files): automatic creation of *(stl-internal)* desktop files
 * [Game Launcher](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher): built in game launcher mode
-* [Game Pictures](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Pictures): uses Game Pictures
+* [Game Pictures](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher#game-pictures): uses Game Pictures
 * [GFWL/xlive](https://github.com/podiki/steamtinkerlaunch/wiki/GFWL): automatic support for games using GFWL
 * [Metadata Support](https://github.com/podiki/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata to make further automations easier and faster
 * [Multi Language](https://github.com/podiki/steamtinkerlaunch/wiki/Multi-Language-Support): Multi-Language Support
@@ -66,12 +67,11 @@ Stl has multiple [configuration](https://github.com/podiki/steamtinkerlaunch/wik
 * [Add Non Steam Game](https://github.com/podiki/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
 * [Backup Support](https://github.com/podiki/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game
 * [Custom Program](https://github.com/podiki/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself (also windows exes)
-* [Desktop Files](https://github.com/podiki/steamtinkerlaunch/wiki/Desktop-Files): automatic creation of *(stl-internal)* desktop files
 * [Editor Hotkey](https://github.com/podiki/steamtinkerlaunch/wiki/Editor): for editing the gameconfig
 * [Editor URL](https://github.com/podiki/steamtinkerlaunch/wiki/Editor): automatically open a defined URL for the launched game with the editor
 * [ENV Variables](https://github.com/podiki/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
 * [Custom User Start/Stop scripts](https://github.com/podiki/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
-* [self maintaining configs](https://github.com/podiki/steamtinkerlaunch/wiki/self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
+* [Self Maintaining Configs](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
 * [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
 * [Steam Compatibility Tool](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
 
