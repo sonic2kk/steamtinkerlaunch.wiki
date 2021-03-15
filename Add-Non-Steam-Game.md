@@ -1,9 +1,9 @@
 Adding a Non-Steam Game to Steam using **stl** is very easy.
-This can be done either completely via [Command Line](#Command-Line) or via Gui.
+This can be done either completely via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) or via Gui.
 
 The Gui can either be started via commandline using the `addnonsteamgame` *(ansg)* parameter without any further arguments
 or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter
-or from the main [Settings Menu](#Settings-Menu) under [Extra Buttons Menu](#Extra-Buttons).
+or from the main [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) under [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#extra-buttons).
 
 For [Command Line](#Command-Line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
 -	`-an=|--appname=`				(App Name - *optional*)
@@ -25,7 +25,7 @@ A working example for a bare minimum command line is:
 ***NOTICE: Steam needs to be restarted to make a newly added Game available.
 When Tags are selected for the new game the command `steam steam://resetcollections`
 must be run and confirmed afterwards in the Steam Client to active them.
-(or alternatively with 'stl src' or directly within the stl [Tray Icon](#Tray-Icon) menu**
+(or alternatively with 'stl src' or directly within the stl [Tray Icon](https://github.com/podiki/steamtinkerlaunch/wiki/Tray-Icon) menu**
 
-If the [Steam Category](#Steam-Categories) 'Non-Steam' exists *(at least one regular game needs to have this category else it can't be found currently)*,
+If the [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) 'Non-Steam' exists *(at least one regular game needs to have this category else it can't be found currently)*,
 the checkbox for the corresponding tag is auto-enabled.
