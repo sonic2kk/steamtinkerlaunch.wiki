@@ -1,5 +1,5 @@
 [Winetricks](https://wiki.winehq.org/Winetricks)
-*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](#Game-Config))*
+*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
 GUI:
 Set `RUN_WINETRICKS` to 1 to start winetricks gui before game launch
 

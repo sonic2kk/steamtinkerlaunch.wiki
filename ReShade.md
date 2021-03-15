@@ -1,5 +1,5 @@
 [ReShade](https://reshade.me)
-*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](#Game-Config))*
+*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
 Set `INSTALL_RESHADE` to 1 to automatically install reshade into the selected game dir.
 Set `USERESHADE` to 1 to start game with ReShade enabled
 
@@ -17,12 +17,12 @@ If `USERESHADE` is disabled and the corresponding game is started, the previousl
 When `USERESHADE` is re-enabled the renamed dll will be re-activated.
 
 ##### ReShade-Presets
-Available ReShade Presets can be selected via Dropdown Menu in the [Settings Menu](#Settings-Menu) per game,
+Available ReShade Presets can be selected via Dropdown Menu in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) per game,
 to automatically create a default ReShade configuration on the first launch.
 
-The bundled minimal SuperDepth3D_VR ReShade Preset is automatically used when [SBSVRRS](#Side-by-Side-VR) *(f.e. via [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories))* is enabled
+The bundled minimal SuperDepth3D_VR ReShade Preset is automatically used when [SBSVRRS](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. via [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories))* is enabled
 
 ##### ReShade-Auto-Update
-With `RESHADEUPDATE` being enabled *(per game)* in the [Settings Menu](#Settings-Menu)
+With `RESHADEUPDATE` being enabled *(per game)* in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu)
 - new ReShade Setups are downloaded/extracted automatically *(every Setup is also stored versioned from now on)*
 - ReShade dlls are automatically updated in every game directory

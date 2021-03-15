@@ -1,5 +1,5 @@
 If commands are defined in `USERSTART` `USERSTOP` they will be executed when a game starts/ends.
-*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](#Game-Config))*
+*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
 
 Of course the user is responsbile for what is executed here and needs take care that it both works and exits correctly!
 

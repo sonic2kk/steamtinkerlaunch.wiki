@@ -1,5 +1,5 @@
 [GameConqueror](https://github.com/scanmem/scanmem)
-*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](#Game-Config))*
+*(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
 
 Set `RUN_GAMCON` to 1 to automatically start GameConqueror when the game starts.
 The game exe will be loaded into GC automatically,

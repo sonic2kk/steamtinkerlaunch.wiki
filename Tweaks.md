@@ -1,7 +1,7 @@
 All different user writable tweakfiles live in their own subdirectory under `TWEAKDIR` *("$STLCFGDIR/tweaks")*
 
 If a tweak config `TWEAKCFG` ( `SteamAppID.conf` ) in `GLOBALTWEAKDIR` or `USERTWEAKDIR` *(overrides global)* is found its settings
-overrides the settings in the [Game Config](#Game-Config).
+overrides the settings in the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
 By means of this function it is be possible to contribute tweak configs required to get games to work hazzlefree out of the box to the community.
 With `CREATETWEAKS` a default template tweak file is auto-generated on game launch, to make creating one a bit easier.
 
@@ -61,7 +61,7 @@ Not exported variables are not available in the script, but usually none should 
 ### SBS Tweaks
 
 Game specific config files `SteamAppID.conf` both in and [system-wide](#Systemwide-Configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](#User-Configuration) *(`SBSTWEAKDIR`)*
-with optimal settings for [SBS-VR](#Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
+with optimal settings for [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
 
 Here's an example config for trine 2 `STLCFGDIR/sbs/35720.conf`
 

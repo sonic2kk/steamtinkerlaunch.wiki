@@ -20,11 +20,11 @@ With above `auto` both [Game Pictures](#Game-Pictures) and [Desktop Files](#Desk
 
 By default **stl** downloads automatically the main `header.jpg` picture from *(configurable `STASSURL`)* if not found and saves it under the `SteamAppID` name.
 Those pictures are for example used in the [Game Launcher](#Game-Launcher) *(via [Desktop File](#Desktop-Files))* and also in the [Wait requester](#Wait-Requester),
-in the [Editor Dialog](#Editor-Dialog) and in the [Settings Menu](#Settings-Menu).
+in the [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog) and in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu).
 
-Downloading of the Game Pictures can be disabled with `DLGAMEDATA` in the **GLOBAL SETTINGS** of the [Settings Menu](#Settings-Menu).
-Displaying the Game Pictures can be disabled in the **GLOBAL SETTINGS** of the [Settings Menu](#Settings-Menu) as well or directly by disabling `USEGAMEPICS`.
-Displaying the Game Pictures only  can be disabled  in the [Settings Menu](#Settings-Menu) or directly by disabling `USEGAMEPICINMENU`.
+Downloading of the Game Pictures can be disabled with `DLGAMEDATA` in the **GLOBAL SETTINGS** of the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu).
+Displaying the Game Pictures can be disabled in the **GLOBAL SETTINGS** of the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) as well or directly by disabling `USEGAMEPICS`.
+Displaying the Game Pictures only  can be disabled  in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) or directly by disabling `USEGAMEPICINMENU`.
 
 #### Desktop Files
 

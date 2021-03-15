@@ -12,9 +12,9 @@ The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/u
 All configs used here are read first, so user configs override them if required.
 System-wide configs help to keep configuration easy and get things to work ootb.
 f.e. there are preconfigured [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories),
-custom per-game [registry](#Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*,
-*community contributed* [tweaks](#Tweaks) which make sure specific games work ootb using the provided configuration options,
-*community contributed* [sbs tweaks](#SBS-Tweaks) which make sure specific games work ootb in [SBS-VR](#Side-by-Side-VR) mode using the provided configuration options
+custom per-game [registry](https://github.com/podiki/steamtinkerlaunch/wiki/Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*,
+*community contributed* [tweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks) which make sure specific games work ootb using the provided configuration options,
+*community contributed* [sbs tweaks](#SBS-Tweaks) which make sure specific games work ootb in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using the provided configuration options
 
 ##### self maintaining configs
 With the variable `DLGLOBAL` being set to 1 *(it is by default)* **stl**
@@ -31,19 +31,19 @@ Auto-generated [auto tweaks](#Auto Tweaks) imported from other platform will be 
 
 Contains universal configuration options used all games, f.e.
 file paths, command line options for supported 3rd party programs, but also general "behavior" settings
-*(f.e. [Logs](#Logs) mode or timeout for the [Settings Menu](#Settings-Menu) and [Editor](#Editor)WAITEDITOR)*
-All available options can be configured in the [Settings Menu](#Settings-Menu) with [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu) being the central location.
+*(f.e. [Logs](https://github.com/podiki/steamtinkerlaunch#logs) mode or timeout for the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) and [Editor](https://github.com/podiki/steamtinkerlaunch/wiki/Editor)WAITEDITOR)*
+All available options can be configured in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) with [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu) being the central location.
 
 
 ### Gui Config
 `STLGUICFG` *(`$STLCFGDIR/gui.conf`)*
-All [window sizes](#Gui-Window-Size) will be stored in this config when `SAVESETSIZE` is enabled *(by default it is)* - see [Gui Window Size](#Gui-Window-Size).
+All [window sizes](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#gui-window-size) will be stored in this config when `SAVESETSIZE` is enabled *(by default it is)* - see [Gui Window Size](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#gui-window-size).
 The initial resolution of all windows is calculated based on the screen-resolution.
 
 ### Url Config
 `STLURLCFG` *(`$STLCFGDIR/url.conf`)*
 For a transparent and easy overview all URLs available in **stl** are stored in here.
-The file can always be selected in the [Editor Dialog](#Editor-Dialog), but Url is also a usable Category available in the [Category Menu](#Category-Menu)
+The file can always be selected in the [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog), but Url is also a usable Category available in the [Category Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#category-menu)
 
 ### Game Configurations
 
@@ -52,19 +52,19 @@ The file can always be selected in the [Editor Dialog](#Editor-Dialog), but Url 
 
 When starting a game using **stl** the game specific config file `STLGAMECFG` is searched in `STLGAMEDIR`
 and created if not available from the [Default config](#Default-Config) file *(which in turn is automatically created as well if not found)*.
-All available options can be configured in the [Settings Menu](#Settings-Menu) with [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) being the central location.
+All available options can be configured in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) with [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) being the central location.
 
 #### Default Config
 `STLDEFGAMECFG` *(`$STLCFGDIR/default_template.conf`)*
 
-Contains the default configurations options used as template for every new [Game Config](#Game-Config).
+Contains the default configurations options used as template for every new [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
 Most options are disabled by default. To deploy appropriate global options early this file should be adjusted early.
-All available options can be configured in the [Settings Menu](#Settings-Menu) with [Default Menu](#Default-Menu) being the central location.
+All available options can be configured in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) with [Default Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#default-menu) being the central location.
 
 #### Favorites Config
 `STLFAVMENUCFG` *(`$STLCFGDIR/favorites.conf`)*
 Basically a plain list with all user selected configuration options variables which should be available in the
-[Favorites Menu](#Favorites-Menu). The config can be configured with the [Favorites Selection](#Favorites-Selection).
+[Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu). The config can be configured with the [Favorites Selection](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-selection).
 
 
 ### Steam Categories
@@ -87,11 +87,11 @@ a game in the corresponding category
 - **DOSBox.conf** is started automatically with linux native dosbox provided by [Boxtron](#Boxtron)
 - **GameConqueror.conf** [GameConqueror](#GameConqueror) is automatically started with the game.
 - **Luxtorpeda.conf** is started automatically with linux native binary provided by [Luxtorpeda](#Luxtorpeda)
-- **ReShadeVR.conf** is started automatically in [SBS-VR](#Side-by-Side-VR) mode using [ReShade](#ReShade)
-- **SBS-VR.conf** is started automatically in [SBS-VR](#Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
+- **ReShadeVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](#ReShade)
+- **SBS-VR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
 - **ScummVM.conf** is started automatically with linux native scummvm provided by [Roberta](#Roberta)
 - **Vortex.conf** is started automatically with the [Vortex](#Vortex) Mod Manager
-- **vkVR.conf** is started automatically in [SBS-VR](#Side-by-Side-VR) mode using [vkBasalt](#vkBasalt) and 
+- **vkVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [vkBasalt](#vkBasalt) and 
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
 All settings which are also configured in `$STLGAMECFG` are overridden (but not overwritten).

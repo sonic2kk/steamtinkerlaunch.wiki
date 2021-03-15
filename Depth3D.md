@@ -1,5 +1,5 @@
 [Depth3D](https://github.com/BlueSkyDefender/Depth3D)
-Mostly useful in combination with [SBS-VR](#Side-by-Side-VR).
+Mostly useful in combination with [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR).
 Set `RESHADE_DEPTH3D` to 1 to install ReShade Depth3D Shader into game directory
 If `CLONE_DEPTH3D` is set to 1 the git repository will be automatically cloned/pulled (only when `RESHADE_DEPTH3D=1`) to `DEPTH3DSRCDIR` in [Downloads](#Downloads)
 

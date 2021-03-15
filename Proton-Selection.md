@@ -20,7 +20,7 @@ is used as additional source for custom Proton Versions for inclusion into the a
 ###### Adding Entries to the Custom Proton List
 
 There are several methods to add new entries to the list
-*(besides editing it manually / via [Editor Dialog](#Editor-Dialog))*:
+*(besides editing it manually / via [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog))*:
 
 ###### Adding local Custom Proton
 a locally installed Custom Proton can be added

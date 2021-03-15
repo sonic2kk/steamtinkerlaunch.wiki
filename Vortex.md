@@ -53,7 +53,7 @@ Some settings are preconfigured, to make this working without any user configura
 ##### Vortex Configuration
 
 **stl** uses an extra vortex directory inside `STLCFGDIR` defined under `STLVORTEXDIR`
-Vortex is one of the **stl** Categories so it has an own Vortex Menu available in the [Category Menu](#Category-Menu)
+Vortex is one of the **stl** Categories so it has an own Vortex Menu available in the [Category Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#category-menu)
 Most available options are stored in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config)
 
 ##### Vortex Stages
@@ -89,8 +89,8 @@ When **stl** detects one of those "SE exe" files in the game dir, a requester wi
 
 When choosing "SE exe" make sure the [selected Proton Version](#Proton-Selection) is can actually run the exe!
 
-*(The "don't ask again" option `SELAUNCH` can't be set in the [Settings Menu](#Settings-Menu)
-and must be removed manually from the [Game Config](#Game-Config) -f.e. via [Editor Dialog](#Editor-Dialog)*
+*(The "don't ask again" option `SELAUNCH` can't be set in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu)
+and must be removed manually from the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config) -f.e. via [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog)*
 
 ##### Additional Vortex Notes
 
