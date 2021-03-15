@@ -10,10 +10,10 @@ from where all other submenus can be reached directly or indirectly.
 - **Exit** - Exit the program. If started from Steam game launch will be canceled as well
 - **GUI SETS** - Opens the submenu [Gui Settings Menu](#Gui-Settings-Menu) for several Gui related Settings 
 - **CATEGORY** - Opens the dropdown [Category Menu](#Category-Menu)
-- **GAME MENU** - Opens the [Game Menu](#Game-Menu)
+- **GAME MENU** - Opens the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu)
 - **DEFAULT** - Opens the [Default Menu](#Default-Menu)
-- **GLOBAL** - Opens the 1st part of the [Global Menu](#Global-Menu)
-- **GLOBAL** - Opens the 2nd part of the [Global Menu](#Global-Menu)
+- **GLOBAL** - Opens the 1st part of the [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu)
+- **GLOBAL** - Opens the 2nd part of the [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu)
 - **FAVORITES** - Opens the [Favorites Menu](#Favorites-Menu)
 - **EDITOR** - Opens the [Editor Dialog](#Editor-Dialog)
 - **PLAY** - Starts the current game
@@ -48,7 +48,7 @@ All options in here are stored in the [Game Config](#Game-Config).
 
 #### Default Menu
 In the Default Menu the template [Default Config](#Default-Config) for all newly created gameconfigs
-for the [Game Menu](#Game-Menu) can be configured.
+for the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) can be configured.
 
 #### Global Menu
 Here are all global configurations which are valid for all games. As these are pretty many Menu is split into two parts.
@@ -102,8 +102,8 @@ Alternatively
 - the directory of the first selected file can be opened with the system file manager using xdg-open
  
 #### Gui Window Size
-When `SAVESETSIZE` is enabled in the [Global Config](#Global-Config) *(f.e. via [Global Menu](#Global-Menu))* *(by default it is)* resolution changes of every **stl** window are automatically saved
+When `SAVESETSIZE` is enabled in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config) *(f.e. via [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu))* *(by default it is)* resolution changes of every **stl** window are automatically saved
 when the corresponding window is closed. This function requires xwininfo to work.
 All resolutions will be stored in the [Gui Config](#Gui-Config).
-If you prefer window decoration to resize windows, you can enable it in the [Global Menu](#Global-Menu) or directly in the [Global Config](#Global-Config)
+If you prefer window decoration to resize windows, you can enable it in the [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu) or directly in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config)
 *(else hold Left-Alt while resizing the window while holding the right mouse button)*.

@@ -6,7 +6,7 @@ Vortex can be used without any **stl** configuration and will work ootb without 
 There are 3 different ways to start Vortex:
 
 ###### Start Vortex using Steam Category
-Just create a "Vortex" [Steam Category](#Steam-Categories) and add your *(Vortex compatible)* game to it and start the game regularly.
+Just create a "Vortex" [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) and add your *(Vortex compatible)* game to it and start the game regularly.
 Vortex will start, with the selected game preconfigured and ready to mod.
 When you exit Vortex the selected game will start normally *(with your mods)*.
 
@@ -14,7 +14,7 @@ When you exit Vortex the selected game will start normally *(with your mods)*.
 see [Command Line](#Command-Line)
 
 ###### Start Vortex by enabling it in the Settings Menu:
-The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](#Game-Menu))* has the following modes:
+The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu))* has the following modes:
 - "disabled": Vortex won't be used
 - "normal": Vortex will be started regularly
 - "editormode": Vortex will be started, but the selected game won't start after Vortex is closed
@@ -22,7 +22,7 @@ The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu
 ##### Vortex Gui
 A Vortex Gui, where one can en-/disable Vortex for all supported and installed Games can be opened
 using `the stl vortex games` [Command Line](#Command-Line).
-It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](#Steam-Categories).
+It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories).
 In that case simply remove it regularly from the Steam Category using the Steam Client.
 
 ##### stl Vortex gif
@@ -45,7 +45,7 @@ When you switch to a wine version which doesn't patch the username to "steamuser
 **When the default wine for Vortex is unconfigured stl tries to autodetect an old Proton4 wine and use that (when found)**
 
 The Vortex Version to be installed is the latest stable by default, but alternatively the `USEVORTEXPRERELEASE` flag
-can be set in the [Global Config](#Global-Config) to use the latest pre-release instead.
+can be set in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config) to use the latest pre-release instead.
 
 **Functionality**:
 Some settings are preconfigured, to make this working without any user configuration, but of course all of the settings can be as well configured if you want.
@@ -54,7 +54,7 @@ Some settings are preconfigured, to make this working without any user configura
 
 **stl** uses an extra vortex directory inside `STLCFGDIR` defined under `STLVORTEXDIR`
 Vortex is one of the **stl** Categories so it has an own Vortex Menu available in the [Category Menu](#Category-Menu)
-Most available options are stored in the [Global Config](#Global-Config)
+Most available options are stored in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config)
 
 ##### Vortex Stages
 

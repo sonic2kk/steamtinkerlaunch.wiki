@@ -11,7 +11,7 @@ The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/u
 
 All configs used here are read first, so user configs override them if required.
 System-wide configs help to keep configuration easy and get things to work ootb.
-f.e. there are preconfigured [Steam Category](#Steam-Categories),
+f.e. there are preconfigured [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories),
 custom per-game [registry](#Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*,
 *community contributed* [tweaks](#Tweaks) which make sure specific games work ootb using the provided configuration options,
 *community contributed* [sbs tweaks](#SBS-Tweaks) which make sure specific games work ootb in [SBS-VR](#Side-by-Side-VR) mode using the provided configuration options
@@ -32,7 +32,7 @@ Auto-generated [auto tweaks](#Auto Tweaks) imported from other platform will be 
 Contains universal configuration options used all games, f.e.
 file paths, command line options for supported 3rd party programs, but also general "behavior" settings
 *(f.e. [Logs](#Logs) mode or timeout for the [Settings Menu](#Settings-Menu) and [Editor](#Editor)WAITEDITOR)*
-All available options can be configured in the [Settings Menu](#Settings-Menu) with [Global Menu](#Global-Menu) being the central location.
+All available options can be configured in the [Settings Menu](#Settings-Menu) with [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu) being the central location.
 
 
 ### Gui Config
@@ -52,7 +52,7 @@ The file can always be selected in the [Editor Dialog](#Editor-Dialog), but Url 
 
 When starting a game using **stl** the game specific config file `STLGAMECFG` is searched in `STLGAMEDIR`
 and created if not available from the [Default config](#Default-Config) file *(which in turn is automatically created as well if not found)*.
-All available options can be configured in the [Settings Menu](#Settings-Menu) with [Game Menu](#Game-Menu) being the central location.
+All available options can be configured in the [Settings Menu](#Settings-Menu) with [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) being the central location.
 
 #### Default Config
 `STLDEFGAMECFG` *(`$STLCFGDIR/default_template.conf`)*

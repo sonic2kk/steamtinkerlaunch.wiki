@@ -1,4 +1,4 @@
-With enabling `USEWINE` *(either directly in the [Game Config](#Game-Config) or by adding the game to the `Wine` [Steam Category](#Steam-Categories))*
+With enabling `USEWINE` *(either directly in the [Game Config](#Game-Config) or by adding the game to the `Wine` [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories))*
 a Windows game is started with pure Wine instead of a Proton version.
 Both the currently used Wine Version and the Wine version which should be used as default can be comfortably chosen with drop down menus in the [Game Config](#Game-Config),
 where the dropdown menus list all wine directories found in the "Wine extract directory" `WINEEXTDIR`.

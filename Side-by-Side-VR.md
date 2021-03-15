@@ -33,7 +33,7 @@ The value is stored in the internal [SBS Tweak](#SBS-Tweaks) config (also when c
 
 To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](#Toggle-Open-Windows)
 So switching between the windows is easily possible with *Alt+Tab*.
-It is also enabled by default in the **VR** [Steam Categories](#Steam-Categories) *(ReShadeVR,SBS-VR,vkVR.conf)*
+It is also enabled by default in the **VR** [Steam Categories](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) *(ReShadeVR,SBS-VR,vkVR.conf)*
 
 ![Cyberpunk 2077 VR category German](https://github.com/frostworx/repo-assets/blob/master/pics/stl-vr-gui.jpg)
 

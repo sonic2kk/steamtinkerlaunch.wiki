@@ -1,7 +1,7 @@
 **stl** provides the option to easily choose a specific Proton Version per game, by simply selecting one from an auto-generated dropdown Menu in
-the [Game Menu](#Game-Menu).
+the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu).
 
-The function can also be en-/disabled in the [Game Menu](#Game-Menu) *(by default disabled!)*, but if **stl** is used as [Steam Compatibility Tool](#Steam-Compatibility-Tool) with a Proton game,
+The function can also be en-/disabled in the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) *(by default disabled!)*, but if **stl** is used as [Steam Compatibility Tool](#Steam-Compatibility-Tool) with a Proton game,
 a force override flag disables the set flag, as it obviously requires any Proton version to start. In this case the latest official Proton Version is set by default.
 
 The List of available Proton Versions is generated on the first **stl** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.

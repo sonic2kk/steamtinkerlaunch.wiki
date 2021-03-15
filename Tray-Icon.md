@@ -1,5 +1,5 @@
 **stl** also offers a Tray Icon, which automatically starts and is available until **stl** *(or the started game)* exits.
-Can be disabled *(by default enabled)* with disabling `USETRAYICON` in the [Global Config](#Global-Config) *(f.e. via [Global Menu](#Global-Menu))*.
+Can be disabled *(by default enabled)* with disabling `USETRAYICON` in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config) *(f.e. via [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu))*.
 Right Click opens The Menu.
 Middle Click Closes The Menu.
 
