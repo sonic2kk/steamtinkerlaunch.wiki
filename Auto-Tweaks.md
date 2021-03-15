@@ -38,7 +38,7 @@ When started directly from Steam **stl** searches for a gamefix for the current 
 If one is found the gamefix will be converted into a **stl** autotweakfile under `AUTOTWEAKDIR/protonfixes`.
 This config is then applied like described in [Auto Tweaks](#Auto Tweaks) above.
 
-Creating Auto Tweaks via **stl** [Command Line](#Command-Line):
+Creating Auto Tweaks via **stl** [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line):
 
 `stl autotweaks|at ('dl') PLAFTORM (optional steamid)`
 
