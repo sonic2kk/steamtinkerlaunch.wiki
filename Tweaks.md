@@ -60,7 +60,7 @@ Not exported variables are not available in the script, but usually none should 
 
 ### SBS Tweaks
 
-Game specific config files `SteamAppID.conf` both in and [system-wide](#Systemwide-Configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](#User-Configuration) *(`SBSTWEAKDIR`)*
+Game specific config files `SteamAppID.conf` both in and [system-wide](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) *(`SBSTWEAKDIR`)*
 with optimal settings for [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
 
 Here's an example config for trine 2 `STLCFGDIR/sbs/35720.conf`

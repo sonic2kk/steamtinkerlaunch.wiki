@@ -25,7 +25,7 @@ The game starts regularly in pancake mode subsequently.
 *(and for later use also the game window name, to make starting SBS VR for the game faster)*
 This works mostly very good, but some games start own launchers before the actual game.
 Then autodetecting the correct window is almost impossible, and the window name has to be set manually as `GAMEWINDOW`.
-If autodetecting failed for whatever reason, it is still possible to pick the game window name again, by using the [Tray Icon](#Tray-Icon)
+If autodetecting failed for whatever reason, it is still possible to pick the game window name again, by using the [Tray Icon](https://github.com/podiki/steamtinkerlaunch/wiki/Tray-Icon)
 
 The vr-video-player author was so kind to accept a little patch, to work better with **stl**.
 It is possible to live zoom in and out and the zoom state is written into a temporary file, which **stl** picks up.

@@ -78,8 +78,8 @@ This makes it easy to create "Configuration categories" by
 - creating a categories configfile under the same name and defining settings in it
 - adding a game to the category to use those settings automatically
 
-Category Configuration Files are searched in the [User Configurations](#User-Configuration) `STLCATEGORYDIR` *(`STLCFGDIR`/categories)*
-or in the [system-wide](#Systemwide-Configuration) dir `GLOBALCATEGORYDIR` *(`SYSTEMSTLCFGDIR/categories)`*
+Category Configuration Files are searched in the [User Configurations](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) `STLCATEGORYDIR` *(`STLCFGDIR`/categories)*
+or in the [system-wide](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) dir `GLOBALCATEGORYDIR` *(`SYSTEMSTLCFGDIR/categories)`*
 where some category files are already preconfigured:
 
 a game in the corresponding category

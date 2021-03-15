@@ -14,7 +14,7 @@ The List of available Proton Versions is generated on the first **stl** launch *
 - a [custom Proton List](#Custom-Proton-List)
 
 ##### Custom Proton List
-The optional custom Proton List `CUSTOMPROTONLIST` in [`STLCFGDIR`](#User-Configuration)
+The optional custom Proton List `CUSTOMPROTONLIST` in [`STLCFGDIR`](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration)
 is used as additional source for custom Proton Versions for inclusion into the auto-generated Proton Version (dropdown) List.
 
 ###### Adding Entries to the Custom Proton List

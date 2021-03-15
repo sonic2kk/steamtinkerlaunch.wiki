@@ -1,10 +1,10 @@
 **stl** Multi-Language Support *(currently with [these languages](https://github.com/frostworx/steamtinkerlaunch/tree/master/lang))*.
 
 At least the default language file (english) needs to be found, else **stl** will exit with an error.
-**stl** searches both in the [Systemwide Configuration](#Systemwide-Configuration) and in the [User Configuration](#User-Configuration) for language files,
+**stl** searches both in the [Systemwide Configuration](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) and in the [User Configuration](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) for language files,
 where those in the latter have a higher priority *(so copying a system wide file to improve it is possible)*
 
-Every language found can be selected from the Language Dropdown Menu in the [GUI Options](#GUI-Options).
+Every language found can be selected from the Language Dropdown Menu in the [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options).
 *(a change requires a restart to take effect)*.
 
 To give also the option to get a translated description in freshly created **stl** configfiles

@@ -18,7 +18,7 @@ Currently `custom` metadata are only the `WINEPREFIX` and the `GAMEDIR` of the g
 
 ##### General Metadata
 The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE` and `GAMEWINDOW` will be stored as well.
-**stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](#Tray-Icon) menu item.
+**stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/podiki/steamtinkerlaunch/wiki/Tray-Icon) menu item.
  
 ##### Storing Metadata
 When metadata is created via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*

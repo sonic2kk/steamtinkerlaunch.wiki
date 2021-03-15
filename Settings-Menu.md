@@ -25,7 +25,7 @@ from where all other submenus can be reached directly or indirectly.
  - **FAVORITES SELECTION** - Opens the [Favorites Selection](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-selection) where the [Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu) entries can be selected
  - **BLOCK CATEGORIES** - Opens the [Block Categories Selection](#Block-Categories-Selection) where whole Categories can be disabled
  - **SORT CATEGORIES** -see [Sort Categories](#Sort-Categories)
- - **GUI OPTIONS** - Opens the [GUI Options](#GUI-Options)
+ - **GUI OPTIONS** - Opens the [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
  - **EXTRA BUTTONS** - Opens the [Extra Buttons Menu](#Extra-Buttons)
 
 ![gui settings](https://github.com/frostworx/repo-assets/blob/master/pics/gui-settings.jpg)
@@ -35,7 +35,7 @@ A small dropdown Menu where a Sub Category Menu to open can be selected.
 The Menus are all auto-generated from the code.
 ![category selection](https://github.com/frostworx/repo-assets/blob/master/pics/category-selection.jpg)
 
-The [GUI Options](#GUI-Options) option from the [Gui Settings Menu](#Gui-Settings-Menu) is simply one of those Menus.
+The [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options) option from the [Gui Settings Menu](#Gui-Settings-Menu) is simply one of those Menus.
 
 ##### GUI Options
 An auto-generated Menu which offers all GUI related configuration options.
