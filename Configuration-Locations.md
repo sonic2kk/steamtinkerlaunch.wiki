@@ -87,7 +87,7 @@ a game in the corresponding category
 - **DOSBox.conf** is started automatically with linux native dosbox provided by [Boxtron](https://github.com/podiki/steamtinkerlaunch/wiki/Boxtron)
 - **GameConqueror.conf** [GameConqueror](https://github.com/podiki/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda.conf** is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/podiki/steamtinkerlaunch/wiki/Luxtorpeda)
-- **ReShadeVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](#ReShade)
+- **ReShadeVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade)
 - **SBS-VR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
 - **ScummVM.conf** is started automatically with linux native scummvm provided by [Roberta](https://github.com/podiki/steamtinkerlaunch/wiki/Roberta)
 - **Vortex.conf** is started automatically with the [Vortex](https://github.com/podiki/steamtinkerlaunch/wiki/Vortex) Mod Manager
