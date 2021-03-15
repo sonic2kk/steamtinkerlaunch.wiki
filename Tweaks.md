@@ -5,11 +5,11 @@ overrides the settings in the [Game Config](https://github.com/podiki/steamtinke
 By means of this function it is be possible to contribute tweak configs required to get games to work hazzlefree out of the box to the community.
 With `CREATETWEAKS` a default template tweak file is auto-generated on game launch, to make creating one a bit easier.
 
-Some system wide tweaks can already be used (see [Installation](#Installation)).
+Some system wide tweaks can already be used (see [Installation](https://github.com/podiki/steamtinkerlaunch#installation)).
 
 If you use/create tweaks make sure to retest your game with later proton versions without the tweak and report upstream if the bug is fixed!
 The used proton Version is automatically written into the tweak file when created with `CREATETWEAKS`.
-User tweak-files in `USERTWEAKDIR` override global tweaks in `GLOBALTWEAKDIR`, [Autotweaks](#Auto Tweaks)
+User tweak-files in `USERTWEAKDIR` override global tweaks in `GLOBALTWEAKDIR`, [Autotweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks)
 
 #### Tweakfiles
 An example tweakfile looks like this:
