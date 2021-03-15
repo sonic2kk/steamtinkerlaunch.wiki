@@ -83,15 +83,15 @@ or in the [system-wide](#Systemwide-Configuration) dir `GLOBALCATEGORYDIR` *(`SY
 where some category files are already preconfigured:
 
 a game in the corresponding category
-- **CheatEngine.conf** [Cheat Engine](#Cheat-Engine) is automatically started with the game.
-- **DOSBox.conf** is started automatically with linux native dosbox provided by [Boxtron](#Boxtron)
-- **GameConqueror.conf** [GameConqueror](#GameConqueror) is automatically started with the game.
-- **Luxtorpeda.conf** is started automatically with linux native binary provided by [Luxtorpeda](#Luxtorpeda)
+- **CheatEngine.conf** [Cheat Engine](https://github.com/podiki/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
+- **DOSBox.conf** is started automatically with linux native dosbox provided by [Boxtron](https://github.com/podiki/steamtinkerlaunch/wiki/Boxtron)
+- **GameConqueror.conf** [GameConqueror](https://github.com/podiki/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
+- **Luxtorpeda.conf** is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/podiki/steamtinkerlaunch/wiki/Luxtorpeda)
 - **ReShadeVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](#ReShade)
 - **SBS-VR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
-- **ScummVM.conf** is started automatically with linux native scummvm provided by [Roberta](#Roberta)
-- **Vortex.conf** is started automatically with the [Vortex](#Vortex) Mod Manager
-- **vkVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [vkBasalt](#vkBasalt) and 
+- **ScummVM.conf** is started automatically with linux native scummvm provided by [Roberta](https://github.com/podiki/steamtinkerlaunch/wiki/Roberta)
+- **Vortex.conf** is started automatically with the [Vortex](https://github.com/podiki/steamtinkerlaunch/wiki/Vortex) Mod Manager
+- **vkVR.conf** is started automatically in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [vkBasalt](https://github.com/podiki/steamtinkerlaunch/wiki/vkBasalt) and 
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
 All settings which are also configured in `$STLGAMECFG` are overridden (but not overwritten).
