@@ -95,7 +95,7 @@ Currently only constist of
 
 #### Editor Dialog
 A little file selection requester allowing to choose which config files to open with the [Editor](https://github.com/podiki/steamtinkerlaunch/wiki/Editor).
-The [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog) can be opened either via [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) or [via Command Line](#via-Command-Line).
+The [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog) can be opened either via [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) or [via Command Line](https://github.com/podiki/steamtinkerlaunch#command-line).
 Alternatively
 - the selected files can be hidden from the Editor Dialog *(a hide file is created which is listed then as well)*
 - the selected files can be removed (with confirmation requester)
