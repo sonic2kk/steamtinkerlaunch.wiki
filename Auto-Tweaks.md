@@ -63,7 +63,7 @@ If you think something important is missing please open an issue!**
 Some [protonfixes](https://github.com/simons-public/protonfixes) gamefixes are marked as deprecated inside protonfixes.
 Those and a handful more (mostly those copying/changing files) are skipped automatically.
 When run from terminal those skipped will be listed.
-To see how Auto Tweak files are created read general describtion from above [here](# Creating Auto Tweaks)
+To see how Auto Tweak files are created read general describtion from above [here](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
 
 Currently, the following options are imported into the Auto Tweak file:
 
@@ -87,5 +87,5 @@ Currently, the following options are imported into the Auto Tweak file:
 - basic script creation *(`TWEAKCMD`)*
 - downloads and their extraction will be added commented out in the autotweak file
 
-To see how Auto Tweak files are created read general describtion from above [here](# Creating Auto Tweaks)
+To see how Auto Tweak files are created read general describtion from above [here](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
 
