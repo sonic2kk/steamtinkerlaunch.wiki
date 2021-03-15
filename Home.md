@@ -1,6 +1,13 @@
-*General information and usage (from the Readme) is below the full feature list.*
+<img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **stl**) is a Linux wrapper tool for use with the Steam client">
 
-# Detailed Features
+**Steam Tinker Launch** (short **stl**) is a Linux wrapper tool for use with the Steam client
+which allows customizing and start tools and options for games quickly on the fly *(see [Detailed Features](#Detailed-Features))*
+
+By using a versatile configuration structure it is both easy to set up and flexible.
+
+Please see the [Readme](https://github.com/podiki/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
+
+# Detailed Feature List
 Here is the full list of features of stl with corresponding documentation in the wiki. All pages can also be found on the sidebar. Please feel free to open an issue for any corrections or additions to the wiki.
 
 ### External Tools
@@ -85,100 +92,3 @@ Download and use custom Wine archives instead of Proton
 * [winetricks](https://github.com/podiki/steamtinkerlaunch/wiki/Winetricks): start winetricks before game launch *(gui or silent)*
 * [winecfg](#Winecfg)** start winecfg before game launch
 
-# From the [Readme](https://github.com/podiki/steamtinkerlaunch/blob/master/README.md)
-
-<img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **stl**) is a Linux wrapper tool for use with the Steam client">
-
-**Steam Tinker Launch** (short **stl**) is a Linux wrapper tool for use with the Steam client
-which allows customizing and start tools and options for games quickly on the fly *(see [Detailed Features](#Detailed-Features))*
-
-By using a versatile configuration structure it is both easy to set up and flexible.
-
-## How to use
-
-### General usage
-**stl works with linux native games and with games using proton!**
-*(Some features (f.e. [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade)) are only available for games using proton)*
-*(Non-Steam games added to Steam are supported as well)*
-
-There are two ways to use **stl** with steam.
-Either as [Launch Option](#Steam-Launch-Option) or as [Steam Compatibility Tool](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
-
-#### Steam Launch Option
-To use **stl** as Steam Launch Option just add it to your Steam Game Launch Option command line like this:
-
-`stl %command%`
-
-![stl starter](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-command.gif)
-
-*A little script which automatically does this for every game in the Steam library can be found [here](https://gist.github.com/frostworx/36bd76e705a0c87af523fa57cfeebaf8)*
-
-**To use stl with a linux native game this option needs to be selected, as Steam automatically downloads the windows build, when using a "Steam Compatibility Tool"!** 
-
-### Game specific use
-When starting a game a small [Wait requester](#Wait-Requester) will pop up.
-If within a short waiting period *(default 2 seconds)* the spacebar is pressed the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) will open where everything can be configured comfortably.
-When done with configuring (or when the requester timeouts) the game will be started regularly with all tools and options configured.
-
-
-## Quick start
-When **stl** is started for the first time it will create its default [configuration](#Configuration) structure.
-Almost everything can be configured with the built-in [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu), but optionally also with a graphical text editor.
-It might be a good idea to start with configuring everything in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) to your needs
-
-## Configuration
-All configuration files are self-contained documented and always growing, so not every option is documented in here.
-For a general overview what can be configured, just check the [wiki](https://github.com/podiki/steamtinkerlaunch/wiki) or simply browse through the 
-[Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu), which covers almost everything available.
-
-### Wait requester
-The initial Requester which acts as gate to the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu).
-If selected within a [timeout](#Wait-requester-duration) the [Start Menu](#Start-Menu) will open,
-else the game starts seamlessly with all configurations set.
-It also shows how many game-related config files *(or tweakfiles)* are found.
-
-![stl requester](https://github.com/frostworx/repo-assets/blob/master/pics/stl-requester.jpg)
-
-### Wait requester duration
-The [Wait requester](#Wait-requester) will wait `WAITEDITOR` seconds for User input *(either Space or press `OK`)*
-
-When `WAITEDITOR` is set to 0 *(in [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu))* **stl** will directly start the game with the current configuration.
-If `MAXASK` in the [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config) *(f.e. via [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/))* is defined, the requester can be cancelled maximal `MAXASK` times
-before `WAITEDITOR` is automatically set to 0 for the selected game.
-Letting the requester timeout does not count as cancelled.
-The "Cancelled counter" is stored directly in the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config) as `ASKCNT`
-and is resetted to 0 when `MAXASK` was reached and `WAITEDITOR` was set to 0.
-
-#### Start Menu
-The menu which should open as initial Menu when accepting the [Wait requester](#Wait-Requester).
-Can for example be configured in the [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
-Options are
-- [Selection Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Selection-Menu) *(default)*
-- [Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Favorites-Menu)
-- [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Game-Menu)
-- [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Editor-Dialog)
-
-### [Configuration Locations](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations)
-
-### Downloads
-The `STLDLDIR` directory stores all downloads started through **stl**
-To name a few those are
-[Depth3D](#Depth3D) shader files
-[Vortex](#Vortex) the installation setup exe
-[ReShade](#ReShade) ReShade itself and required d3dcompiler dlls
-[Auto Tweaks](#Auto-Tweaks) downloads for all enabled Auto Tweaks are stored in here
-[GFWL/xlive](#GFWL) xlive replacement
-[self maintaining configs](#self-maintaining-configs) stl itself will be downloaded here when self-maintaining-configs are used
-[Proton packages](#Proton) Proton packages
-[Shaders](#Shaders) all Shader repositories
-[X64dbg](#X64dbg-Support) debugger
-
-### Logs
-Logs are written into the `LOGDIR` defined in the [Global Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#global-menu) / [Global Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#global-config).
-The verbosity of the logfile depends on `WRITELOG` *(write logfile if not 0, increase verbosity from 1-2 (1:less, 2:all))*
-in the same location.
-There are several logfiles, those which are written mostly are the game specific ones *($SteamAppId.log)*
-
-## Command Line
-**stl** also has several command line options which are useful outside steam.
-For available options please check `stl help
