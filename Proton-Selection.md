@@ -32,7 +32,7 @@ and an optional "proton version name" can be entered in a separate field.
 
 ###### Download Custom Proton
 Custom Proton packages can also be downloaded and added by
-- using the button `Download Custom Proton` in the [Extra Buttons Menu](#Extra-Buttons)
+- using the button `Download Custom Proton` in the [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
 - via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line): `stl dlcustomproton|dcp <url>`
   *(accepting direct download URL  as optional argument)*
 
@@ -40,7 +40,7 @@ With either method a download requester with a dropdown menu is opened.
 
 ![stl download custom proton gui with german translation](https://github.com/frostworx/repo-assets/blob/master/pics/stl-dcp.jpg)
 
-The menu is auto-generated, by parsing all `CP_*` *(Custom Proton)* URLs from the [Url Config](#Url-Config)
+The menu is auto-generated, by parsing all `CP_*` *(Custom Proton)* URLs from the [Url Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#url-config)
 for proton packages. Currently, the following Custom builds are parsed *(feel free to recommend one if you think something is missing)*
 
 - [GloriousEggroll](/https://github.com/GloriousEggroll/proton-ge-custom)

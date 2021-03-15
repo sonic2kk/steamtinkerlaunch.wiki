@@ -13,11 +13,11 @@
   - all unchecked Shaders will be removed from the current game directory
   - The Shader Selection Menu can be started
     - via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) _(with any directory as destination path)_
-    - directly from the [Extra Buttons Menu](#Extra-Buttons)
+    - directly from the [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
     - automatically before game start
     - via [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch#Tray-Icon) _(so Shaders could be installed while the game is already running)_
-- for games with launchers not being in the same path as the actual game exe the destination path can be overridden _(used for both Shaders and [ReShade](#ReShade))_
-- added ShaderMenu Steam Category which installs [ReShade](#ReShade) into the game directory and opens the Shader Selection Menu
+- for games with launchers not being in the same path as the actual game exe the destination path can be overridden _(used for both Shaders and [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade))_
+- added ShaderMenu Steam Category which installs [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade) into the game directory and opens the Shader Selection Menu
 - additional files required by installed Shaders (f.e. textures) are automatically installed as well into the game directory
 
 ![shader dialog](https://github.com/frostworx/repo-assets/blob/master/pics/shader-dialog.jpg)

@@ -26,7 +26,7 @@ from where all other submenus can be reached directly or indirectly.
  - **BLOCK CATEGORIES** - Opens the [Block Categories Selection](#Block-Categories-Selection) where whole Categories can be disabled
  - **SORT CATEGORIES** -see [Sort Categories](#Sort-Categories)
  - **GUI OPTIONS** - Opens the [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
- - **EXTRA BUTTONS** - Opens the [Extra Buttons Menu](#Extra-Buttons)
+ - **EXTRA BUTTONS** - Opens the [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
 
 ![gui settings](https://github.com/frostworx/repo-assets/blob/master/pics/gui-settings.jpg)
 
@@ -56,7 +56,7 @@ Here are all global configurations which are valid for all games. As these are p
 #### Favorites Menu
 This is the user customizable Favorites Menu, which shows only the entries the user is interested in.
 It can be opened 
-- as [Start Menu](#Start-Menu) for the wait requester
+- as [Start Menu](https://github.com/podiki/steamtinkerlaunch#start-menu) for the wait requester
 - via 
 - via [Selection Menu](#Selection-Menu)
 
@@ -67,7 +67,7 @@ It can be configured with the [Favorites Selection](https://github.com/podiki/st
 ##### Favorites Selection
 Here the [Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu) entries can be selected.
 Every available Menu option can be selected via checkbox and is listed with description, tooltip and variablename.
-This Menu optionally also shows up, when the [Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu) is opened and no custom [Favorites Config](#Favorites-Config) exists (yet).
+This Menu optionally also shows up, when the [Favorites Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu) is opened and no custom [Favorites Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#favorites-config) exists (yet).
 For a quickstart, when started for the first time some entries are preselected. 
 
 ![favorites selection](https://github.com/frostworx/repo-assets/blob/master/pics/favorites-selection.jpg)
@@ -87,8 +87,8 @@ A little Menu with some functions behind buttons, which do not find good into ot
 Currently only constist of
 
 - **BACK** - Go back to previous menu
-- **DOWNLOAD CUSTOM PROTON** - Opens the [Download Custom Proton](#Download-Custom-Proton) Menu
-- **DOWNLOAD WINE** - Opens the [Wine Download](#Wine-Download) Menu
+- **DOWNLOAD CUSTOM PROTON** - Opens the [Download Custom Proton](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection#download-custom-proton) Menu
+- **DOWNLOAD WINE** - Opens the [Wine Download](https://github.com/podiki/steamtinkerlaunch/wiki/Wine-Support#wine-download) Menu
 - **UPDATE SHADERS** - Opens the [Shader Management](https://github.com/podiki/steamtinkerlaunch/wiki/Shader-Management) for the current game
 
 ![extra buttons](https://github.com/frostworx/repo-assets/blob/master/pics/extra-buttons.jpg)

@@ -8,7 +8,7 @@ Instead of using an own **stl** default wine version, it is also possible to sim
 either as "default, when no game specific wine verion has been set" or generally as default wine version for all games.
 
 When no Wine version for the current game was set or could be determined with above settings, a requester opens automatically where
-either an available Wine Version can be picked or the [Wine Download Requester](#Wine-Download) can be opened.
+either an available Wine Version can be picked or the [Wine Download Requester](https://github.com/podiki/steamtinkerlaunch/wiki/Wine-Support#wine-download) can be opened.
 
 The selected Wine version will not only be used for the game itself, but also for all other wine-related programs like
 [winetricks](#Winetricks), [winecfg](#Winecfg), [custom Programs](#Custom-Program) and so on.
@@ -19,5 +19,5 @@ It is possible to automatically download and extract a Wine Archive with the Win
 where an Archive can easily be picked from an auto-generated Drop-Down Menu.
 The selected archive will be downloaded to `WINEDLDIR` and extracted to the productive directory `WINEEXTDIR`.
 
-The Requester can either be opened via the [Extra Buttons Menu](#Extra-Buttons), automatically when no Wine version could be determined using the [Wine Support](#Wine-Support)
+The Requester can either be opened via the [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons), automatically when no Wine version could be determined using the [Wine Support](#Wine-Support)
 or via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line): `stl dlwine|dw <url>` *(accepting direct download URL as optional argument)*.
