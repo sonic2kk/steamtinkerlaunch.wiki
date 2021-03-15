@@ -1,7 +1,7 @@
 **stl** provides the option to easily choose a specific Proton Version per game, by simply selecting one from an auto-generated dropdown Menu in
 the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu).
 
-The function can also be en-/disabled in the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) *(by default disabled!)*, but if **stl** is used as [Steam Compatibility Tool](#Steam-Compatibility-Tool) with a Proton game,
+The function can also be en-/disabled in the [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu) *(by default disabled!)*, but if **stl** is used as [Steam Compatibility Tool](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) with a Proton game,
 a force override flag disables the set flag, as it obviously requires any Proton version to start. In this case the latest official Proton Version is set by default.
 
 The List of available Proton Versions is generated on the first **stl** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.
@@ -24,7 +24,7 @@ There are several methods to add new entries to the list
 
 ###### Adding local Custom Proton
 a locally installed Custom Proton can be added
-- via [Command Line](#Command-Line): `stl addcustomproton` or just `stl acp` 
+- via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line): `stl addcustomproton` or just `stl acp` 
   *(accepting an absolute path to a proton executable as optional argument)*
 
 A `proton` file can be selected via file-requester
@@ -33,7 +33,7 @@ and an optional "proton version name" can be entered in a separate field.
 ###### Download Custom Proton
 Custom Proton packages can also be downloaded and added by
 - using the button `Download Custom Proton` in the [Extra Buttons Menu](#Extra-Buttons)
-- via [Command Line](#Command-Line): `stl dlcustomproton|dcp <url>`
+- via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line): `stl dlcustomproton|dcp <url>`
   *(accepting direct download URL  as optional argument)*
 
 With either method a download requester with a dropdown menu is opened.

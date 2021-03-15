@@ -21,11 +21,11 @@ The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, 
 **stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](#Tray-Icon) menu item.
  
 ##### Storing Metadata
-When metadata is created via [Command Line](#Command-Line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
+When metadata is created via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
 only the `GAMEID`, `GAMENAME`, `WINEPREFIX` and the `GAMEDIR` are created/updated,
 as `GAMEEXE`, `GAMEWINDOW` and probably any other value are simply not available outside steam.
 When launching a game via steam using **stl** *(here it doesn't matter if the game is actually started, or the user exists the launch via stl)*
 the additional values are stored as well when entering the `closeSTL` function *(so usually after the game has exited)*
 
 ##### Backup using commandline:
-see [Command Line](#Command-Line)
+see [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line)

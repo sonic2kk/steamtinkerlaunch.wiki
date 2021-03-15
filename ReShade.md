@@ -3,7 +3,7 @@
 Set `INSTALL_RESHADE` to 1 to automatically install reshade into the selected game dir.
 Set `USERESHADE` to 1 to start game with ReShade enabled
 
-If `DOWNLOAD_RESHADE` is set to 1 all required files for ReShade are [downloaded](#Downloads) once into `RESHADESRCDIR`
+If `DOWNLOAD_RESHADE` is set to 1 all required files for ReShade are [downloaded](https://github.com/podiki/steamtinkerlaunch#downloads) once into `RESHADESRCDIR`
 of course you can install all files manually as well. make sure to rename all files correctly:
 
 **64bit** `d3dcompiler_47.dll`: -> d3dcompiler_47_64.dll

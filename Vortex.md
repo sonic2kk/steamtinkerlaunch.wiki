@@ -11,7 +11,7 @@ Vortex will start, with the selected game preconfigured and ready to mod.
 When you exit Vortex the selected game will start normally *(with your mods)*.
 
 ###### Start Vortex using commandline:
-see [Command Line](#Command-Line)
+see [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line)
 
 ###### Start Vortex by enabling it in the Settings Menu:
 The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#game-menu))* has the following modes:
@@ -21,7 +21,7 @@ The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu
 
 ##### Vortex Gui
 A Vortex Gui, where one can en-/disable Vortex for all supported and installed Games can be opened
-using `the stl vortex games` [Command Line](#Command-Line).
+using `the stl vortex games` [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line).
 It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories).
 In that case simply remove it regularly from the Steam Category using the Steam Client.
 
@@ -36,7 +36,7 @@ In that case it might help to simply start the vortex install process (or the fi
 
 If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.
 
-Alternatively you can also install it via [Command Line](#Command-Line) *(see below)*.
+Alternatively you can also install it via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) *(see below)*.
 If using proton-wine for `VORTEXWINE` (which is default if it is not configured) the `WINEPREFIX` user is "steamuser" *(as always with proton wine)*.
 When you switch to a wine version which doesn't patch the username to "steamuser" your user-settings are empty of course *(not recommended)*
 **stl** will not symlink in between those two users!

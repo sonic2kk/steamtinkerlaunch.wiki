@@ -1,4 +1,4 @@
-**stl** can also be used as Steam Compatibility Tool, simply by using the **stl** built-in [Command Line](#Command-Line) options:
+**stl** can also be used as Steam Compatibility Tool, simply by using the **stl** built-in [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) options:
 
 - `stl compat add` *(adds stl under compatibilitytools.d/SteamTinkerLaunch)*
 - `stl compat del` *(deletes compatibilitytools.d/SteamTinkerLaunch)*
@@ -10,7 +10,7 @@ If `add` is selected and stl is started from a different path than before, the s
 
 **All programs used as custom Compatibility Tool *(of course including stl)* are started without the [Steam Linux Runtime](#Steam-Linux-Runtime)!**
 
-**For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Launch Option](#Steam-Launch-Option)!**
+**For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Launch Option](https://github.com/podiki/steamtinkerlaunch#steam-launch-option)!**
 
 ![stl steam compat](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-steam-compat.gif)
 

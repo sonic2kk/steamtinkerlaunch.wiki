@@ -5,7 +5,7 @@ The Gui can either be started via commandline using the `addnonsteamgame` *(ansg
 or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter
 or from the main [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu) under [Extra Buttons Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#extra-buttons).
 
-For [Command Line](#Command-Line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
+For [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
 -	`-an=|--appname=`				(App Name - *optional*)
 -	`-ep=|--exepath=`				(Full gamepath **required!**)
 -	`-sd=|--startdir=`				(Start Dir - *optional*)

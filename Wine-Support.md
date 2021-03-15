@@ -20,4 +20,4 @@ where an Archive can easily be picked from an auto-generated Drop-Down Menu.
 The selected archive will be downloaded to `WINEDLDIR` and extracted to the productive directory `WINEEXTDIR`.
 
 The Requester can either be opened via the [Extra Buttons Menu](#Extra-Buttons), automatically when no Wine version could be determined using the [Wine Support](#Wine-Support)
-or via [Command Line](#Command-Line): `stl dlwine|dw <url>` *(accepting direct download URL as optional argument)*.
+or via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line): `stl dlwine|dw <url>` *(accepting direct download URL as optional argument)*.

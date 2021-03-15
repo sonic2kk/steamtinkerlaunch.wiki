@@ -6,7 +6,7 @@ Middle Click Closes The Menu.
 #### Tray Icon Buttons
 - "Kill Proton Game" *(kills the currently running Proton game by killing its wineserver)*
 - "Pause/Unpause active window" *(waits 5 seconds and un-/pauses the process of the window which is currently active)*
-- "Shader Menu" *(opens [Shader Management](#Shader-Management) for the currently running Game - Shaders can be added/removed on the fly here)*
+- "Shader Menu" *(opens [Shader Management](https://github.com/podiki/steamtinkerlaunch/wiki/Shader-Management) for the currently running Game - Shaders can be added/removed on the fly here)*
 - "Open running game in VR" *(opens the running game in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR). If the current game window is unknown it can be picked)*
 - "Pick Window Name" *(the name of the picked window will be stored as `GAMEWINDOW` in the [Metadata](#Metadata-Support))*
 - "Steam Reset Collections" *(just a shortcut for the steam command `steam://resetcollections` - mostly for [Adding a Non-Steam Game](#Add-Non-Steam-Game))*

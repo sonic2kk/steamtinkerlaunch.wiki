@@ -1,6 +1,6 @@
 The Settings Menu consists of multiple separate submenus, where most can be reached via [Selection Menu](#Selection-Menu).
 Tooltips give a basic description for every entry in all submenus.
-When **stl** was launched "standalone" via [Command Line](#Command-Line) the corresponding game will be started using the steam `-applaunch` parameter.
+When **stl** was launched "standalone" via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) the corresponding game will be started using the steam `-applaunch` parameter.
 
 #### Selection Menu
 The central menu is the Selection Menu
@@ -43,7 +43,7 @@ An auto-generated Menu which offers all GUI related configuration options.
 ![gui menu](https://github.com/frostworx/repo-assets/blob/master/pics/gui-menu.jpg)
 
 #### Game Menu
-The Game Menu is the Menu for the selected game *(either started from steam or via [Command Line](#Command-Line)/last started one)*
+The Game Menu is the Menu for the selected game *(either started from steam or via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line)/last started one)*
 All options in here are stored in the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
 
 #### Default Menu
@@ -89,7 +89,7 @@ Currently only constist of
 - **BACK** - Go back to previous menu
 - **DOWNLOAD CUSTOM PROTON** - Opens the [Download Custom Proton](#Download-Custom-Proton) Menu
 - **DOWNLOAD WINE** - Opens the [Wine Download](#Wine-Download) Menu
-- **UPDATE SHADERS** - Opens the [Shader Management](#Shader-Management) for the current game
+- **UPDATE SHADERS** - Opens the [Shader Management](https://github.com/podiki/steamtinkerlaunch/wiki/Shader-Management) for the current game
 
 ![extra buttons](https://github.com/frostworx/repo-assets/blob/master/pics/extra-buttons.jpg)
 

@@ -8,7 +8,7 @@ Every language found can be selected from the Language Dropdown Menu in the [GUI
 *(a change requires a restart to take effect)*.
 
 To give also the option to get a translated description in freshly created **stl** configfiles
-it is also possible to define an available language or an absolute path to a valid language file with the `lang=` [Command Line](#Command-Line) option.
+it is also possible to define an available language or an absolute path to a valid language file with the `lang=` [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) option.
 
 When no language file was found as a last resort **stl** will download its own projectpage and use the language file from there.
 

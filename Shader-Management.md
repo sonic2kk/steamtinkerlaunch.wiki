@@ -12,7 +12,7 @@
   - all checked Shaders will be installed into the current game directory
   - all unchecked Shaders will be removed from the current game directory
   - The Shader Selection Menu can be started
-    - via [Command Line](#Command-Line) _(with any directory as destination path)_
+    - via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) _(with any directory as destination path)_
     - directly from the [Extra Buttons Menu](#Extra-Buttons)
     - automatically before game start
     - via [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch#Tray-Icon) _(so Shaders could be installed while the game is already running)_
