@@ -14,7 +14,7 @@ System-wide configs help to keep configuration easy and get things to work ootb.
 f.e. there are preconfigured [Steam Category](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories),
 custom per-game [registry](https://github.com/podiki/steamtinkerlaunch/wiki/Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*,
 *community contributed* [tweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks) which make sure specific games work ootb using the provided configuration options,
-*community contributed* [sbs tweaks](#SBS-Tweaks) which make sure specific games work ootb in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using the provided configuration options
+*community contributed* [sbs tweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) which make sure specific games work ootb in [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using the provided configuration options
 
 ##### self maintaining configs
 With the variable `DLGLOBAL` being set to 1 *(it is by default)* **stl**

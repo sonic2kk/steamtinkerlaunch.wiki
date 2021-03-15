@@ -10,10 +10,10 @@ everything else is done (almost) automatically:
 - when exiting the game, vr-video-player wil be closed as well.
 
 There are also two quickstart options to choose from to directly start regular games in SBS mode without any further configuration
-by auto-enabling side-by-side with the shader [Depth3D](#Depth3D):
+by auto-enabling side-by-side with the shader [Depth3D](https://github.com/podiki/steamtinkerlaunch/wiki/Depth3D):
 
- - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](#vkBasalt)
- - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](#Reshade)
+ - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](https://github.com/podiki/steamtinkerlaunch/wiki/vkBasalt)
+ - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade)
 
 Where Reshade has more features and vkBasalt is probably more stable, because it works natively.
 
@@ -29,9 +29,9 @@ If autodetecting failed for whatever reason, it is still possible to pick the ga
 
 The vr-video-player author was so kind to accept a little patch, to work better with **stl**.
 It is possible to live zoom in and out and the zoom state is written into a temporary file, which **stl** picks up.
-The value is stored in the internal [SBS Tweak](#SBS-Tweaks) config (also when changed) and read from there from now on.
+The value is stored in the internal [SBS Tweak](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) config (also when changed) and read from there from now on.
 
-To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](#Toggle-Open-Windows)
+To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](https://github.com/podiki/steamtinkerlaunch/wiki/Toggle-Open-Windows)
 So switching between the windows is easily possible with *Alt+Tab*.
 It is also enabled by default in the **VR** [Steam Categories](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) *(ReShadeVR,SBS-VR,vkVR.conf)*
 

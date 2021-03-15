@@ -8,7 +8,7 @@ If `add` is selected and stl is started from a different path than before, the s
 
 *(as usual, when a Steam Compatibility Tool was added, Steam needs to be restarted to make the added Tool available)*
 
-**All programs used as custom Compatibility Tool *(of course including stl)* are started without the [Steam Linux Runtime](#Steam-Linux-Runtime)!**
+**All programs used as custom Compatibility Tool *(of course including stl)* are started without the [Steam Linux Runtime](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Linux-Runtime)!**
 
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Launch Option](https://github.com/podiki/steamtinkerlaunch#steam-launch-option)!**
 
