@@ -30,7 +30,7 @@ In that case simply remove it regularly from the Steam Category using the Steam 
 
 **Installation**
 **An initial Vortex installation from scratch can take a very long time, depending on the current wine/dotnet situation -
-see [Additional Vortex Notes](#Additional-Vortex-Notes) and/or [Winetricks](#Winetricks)
+see [Additional Vortex Notes](#Additional-Vortex-Notes) and/or [Winetricks](https://github.com/podiki/steamtinkerlaunch/wiki/Winetricks)
 It is also not unlikely, that it will fail to properly exit the dotnet installation, although it is functional.
 In that case it might help to simply start the vortex install process (or the first game launch with vortex) again, to get a functional Vortex installation.**
 
@@ -87,7 +87,7 @@ When **stl** detects one of those "SE exe" files in the game dir, a requester wi
 - start the found "SE exe"
 - start the found "SE exe" and save the decision (so don't ask again)
 
-When choosing "SE exe" make sure the [selected Proton Version](#Proton-Selection) is can actually run the exe!
+When choosing "SE exe" make sure the [selected Proton Version](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection) is can actually run the exe!
 
 *(The "don't ask again" option `SELAUNCH` can't be set in the [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu)
 and must be removed manually from the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config) -f.e. via [Editor Dialog](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog)*
@@ -100,5 +100,5 @@ and must be removed manually from the [Game Config](https://github.com/podiki/st
   Also Vortex can stop working under linux/wine anytime after an update *(as it already did before)*.
   Don't complain and rant when it doesn't work as expected *(anymore)* *(as it happened already before with other Vortex-linux solutions)*,
   but try to help fixing the issue instead then *(no offense, but imho linux already had better times regarding this!)* **!**
-- Vortex depends on dotnet48. See [Winetricks](#Winetricks) for initial installation & check your winetricks.log
+- Vortex depends on dotnet48. See [Winetricks](https://github.com/podiki/steamtinkerlaunch/wiki/Winetricks) for initial installation & check your winetricks.log
   *(Vortex installs and works fine with wine from Proton 4.11)*

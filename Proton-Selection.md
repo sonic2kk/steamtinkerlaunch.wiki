@@ -11,7 +11,7 @@ The List of available Proton Versions is generated on the first **stl** launch *
 - system-wide compatibility tools *(/usr/share/steam/compatibilitytools.d)*
 - official proton versions installed via Steam in default SteamLibrary *(~/.steam/steam/steamapps/common/)*
 - official proton versions installed via Steam in additional SteamLibrary Paths *(the additional Paths are extraced from ~/.steam/steam/config/config.vdf)*
-- a [custom Proton List](#Custom-Proton-List)
+- a [custom Proton List](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection#custom-proton-list)
 
 ##### Custom Proton List
 The optional custom Proton List `CUSTOMPROTONLIST` in [`STLCFGDIR`](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration)

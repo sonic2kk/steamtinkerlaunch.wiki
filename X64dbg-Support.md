@@ -5,5 +5,5 @@ If the debugger is not found *(in the [downloads](https://github.com/podiki/stea
 Depending on the game exe architecture the corresponding debugger version *(x32 or x64)* will be used to open the game exe.
 A required [registry](https://github.com/podiki/steamtinkerlaunch/wiki/Registry) entry will be applied automatically before the actual start of the debugger.
 
-Be aware that the debugger can have problems with [custom Proton builds](#Custom-Proton-List)
+Be aware that the debugger can have problems with [custom Proton builds](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection#custom-proton-list)
 *(at least it hung when testing with Proton-GE)*!
