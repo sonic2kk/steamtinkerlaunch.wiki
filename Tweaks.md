@@ -1,15 +1,15 @@
 All different user writable tweakfiles live in their own subdirectory under `TWEAKDIR` *("$STLCFGDIR/tweaks")*
 
 If a tweak config `TWEAKCFG` ( `SteamAppID.conf` ) in `GLOBALTWEAKDIR` or `USERTWEAKDIR` *(overrides global)* is found its settings
-overrides the settings in the [Game Config](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
+overrides the settings in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
 By means of this function it is be possible to contribute tweak configs required to get games to work hazzlefree out of the box to the community.
 With `CREATETWEAKS` a default template tweak file is auto-generated on game launch, to make creating one a bit easier.
 
-Some system wide tweaks can already be used (see [Installation](https://github.com/podiki/steamtinkerlaunch#installation)).
+Some system wide tweaks can already be used (see [Installation](https://github.com/frostworx/steamtinkerlaunch#installation)).
 
 If you use/create tweaks make sure to retest your game with later proton versions without the tweak and report upstream if the bug is fixed!
 The used proton Version is automatically written into the tweak file when created with `CREATETWEAKS`.
-User tweak-files in `USERTWEAKDIR` override global tweaks in `GLOBALTWEAKDIR`, [Autotweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks)
+User tweak-files in `USERTWEAKDIR` override global tweaks in `GLOBALTWEAKDIR`, [Autotweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Auto-Tweaks)
 
 #### Tweakfiles
 An example tweakfile looks like this:
@@ -60,8 +60,8 @@ Not exported variables are not available in the script, but usually none should 
 
 ### SBS Tweaks
 
-Game specific config files `SteamAppID.conf` both in and [system-wide](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) *(`SBSTWEAKDIR`)*
-with optimal settings for [SBS-VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
+Game specific config files `SteamAppID.conf` both in and [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) *(`SBSTWEAKDIR`)*
+with optimal settings for [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
 
 Here's an example config for trine 2 `STLCFGDIR/sbs/35720.conf`
 

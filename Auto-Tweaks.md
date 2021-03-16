@@ -38,7 +38,7 @@ When started directly from Steam **stl** searches for a gamefix for the current 
 If one is found the gamefix will be converted into a **stl** autotweakfile under `AUTOTWEAKDIR/protonfixes`.
 This config is then applied like described in [Auto Tweaks](#Auto Tweaks) above.
 
-Creating Auto Tweaks via **stl** [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line):
+Creating Auto Tweaks via **stl** [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line):
 
 `stl autotweaks|at ('dl') PLAFTORM (optional steamid)`
 
@@ -63,7 +63,7 @@ If you think something important is missing please open an issue!**
 Some [protonfixes](https://github.com/simons-public/protonfixes) gamefixes are marked as deprecated inside protonfixes.
 Those and a handful more (mostly those copying/changing files) are skipped automatically.
 When run from terminal those skipped will be listed.
-To see how Auto Tweak files are created read general describtion from above [here](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
+To see how Auto Tweak files are created read general describtion from above [here](https://github.com/frostworx/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
 
 Currently, the following options are imported into the Auto Tweak file:
 
@@ -87,5 +87,5 @@ Currently, the following options are imported into the Auto Tweak file:
 - basic script creation *(`TWEAKCMD`)*
 - downloads and their extraction will be added commented out in the autotweak file
 
-To see how Auto Tweak files are created read general describtion from above [here](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
+To see how Auto Tweak files are created read general describtion from above [here](https://github.com/frostworx/steamtinkerlaunch/wiki/Auto-Tweaks#creating-auto-tweaks)
 

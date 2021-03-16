@@ -18,14 +18,14 @@ Currently `custom` metadata are only the `WINEPREFIX` and the `GAMEDIR` of the g
 
 ##### General Metadata
 The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE` and `GAMEWINDOW` will be stored as well.
-**stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/podiki/steamtinkerlaunch/wiki/Tray-Icon) menu item.
+**stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
  
 ##### Storing Metadata
-When metadata is created via [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
+When metadata is created via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
 only the `GAMEID`, `GAMENAME`, `WINEPREFIX` and the `GAMEDIR` are created/updated,
 as `GAMEEXE`, `GAMEWINDOW` and probably any other value are simply not available outside steam.
 When launching a game via steam using **stl** *(here it doesn't matter if the game is actually started, or the user exists the launch via stl)*
 the additional values are stored as well when entering the `closeSTL` function *(so usually after the game has exited)*
 
 ##### Backup using commandline:
-see [Command Line](https://github.com/podiki/steamtinkerlaunch#command-line)
+see [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line)

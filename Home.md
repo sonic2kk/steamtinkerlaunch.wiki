@@ -5,7 +5,7 @@ which allows customizing and start tools and options for games quickly on the fl
 
 By using a versatile configuration structure it is both easy to set up and flexible.
 
-Please see the [Readme](https://github.com/podiki/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
+Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
 
 # Detailed Feature List
 Here is the full list of features of stl with corresponding documentation in the wiki. All pages can also be found on the sidebar. Please feel free to open an issue for any corrections or additions to the wiki.
@@ -13,82 +13,82 @@ Here is the full list of features of stl with corresponding documentation in the
 ### External Tools
 All external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options.
 
-* [Boxtron](https://github.com/podiki/steamtinkerlaunch/wiki/Boxtron): support via steam `DOSBox` category
-* [Cheat Engine](https://github.com/podiki/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit
-* [GameConqueror](https://github.com/podiki/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch
-* [GameMode](https://github.com/podiki/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
-* [GameScope](https://github.com/podiki/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
-* [Luxtorpeda](https://github.com/podiki/steamtinkerlaunch/wiki/Luxtorpeda): support via steam `Luxtorpeda` category
-* [MangoHud](https://github.com/podiki/steamtinkerlaunch/wiki/MangoHud)
-* [Nyrna](https://github.com/podiki/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
-* [ReplaySorcery](https://github.com/podiki/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
-* [Roberta](https://github.com/podiki/steamtinkerlaunch/wiki/Roberta): support via steam `ScummVM` category
-* [vkBasalt](https://github.com/podiki/steamtinkerlaunch/wiki/vkBasalt): basic vkBasalt configuration
+* [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via steam `DOSBox` category
+* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit
+* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch
+* [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
+* [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
+* [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via steam `Luxtorpeda` category
+* [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
+* [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
+* [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
+* [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via steam `ScummVM` category
+* [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt): basic vkBasalt configuration
 
-### [GUI Options](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
+### [GUI Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
 
 ### Misc
 All configuration options which can't be put into a generic category usually can be found here.
 
-* [Desktop Files](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher#desktop-files): automatic creation of *(stl-internal)* desktop files
-* [Game Launcher](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher): built in game launcher mode
-* [Game Pictures](https://github.com/podiki/steamtinkerlaunch/wiki/Game-Launcher#game-pictures): uses Game Pictures
-* [GFWL/xlive](https://github.com/podiki/steamtinkerlaunch/wiki/GFWL): automatic support for games using GFWL
-* [Metadata Support](https://github.com/podiki/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata to make further automations easier and faster
-* [Multi Language](https://github.com/podiki/steamtinkerlaunch/wiki/Multi-Language-Support): Multi-Language Support
-* [native Support](https://github.com/podiki/steamtinkerlaunch/wiki/Native-Games): support native Linux games
-* [NetMon](https://github.com/podiki/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
-* [Notifier](https://github.com/podiki/steamtinkerlaunch/wiki/Notifier): start/stop notify message per game
-* [Steam Linux Runtime](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
-* [SteamGridDB Support](https://github.com/podiki/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
-* [Strace](https://github.com/podiki/steamtinkerlaunch/wiki/Strace): for easily debugging a game
-* [WMP10](https://github.com/podiki/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
-* [X64dbg](https://github.com/podiki/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg
+* [Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher#desktop-files): automatic creation of *(stl-internal)* desktop files
+* [Game Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher): built in game launcher mode
+* [Game Pictures](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher#game-pictures): uses Game Pictures
+* [GFWL/xlive](https://github.com/frostworx/steamtinkerlaunch/wiki/GFWL): automatic support for games using GFWL
+* [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata to make further automations easier and faster
+* [Multi Language](https://github.com/frostworx/steamtinkerlaunch/wiki/Multi-Language-Support): Multi-Language Support
+* [native Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Native-Games): support native Linux games
+* [NetMon](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
+* [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier): start/stop notify message per game
+* [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
+* [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
+* [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
+* [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
+* [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg
 
-### [PressureVessel](https://github.com/podiki/steamtinkerlaunch/wiki/Pressure-Vessel)
+### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
 
-### [Proton](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection)
+### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection)
 switch between Proton-Versions, automatically download custom Proton builds...
 
-* [Custom Proton Autoupdate](https://github.com/podiki/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
-* [Proton Selection](https://github.com/podiki/steamtinkerlaunch/wiki/Proton-Selection): switch between Proton-Versions, automatically download custom Proton builds...
+* [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
+* [Proton Selection](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection): switch between Proton-Versions, automatically download custom Proton builds...
 
-### [Shader Management](https://github.com/podiki/steamtinkerlaunch/wiki/Shader-Management)
-Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade) and [Depth3D](https://github.com/podiki/steamtinkerlaunch/wiki/Depth3D)
+### [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
+Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
 
-* [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
-* [ReShade Presets](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade#reshade-presets): Select ReShade Presets
-* [Depth3D](https://github.com/podiki/steamtinkerlaunch/wiki/Depth3D): automatic shader installation
+* [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
+* [ReShade Presets](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade#reshade-presets): Select ReShade Presets
+* [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D): automatic shader installation
 
 ### Stl
-Stl has multiple [configuration](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations) options.
+Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations) options.
 
-* [Add Non Steam Game](https://github.com/podiki/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
-* [Backup Support](https://github.com/podiki/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game
-* [Custom Program](https://github.com/podiki/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself (also windows exes)
-* [Editor Hotkey](https://github.com/podiki/steamtinkerlaunch/wiki/Editor): for editing the gameconfig
-* [Editor URL](https://github.com/podiki/steamtinkerlaunch/wiki/Editor): automatically open a defined URL for the launched game with the editor
-* [ENV Variables](https://github.com/podiki/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
-* [Custom User Start/Stop scripts](https://github.com/podiki/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
-* [Self Maintaining Configs](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
-* [Settings Menu](https://github.com/podiki/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
-* [Steam Compatibility Tool](https://github.com/podiki/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
+* [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game
+* [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself (also windows exes)
+* [Editor Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor): for editing the gameconfig
+* [Editor URL](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor): automatically open a defined URL for the launched game with the editor
+* [ENV Variables](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
+* [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
+* [Self Maintaining Configs](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
+* [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
+* [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
 
-### [Tweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks)
-community mini configfiles (so-called [Tweakfiles](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks#Tweakfiles)) to automatically start problematic games OOTB - can also start custom [Tweak Commands](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks#Tweak-Commands).
+### [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
+community mini configfiles (so-called [Tweakfiles](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweakfiles)) to automatically start problematic games OOTB - can also start custom [Tweak Commands](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweak-Commands).
 
-* [Auto Tweaks](https://github.com/podiki/steamtinkerlaunch/wiki/Auto-Tweaks): support for automatic import of game configs from several other platforms
+* [Auto Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Auto-Tweaks): support for automatic import of game configs from several other platforms
 
-### [Vortex](https://github.com/podiki/steamtinkerlaunch/wiki/Vortex)
-* [Vortex Mod Manager](https://github.com/podiki/steamtinkerlaunch/wiki/Vortex)** via steam `Vortex` category see [Video of usage](https://github.com/podiki/steamtinkerlaunch/wiki/Vortex#stl-vortex-gif)
+### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+* [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)** via steam `Vortex` category see [Video of usage](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex#stl-vortex-gif)
 
 ### VR
-[Side by Side VR](https://github.com/podiki/steamtinkerlaunch/wiki/Side-by-Side-VR): automatically play regular games in side-by-side mode in VR!
+[Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): automatically play regular games in side-by-side mode in VR!
 
-### [Wine](https://github.com/podiki/steamtinkerlaunch/wiki/Wine-Support)
+### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support)
 Download and use custom Wine archives instead of Proton
 
-* [winetricks](https://github.com/podiki/steamtinkerlaunch/wiki/Winetricks): start winetricks before game launch *(gui or silent)*
-* [winecfg](https://github.com/podiki/steamtinkerlaunch/wiki/Winecfg): start winecfg before game launch
+* [winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks): start winetricks before game launch *(gui or silent)*
+* [winecfg](https://github.com/frostworx/steamtinkerlaunch/wiki/Winecfg): start winecfg before game launch
 

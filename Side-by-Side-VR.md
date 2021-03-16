@@ -10,10 +10,10 @@ everything else is done (almost) automatically:
 - when exiting the game, vr-video-player wil be closed as well.
 
 There are also two quickstart options to choose from to directly start regular games in SBS mode without any further configuration
-by auto-enabling side-by-side with the shader [Depth3D](https://github.com/podiki/steamtinkerlaunch/wiki/Depth3D):
+by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
 
- - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](https://github.com/podiki/steamtinkerlaunch/wiki/vkBasalt)
- - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/podiki/steamtinkerlaunch/wiki/ReShade)
+ - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
+ - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 
 Where Reshade has more features and vkBasalt is probably more stable, because it works natively.
 
@@ -25,15 +25,15 @@ The game starts regularly in pancake mode subsequently.
 *(and for later use also the game window name, to make starting SBS VR for the game faster)*
 This works mostly very good, but some games start own launchers before the actual game.
 Then autodetecting the correct window is almost impossible, and the window name has to be set manually as `GAMEWINDOW`.
-If autodetecting failed for whatever reason, it is still possible to pick the game window name again, by using the [Tray Icon](https://github.com/podiki/steamtinkerlaunch/wiki/Tray-Icon)
+If autodetecting failed for whatever reason, it is still possible to pick the game window name again, by using the [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
 
 The vr-video-player author was so kind to accept a little patch, to work better with **stl**.
 It is possible to live zoom in and out and the zoom state is written into a temporary file, which **stl** picks up.
-The value is stored in the internal [SBS Tweak](https://github.com/podiki/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) config (also when changed) and read from there from now on.
+The value is stored in the internal [SBS Tweak](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) config (also when changed) and read from there from now on.
 
-To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](https://github.com/podiki/steamtinkerlaunch/wiki/Toggle-Open-Windows)
+To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](https://github.com/frostworx/steamtinkerlaunch/wiki/Toggle-Open-Windows)
 So switching between the windows is easily possible with *Alt+Tab*.
-It is also enabled by default in the **VR** [Steam Categories](https://github.com/podiki/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) *(ReShadeVR,SBS-VR,vkVR.conf)*
+It is also enabled by default in the **VR** [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) *(ReShadeVR,SBS-VR,vkVR.conf)*
 
 ![Cyberpunk 2077 VR category German](https://github.com/frostworx/repo-assets/blob/master/pics/stl-vr-gui.jpg)
 
