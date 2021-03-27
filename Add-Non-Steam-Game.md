@@ -5,6 +5,8 @@ The Gui can either be started via commandline using the `addnonsteamgame` *(ansg
 or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter
 or from the main [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu) under [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#extra-buttons).
 
+![non-steam-game-gui](https://github.com/frostworx/repo-assets/blob/master/pics/non-steam-game-gui.jpg)
+
 For [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
 -	`-an=|--appname=`				(App Name - *optional*)
 -	`-ep=|--exepath=`				(Full gamepath **required!**)
