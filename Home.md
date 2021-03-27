@@ -15,6 +15,7 @@ All external 3rd party programs which can be enabled for game launch can be foun
 
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via steam `DOSBox` category
 * [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit
+* [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty
 * [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
