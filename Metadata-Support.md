@@ -17,7 +17,7 @@ Metadata are separated into `custom` and `general` to make sharing of `general` 
 Currently `custom` metadata are only the `WINEPREFIX` and the `GAMEDIR` of the game.
 
 ##### General Metadata
-The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE` and `GAMEWINDOW` will be stored as well.
+The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE`, `GAMEARCH` and `GAMEWINDOW` will be stored as well.
 **stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
  
 ##### Storing Metadata
