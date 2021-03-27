@@ -22,6 +22,9 @@ The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu
 ##### Vortex Gui
 A Vortex Gui, where one can en-/disable Vortex for all supported and installed Games can be opened
 using `the stl vortex games` [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+
+![vortex-list-gui](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
+
 It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories).
 In that case simply remove it regularly from the Steam Category using the Steam Client.
 
