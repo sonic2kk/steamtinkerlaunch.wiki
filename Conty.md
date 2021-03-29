@@ -17,6 +17,15 @@ requester:
 ![ask-conty](https://github.com/frostworx/repo-assets/blob/master/pics/ask-conty.jpg)
 
 If all above attempts fail, a requester will open where one can choose between:
-- DOWNLOAD CONTY *(automatically downloads `conty.sh` to `$CONTYDLDIR/$CONTY`)*
+- DOWNLOAD CONTY *(automatically downloads `conty.sh` to `$CONTYDLDIR/$CONTY` - see below)*
 - SELECT LOCAL CONTY *(opens a requester for `conty.sh` - the selected executable is saved as `CUSTCONTY` into the global config)*
 - SKIP CONTY *(Conty will be skipped this time)*
+
+download:
+
+When selecting download the latest version of Conty is automatically downloaded from the projectpage.
+If the sha256 checksum of the downloaded file doesn't match, the download will be removed.
+If `UPDATECONTY` is enabled *(in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#global-menu), it is enabled by default)*
+a function will automatically check for an available update and fetch it if available.
+The previous `conty.sh` file won't be backed up, as they are too big to automate this.
+A `version.txt` besides `$CONTYDLDIR/$CONTY` will be written/updated when a download was successful.
