@@ -12,9 +12,9 @@ If `add` is selected and stl is started from a different path than before, the s
 
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Launch Option](https://github.com/frostworx/steamtinkerlaunch#steam-launch-option)!**
 
+**It should also work to use stl globally for all games, by selecting it in Steam under "Settings/SteamPlay/Use for all other titles" - I use it for all games, but configure it per game**
+
 ![stl steam compat](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-steam-compat.gif)
 
 *(It doesn't make any sense, but a game also works, when stl is set both as Launch Option and as Steam Compatibility Tool)*
 
-##### Footnote
-Of course you're using this tool at your own risk and you're responsible which 3rd party programs you launch with it.
