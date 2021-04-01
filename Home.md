@@ -45,7 +45,7 @@ All configuration options which can't be put into a generic category usually can
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg
-
+* [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#crash-guess)
 ### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
 
