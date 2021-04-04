@@ -30,7 +30,7 @@ All external 3rd party programs which can be enabled for game launch can be foun
 
 ### Misc
 All configuration options which can't be put into a generic category usually can be found here.
-
+* [Custom Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Yad): options to easily define a custom yad binary via command line
 * [Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher#desktop-files): automatic creation of *(stl-internal)* desktop files
 * [Game Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher): built in game launcher mode
 * [Game Pictures](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher#game-pictures): uses Game Pictures
