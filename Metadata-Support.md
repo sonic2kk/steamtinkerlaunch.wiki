@@ -25,7 +25,7 @@ The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, 
 **stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
  
 ##### Eval Metadata
-Temporary vdf files created during [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch#Steam-First-Time-Setup) are stored unmodified under `eval/id` for later use
+Temporary vdf files created during [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup) are stored unmodified under `eval/id` for later use
 Additionally a symlink with the `GAMENAME` is created on `closeSTL` under `eval/title`
 
 ##### Storing Metadata
