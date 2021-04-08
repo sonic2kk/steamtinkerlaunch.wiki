@@ -37,7 +37,7 @@ Initially only the `EVALSC` command is important as it triggers the creation of 
 2) **Capture the `EVALSC` vdf config**
 
 As the `EVALSC` is not available, **stl** starts a capture function, which saved the file as soon as it is available.
-The storage directory used is described under [Metadata-Support](https://github.com/frostworx/steamtinkerlaunch#Metadata-Support).
+The storage directory used is described under [Metadata-Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support).
 If the file is already found there it is directly used and the capture is skipped.
 
 3) **Start the First Time Setup**
@@ -60,18 +60,18 @@ This works the same way in **stl** with the additional feature, that the current
 
 
 # Skipping the `first time setup`:
-The whole `iscriptevaluator` process can be skipped by simply creating the [Metadata](https://github.com/frostworx/steamtinkerlaunch#Metadata-Support) file
+The whole `iscriptevaluator` process can be skipped by simply creating the [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) file
 `$EVMETAID/SKIP-${EVALSC}_${STEAM_COMPAT_APP_ID}.vdf` *(so usually ~/.config/stl/meta/eval/id/SKIP-evaluatorscript_${STEAM_COMPAT_APP_ID}.vdf)*
 
 # Triggering the `first time setup`:
 The `first time setup` process is automatically triggered when
 - the WINEPREFIX does not yet exist for the game
-- the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch#Metadata-Support)
+- the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
 - the variable `$RUNEVAL` is set to `1` *(which can be done f.e. by creating the file `$STLSHM/runeval.txt` (`/dev/shm/stl/runeval.txt`))*
 
 
 # Possible future additions:
-**
+
 - (re-)create the whole `WINEPREFIX` *(including First Time Setup)* for the game on the fly with one click *(optionally also with recovering `steamuser` from the [backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support))*
 - Checkbox Gui, to easily create a custom install vdf
   - as template for future use
@@ -79,4 +79,4 @@ The `first time setup` process is automatically triggered when
 - Install vdfs automatically by putting the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories)
 - Automatically use `EVALSC` with "ADDON-" prefix additional to the regular `EVALSC` when found
 - Automatically use `EVALSC` with "CUSTOM-" prefix in place of the regular `EVALSC` when found
-- more**
+- more
