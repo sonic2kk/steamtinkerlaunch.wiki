@@ -75,7 +75,7 @@ Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/
 * [Self Maintaining Configs](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
 * [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
-* [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch#Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
+* [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
 
 ### [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
 community mini configfiles (so-called [Tweakfiles](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweakfiles)) to automatically start problematic games OOTB - can also start custom [Tweak Commands](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweak-Commands).
