@@ -7,6 +7,10 @@ The base storage directory for all metadata is `STLCFGDIR/meta` with subdirector
 - title
   - custom
   - general
+- eval
+  - id
+  - title
+
 
 All metadata files are created/updated in the id subdirectories and symlinks with the game titles are created in the corresponding title subdirectory.
 *(might make sense to use a sqlite3 db here, but having a transparent easily simple file structure also has its benefits)*
@@ -20,6 +24,10 @@ Currently `custom` metadata are only the `WINEPREFIX` and the `GAMEDIR` of the g
 The very basic `general` metadata currently stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE`, `GAMEARCH` and `GAMEWINDOW` will be stored as well.
 **stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
  
+##### Eval Metadata
+Temporary vdf files created during [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch#Steam-First-Time-Setup) are stored unmodified under `eval/id` for later use
+Additionally a symlink with the `GAMENAME` is created on `closeSTL` under `eval/title`
+
 ##### Storing Metadata
 When metadata is created via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
 only the `GAMEID`, `GAMENAME`, `WINEPREFIX` and the `GAMEDIR` are created/updated,
