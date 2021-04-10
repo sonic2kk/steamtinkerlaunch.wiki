@@ -43,10 +43,11 @@ If the file is already found there it is directly used and the capture is skippe
 3) **Start the First Time Setup**
 
 The captured `EVALSC` can't be used directly with `iscriptevaluator`,
-as the path to the `Steamworks Shared` directory *(which holds all `CommonRedist` installer files)* is unknown.
-Fortunately the path is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
-*(which should resolve to `~/.local/share/Steam/steamapps/common/Steamworks Shared` on most systems)*, and can be directly set my using the `foreign_install_path`
-variable in `EVALSC` *(which is empty by default)*
+as the path to the directory which holds the corresponding installer file is unknown.
+It can be either in the gamedir or in the `Steamworks Shared` path.
+Fortunately the gamedir is inside a variable and the latter is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
+*(which should resolve to `~/.local/share/Steam/steamapps/common/Steamworks Shared` on most systems)*
+**stl** does some magic to find and set the correct winepath for each of the install packages and inserts it as `foreign_install_path` variable in `EVALSC` *(which is empty by default)*
 (found the `foreign_install_path` string hint in [this excellent wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2386287653) - **Read it!**)
 
 A windows variant of the path *(autocreated with some bash expansions)* is `seded` into a copy of `EVALSC`
