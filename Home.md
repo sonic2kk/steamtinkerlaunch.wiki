@@ -26,7 +26,9 @@ All external 3rd party programs which can be enabled for game launch can be foun
 * [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt): basic vkBasalt configuration
 
-### [GUI Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
+### Gui
+* [GUI Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
+* [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)
 
 ### Misc
 All configuration options which can't be put into a generic category usually can be found here.
@@ -46,6 +48,7 @@ All configuration options which can't be put into a generic category usually can
 * [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#crash-guess)
+
 ### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
 

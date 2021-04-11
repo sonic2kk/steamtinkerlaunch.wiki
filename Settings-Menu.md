@@ -102,9 +102,4 @@ Alternatively
 - the directory of the first selected file can be opened with the system file manager using xdg-open
  
 #### Gui Window Size
-When `SAVESETSIZE` is enabled in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#global-menu))* *(by default it is)* resolution changes of every **stl** window are automatically saved
-when the corresponding window is closed. This function requires xwininfo to work.
-The config file is either used globally or per game, depending on the configuration - see [Gui Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#Gui-Config)
-
-If you prefer window decoration to resize windows, you can enable it in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#global-menu) or directly in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config)
-*(else hold Left-Alt while resizing the window while holding the right mouse button)*.
+see [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)

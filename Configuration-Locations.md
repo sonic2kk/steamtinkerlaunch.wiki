@@ -36,10 +36,8 @@ All available options can be configured in the [Settings Menu](https://github.co
 
 
 ### Gui Config
-`STLGUICFG` *(`$STLCFGDIR/gui.conf`)*
-All [window sizes](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#gui-window-size) will be stored in this config when `SAVESETSIZE` *(by default enabled)* and `USEGENGUICFG` *(by default disabled)* is enabled  - see [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#gui-window-size).
-The initial resolution of all windows is calculated based on the screen-resolution.
-If `USEGENGUICFG` is disabled, the [window sizes](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#gui-window-size) are stored per game into `$STLGUIDIR/${AID}.conf` using `STLGUICFG` as template
+`$STLGUIDIR` see:
+[Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)
 
 ### Url Config
 `STLURLCFG` *(`$STLCFGDIR/url.conf`)*
