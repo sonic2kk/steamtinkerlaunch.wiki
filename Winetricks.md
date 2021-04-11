@@ -8,5 +8,4 @@ Silent winetricks installation:
 
 Set `DLWINETRICKS` to 1 download/and automatically update winetricks instead of using/depending on the system wide installation
 
-dotnet installation might be problematic because of this [wine bug](https://bugs.winehq.org/show_bug.cgi?id=49897)
-**stl** opens a *(non-blocking)* warn requester if a incompatible wine version was found until the bug is fixed.
+*(if dotnet installation causes problems check if [wine bug](https://bugs.winehq.org/show_bug.cgi?id=49897) maybe has a regression)*
