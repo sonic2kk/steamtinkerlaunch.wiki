@@ -79,7 +79,7 @@ The `first time setup` process is automatically triggered when
 - Checkbox Gui, to easily create a custom install vdf
   - as template for future use
   - for instant installation of the picked redist files
-- Install vdfs automatically by putting the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories)
+- Install vdfs automatically by putting the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 - Automatically use `EVALSC` with "ADDON-" prefix additional to the regular `EVALSC` when found
 - Automatically use `EVALSC` with "CUSTOM-" prefix in place of the regular `EVALSC` when found
 - more

@@ -11,6 +11,6 @@ When enabled you can start custom programs easily with the following per-game co
 If only `CUSTOMCMDMODE` is enabled, but `CUSTOMCMD` is empty, a requester will open where a executable file can be selected.
 When `CUSTOMCMDMODE` is `"always"` this selected file is automatically written into the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config).
 When `CUSTOMCMDMODE` is `"once"` this selected file is only started this time without saving the exe into the config.
-This is especially useful for installers *(see provided [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) 'Installer')*
+This is especially useful for installers *(see provided [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) 'Installer')*
 
 If string `CUSTOMCMD` can't be found as file in either `PATH`, in game dir or as absolute filepath the requester will open as well.

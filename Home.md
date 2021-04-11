@@ -13,17 +13,17 @@ Here is the full list of features of stl with corresponding documentation in the
 ### External Tools
 All external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options.
 
-* [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via steam `DOSBox` category
-* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit
-* [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty
-* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch
+* [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
-* [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via steam `Luxtorpeda` category
+* [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
 * [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
-* [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via steam `ScummVM` category
+* [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt): basic vkBasalt configuration
 
 ### [GUI Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#GUI-Options)
@@ -44,7 +44,7 @@ All configuration options which can't be put into a generic category usually can
 * [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
-* [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg
+* [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#crash-guess)
 ### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
@@ -66,7 +66,7 @@ Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https:
 Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations) options.
 
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
-* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself (also windows exes)
 * [Editor Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor): for editing the gameconfig
 * [Editor URL](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor): automatically open a defined URL for the launched game with the editor
@@ -74,6 +74,7 @@ Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/
 * [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
 * [Self Maintaining Configs](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
 * [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
+* [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
 
@@ -83,10 +84,10 @@ community mini configfiles (so-called [Tweakfiles](https://github.com/frostworx/
 * [Auto Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Auto-Tweaks): support for automatic import of game configs from several other platforms
 
 ### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-* [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)** via steam `Vortex` category see [Video of usage](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex#stl-vortex-gif)
+* [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)** via `Vortex` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) see [Video of usage](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex#stl-vortex-gif)
 
 ### VR
-[Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): automatically play regular games in side-by-side mode in VR!
+[Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): automatically play regular games in side-by-side mode in VR! *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 
 ### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support)
 Download and use custom Wine archives instead of Proton

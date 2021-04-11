@@ -11,7 +11,7 @@ The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/u
 
 All configs used here are read first, so user configs override them if required.
 System-wide configs help to keep configuration easy and get things to work ootb.
-f.e. there are preconfigured [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories),
+f.e. there are preconfigured [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories),
 custom per-game [registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*,
 *community contributed* [tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks) which make sure specific games work ootb using the provided configuration options,
 *community contributed* [sbs tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) which make sure specific games work ootb in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using the provided configuration options
@@ -67,43 +67,5 @@ All available options can be configured in the [Settings Menu](https://github.co
 Basically a plain list with all user selected configuration options variables which should be available in the
 [Favorites Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#favorites-menu). The config can be configured with the [Favorites Selection](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#favorites-selection).
 
-
-### Steam Categories
-**stl** parses the Steam categories of the started game and examines if a associated **stl** configuration file exists
-under the same name (case-sensitive, but written uppercase in Steam **!**)
-
-If a configuration file is found it is initialized as additional config file.
-
-This makes it easy to create "Configuration categories" by
-- simply creating a Steam Category
-- creating a categories configfile under the same name and defining settings in it
-- adding a game to the category to use those settings automatically
-
-Category Configuration Files are searched in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) `STLCATEGORYDIR` *(`STLCFGDIR`/categories)*
-or in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) dir `GLOBALCATEGORYDIR` *(`SYSTEMSTLCFGDIR/categories)`*
-where some category files are already preconfigured:
-
-a game in the corresponding category
-- **CheatEngine.conf** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
-- **Conty.conf** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
-- **DOSBox.conf** is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
-- **GameConqueror.conf** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
-- **Luxtorpeda.conf** is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
-- **ReShadeVR.conf** is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
-- **SBS-VR.conf** is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
-- **ScummVM.conf** is started automatically with linux native scummvm provided by [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta)
-- **Vortex.conf** is started automatically with the [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) Mod Manager
-- **vkVR.conf** is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt) and 
-
-Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
-All settings which are also configured in `$STLGAMECFG` are overridden (but not overwritten).
-
-The function can be diabled per game with the option `CHECKCATEGORIES` 
-
-The same function also checks if a script with the same name  *(".sh" suffix expected)* as the Steam category is in the global `GLOBALTWEAKCMDDIR` and in the user `TWEAKCMDDIR`.
-When found it is executed before the game with the following 3 commandline parameters
- 1) SteamAppID
- 2) Game directory
- 3) Game `WINEPREFIX`
-
-*(of course the script should not block the actual game start, and it is up to the user what is actually executed in the script)*
+#### Steam Categories
+[Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)

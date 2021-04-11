@@ -29,5 +29,5 @@ When Tags are selected for the new game the command `steam steam://resetcollecti
 must be run and confirmed afterwards in the Steam Client to active them.
 (or alternatively with 'stl src' or directly within the stl [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu**
 
-If the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) 'Non-Steam' exists *(at least one regular game needs to have this category else it can't be found currently)*,
+If the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) 'Non-Steam' exists *(at least one regular game needs to have this category else it can't be found currently)*,
 the checkbox for the corresponding tag is auto-enabled.

@@ -1,4 +1,4 @@
-With enabling `BACKUPSTEAMUSER` *(either directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config) or by adding the game to the `Backup` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories))*
+With enabling `BACKUPSTEAMUSER` *(either directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config) or by adding the game to the `Backup` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 all directories with files from the `steamuser` inside the Proton `pfx` will be backed *(using `rsync`)* when closing the game.
 The destination directory is `STLCFGDIR/backup/steamuser/id/$AID`. 
 A `STLCFGDIR/backup/steamuser/title/$GAMETITLE` symlink pointing to it will be created as well.

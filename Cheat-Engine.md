@@ -11,6 +11,6 @@ In both cases the productive directory is inside the `STLCEDIR` and is used from
 If the CheatEngine Installer Setup can't be found, it will be downloaded automatically.
 The CheatEngine Version `CHEATENGINEVERSION` can be found in the [global.conf](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config).
 
-Enabling CheatEngine is also possible by simply adding the game to the "CheatEngine" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories).
+Enabling CheatEngine is also possible by simply adding the game to the "CheatEngine" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
 
 Some games *(afaik mostly multiplayer)* are not cheat-safe and could lead to a ban, so **be careful with cheating**!

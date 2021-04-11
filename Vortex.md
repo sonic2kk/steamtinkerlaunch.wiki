@@ -6,7 +6,7 @@ Vortex can be used without any **stl** configuration and will work ootb without 
 There are 3 different ways to start Vortex:
 
 ###### Start Vortex using Steam Category
-Just create a "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories) and add your *(Vortex compatible)* game to it and start the game regularly.
+Just create a "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) and add your *(Vortex compatible)* game to it and start the game regularly.
 Vortex will start, with the selected game preconfigured and ready to mod.
 When you exit Vortex the selected game will start normally *(with your mods)*.
 
@@ -25,7 +25,7 @@ using `the stl vortex games` [Command Line](https://github.com/frostworx/steamti
 
 ![vortex-list-gui](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
 
-It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#steam-categories).
+It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
 In that case simply remove it regularly from the Steam Category using the Steam Client.
 
 ##### stl Vortex gif
