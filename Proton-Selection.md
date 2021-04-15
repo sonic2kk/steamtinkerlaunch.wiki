@@ -45,7 +45,6 @@ for proton packages. Currently, the following Custom builds are parsed *(feel fr
 
 - [GloriousEggroll](/https://github.com/GloriousEggroll/proton-ge-custom)
 - [Proton TKG](https://github.com/Frogging-Family/wine-tkg-git)
-- [Protola](https://github.com/Patola/wine)
 
 Packages *(`tar.*`, `zip`)* containing a `proton` file will be extracted and added to the List of available Proton Builds.
 

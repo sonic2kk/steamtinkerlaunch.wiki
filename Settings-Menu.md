@@ -90,6 +90,7 @@ Currently only constist of
 - **DOWNLOAD CUSTOM PROTON** - Opens the [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection#download-custom-proton) Menu
 - **DOWNLOAD WINE** - Opens the [Wine Download](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support#wine-download) Menu
 - **UPDATE SHADERS** - Opens the [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management) for the current game
+- **RE-CREATE WINEPREFIX** - (Re-)Creates the `compdata` and `WINEPREFIX` for the current game [automatically](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup)
 
 ![extra buttons](https://github.com/frostworx/repo-assets/blob/master/pics/extra-buttons.jpg)
 

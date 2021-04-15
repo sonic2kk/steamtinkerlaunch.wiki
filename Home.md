@@ -47,16 +47,16 @@ All configuration options which can't be put into a generic category usually can
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
-* [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#crash-guess)
+* [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#Crash-Guess)
 
 ### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
 
-### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection)
-switch between Proton-Versions, automatically download custom Proton builds...
-
+### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
 * [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
 * [Proton Selection](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection): switch between Proton-Versions, automatically download custom Proton builds...
+* [(Re-)Create Proton compdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create Compdata and Wineprefix): easily (re-)create a Proton `compdata` and `WINEPREFIX`
+* [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
 
 ### [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
@@ -75,7 +75,6 @@ Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/
 * [Editor URL](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor): automatically open a defined URL for the launched game with the editor
 * [ENV Variables](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
 * [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
-* [Self Maintaining Configs](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#self-maintaining-configs): optional automatic cloning of this repo as replacement for missing system wide installation
 * [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu): easy configuration for almost all settings with the built-in modular Settings Menu
 * [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)

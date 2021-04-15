@@ -16,15 +16,6 @@ custom per-game [registry](https://github.com/frostworx/steamtinkerlaunch/wiki/R
 *community contributed* [tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks) which make sure specific games work ootb using the provided configuration options,
 *community contributed* [sbs tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) which make sure specific games work ootb in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using the provided configuration options
 
-##### self maintaining configs
-With the variable `DLGLOBAL` being set to 1 *(it is by default)* **stl**
-uses system wide configurations from the directory `STLDLDIR/stl` and also git pulls this repo there (max once per day).
-This **only** is used when the system wide configuration directory `SYSTEMSTLCFGDIR` does not exist at all!
-As almost no distro provides a stl package, the idea is that the user only has to copy stl into `$PATH`
-and still can make use of the bundled config files without having to install them manually.
-No executable files will be used from here!
-
-Auto-generated [auto tweaks](#Auto Tweaks) imported from other platform will be loaded before global configs, so global configs override them by default.
 
 ### Global Config
 `STLDEFGLOBALCFG` *(`$STLCFGDIR/global.conf`)*

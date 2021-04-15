@@ -4,6 +4,8 @@ which usually is triggered by steam "magically" without any obvious traces.
 Being able to control `iscriptevaluator` programatically not only opens the door to many new useful features,
 but also offers the possibility to enhance the steam-default install-mechanism of Steamworks Shared/CommonRedist dependencies.
 
+# Regular First Time Setup without stl:
+
 The regular default steam mechanism works basically as follows:
 
 The `iscriptevaluator` tool *(~/.local/share/Steam/legacycompat/iscriptevaluatorexe)* usually is started automatically with proton
@@ -18,9 +20,10 @@ This command is called as long the first command is not finished yet and its onl
 update the current installation state for the Steam status requester.
 
 
-The functionality in **stl** requires some modifications *(but also offers additional options - coming later)*:
+The functionality in **stl** requires some modifications *(but also offers additional options)*:
 
-# The regular `first time setup` process using stl:
+# Regular-First-Time-Setup
+*(using stl)*
 
 1) **Find and use a Proton version**
 
@@ -44,8 +47,8 @@ If the file is already found there it is directly used and the capture is skippe
 
 The captured `EVALSC` can't be used directly with `iscriptevaluator`,
 as the path to the directory which holds the corresponding installer file is unknown.
-It can be either in the gamedir or in the `Steamworks Shared` path.
-Fortunately the gamedir is inside a variable and the latter is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
+It can be either in the gamedir or in the `Steamworks Shared` path *(or in the stl Download Dir '$STLDLDIR', when rolling a [custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) own one)*.
+Fortunately the gamedir is inside a variable and `Steamworks Shared` is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
 *(which should resolve to `~/.local/share/Steam/steamapps/common/Steamworks Shared` on most systems)*
 **stl** does some magic to find and set the correct winepath for each of the install packages and inserts it as `foreign_install_path` variable in `EVALSC` *(which is empty by default)*
 (found the `foreign_install_path` string hint in [this excellent wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2386287653) - **Read it!**)
@@ -61,25 +64,78 @@ This works the same way in **stl** with the additional feature, that the current
 
 5) **When the installation is finished the start process continues as usual**
 
+# Custom-First-Time-Setup
+Using **stl** it is very easy to start a customized Steam `First-Time-Setup` for a game and [Re-Create its Compdata and Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create-Compdata-and-Wineprefix) simultaneously.
+The `CUSTOM` variant is basically identical to the `REGULAR` one, the decision which of both is being used, depends on the launch and constellation of the [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts)
 
-# Skipping the `first time setup`:
+# Re-Create Compdata and Wineprefix
+A `compdata` and the `WINEPREFIX` inside can be simply recreated for a game, by clicking either the [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
+or via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+The [First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup) is automatically executed as well -
+either as [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or as [Custom First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup)
+
+# First-Time-Setup Evaluator Scripts
+`First-Time-Setup` implementation supports the following source `EVALSC` files:
+- a copy `REGULAR` of the [temporary regular one](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup)
+  *(looks like the temporary one created/fetched from Steam can only be initially created when the function is started directly from steam - not sure yet)*
+  in `$EVMETAID/${EVALSC}_${GAMESTEAMAPPID}.vdf` *(= f.e. ~/.config/stl/meta/eval/id/evaluatorscript_1091500.vdf)*
+- a `CUSTOM` created one in `$EVMETACUSTOMID/${EVALSC}_${GAMESTEAMAPPID}.vdf` *(= f.e. ~/.config/stl/meta/eval/id/custom/evaluatorscript_1091500.vdf)*
+- a custom `ADDON`, which is installed additional to the previous one *(= f.e. ~/.config/stl/meta/eval/id/addon/evaluatorscript_1091500.vdf)*
+- *(a `SKIP` [one](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Skip-First-Time-Setup))*
+
+The priority between `REGULAR` and `CUSTOM` depends on the launch constellation as follows:
+ - [First-Time-Setup started manually](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Manual-First-Time-Setup) 
+   - if neither a `REGULAR` nor a `CUSTOM` file exists, the [Create Custom Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup)
+     opens *(automatically when started with Extra button, and via 2nd gui parameter when started from command line)* where a `CUSTOM` *(or `ADDON`)* file can be created
+   - if one of both exists all required variables are autodetected *(if possible)* and the [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) is started
+ - [First-Time-Setup started automatically](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Automatical-First-Time-Setup) 
+   - if neither the `REGULAR` nor a `CUSTOM` file exists the regular `First-Time-Setup` is started, which also catches the `REGULAR` file for later use
+   - if the `REGULAR` file does exist and the `CUSTOM` file does not, the `REGULAR` one is used
+   - if both the `REGULAR` and the `CUSTOM` files do exist, the `CUSTOM` one is used
+   - if only the `CUSTOM` file exists, it will be used
+   - if an `ADDON` file exists in "addon" subdirectory as well it will be started after the previous one
+
+
+# Create Custom-First-Time-Setup
+**stl** offers the option, to also create a First-Time-Setup Evaluator Script via Gui, either started via [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
+or via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+Open gui to create a Steam First Time Setup:
+ `stl createfirstinstall|cfi <gameid>  <a|c|r|file>`
+where the single letter as optional last parameter stand for the file which is used as template to pre-enable the available packages:
+- a *(the `ADDON` file will be used as template)*
+- c *(the `CUSTOM` file will be used as template)*
+- r *(the `REGULAR` file will be used as template)*
+Without template shortcut, no files are preselected. The place of the available packages is `GLOBALEVALDIR` *(i.e. /usr/share/stl/eval/packages/)*
+The path could be expanded with a custom one, generally more could be added, and this wiki probably is missing some features
+which already implemented, but nobody reads this lorem ipsum dolor anyway.
+
+When done with selecting packages one can choose from the following options:
+- `SAVE AS ADDON` *(The created file will be saved as `ADDON` file for further use)*
+- `SAVE AS CUSTOM` *(The created file will be saved as `CUSTOM` file for further use)*
+- `INSTALL WITHOUT SAVING` *(The created file will be used immediately for installation without storing it permanently)*
+
+**If the last parameter is a valid writeable path, the created file will be stored under that filename!**
+
+
+# Skip First-Time-Setup
 The whole `iscriptevaluator` process can be skipped by simply creating the [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) file
-`$EVMETAID/SKIP-${EVALSC}_${STEAM_COMPAT_APP_ID}.vdf` *(so usually ~/.config/stl/meta/eval/id/SKIP-evaluatorscript_${STEAM_COMPAT_APP_ID}.vdf)*
+`$EVMETASKIPID/${EVALSC}_${STEAM_COMPAT_APP_ID}.vdf` *(= ~/.config/stl/meta/eval/id/skip/evaluatorscript_${STEAM_COMPAT_APP_ID}.vdf)*
+`EVALSC` files without any package are skipped early automatically as well.
+This skips both the [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) and the [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setup
 
-# Triggering the `first time setup`:
-The `first time setup` process is automatically triggered when
-- the WINEPREFIX does not yet exist for the game
-- the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
-- the variable `$RUNEVAL` is set to `1` *(which can be done f.e. by creating the file `$STLSHM/runeval.txt` (`/dev/shm/stl/runeval.txt`))*
+# Trigger First-Time-Setup
+The `First-Time-Setup` process is automatically triggered automatically or manually
+Depending on the availibility of the `EVALSC` files, the Setup is either a [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or a [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setup
+*(see [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts) for file descriptions)*
 
+## Automatical First-Time-Setup:
+- when on game launch the `compdata` / `WINEPREFIX` does not yet exist
+- when on game launch the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
 
-# Possible future additions:
-
-- (re-)create the whole `WINEPREFIX` *(including First Time Setup)* for the game on the fly with one click *(optionally also with recovering `steamuser` from the [backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support))*
-- Checkbox Gui, to easily create a custom install vdf
-  - as template for future use
-  - for instant installation of the picked redist files
-- Install vdfs automatically by putting the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
-- Automatically use `EVALSC` with "ADDON-" prefix additional to the regular `EVALSC` when found
-- Automatically use `EVALSC` with "CUSTOM-" prefix in place of the regular `EVALSC` when found
-- more
+## Manual First-Time-Setup
+This can be either done by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
+or by using the [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line)*:
+ `stl createcompdata|ccd <gameid>`: (re-)create compdata for <gameid>
+*(optional 2nd gui parameter opens [Create Custom Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
+When started manually the Steam-internal requester showing the status of the installation doesn't open, that's why the [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) is used here instead.
+**Note: Steam does not even have to be running for the manual install method!**
