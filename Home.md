@@ -79,6 +79,8 @@ Stl has multiple [configuration](https://github.com/frostworx/steamtinkerlaunch/
 * [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): can be used as [Steam Launch Option](#Steam-Launch-Option) and as [Steam Compatibility Tool](#Steam-Compatibility-Tool)
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
+* [Game Screen Resolution](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Screen-Resolution): automatically change the Screen Resolution before game starts and switch back to the previous resolution when it ends
+
 
 ### [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
 community mini configfiles (so-called [Tweakfiles](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweakfiles)) to automatically start problematic games OOTB - can also start custom [Tweak Commands](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#Tweak-Commands).
