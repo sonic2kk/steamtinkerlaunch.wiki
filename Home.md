@@ -47,7 +47,9 @@ All configuration options which can't be put into a generic category usually can
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
-* [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds. F.e used for [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime#Crash-Guess)
+* [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds.
+* [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)*: optional open a requester when the game possibly crashed, to retry with different settings, optionally with using the [Helper-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Helper-Url)
+* [Helper-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Helper-Url): choose from a list of helpful urls, to open automatically as Helper-Url when opening the [Game Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu), the editor from the [Editor Dialog](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 
 ### [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 Some Pressure Vessel options
