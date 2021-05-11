@@ -1,4 +1,7 @@
-### Steam Categories
+# [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+
+**simply enable different features by simply dragging the game into the corresponding Steam Category**
+
 **stl** parses the Steam categories of the started game and examines if a associated **stl** configuration file exists
 under the same name (case-sensitive, but written uppercase in Steam **!**)
 
@@ -9,9 +12,10 @@ This makes it easy to create "Configuration categories" by
 - creating a categories configfile under the same name and defining settings in it
 - adding a game to the category to use those settings automatically
 
-Category Configuration Files are searched in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#user-configuration) `STLCATEGORYDIR` *(`STLCFGDIR`/categories)*
-or in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#systemwide-configuration) dir `GLOBALCATEGORYDIR` *(`SYSTEMSTLCFGDIR/categories)`*
-where some category files are already preconfigured:
+Category Configuration Files are searched in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration) `STLCATEGORYDIR` *(`STLCFGDIR`/categories)*
+or in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Systemwide-Configuration) dir `GLOBALCATEGORYDIR` *(`SYSTEMSTLCFGDIR/categories)`*
+
+where some category files are already preconfigured *(list might not always be up to date)*:
 
 - **Backup** the `steamuser` files are automatically stored in the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support)
 - **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
@@ -29,9 +33,9 @@ where some category files are already preconfigured:
 - **x64dbg** game is started automatically with the debugger [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support)
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
-All settings which are also configured in `$STLGAMECFG` are overridden (but not overwritten).
+All settings which are also configured in `$STLGAMECFG` are overridden *(but not overwritten)*.
 
-The function can be diabled per game with the option `CHECKCATEGORIES` 
+The function can be diabled per game with the option `CHECKCATEGORIES` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
 
 The same function also checks if a script with the same name  *(".sh" suffix expected)* as the Steam category is in the global `GLOBALTWEAKCMDDIR` and in the user `TWEAKCMDDIR`.
 When found it is executed before the game with the following 3 commandline parameters

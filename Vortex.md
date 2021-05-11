@@ -1,9 +1,37 @@
-[Vortex Mod Manager](https://github.com/Nexus-Mods/Vortex)
+# [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+
+*(Project Page:[Vortex Mod Manager](https://github.com/Nexus-Mods/Vortex))*
+
+*(although being pretty huge, this wiki might be incomplete(?))*
+
+##### Vortex Configuration
+Most of the Vortex options can either be configured via the Vortex [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+or from the Vortex [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
+This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+
+![Vortex Category](https://github.com/frostworx/repo-assets/blob/master/pics/VortexCategory.jpg)
+
+![Vortex Options](https://github.com/frostworx/repo-assets/blob/master/pics/VortexOptions.jpg)
+
+##### Installing Vortex:
+
+![Install Vortex Gui](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
+
+**[It is recommended](#Additional-Vortex-Notes) (see also [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)) to use an old enough or new enough wine/proton version
+for at least installing the dotnet dependency - installation with other proton/wine versions will likely hang!**
+
+If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.
+Alternatively you can also install it via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) and also via special Vortex Install gui *(see below)*.
+
+The Vortex Version to be installed is the latest stable by default, but alternatively the `USEVORTEXPRERELEASE` flag
+can be set in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) to use the latest pre-release instead.
+
+Vortex is installed into its own `WINEPREFIX` *(see #Vortex Configuration)* and required game directories are symlinked into it from the corresponding game `WINEPREFIX`
 
 ##### Starting Vortex:
 Vortex can be used without any **stl** configuration and will work ootb without zero configuration.
 
-There are 3 different ways to start Vortex:
+There are multiple different ways to start Vortex:
 
 ###### Start Vortex using Steam Category
 Just create a "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) and add your *(Vortex compatible)* game to it and start the game regularly.
@@ -11,17 +39,14 @@ Vortex will start, with the selected game preconfigured and ready to mod.
 When you exit Vortex the selected game will start normally *(with your mods)*.
 
 ###### Start Vortex using commandline:
-see [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line)
+see [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 
-###### Start Vortex by enabling it in the Settings Menu:
-The `VORTEXMODE` option in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu))* has the following modes:
-- "disabled": Vortex won't be used
-- "normal": Vortex will be started regularly
-- "editormode": Vortex will be started, but the selected game won't start after Vortex is closed
+###### Enable Vortex in the config:
+Enable `USEVORTEX` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
 
-##### Vortex Gui
+##### Vortex Game Gui
 A Vortex Gui, where one can en-/disable Vortex for all supported and installed Games can be opened
-using `the stl vortex games` [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+using the `stl vortex games` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 
 ![vortex-list-gui](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
 
@@ -30,34 +55,6 @@ In that case simply remove it regularly from the Steam Category using the Steam 
 
 ##### stl Vortex gif
 ![stl Vortex in action](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-vortex.gif)
-
-**Installation**
-**An initial Vortex installation from scratch can take a very long time, depending on the current wine/dotnet situation -
-see [Additional Vortex Notes](#Additional-Vortex-Notes) and/or [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)
-It is also not unlikely, that it will fail to properly exit the dotnet installation, although it is functional.
-In that case it might help to simply start the vortex install process (or the first game launch with vortex) again, to get a functional Vortex installation.**
-
-If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.
-
-Alternatively you can also install it via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) *(see below)*.
-If using proton-wine for `VORTEXWINE` (which is default if it is not configured) the `WINEPREFIX` user is "steamuser" *(as always with proton wine)*.
-When you switch to a wine version which doesn't patch the username to "steamuser" your user-settings are empty of course *(not recommended)*
-**stl** will not symlink in between those two users!
-
-**Currently it [is recommended](#Additional-Vortex-Notes) to use an older wine/proton version with Vortex.**
-**When the default wine for Vortex is unconfigured stl tries to autodetect an old Proton4 wine and use that (when found)**
-
-The Vortex Version to be installed is the latest stable by default, but alternatively the `USEVORTEXPRERELEASE` flag
-can be set in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config) to use the latest pre-release instead.
-
-**Functionality**:
-Some settings are preconfigured, to make this working without any user configuration, but of course all of the settings can be as well configured if you want.
-
-##### Vortex Configuration
-
-**stl** uses an extra vortex directory inside `STLCFGDIR` defined under `STLVORTEXDIR`
-Vortex is one of the **stl** Categories so it has an own Vortex Menu available in the [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#category-menu)
-Most available options are stored in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config)
 
 ##### Vortex Stages
 
@@ -90,13 +87,15 @@ When **stl** detects one of those "SE exe" files in the game dir, a requester wi
 - start the found "SE exe"
 - start the found "SE exe" and save the decision (so don't ask again)
 
-When choosing "SE exe" make sure the [selected Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection) is can actually run the exe!
+When choosing "SE exe" make sure the [selected Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) is can actually run the exe!
 
-*(The "don't ask again" option `SELAUNCH` can't be set in the [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu)
-and must be removed manually from the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config) -f.e. via [Editor Dialog](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#editor-dialog)*
+*(The "don't ask again" option `SELAUNCH` can't be set in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+and must be removed manually from the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) -f.e. via [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)*
 
 ##### Additional Vortex Notes
 
+- An initial Vortex installation from scratch can take a very long time, depending on the current wine/dotnet situation
+- stl *(atm?)* doesn't have a status requester, so be patient and take care of the notifier popping up!
 - On the first start Vortex warns that it is started with admin privileges. Very likely wine related, just click it away, it won't pop up again
 - I tested ~25 games and they worked ootb, feel free to open an issue for a not *(automatically)* working game if you think this is a **stl** bug. *(Nehrim doesn't seem to work (yet))*
 - It was pretty much work to get this into the current state, but although I tested a lot there still might be glitches and problems.
@@ -105,3 +104,4 @@ and must be removed manually from the [Game Config](https://github.com/frostworx
   but try to help fixing the issue instead then *(no offense, but imho linux already had better times regarding this!)* **!**
 - Vortex depends on dotnet48. See [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks) for initial installation & check your winetricks.log
   *(Vortex installs and works fine with wine from Proton 4.11)*
+- If Vortex refuses to start, although dotnet is installed correctly [a Proton fix](https://github.com/ValveSoftware/Proton/issues/4808#issuecomment-835416513) might be required

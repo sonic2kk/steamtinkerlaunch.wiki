@@ -1,10 +1,35 @@
-**stl** offers a broad range on Proton customization options
-Most options can be found in the [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu)
-or directly in the [Proton Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#category-menu) *(see picture)*
+# [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
 
+**stl** offers a broad range on Proton customization options
+Most options can be found in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+or directly in the [Proton Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus) *(see picture)*
+This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+
+![stl proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
+
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
-* [Proton Selection](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Selection): switch between Proton-Versions, automatically download custom Proton builds...
+* [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
+* [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
+* [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions): switch between Proton-Versions, automatically download custom Proton builds...
+* [ProtonDB-Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating): ProtonDB status Rating
 * [(Re-)Create Proton compdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create Compdata and Wineprefix): easily (re-)create a Proton `compdata` and `WINEPREFIX`
 * [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
 
-![stl proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
+Also category related but available as [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu):
+
+* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games WINEPREFIX
+
+Also category related but located in a different category internally:
+
+- in [Misc](https://github.com/frostworx/steamtinkerlaunch/wiki/Misc):
+  * [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends 
+  * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
+
+- in [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools):
+  * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+
+
+Also category related but only available manually:
+* [GFWL/xlive](https://github.com/frostworx/steamtinkerlaunch/wiki/GFWL): automatic support for games using GFWL
+* [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation *(might be removed)*

@@ -1,5 +1,8 @@
-[GameConqueror](https://github.com/scanmem/scanmem)
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
+# [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror)
+
+*(Project Page: [GameConqueror](https://github.com/scanmem/scanmem))*
+
+*(in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 
 Set `RUN_GAMCON` to 1 to automatically start GameConqueror when the game starts.
 The game exe will be loaded into GC automatically,

@@ -1,4 +1,8 @@
-All GUI elements in stl use [Yad](https://github.com/v1cont/yad) _(>=7.2)_
+# [Custom Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Yad)
+
+*(Yad Project Page: [Yad](https://github.com/v1cont/yad))*
+
+All GUI elements in stl use yad _(>=7.2)_
 
 As several distributions don't have a up2date yad packages and/or a yad package maintainer *(f.e. debian/ubuntu/mint flavours)*, 
 stl also has an option to directly define a yad binary from command line

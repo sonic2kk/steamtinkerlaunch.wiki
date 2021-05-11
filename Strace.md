@@ -1,4 +1,6 @@
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
+# [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace)
+
+*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 If `STRACERUN` is set to 1 **stl** will write a strace log of the launched game
 strace is launched with the commandline arguments found in `STRACEOPTS`.
 

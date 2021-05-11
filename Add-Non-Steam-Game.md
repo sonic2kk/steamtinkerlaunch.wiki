@@ -1,13 +1,15 @@
-Adding a Non-Steam Game to Steam using **stl** is very easy.
-This can be done either completely via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) or via Gui.
+
+# [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game)
+
+Adding a Non-Steam Game to Steam using **stl** can be done either completely via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) or via Gui.
 
 The Gui can either be started via commandline using the `addnonsteamgame` *(ansg)* parameter without any further arguments
 or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter
-or from the main [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu) under [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#extra-buttons).
+or directly from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) as [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button).
 
-![non-steam-game-gui](https://github.com/frostworx/repo-assets/blob/master/pics/non-steam-game-gui.jpg)
+![Add-Non-Steam-Game](https://github.com/frostworx/repo-assets/blob/master/pics/Add-Non-Steam-Game.jpg)
 
-For [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
+For [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) only mode the following options followed by the `addnonsteamgame` *(ansg)* parameter are accepted:
 -	`-an=|--appname=`				(App Name - *optional*)
 -	`-ep=|--exepath=`				(Full gamepath **required!**)
 -	`-sd=|--startdir=`				(Start Dir - *optional*)

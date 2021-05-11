@@ -1,8 +1,11 @@
+# [SteamGridDB](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB)
+
 To use the integration of the mighty [SteamGridDB](https://www.steamgriddb.com) an individual Api key has to be created.
 This is free and can be done [here](https://www.steamgriddb.com/api/v2#section/Authentication)
-The key has to be entered into the `SteamGridDB Api Key` (SGDBAPIKEY) field in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config) or directly in the SteamGridDB [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#category-menu).
+The key has to be entered into the `SteamGridDB Api Key` (SGDBAPIKEY) field in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) *(via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu))*
+or directly in the `SteamGridDB` [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus).
 
-In the same Menus the general Grid Download behaviour can be configured.
+In the same Menu the general Grid Download behaviour can be configured.
 
 ![gui steamgriddb](https://github.com/frostworx/repo-assets/blob/master/pics/stl-steamgriddb.jpg)
 
@@ -21,6 +24,6 @@ and also some **stl** specific options can be set:
   - before_game
   - no_meta (only trigger the download if no generic meta file for the game exists yet)
  
-To download Grids, besides above automatic method the [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) can be used.
+To download Grids, besides above automatic method the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) can be used.
 `stl update grid <SteamAppID>`
 With a SteamAppID as parameter only the grid for that single game will be downloaded, without Grids for all **installed games** will be pulled at once.

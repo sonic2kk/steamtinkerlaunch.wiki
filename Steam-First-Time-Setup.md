@@ -1,3 +1,7 @@
+# [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup)
+
+**install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly**
+
 **stl** is able to start the `first time setup` *(aka `Steamworks Shared` or `CommonRedist`)* game dependency installation using `iscriptevaluator`,
 which usually is triggered by steam "magically" without any obvious traces.
 
@@ -29,8 +33,8 @@ The functionality in **stl** requires some modifications *(but also offers addit
 
 Before the `iscriptevaluator` installation can even be started **stl** needs to find a usable proton version and is searching in the following order:
 
-- in the current gameconfig *(see [Configuration-Locations](https://github.com/frostworx/steamtinkerlaunch#Configuration-Locations))* *(allow minor proton version mismatch)*
-- in the default game template *(see [Configuration-Locations](https://github.com/frostworx/steamtinkerlaunch#Configuration-Locations))* *(allow minor proton version mismatch)*
+- in the current gameconfig *(see [Configuration-Files](https://github.com/frostworx/steamtinkerlaunch#Configuration-Files))* *(allow minor proton version mismatch)*
+- in the default game template *(see [Configuration-Files](https://github.com/frostworx/steamtinkerlaunch#Configuration-Files))* *(allow minor proton version mismatch)*
 - check for variable `$EARLYPROT` which contains the absolute path to a proton binary
 - read the file `STLEARLYPROTCONF` *(~/.config/stl/protonearlyproton.conf)* which defines the variable `$EARLYPROT`
 
@@ -69,8 +73,11 @@ Using **stl** it is very easy to start a customized Steam `First-Time-Setup` for
 The `CUSTOM` variant is basically identical to the `REGULAR` one, the decision which of both is being used, depends on the launch and constellation of the [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts)
 
 # Re-Create Compdata and Wineprefix
-A `compdata` and the `WINEPREFIX` inside can be simply recreated for a game, by clicking either the [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
-or via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+A `compdata` and the `WINEPREFIX` inside can be simply recreated for a game, by clicking either the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+or via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
+
+![Ask_Recreate_Compdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compdata.jpg)
+
 The [First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup) is automatically executed as well -
 either as [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or as [Custom First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup)
 
@@ -86,7 +93,7 @@ either as [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlau
 The priority between `REGULAR` and `CUSTOM` depends on the launch constellation as follows:
  - [First-Time-Setup started manually](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Manual-First-Time-Setup) 
    - if neither a `REGULAR` nor a `CUSTOM` file exists, the [Create Custom Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup)
-     opens *(automatically when started with Extra button, and via 2nd gui parameter when started from command line)* where a `CUSTOM` *(or `ADDON`)* file can be created
+     opens *(automatically when started with [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button), and via 2nd gui parameter when started from command line)* where a `CUSTOM` *(or `ADDON`)* file can be created
    - if one of both exists all required variables are autodetected *(if possible)* and the [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) is started
  - [First-Time-Setup started automatically](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Automatical-First-Time-Setup) 
    - if neither the `REGULAR` nor a `CUSTOM` file exists the regular `First-Time-Setup` is started, which also catches the `REGULAR` file for later use
@@ -97,8 +104,8 @@ The priority between `REGULAR` and `CUSTOM` depends on the launch constellation 
 
 
 # Create Custom-First-Time-Setup
-**stl** offers the option, to also create a First-Time-Setup Evaluator Script via Gui, either started via [Extra Buttons Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
-or via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line).
+**stl** offers the option, to also create a First-Time-Setup Evaluator Script via Gui, either started via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+or via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 Open gui to create a Steam First Time Setup:
  `stl createfirstinstall|cfi <gameid>  <a|c|r|file>`
 where the single letter as optional last parameter stand for the file which is used as template to pre-enable the available packages:
@@ -114,8 +121,9 @@ When done with selecting packages one can choose from the following options:
 - `SAVE AS CUSTOM` *(The created file will be saved as `CUSTOM` file for further use)*
 - `INSTALL WITHOUT SAVING` *(The created file will be used immediately for installation without storing it permanently)*
 
-**If the last parameter is a valid writeable path, the created file will be stored under that filename!**
+![CreateCustomEvaluatorScript](https://github.com/frostworx/repo-assets/blob/master/pics/CreateCustomEvaluatorScript.jpg)
 
+**If the last parameter is a valid writeable path, the created file will be stored under that filename!**
 
 # Skip First-Time-Setup
 The whole `iscriptevaluator` process can be skipped by simply creating the [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) file
@@ -133,9 +141,11 @@ Depending on the availibility of the `EVALSC` files, the Setup is either a [Regu
 - when on game launch the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
 
 ## Manual First-Time-Setup
-This can be either done by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#Extra-Buttons)
-or by using the [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line)*:
+This can be either done by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+or by using the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)*:
  `stl createcompdata|ccd <gameid>`: (re-)create compdata for <gameid>
 *(optional 2nd gui parameter opens [Create Custom Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
 When started manually the Steam-internal requester showing the status of the installation doesn't open, that's why the [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) is used here instead.
 **Note: Steam does not even have to be running for the manual install method!**
+
+**Customizing the Steam First Time Setup process is pretty complicated and might require some more optimizations and improvements. Future work depends on general feedback**

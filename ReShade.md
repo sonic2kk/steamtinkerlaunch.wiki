@@ -1,9 +1,12 @@
-[ReShade](https://reshade.me)
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
+# [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
+
+*(Project Page:[ReShade](https://reshade.me))*
+
+*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `INSTALL_RESHADE` to 1 to automatically install reshade into the selected game dir.
 Set `USERESHADE` to 1 to start game with ReShade enabled
 
-If `DOWNLOAD_RESHADE` is set to 1 all required files for ReShade are [downloaded](https://github.com/frostworx/steamtinkerlaunch#downloads) once into `RESHADESRCDIR`
+If `DOWNLOAD_RESHADE` is set to 1 all required files for ReShade are [downloaded](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads) once into `RESHADESRCDIR`
 of course you can install all files manually as well. make sure to rename all files correctly:
 
 **64bit** `d3dcompiler_47.dll`: -> d3dcompiler_47_64.dll
@@ -17,12 +20,16 @@ If `USERESHADE` is disabled and the corresponding game is started, the previousl
 When `USERESHADE` is re-enabled the renamed dll will be re-activated.
 
 ##### ReShade-Presets
-Available ReShade Presets can be selected via Dropdown Menu in the [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu) per game,
+Available ReShade Presets can be selected via Dropdown Menu in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) per game,
 to automatically create a default ReShade configuration on the first launch.
 
 The bundled minimal SuperDepth3D_VR ReShade Preset is automatically used when [SBSVRRS](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))* is enabled
 
 ##### ReShade-Auto-Update
-With `RESHADEUPDATE` being enabled *(per game)* in the [Settings Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu)
+With `RESHADEUPDATE` being enabled *(per game)* in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 - new ReShade Setups are downloaded/extracted automatically *(every Setup is also stored versioned from now on)*
 - ReShade dlls are automatically updated in every game directory
+
+see also:
+[Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
+[Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)

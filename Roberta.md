@@ -1,6 +1,10 @@
-[Roberta](https://github.com/dreamer/roberta):
+# [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta)
 
-The global configs `ROBERTACMD` and `ROBERTAARGS` in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#global-config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#global-menu))* need to be set correcty initially.
+*(Project Page: [Roberta](https://github.com/dreamer/roberta))*
+
+**Steam Play compatibility tool to run adventure games using native Linux ScummVM**
+
+The global configs `ROBERTACMD` and `ROBERTAARGS` in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu))* need to be set correcty initially.
 It should not be necessary to change the default `ROBERTAARGS`.
 Defaults are:
 **
@@ -9,5 +13,5 @@ ROBERTAARGS=--wait-before-run
 **
 which is at least valid if you installed roberta manually.
 
-To start a game with roberta either set `USEROBERTA` in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu))* or put the game into the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) "ScummVM"
+To start a game with roberta either set `USEROBERTA` in the [Game Config](#Menu-Config) *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* or put the game into the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) "ScummVM"
 Alternatively duplicate the file to a different name which you want to use as category name, ideally into `STLCATEGORYDIR` *(see [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*.

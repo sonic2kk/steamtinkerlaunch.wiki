@@ -1,4 +1,8 @@
-**stl** can optionally check if a newer version of the currently (per game) configured custom *(only!)* proton exists
+# [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
+
+Optionally Enable version bumps of Custom Proton version per game
+
+**stl** can optionally check if a newer version of the currently *(per game)* configured custom *(only!)* proton exists
 and automatically reacts depending on the user configuration.
 
 The variable `PROTONCHECK` can be set per game to one of the following:

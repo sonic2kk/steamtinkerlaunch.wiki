@@ -1,3 +1,7 @@
+# [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
+
+**Collect as much as possible gamedata locally to make further automations easier and faster**
+
 To improve and speedup existing and further automations and functions **stl** collects as much useful metadata as possible.
 
 The base storage directory for all metadata is `STLCFGDIR/meta` with subdirectories 
@@ -13,7 +17,7 @@ The base storage directory for all metadata is `STLCFGDIR/meta` with subdirector
 
 
 All metadata files are created/updated in the id subdirectories and symlinks with the game titles are created in the corresponding title subdirectory.
-*(might make sense to use a sqlite3 db here, but having a transparent easily simple file structure also has its benefits)*
+*(might make sense to use a sqlite3 db here, but having a transparent easily simple file structure also has its advantages)*
 
 Metadata are separated into `custom` and `general` to make sharing of `general` metadata in the community possible.
 
@@ -29,11 +33,11 @@ Temporary vdf files created during [Steam First Time Setup](https://github.com/f
 Additionally a symlink with the `GAMENAME` is created on `closeSTL` under `eval/title`
 
 ##### Storing Metadata
-When metadata is created via [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
+When metadata is created via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
 only the `GAMEID`, `GAMENAME`, `WINEPREFIX` and the `GAMEDIR` are created/updated,
 as `GAMEEXE`, `GAMEWINDOW` and probably any other value are simply not available outside steam.
 When launching a game via steam using **stl** *(here it doesn't matter if the game is actually started, or the user exists the launch via stl)*
 the additional values are stored as well when entering the `closeSTL` function *(so usually after the game has exited)*
 
 ##### Backup using commandline:
-see [Command Line](https://github.com/frostworx/steamtinkerlaunch#command-line)
+see [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)

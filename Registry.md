@@ -1,4 +1,7 @@
-Auto-applying registry files:
+# [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry)
+
+**auto apply registry files**
+
 If `REGEDIT` is
 - set to 0 it will be skipped completely
 - set to 1 a registry file `$SteamAppId.reg` will be searched and used in `GLOBALREGDIR` and `STLREGDIR`

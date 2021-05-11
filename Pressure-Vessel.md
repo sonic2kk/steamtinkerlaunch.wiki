@@ -1,7 +1,8 @@
-Pressure Vessel is *(currently)* only active when not using a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
-So if you want to use any of the variables via **stl**, it must be set as [Launch Option](https://github.com/frostworx/steamtinkerlaunch#steam-launch-option) and not as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
+# [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel)
 
-All Pressure Vessel *(PV)* options are in a separate PressureVessel category and therefore available in the [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#category-menu).
+Pressure Vessel is *(currently)* only active when not using a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
+So if you want to use any of the variables via **stl**, it must be set as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) and not as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
+
 *(Currently)* Only one of the available options can be used *(until there are enough to know which can be combined)* in order of below appearance *(first wins)*
 
 - `PRESSURE_VESSEL_VERBOSE`
@@ -17,3 +18,5 @@ All Pressure Vessel *(PV)* options are in a separate PressureVessel category and
 
 - `PRESSURE_VESSEL_TERMINAL`
   With `STL_PV_TERMINAL` enabled, the PV variable `PRESSURE_VESSEL_TERMINAL` is set to `STL_PV_TERMINAL`
+
+*(I personally don't care about Pressure Vessel (yet?), but feel free to open an issue if you're missing a cool feature)*

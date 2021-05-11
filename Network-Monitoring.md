@@ -1,4 +1,6 @@
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Settings-Menu#game-menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Locations#game-config))*
+# [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring)
+
+*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Basic Network Traffic Monitor
 - `NETMON`: program to record game network-traffic with arguments `NETOPTS` - used when enabled
 

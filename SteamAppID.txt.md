@@ -1,3 +1,7 @@
+[SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
+
+# SteamAppID.txt
+
 With enabled option `STEAMAPPIDFILE` a `steam_appid.txt` is automatically created in the game directory.
 When disabled an existing `steam_appid.txt` will be automatically removed from the game directory.
 If the `steam_appid.txt` file is shipped with the game though, the file remains untouched

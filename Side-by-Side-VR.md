@@ -1,3 +1,7 @@
+# [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
+
+**automatically play regular games in side-by-side mode in VR! *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))***
+
 SBS-VR (regular games side-by-side in **VR**):
 --------------------------------------------
 
@@ -15,7 +19,7 @@ by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frost
  - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
  - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 
-Where Reshade has more features and vkBasalt is probably more stable, because it works natively.
+*(where Reshade has more features and apparently is more feature complete)*
 
 Before Starting SteamVR **stl** checks if a HMD is present *(using lsusb)*.
 If none was found the SBS VR mode is cancelled and if `SBSVRRS` was supposed to start ReShade is disabled as well.
