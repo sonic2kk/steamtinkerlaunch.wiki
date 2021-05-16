@@ -76,6 +76,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [ProtonDB-Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating): ProtonDB status Rating
 * [(Re-)Create Proton compdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create Compdata and Wineprefix): easily (re-)create a Proton `compdata` and `WINEPREFIX`
 * [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
+* [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own `compdata` and `WINEPREFIX` without steam
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
