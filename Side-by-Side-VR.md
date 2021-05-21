@@ -13,6 +13,8 @@ everything else is done (almost) automatically:
 - start [vr-video-player](https://git.dec05eba.com/vr-video-player)
 - when exiting the game, vr-video-player wil be closed as well.
 
+# Games with built-in Stereo3D support
+
 The following games *(SteamAppid order)* with **built in** side-by-side mode are tested and working great in Stereoscopic3D under Linux *(using the stl tweaks)*:
 
 * [Trine Enchanted Edition](https://store.steampowered.com/app/35700)
@@ -31,6 +33,8 @@ The following games *(SteamAppid order)* with **built in** side-by-side mode are
 Tweaks for above games are stored in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Systemwide-Configuration) *(`GLOBALSBSTWEAKS`)*
 own ones are storeds in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration) *(`SBSTWEAKDIR`)*
 
+
+# Playing games in Stereo3D using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
 
 There are also two quickstart options to choose from to directly start regular games in SBS mode without any further configuration
 by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
