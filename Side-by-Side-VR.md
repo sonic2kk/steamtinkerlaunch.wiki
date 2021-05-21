@@ -23,6 +23,7 @@ The following games *(SteamAppid order)* with **built in** side-by-side mode are
 * [Crysis 2 - Maximum Edition](https://store.steampowered.com/app/108800)
 * [Doom 3: BFG Edition](https://store.steampowered.com/app/208200)
 * [Trine 3: The Artifacts of Power](https://store.steampowered.com/app/319910)
+* [Deus Ex Mankind Divided](https://store.steampowered.com/app/337000) *(iirc this kind of worked as well with built-in Stereo§d, but was distorted, might be worth a re-check)*
 * [Rise of the Tomb Raider](https://store.steampowered.com/app/391220)
 * [Shadwen](https://store.steampowered.com/app/425210)
 * [Super Night Riders](https://store.steampowered.com/app/444000)	**(game has native linux binary with Stereo3D support!)**
