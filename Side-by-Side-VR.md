@@ -13,6 +13,25 @@ everything else is done (almost) automatically:
 - start [vr-video-player](https://git.dec05eba.com/vr-video-player)
 - when exiting the game, vr-video-player wil be closed as well.
 
+The following games *(SteamAppid order)* with **built in** side-by-side mode are tested and working great in Stereoscopic3D under Linux *(using the stl tweaks)*:
+
+* [Trine Enchanted Edition](https://store.steampowered.com/app/35700)
+* [Trine 2: Complete Story](https://store.steampowered.com/app/35720)
+* [Sonic Generations Collection](https://store.steampowered.com/app/71340)
+* [Crysis 2 - Maximum Edition](https://store.steampowered.com/app/108800)
+* [Doom 3: BFG Edition](https://store.steampowered.com/app/208200)
+* [Trine 3: The Artifacts of Power](https://store.steampowered.com/app/319910)
+* [Rise of the Tomb Raider](https://store.steampowered.com/app/391220)
+* [Shadwen](https://store.steampowered.com/app/425210)
+* [Super Night Riders](https://store.steampowered.com/app/444000)	**(game has native linux binary with Stereo3D support!)**
+* [Light Fairytale Episode 1](https://store.steampowered.com/app/539330)	**(game has native linux binary with Stereo3D support!)**
+* [Shadow of the Tomb Raider: Definitive Edition](https://store.steampowered.com/app/750920)
+* [Crysis 3](https://store.steampowered.com/app/1282690)
+
+Tweaks for above games are stored in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Systemwide-Configuration) *(`GLOBALSBSTWEAKS`)*
+own ones are storeds in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration) *(`SBSTWEAKDIR`)*
+
+
 There are also two quickstart options to choose from to directly start regular games in SBS mode without any further configuration
 by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
 

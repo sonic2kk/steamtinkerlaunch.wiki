@@ -1,14 +1,10 @@
 # [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
 
-All previously bundled tweak files and also auto-imported lutris/protonfixes tweakfiles
-have been migrated into the optional external repo [steamtinkerlaunch-tweaks](https://github.com/frostworx/steamtinkerlaunch-tweaks)
+Tweaks *(minimal configurations to make a game functional)* can be installed *(to /usr/share/stl/tweaks)* from the optional external repo [steamtinkerlaunch-tweaks](https://github.com/frostworx/steamtinkerlaunch-tweaks)
 
-Currently only SBS Tweaks are enabled, so both autoimported and systemwide tweaks are not loaded.
-If you want to use one of the tweaks, copy it to the corresponding `TWEAKDIR` *("$STLCFGDIR/tweaks")* for now.
+If a game tweak in this dir is found stl loads that tweak before starting the game
+and opens a [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier)
 
-# SBS Tweaks
+Support for user defined tweaks is still built in, but unlikely it is worth any documentation.
 
-Game specific config files `SteamAppID.conf` both in and [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Systemwide-Configuration) *(`GLOBALSBSTWEAKDIR`)* and [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration) *(`SBSTWEAKDIR`)*
-with optimal settings for [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. launcher skips using the game exe as custom command)*.
-
-
+for SBS-Tweaks see [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
