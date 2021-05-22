@@ -14,7 +14,7 @@ to a corresponding [Compatdata](https://github.com/frostworx/steamtinkerlaunch/w
 This can be configured via two different ways, by selecting either [single-proton](#single-proton) or [global-proton](#global-proton) in the corresponding "Redirect compatdata" [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) option.
 *(by default this option is "disabled" - means the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is used)*
 
-#single-proton
+# single-proton
 When using this option the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is stored in the `compatdata/stl` subdirectory
 as  as `[SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)` *(f.e. 31337-proton-6.3-4)*
 besides the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) of the game.
@@ -29,7 +29,7 @@ The single-proton mode also works perfectly fine in combination with the mighty 
 **When using this option switching between different proton versions can no longer harm a [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)**
 
 
-#global-proton
+# global-proton
 
 This option works basically almost identical to the [single-proton](#single-proton), but the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 is stored in `$STLPROTCOMPDATDIR/compatdata-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)` *(f.e. ~/.config/stl/proton/compatdata/compatdata-proton-6.3-4)*
