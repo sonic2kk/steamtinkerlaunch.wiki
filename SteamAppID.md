@@ -1,0 +1,5 @@
+[SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)
+
+The `SteamAppId` is the unique ID Steam uses to represent a specific game.
+[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) uses the variable `$SteamAppId` for it.
+**stl** used `$AID` instead.

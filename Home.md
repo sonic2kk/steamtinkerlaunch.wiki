@@ -55,7 +55,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): open a Help Url from various places
 * [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel): some pressure vessel options
 * [Pause-Unpause](https://github.com/frostworx/steamtinkerlaunch/wiki/Pause-Unpause): option to Pause/Unpause specific processes on game start/stop
-* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games WINEPREFIX
+* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Native Games](https://github.com/frostworx/steamtinkerlaunch/wiki/Native-Games): support native Linux games
 * [Game-Launch-Speed](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launch-Speed): a few hints how a game launch could be faster
 * [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata locally to make further automations easier and faster
@@ -74,9 +74,11 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
 * [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions): switch between Proton-Versions, automatically download custom Proton builds...
 * [ProtonDB-Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating): ProtonDB status Rating
-* [(Re-)Create Proton compdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create Compdata and Wineprefix): easily (re-)create a Proton `compdata` and `WINEPREFIX`
+* [(Re-)Create Proton compatdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix): easily (re-)create a Proton [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
-* [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own `compdata` and `WINEPREFIX` without steam
+* [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) without steam
+* [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect): easily map [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) to [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) per game or globally
+
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
@@ -87,7 +89,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 ### [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam): all settings which are directly related to Steam can be found here.
 * [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
-* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games WINEPREFIX
+* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
 * [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **stl** as Compatibility Tool

@@ -13,13 +13,14 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
 * [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions): switch between Proton-Versions, automatically download custom Proton builds...
 * [ProtonDB-Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating): ProtonDB status Rating
-* [(Re-)Create Proton compdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create Compdata and Wineprefix): easily (re-)create a Proton `compdata` and `WINEPREFIX`
+* [(Re-)Create Proton compatdata and WINEPREFIX](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix): easily (re-)create a Proton [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
-* [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own `compdata` and `WINEPREFIX` without steam
+* [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) without steam
+* [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect): easily map [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) to [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) per game or globally
 
 Also category related but available as [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu):
 
-* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games WINEPREFIX
+* [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 
 Also category related but located in a different category internally:
 

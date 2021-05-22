@@ -1,6 +1,6 @@
 # [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton)
 
-**stl** has the option to start any windows exe easily using a customizable proton in its own `compdata` and `WINEPREFIX` without steam!
+**stl** has the option to start any windows exe easily using a customizable proton in its own `[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)` and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) without steam!
 
 This feature is available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) line
 and offers both a "direct start" and a gui mode:
@@ -13,7 +13,7 @@ Examples:
 Opens directly the [gui](#Standalone-Gui)
 
 `stl p gametitle`
-If the **stl** config file `gametitle` already exists the game in this config is started directly silently using the proton version, compdata and command line arguments from the same config.
+If the **stl** config file `gametitle` already exists the game in this config is started directly silently using the proton version, [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and command line arguments from the same config.
 If it doesn't exists yet the [gui](#Standalone-Gui) is opened using `gametitle` as game title
 
 `stl p gametitle X`

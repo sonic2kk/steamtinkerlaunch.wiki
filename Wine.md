@@ -12,6 +12,7 @@ see also:
 * [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole): start a wineconsole in the gamedir instead of the game itself
 * [Wine Debug](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Debug): configure wine debug settings via gui
 * [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry): auto apply registry files
+* [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix): short explanation
 
 and of course all [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) configuration options
 which particilarly have the same settings for obvious reasons.

@@ -16,7 +16,7 @@ The `iscriptevaluator` tool *(~/.local/share/Steam/legacycompat/iscriptevaluator
 before the game itself is started with two different command line parameters *(coming from steam)*:
 
 - `legacycompat\evaluatorscript_$GAMESTEAMAPPID.vdf` *(hereinafter `EVALSC`)*:
-This vdf file contains all packages which are supposed to be installed on the first run of the game *(so on proton `WINEPREFIX` (re-)creation)*
+This vdf file contains all packages which are supposed to be installed on the first run of the game *(so on proton [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) (re-)creation)*
 The file does not exist though but is temporarily autocreated and removed directly after it was used for the installation.
 
 - `--get-current-step $GAMESTEAMAPPID` *(hereinafter `GECUST`)*:
@@ -69,14 +69,14 @@ This works the same way in **stl** with the additional feature, that the current
 5) **When the installation is finished the start process continues as usual**
 
 # Custom-First-Time-Setup
-Using **stl** it is very easy to start a customized Steam `First-Time-Setup` for a game and [Re-Create its Compdata and Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create-Compdata-and-Wineprefix) simultaneously.
+Using **stl** it is very easy to start a customized Steam `First-Time-Setup` for a game and [Re-Create its Compatdata and Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix) simultaneously.
 The `CUSTOM` variant is basically identical to the `REGULAR` one, the decision which of both is being used, depends on the launch and constellation of the [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts)
 
-# Re-Create Compdata and Wineprefix
-A `compdata` and the `WINEPREFIX` inside can be simply recreated for a game, by clicking either the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+# Re-Create Compatdata and Wineprefix
+A `[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)` and the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) inside can be simply recreated for a game, by clicking either the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 or via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 
-![Ask_Recreate_Compdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compdata.jpg)
+![Ask_Recreate_Compatdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compatdata.jpg)
 
 The [First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup) is automatically executed as well -
 either as [Regular First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or as [Custom First-Time-Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup)
@@ -137,13 +137,13 @@ Depending on the availibility of the `EVALSC` files, the Setup is either a [Regu
 *(see [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts) for file descriptions)*
 
 ## Automatical First-Time-Setup:
-- when on game launch the `compdata` / `WINEPREFIX` does not yet exist
+- when on game launch the `[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)` / [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) does not yet exist
 - when on game launch the `EVALSC` file does not exist in [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
 
 ## Manual First-Time-Setup
 This can be either done by simply clicking the `RE-CREATE WINEPREFIX` [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 or by using the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)*:
- `stl createcompdata|ccd <gameid>`: (re-)create compdata for <gameid>
+ `stl createcompatdata|ccd <gameid>`: (re-)create [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) for <gameid>
 *(optional 2nd gui parameter opens [Create Custom Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup) to configure custom setup)*
 When started manually the Steam-internal requester showing the status of the installation doesn't open, that's why the [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) is used here instead.
 **Note: Steam does not even have to be running for the manual install method!**

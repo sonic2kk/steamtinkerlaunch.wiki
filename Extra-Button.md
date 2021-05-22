@@ -10,7 +10,7 @@ Currently the following Extra Buttons are available *(list might not always be u
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options)
 * [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 * [Add Non-Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game)
-* [Re-Create Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create-Compdata-and-Wineprefix)
+* [Re-Create Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix)
 * [Steam First Run Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup)
 * [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)
 * [Set Favorites](https://github.com/frostworx/steamtinkerlaunch/wiki/Favorites-Menu#Favorites-Selection)

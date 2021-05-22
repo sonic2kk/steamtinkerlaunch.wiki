@@ -41,6 +41,6 @@ The same function also checks if a script with the same name  *(".sh" suffix exp
 When found it is executed before the game with the following 3 commandline parameters
  1) SteamAppID
  2) Game directory
- 3) Game `WINEPREFIX`
-
+ 3) Game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
+ 
 *(of course the script should not block the actual game start, and it is up to the user what is actually executed in the script)*

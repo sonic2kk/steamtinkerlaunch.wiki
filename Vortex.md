@@ -26,7 +26,7 @@ Alternatively you can also install it via [Command Line](https://github.com/fros
 The Vortex Version to be installed is the latest stable by default, but alternatively the `USEVORTEXPRERELEASE` flag
 can be set in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) to use the latest pre-release instead.
 
-Vortex is installed into its own `WINEPREFIX` *(see #Vortex Configuration)* and required game directories are symlinked into it from the corresponding game `WINEPREFIX`
+Vortex is installed into its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) *(see #Vortex Configuration)* and required game directories are symlinked into it from the corresponding game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 
 ##### Starting Vortex:
 Vortex can be used without any **stl** configuration and will work ootb without zero configuration.

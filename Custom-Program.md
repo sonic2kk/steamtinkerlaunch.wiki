@@ -17,5 +17,5 @@ If only `USECUSTOMCMD` is enabled, but `CUSTOMCMD` is empty, a requester will op
 
 If string `CUSTOMCMD` can't be found as file in either `PATH`, in game dir or as absolute filepath the requester will open as well.
 
-See also [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run) for quickly starting a custom exe inside the games WINEPREFIX once
+See also [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run) for quickly starting a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) once
 or [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends

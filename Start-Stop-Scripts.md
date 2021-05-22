@@ -8,6 +8,6 @@ Of course the user is responsbile for what is executed here and needs take care 
 Both scripts make use of following commandline arguments:
 - SteamAppID as argument1
 - the absolute path to the game exe as argument2
-- and the `WINEPREFIX` of the game as argument 3
+- and the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) of the game as argument 3
 
 See also [Custom-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program) and [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run)
