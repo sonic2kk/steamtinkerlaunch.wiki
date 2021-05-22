@@ -37,4 +37,5 @@ The [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 **Using this option it is possible to share one single [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) between all games using this option and the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)**
 
 
-*(maybe adding an option in this combination which restores/migrates configuration files - f.e. files from the `steamuser` directory from previous [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) or from [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) later)
+_(maybe adding an option in this combination which restores/migrates configuration files - f.e. files from the `steamuser` directory from previous [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) or from [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) later)_
+
