@@ -1,7 +1,6 @@
 # [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect)
 
-**(wiki is WIP and simplified and feature is not yet committed)**
-
+**might require some more optimizations and improvements - free to submit test results, improvements, suggestions**
 
 When changing the used [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)
 for a game, files in the [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) are changed and renewed.
@@ -13,6 +12,9 @@ it is even possible, that the [Compatdata](https://github.com/frostworx/steamtin
 to a corresponding [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory.
 This can be configured via two different ways, by selecting either [single-proton](#single-proton) or [global-proton](#global-proton) in the corresponding "Redirect compatdata" [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) option.
 *(by default this option is "disabled" - means the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is used)*
+
+When enabling either of the options **stl** doesn't migrate any game configuration _(yet?)_ from the current [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) to the new one,
+so the user has to take care for migrating any configs.
 
 # single-proton
 When using this option the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is stored in the `compatdata/stl` subdirectory
