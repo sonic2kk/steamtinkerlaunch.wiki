@@ -21,5 +21,6 @@ Currently the following Extra Buttons are available *(list might not always be u
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run)
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 * [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-
+* [Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Wiki)
+ 
 ![Main-Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Main-Menu.jpg)
