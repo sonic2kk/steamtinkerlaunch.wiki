@@ -13,7 +13,12 @@ Here is the category list of the available options and features of stl. For deta
 Several features might be missing in the documentation, but all of those should be self-explanatory.
 Others might be expected in different categories and/or could be found in two different ones, because they fit *(partly)* into multiple ones.
 
+If you want to get an overview over some of the Steam Tinker Launch features, but the huge [wiki](https://github.com/frostworx/steamtinkerlaunch/wiki) is too overwhelming,
+you might want to read this excellent [Boiling Steam article](https://boilingsteam.com/supercharge-steam-with-steamtinkerlaunch-stl) by @podiki
+
 All pages can also be found on the sidebar.
+*(also almost every **stl** window opens its corresponding wiki page when pressing the [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey))*
+
 Please feel free to open an issue for any corrections or additions to the wiki.
 
 Every category listed here also exists as the **stl** internal [Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
