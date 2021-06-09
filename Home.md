@@ -84,6 +84,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
 * [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D): automatic shader installation
 * [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management): Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
+* [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select Shader repositories
 * [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
 
 ### [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam): all settings which are directly related to Steam can be found here.

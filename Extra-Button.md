@@ -5,10 +5,11 @@ Every function behind an Extra Button is also available via [Command Line](https
 
 Currently the following Extra Buttons are available *(list might not always be up to date)*
 
-* [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
-* [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine)
+* [Download custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
+* [Download custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine)
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options)
-* [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
+* [Game Shaders](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
+* [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories)
 * [Add Non-Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game)
 * [Re-Create Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix)
 * [Steam First Run Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup)
