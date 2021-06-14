@@ -32,6 +32,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier)
 * [Game Data](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Data)
 * [Game Pictures](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Pictures)
+* [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons)
 * [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files)
 * [Game Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher)
 * [Gui Options Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Options-Menu)
@@ -69,6 +70,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Command-Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): multiple command line options
 * [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks): short Tweaks description
 * [Configuration-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files): small overview over most config files
+* [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo): extract information from appinfo.vdf
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths): one central place for all system paths used in **stl**
 
