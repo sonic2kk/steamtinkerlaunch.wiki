@@ -34,7 +34,7 @@ The single-proton mode also works perfectly fine in combination with the mighty 
 # global-proton
 
 This option works basically almost identical to the [single-proton](#single-proton), but the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-is stored in `$STLPROTCOMPDATDIR/compatdata-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)` *(f.e. ~/.config/stl/proton/compatdata/compatdata-proton-6.3-4)*
+is stored in $STLPROTCOMPDATDIR/compatdata-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) *(f.e. ~/.config/stl/proton/compatdata/compatdata-proton-6.3-4)*
 The [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) symlink for the game is created accordingly.
 **Using this option it is possible to share one single [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) between all games using this option and the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)**
 
