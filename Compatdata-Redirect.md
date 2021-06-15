@@ -18,7 +18,7 @@ so the user has to take care for migrating any configs.
 
 # single-proton
 When using this option the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is stored in the `compatdata/stl` subdirectory
-as  as `[SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)` *(f.e. 31337-proton-6.3-4)*
+as  as [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) *(f.e. 31337-proton-6.3-4)*
 besides the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) of the game.
 
 The regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) will be replaced with a symlink pointing to the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
