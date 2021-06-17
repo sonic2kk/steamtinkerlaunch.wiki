@@ -75,7 +75,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths): one central place for all system paths used in **stl**
 
 ### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton): a broad range on Proton customization options
-* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup of 'steamuser' files of the 'steamuser' files per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
 * [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
@@ -85,7 +85,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Steam First Time Setup packages](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly
 * [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) without steam
 * [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect): easily map [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) to [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) per game or globally
-
+* [Symlink SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per game or globally
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration

@@ -39,5 +39,14 @@ The [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 **Using this option it is possible to share one single [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) between all games using this option and the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)**
 
 
-_(maybe adding an option in this combination which restores/migrates configuration files - f.e. files from the `steamuser` directory from previous [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) or from [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) later)_
+# SteamUser-Redirect
 
+Both `single-proton` and `global-proton` options can be combined with the additional per-game `REDIRSTEAMUSER` option in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu),
+which can be used on the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory.
+The following modes are available:
+
+* disabled *(default, the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) remains unmodified)*
+* symlink *(the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) is symlinked to a central location - see [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) for options)*
+* restore-backup *(the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) is restored from the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) - see [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) for options)*
+
+When disabling a symlink again, **stl** replaces it with a real directory and either recovers the data from the central directory *(only when it is a per-game directory)* or recovers from the per-game backup if available.

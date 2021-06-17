@@ -17,7 +17,7 @@ or in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Conf
 
 where some category files are already preconfigured *(list might not always be up to date)*:
 
-- **Backup** the `steamuser` files are automatically stored in the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support)
+- **Backup** the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files are automatically stored in the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support)
 - **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
 - **Conty** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
 - **DOSBox** game is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
