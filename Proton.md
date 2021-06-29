@@ -35,4 +35,3 @@ Also category related but located in a different category internally:
 
 Also category related but only available manually:
 * [GFWL/xlive](https://github.com/frostworx/steamtinkerlaunch/wiki/GFWL): automatic support for games using GFWL
-* [WMP10](https://github.com/frostworx/steamtinkerlaunch/wiki/WMP10): automatic support for WMP10 installation *(might be removed)*
