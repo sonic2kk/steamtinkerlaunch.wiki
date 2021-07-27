@@ -11,6 +11,10 @@ When enabled you can start custom programs easily with the following per-game co
 - `CUSTOMCMD_ARGS`: start `CUSTOMCMD` command with those args
 - `ONLY_CUSTOMCMD`: set to 1 to only start `CUSTOMCMD` and not the game command itself
 - `FORK_CUSTOMCMD`: set to 1 to fork the custom `CUSTOMCMD` into the background and continue with starting `%command%`
+- `INJECT_CUSTOMCMD`: set to 1 start the custom `CUSTOMCMD` after the game exe has started *(optionally starting another `INJECTWAIT` seconds)*
+
+`INJECT_CUSTOMCMD` overrides both `ONLY_CUSTOMCMD` and `FORK_CUSTOMCMD`.
+For injecting dlls into a game exe the [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector) function can be used instead of `INJECT_CUSTOMCMD`
 
 If only `USECUSTOMCMD` is enabled, but `CUSTOMCMD` is empty, a requester will open where a executable file can be selected.
 *(the selected file is automatically written into the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*

@@ -13,6 +13,7 @@ see also:
 * [Wine Debug](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Debug): configure wine debug settings via gui
 * [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry): auto apply registry files
 * [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix): short explanation
+* [Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR): FidelityFX SuperResolution (FSR) support
 
 and of course all [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) configuration options
 which particilarly have the same settings for obvious reasons.

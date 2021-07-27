@@ -70,6 +70,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Command-Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): multiple command line options
 * [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks): short Tweaks description
 * [Configuration-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files): small overview over most config files
+* [Configuration Difference](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Difference): menu showing differences between current game and default config
 * [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo): extract information from appinfo.vdf
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths): one central place for all system paths used in **stl**
@@ -105,6 +106,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 * [SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
+* [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
 
 ### [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools): All external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options.
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
@@ -115,16 +117,22 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
 * [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
+* [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet): block internet access per game
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
 * [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
 * [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector): inject a dll into a running game exe
+* [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker): inject UniversalUE4Unlocker into a running UE4 game exe
 
 ### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls): one central place to view or edit all urls used in **stl**
 
-### VR [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR): multiple automations and configuration options for *(Stereo3d)* VR
+### VR [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR): multiple automations and configuration options for VR
+* [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR): inject VR mode into several regular UE4 games
+* [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): play regular flat games in Stereoscopic3D in VR
+* [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR): automatic support for openvr_fsr
 
 ### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex): automatic download, install, tons of automations and configuration options for the Vortex Mod Manager
 
@@ -136,3 +144,4 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole): start a wineconsole in the gamedir instead of the game itself
 * [Wine Debug](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Debug): configure wine debug settings via gui
 * [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry): auto apply registry files
+* [Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR): FidelityFX SuperResolution (FSR) support

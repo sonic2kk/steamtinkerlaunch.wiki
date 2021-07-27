@@ -18,18 +18,20 @@ or in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Conf
 where some category files are already preconfigured *(list might not always be up to date)*:
 
 - **Backup** the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files are automatically stored in the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support)
+- **BlockInternet** game is started with access to the internet blocked [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet)
 - **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
 - **Conty** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
 - **DOSBox** game is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
+- **FSR** the game is started with enabled FidelityFX SuperResolution ([FSR]([Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR))) support
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
+- **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
 - **ReShadeVR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 - **SBS-VR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
 - **ScummVM** game is started automatically with linux native scummvm provided by [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta)
 - **Vortex** game is started automatically with the [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) Mod Manager
 - **Wine** game is started using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support) instead of Proton
 - **Wineconsole** a [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole) is opened instead of the game
-- **vkVR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt) and 
 - **x64dbg** game is started automatically with the debugger [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support)
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.

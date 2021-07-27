@@ -18,7 +18,13 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 ![Install Vortex Gui](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
 
 **[It is recommended](#Additional-Vortex-Notes) (see also [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)) to use an old enough or new enough wine/proton version
-for at least installing the dotnet dependency - installation with other proton/wine versions will likely hang!**
+for at least installing the dotnet dependency - installation with other proton/wine versions will likely hang!
+Vortex usually also starts without or with a broken dotnet installation, but it won't work correctly then.
+If it shows a red ".Net installation broken" notice, the dotnet installation failed.
+Finding a good proton versions constellation for installing and then playing can be picky - I hope this fixes automatically when proton wine version is new enough.
+
+What worked fine in a test was using Proton 5.0 for the full installation (including dotnet) and for using Vorted Proton 6.3!
+**
 
 If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.
 Alternatively you can also install it via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) and also via special Vortex Install gui *(see below)*.

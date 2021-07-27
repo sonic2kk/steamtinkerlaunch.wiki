@@ -37,13 +37,9 @@ own ones are storeds in the [User Configurations](https://github.com/frostworx/s
 
 # Playing games in Stereo3D using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
 
-There are also two quickstart options to choose from to directly start regular games in SBS mode without any further configuration
+There are also a quickstart option `SBSVRRS` to directly start regular games in SBS mode without any further configuration
 by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
-
- - `SBSVRVK`: set to 1 as shortcut to enable all required flags for SBSVR with [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
- - `SBSVRRS`: set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
-
-*(where Reshade has more features and apparently is more feature complete)*
+set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 
 Before Starting SteamVR **stl** checks if a HMD is present *(using lsusb)*.
 If none was found the SBS VR mode is cancelled and if `SBSVRRS` was supposed to start ReShade is disabled as well.

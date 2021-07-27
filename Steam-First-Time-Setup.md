@@ -54,8 +54,8 @@ as the path to the directory which holds the corresponding installer file is unk
 It can be either in the gamedir or in the `Steamworks Shared` path *(or in the stl Download Dir '$STLDLDIR', when rolling a [custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) own one)*.
 Fortunately the gamedir is inside a variable and `Steamworks Shared` is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
 *(which should resolve to `~/.local/share/Steam/steamapps/common/Steamworks Shared` on most systems)*
-**stl** does some magic to find and set the correct winepath for each of the install packages and inserts it as `foreign_install_path` variable in `EVALSC` *(which is empty by default)*
-(found the `foreign_install_path` string hint in [this excellent wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2386287653) - **Read it!**)
+**stl** does some magic to find and set the correct winepath for each of the install packages and inserts it as `linux_install_path` variable in `EVALSC` *(which is empty by default)*
+(found a hint to the formerly used `foreign_install_path` string in [this excellent wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2386287653) - **Read it!**)
 
 A windows variant of the path *(autocreated with some bash expansions)* is `seded` into a copy of `EVALSC`
 and finally the `iscriptevaluator` install process is started using the modified `EVALSC`.
@@ -73,7 +73,7 @@ Using **stl** it is very easy to start a customized Steam `First-Time-Setup` for
 The `CUSTOM` variant is basically identical to the `REGULAR` one, the decision which of both is being used, depends on the launch and constellation of the [Evaluator Scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#First-Time-Setup-Evaluator-Scripts)
 
 # Re-Create Compatdata and Wineprefix
-A `[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)` and the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) inside can be simply recreated for a game, by clicking either the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+A [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) inside can be simply recreated for a game, by clicking either the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 or via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 
 ![Ask_Recreate_Compatdata](https://github.com/frostworx/repo-assets/blob/master/pics/Ask_Recreate_Compatdata.jpg)

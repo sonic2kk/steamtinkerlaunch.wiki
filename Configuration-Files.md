@@ -23,6 +23,8 @@ Contains the default configurations options used as template for every new [Game
 Most options are disabled by default. To deploy appropriate global options early this file should be adjusted early.
 All available options can be configured in the [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu) available in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) 
 
+See [Configuration Difference](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Difference) for finding differences between default and game config easily.
+
 ## Gui Config
 For gui resolution configuration files *(in `$STLGUIDIR`)* see:
 [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)
