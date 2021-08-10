@@ -13,8 +13,6 @@ To do so, just add it to your Steam Game Launch Option command line like this:
 
 When using the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option),
 
-- changing the Proton version from inside **stl** is disabled as it conflicts with steam internal game start mechanisms.
-  This might be "hackable", but keeping it clean is preferable.
-  Also this is the only way to use only Steam for configuring a Proton version without any additional configuration needed.
+- the proton version used is always the one configured in Steam directly, so stl, interal proton versions are ignored
 - the [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime) can be en/disabled *(better than before)*
-- the [Steam Reaper] command can be en/disabled
+- the [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper) command can be en/disabled
