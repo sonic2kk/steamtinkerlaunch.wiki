@@ -16,6 +16,8 @@ If `add` is selected and stl is started from a different path than before, the s
 
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
 
+**Proton versions for a game can only be changed from inside stl when using it as Steam Compatibility Tool - the function is disabled when using stl as  [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) **
+
 **I've been using stl globally for all games *(by selecting it in Steam under "Settings/SteamPlay/Use for all other titles")* for a while now and haven't recognized any problems.
 although it works, it is not visible in above Setting though after having saved it...)**
 
