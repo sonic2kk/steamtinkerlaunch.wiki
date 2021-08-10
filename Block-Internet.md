@@ -1,4 +1,4 @@
-# [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet)
+# [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block-Internet)
 
 When enabling `BLOCKINTERNET` per game in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), **stl**
 tries to block the internet access for the game by prepending
