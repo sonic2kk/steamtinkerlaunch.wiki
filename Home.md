@@ -87,6 +87,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) without steam
 * [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect): easily map [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) to [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) per game or globally
 * [Symlink SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per game or globally
+* [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks): fix and/or unsymlink symlinks 
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
