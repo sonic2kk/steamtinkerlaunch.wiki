@@ -104,6 +104,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **stl** as Compatibility Tool
 * [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **stl** as Steam Launch Option
 * [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
+* [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper): the Steam Reaper can be disabled optionally
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 * [SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
 * [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
