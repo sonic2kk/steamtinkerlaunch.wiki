@@ -1,4 +1,4 @@
-# [Proton Kill-Switch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Kill-Switch)
+# [Proton Kill-Switch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch)
 
 When starting a [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) game **stl**
 automatically generated a Kill-Switch script *(under `/dev/shm/stl/KillSwitch`)*
