@@ -6,7 +6,7 @@ Right Click opens The Menu.
 Middle Click Closes The Menu.
 
 #### Tray Icon Buttons
-- "Kill Proton Game" *(kills the currently running Proton game by killing its wineserver)*
+- "Kill Proton Game" *(kills the currently running Proton game by killing its wineserver via [Proton Kill-Switch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch))*
 - "Pause/Unpause active window" *(waits 5 seconds and un-/pauses the process of the window which is currently active)*
 - "Shader Menu" *(opens [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management) for the currently running Game - Shaders can be added/removed on the fly here)*
 - "Open running game in VR" *(opens the running game in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR). If the current game window is unknown it can be picked)*
