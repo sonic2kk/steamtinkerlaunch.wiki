@@ -19,4 +19,4 @@ If available and if `USEIGCS` or `UUUSEIGCS` is enabled, the `IGCSInjector.ini` 
 *(this is especially useful, if the dll is supposed to be injected into a different exe, instead of the initial game executable)*
 
 IGCSInjector is also able to inject other dlls into a game exe.
-One of them is the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker.md) dll, which *(re-)*enables the dev console in UE4 games.
+One of them is the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker) dll, which *(re-)*enables the dev console in UE4 games.

@@ -1,13 +1,13 @@
 # [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR)
 
-By using the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker.md) in combination with [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
+By using the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker) in combination with [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
 it is possible to **inject [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR) compatibility into several `regular UE4 games`!**
 
 The function can simply be enabled per game with the option `UUUSEVR` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
 
 What it does:
 
-- Automatically enable [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker.md) and [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
+- Automatically enable [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker) and [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
 - Prepare the [UE4-VR-console-script](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR#UE4-VR-console-script)
 - Add the [UE4-VR-console-script](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR#UE4-VR-console-script) to the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) automatically
 - Automatically prepare and execute the [UE4 patch script](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker#UE4-patch-script) 

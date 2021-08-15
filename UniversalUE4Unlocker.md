@@ -21,7 +21,7 @@ When done, click OK and the regular function will continue using the files.
 
 For a list of possible options and tweaks, please check the project page directly.
 
-By using the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker.md) in combination with [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
+By using the [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker) in combination with [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
 it is possible to **inject [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR) compatibility for several regular UE4 games!**
 
 **stl** offers to prepare and execute an [UE4 patch script](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker#UE4-patch-script)
