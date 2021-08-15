@@ -24,11 +24,10 @@ Features/Options:
 
 The Steam files copied/symlinked from the Steam installation are:
 
-`
 - appcache/appinfo.vdf
 - appcache/packageinfo.vdf
 - userdata/$STEAMUSERID/7/remote/sharedconfig.vdf
 - userdata/$STEAMUSERID/760/screenshots.vdf
 - userdata/$STEAMUSERID/config/localconfig.vdf
 - userdata/$STEAMUSERID/config/shortcuts.vdf
-`
+
