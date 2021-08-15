@@ -14,3 +14,5 @@ Middle Click Closes The Menu.
 - "Steam Reset Collections" *(just a shortcut for the steam command `steam://resetcollections` - mostly for [Adding a Non-Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game))*
 - "Update Window Template" *(the template config for the currently open window will be updates with the current size, as soon as the window closes - see [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size))*
 - "Launch custom script" *(start the custom user script `/dev/shm/stl/customscript` - optionally used by [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR))*
+- "Depressurizer" *(start [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer))*
+

@@ -23,7 +23,7 @@ Vortex usually also starts without or with a broken dotnet installation, but it 
 If it shows a red ".Net installation broken" notice, the dotnet installation failed.
 Finding a good proton versions constellation for installing and then playing can be picky - I hope this fixes automatically when proton wine version is new enough.
 
-What worked fine in a test was using Proton 5.0 for the full installation (including dotnet) and for using Vorted Proton 6.3!
+What worked fine in a test was using Proton 5.0 for the full installation (including dotnet) and for using Vortex Proton 6.3!
 **
 
 If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.

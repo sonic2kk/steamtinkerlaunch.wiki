@@ -110,6 +110,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 * [SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
 * [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
+* [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer): support for the Steam library categorizing tool
 
 ### [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools): All external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options.
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
