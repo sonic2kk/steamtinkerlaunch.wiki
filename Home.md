@@ -89,6 +89,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Symlink SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per game or globally
 * [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks): fix and/or unsymlink symlinks 
 * [Proton KillSwitch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch): easily stop gracefully any proton game
+* [Compatdata Delete](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete): easily delete the compatdata on game launch, so Steam recreates an updated fresh one
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration

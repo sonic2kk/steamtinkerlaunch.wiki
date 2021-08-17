@@ -10,3 +10,4 @@ Possible breakage of a compatdata directory can be circumvented by using a [Comp
 With a 2nd [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect) option it s also possible to use one compatdata for multiple games.
 
 **stl** also offers an easy option to [Recreate Proton compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix)
+or simply [delete it](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete)

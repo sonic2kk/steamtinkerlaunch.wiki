@@ -20,6 +20,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [Symlink SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per game or globally
 * [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks): fix and/or unsymlink symlinks 
 * [Proton KillSwitch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch): easily stop gracefully any proton game
+* [Compatdata Delete](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete): easily delete the compatdata on game launch, so Steam recreates an updated fresh one
 
 Also category related but available as [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu):
 

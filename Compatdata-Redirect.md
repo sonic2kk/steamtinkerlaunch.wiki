@@ -9,7 +9,8 @@ it is even possible, that the [Compatdata](https://github.com/frostworx/steamtin
 
 
 **stl** can circumvent this problem, by allowing to map the currently selected [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)
-to a corresponding [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory.
+to a corresponding [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory *(or alternatively [delete the compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete))*
+
 This can be configured via two different ways, by selecting either [single-proton](#single-proton) or [global-proton](#global-proton) in the corresponding "Redirect compatdata" [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) option.
 *(by default this option is "disabled" - means the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is used)*
 
