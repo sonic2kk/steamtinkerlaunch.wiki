@@ -12,4 +12,6 @@ to automatically remove everything in the [compatdata](https://github.com/frostw
 _(so usually the whole [pfx](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) and its corresponding proton config files)_
 directly before the game is started. **Steam will create a fresh one automatically then.**
 
+Always good to have a [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support).
+
 This function is also available as [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
