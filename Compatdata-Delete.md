@@ -12,6 +12,7 @@ to automatically remove everything in the [compatdata](https://github.com/frostw
 _(so usually the whole [pfx](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) and its corresponding proton config files)_
 directly before the game is started. **Steam will create a fresh one automatically then.**
 
-Always good to have a [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support).
+Always good to have [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) enabled generally,
+but when `DELPFX` is enabled, **stl** also creates a backup of the current [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) dir if not.
 
 This function is also available as [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
