@@ -1,3 +1,5 @@
+# [Home](https://github.com/frostworx/steamtinkerlaunch/wiki/Home)
+
 <img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **stl**) is a Linux wrapper tool for use with the Steam client">
 
 **Steam Tinker Launch** (short **stl**) is a Linux wrapper tool for use with the Steam client
@@ -7,7 +9,7 @@ By using a versatile configuration structure it is both easy to set up and flexi
 
 Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
 
-# Features
+## Features
 
 Here is the category list of the available options and features of stl. For details simply follow the corresponding urls and/or see the corresponding settings window *(screenshot)*
 Several features might be missing in the documentation, but all of those should be self-explanatory.
@@ -42,7 +44,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)
 * [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey): F1-Hotkey
 
-#### [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+### [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 * [Multiple Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) are available from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 * [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 * [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
