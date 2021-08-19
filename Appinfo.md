@@ -1,4 +1,4 @@
-# [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo)
+# Appinfo
 
 The Steam binary appinfo.vdf (~/.steam/steam/appcache/appinfo.vdf) contains lots of valuable information about games.
 **stl** is able to extract all raw data for a game *(on demand or also via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))*,
