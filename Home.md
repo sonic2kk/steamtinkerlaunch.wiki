@@ -9,7 +9,7 @@ By using a versatile configuration structure it is both easy to set up and flexi
 
 Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
 
-# Features
+## Features
 
 Here is the category list of the available options and features of stl. For details simply follow the corresponding urls and/or see the corresponding settings window *(screenshot)*
 Several features might be missing in the documentation, but all of those should be self-explanatory.
@@ -25,7 +25,9 @@ Please feel free to open an issue for any corrections or additions to the wiki.
 
 Every category listed here also exists as the **stl** internal [Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 
-## [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui): all directly or indirectly Gui related settings can be found here
+### [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui)
+  *(all directly or indirectly Gui related settings can be found here)*
+  
 * [Language](https://github.com/frostworx/steamtinkerlaunch/wiki/Multi-Language-Support)
 * [Start Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Menu)
 * [Wait-Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
@@ -44,7 +46,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)
 * [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey): F1-Hotkey
 
-## [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+### [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 * [Multiple Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) are available from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 * [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 * [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
@@ -53,7 +55,9 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Favorites Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Favorites-Menu)
 * [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
 
-## [Misc](https://github.com/frostworx/steamtinkerlaunch/wiki/Misc): all configuration options which can't be put into a generic category usually can be found here.
+### [Misc](https://github.com/frostworx/steamtinkerlaunch/wiki/Misc)
+  *(all configuration options which can't be put into a generic category usually can be found here)*
+
 * [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself *(also windows exes)*
 * [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
 * [Game Screen Resolution](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Screen-Resolution)
@@ -75,9 +79,12 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Configuration Difference](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Difference): menu showing differences between current game and default config
 * [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo): extract information from appinfo.vdf
 
-## [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths): one central place for all system paths used in **stl**
+### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
+  *(one central place for all system paths used in **stl**)*
 
-## [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton): a broad range on Proton customization options
+### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
+  *(a broad range on Proton customization options)*
+
 * [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
 * [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
@@ -93,14 +100,18 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Proton KillSwitch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch): easily stop gracefully any proton game
 * [Compatdata Delete](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete): easily delete the compatdata on game launch, so Steam recreates an updated fresh one
 
-## [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader): Multiple configurations options for downloading/installing/updatingmanaging shaders 
+### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader)
+  *(multiple configurations options for downloading/installing/updatingmanaging shaders)*
+
 * [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade): automatic installation and configuration
 * [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D): automatic shader installation
 * [Shader Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management): Download/Update/Install/Enable/Disable Shaders with support for [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D)
 * [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select Shader repositories
 * [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
 
-## [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam): all settings which are directly related to Steam can be found here.
+### [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam)
+  *(all settings which are directly related to Steam can be found here)*
+
 * [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
@@ -116,7 +127,9 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
 * [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer): support for the Steam library categorizing tool
 
-## [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools): All external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options.
+### [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools)
+  *(all external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options)*
+
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
@@ -135,16 +148,21 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector): inject a dll into a running game exe
 * [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker): inject UniversalUE4Unlocker into a running UE4 game exe
 
-## [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls): one central place to view or edit all urls used in **stl**
+### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
+  *(*one central place to view or edit all urls used in **stl**)*
 
-## VR [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR): multiple automations and configuration options for VR
+### VR [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
+  *(multiple automations and configuration options for VR)*
 * [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR): inject VR mode into several regular UE4 games
 * [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): play regular flat games in Stereoscopic3D in VR
 * [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR): automatic support for openvr_fsr
 
-## [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex): automatic download, install, tons of automations and configuration options for the Vortex Mod Manager
+### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+  *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*
 
-## [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine): multiple wine related options
+### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
+   *(multiple wine related options)*
+
 * [Wine Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support): use custom Wine archives instead of Proton
 * [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine): download custom wine archives
 * [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks): start winetricks before game launch *(gui or silent)*
