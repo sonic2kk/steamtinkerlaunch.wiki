@@ -19,3 +19,5 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program): optionally start the selected game automatically with the *(auto-installed)* debugger Dependencies *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+

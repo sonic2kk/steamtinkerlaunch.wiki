@@ -12,4 +12,5 @@ To name a few those are
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support) debugger
 * [Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
 * [Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine)
+* [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program) debugger
 

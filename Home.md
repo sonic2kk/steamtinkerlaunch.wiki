@@ -147,6 +147,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector): inject a dll into a running game exe
 * [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker): inject UniversalUE4Unlocker into a running UE4 game exe
+* [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program): optionally start the selected game automatically with the *(auto-installed)* debugger Dependencies *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 
 ### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
   *(*one central place to view or edit all urls used in **stl**)*
