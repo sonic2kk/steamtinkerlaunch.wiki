@@ -12,7 +12,15 @@ Additionally the most important/common categories _(see /usr/share/stl/misc/appi
 into its corresponding general [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) file _(from where the data is loaded first if available)_.
 Storing the metadata is also started on on demand and also via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))*.
 
-Both extracting the raw data and extracting the metadata can optionally be launched per game, for all installed and for all owned games via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
+Both extracting the raw data and extracting the metadata can optionally be
+- launched per game
+- for all installed games
+- for all owned games
+via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
+
+Appending any additional argument forcefully updates the raw data and the [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support)
+*( so f.e. `stl caim o F` to update all raw data and metadata info for all owned games)*
+
 *(be aware that extracting the data for many files can take a long time - >30min for ~6500 SteamAppIds when testing)*
 
 Currently the file is used in
