@@ -4,6 +4,8 @@
 
 A specific Proton Version can be easily selected per game, by simply selecting one from an auto-generated dropdown Menu in
 the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
+**The selected Proton version is only used when stl was started as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
+and ignored when stl was used as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**
 
 The List of available Proton Versions is generated on the first **stl** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.
 
