@@ -10,7 +10,7 @@ The extracted data is identical to that coming from appinfo.vdf, but stored in a
 
 Additionally the most important/common categories _(see /usr/share/stl/misc/appinfo.txt for an up-to-date list)_ can be read from the extracted binary file and stored directly
 into its corresponding general [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) file _(from where the data is loaded first if available)_.
-Storing the metadata is also started on on demand and also via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))*.
+Storing the metadata is both started on demand and also via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))*.
 
 Both extracting the raw data and extracting the metadata can optionally be
 - launched per game
@@ -23,7 +23,10 @@ Appending any additional argument forcefully updates the raw data and the [Metad
 
 *(be aware that extracting the data for many files can take a long time - >30min for ~6500 SteamAppIds when testing)*
 
-Currently the file is used in
-- the [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) function, used for creating [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files)
-- the getGameName function *(optionally)*
+When extracting the raw data was requested _(either because it is missing and needed or forced via commandline )_,
+**stl** creates a temporary hexdump from `appinfo.vdf` _(in `/dev/shm/stl/appinfo.hex`)_ if it is not yet available.
+So the first run will needs a few seconds longer. As soon as it is available, it is re-used for every further function.
 
+For as seamless as possible integration, the function which extracts the [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) from the [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo)
+is automatically started non-blocking/in the background as soon as the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) is launched,
+which in turn will extract the raw data file if required.

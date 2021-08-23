@@ -34,6 +34,7 @@ where some category files are already preconfigured *(list might not always be u
 - **Wineconsole** a [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole) is opened instead of the game
 - **x64dbg** game is started automatically with the debugger [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support)
 - **DelCompat** [delete compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) before game launch
+- **SortGameArgs** [unlock Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments)
 
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
