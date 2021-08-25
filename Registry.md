@@ -4,7 +4,9 @@
 
 If `REGEDIT` is
 - set to 0 it will be skipped completely
-- set to 1 a registry file `$SteamAppId.reg` will be searched and used in `GLOBALREGDIR` and `STLREGDIR`
-- set to anything else the file `$REGEDIT` will be searched and used in `GLOBALREGDIR` and `STLREGDIR`
+- set to 1 either
+  - an existing registry file `$STLREGDIR/$SteamAppId.reg` _(usually ~/.config/stl/regs/$SteamAppId.reg`)__ will be applied 
+  - the registry opens for manual configuration
 
-when a registry file from above was applied `REGEDIT` will be set to "0" in the game config, to skip regedit on the following game starts
+When `$SteamAppId.reg` was applied, `REGEDIT` will be set to "0" in the game config, to skip regedit on the following game starts.
+`REGEDIT` can be enabled either via  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
