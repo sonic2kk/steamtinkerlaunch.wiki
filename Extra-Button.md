@@ -23,5 +23,6 @@ Currently the following Extra Buttons are available *(list might not always be u
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 * [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 * [Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Wiki)
- 
+* [Game Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Files)
+
 ![Main-Menu](https://github.com/frostworx/repo-assets/blob/master/pics/Main-Menu.jpg)
