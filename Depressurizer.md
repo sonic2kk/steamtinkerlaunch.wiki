@@ -18,7 +18,7 @@ Features/Options:
 - individually configurable [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
 - option to symlink all required vdfs from the linux steam installation into the Depressurizer [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory
   *(default is working with copies, in which case the original vdf files remain untouched - use symlinks at your own risk!)*
-- can be started directly from [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) or from [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
+- can be started directly from [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 - an initial setup launch needs below 30 seconds from scratch until the first program window
 
 
