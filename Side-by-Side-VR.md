@@ -62,7 +62,7 @@ It is also enabled by default in the **SBS-VR** [Steam Category](https://github.
 ![Cyberpunk 2077 VR category German](https://github.com/frostworx/repo-assets/blob/master/pics/stl-vr-gui.jpg)
 
 # other implementations which hopefully do work one day using Linux/Proton:
-* [Helix Vision](https://steamcommunity.com/app/1127310) **(current problem](https://steamcommunity.com/app/1127310/discussions/0/3106889614412452696/?ctp=3#c3105766884434054003)**
+* [Helix Vision](https://steamcommunity.com/app/1127310) **[current problem](https://steamcommunity.com/app/1127310/discussions/0/3106889614412452696/?ctp=3#c3105766884434054003)**
 * [Vk3DVision](http://3dsurroundgaming.com/Vk3DVision.html), [Vk3DVision github](https://github.com/helifax/Vk3DVision-Public) *(no sourcecode yet)*, [main support thread](https://www.mtbs3d.com/phpbb/viewtopic.php?f=105&t=25068):
 In my latest attempts, it was at least possible to start Vk3DVision via stl before the game (Detroit) and the game started as well. this didn't work [before](https://www.mtbs3d.com/phpbb/viewtopic.php?p=173623#p173623)
 When creating the directory "ProgramData/Vk3DVision" in the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) manually, Vk3DVision also extract all its self-containging data correctly into it and applies required registry entries.
