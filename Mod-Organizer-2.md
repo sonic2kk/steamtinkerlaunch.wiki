@@ -44,13 +44,13 @@ either by using
 ## Starting
 `stl mo2 s` via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 or by enabling it per game either in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
-or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes])_
+or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
 
 **!** When started from command line _(and possibly later via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon))_,
 starting the game of the currently used MO2 instance is not possible,
 because the MO2 own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) is used here
 
-When started via Steam with `MO2MODE` set to `gui` _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes])_, the game can also be started with the MO2 internal start game button.
+When started via Steam with `MO2MODE` set to `gui` _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_, the game can also be started with the MO2 internal start game button.
 
 ## Options
 
@@ -59,8 +59,8 @@ _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wi
 
 - the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/stl/mo2/compatdata/`)_
 - the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured _(default is that from default template config)_
-- the start mod of MO2 can be enabled per game - see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes]
-- the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see (MO2-Requester)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester]
+- the start mod of MO2 can be enabled per game - see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes)
+- the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see [MO2 Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester)
 
 # MO2 Modes
 **stl** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
