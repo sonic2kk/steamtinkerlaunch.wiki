@@ -8,6 +8,7 @@ Currently available Categories are:
 
 * [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui)
 * [Misc](https://github.com/frostworx/steamtinkerlaunch/wiki/Misc)
+* [MO2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 * [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
 * [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
 * [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader)

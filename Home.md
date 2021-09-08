@@ -163,6 +163,9 @@ Every category listed here also exists as the **stl** internal [Category](https:
 ### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
   *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*
 
+### [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
+  *(automatic download, install, autoconfigure and seamlessly integrate Mod Organizer 2)*
+  
 ### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
    *(multiple wine related options)*
 

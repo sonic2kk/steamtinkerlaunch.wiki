@@ -4,6 +4,9 @@
 
 *(although being pretty huge, this wiki might be incomplete(?))*
 
+##### Note
+**stl** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
+
 ##### Vortex Configuration
 Most of the Vortex options can either be configured via the Vortex [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 or from the Vortex [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
@@ -33,6 +36,8 @@ The Vortex Version to be installed is the latest stable by default, but alternat
 can be set in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) to use the latest pre-release instead.
 
 Vortex is installed into its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) *(see #Vortex Configuration)* and required game directories are symlinked into it from the corresponding game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
+
+The the nxm-protocol mime type is automatically configured and updated for directly opening nxm with Vortex _(renaming that from [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) when found)_
 
 ##### Starting Vortex:
 Vortex can be used without any **stl** configuration and will work ootb without zero configuration.

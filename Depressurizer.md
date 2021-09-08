@@ -5,7 +5,7 @@ Depressurizer is a windows "Steam library categorizing tool" *(see [Project Page
 **stl** automates the whole *(download/install/configuration/start)* processes
 required to use the program under linux via [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
 
-**The program generally works, but due to the "light version" of the `Steamworks Shared` dotnet package, some functions are limited or non-functional
+**The program generally works, but due to the "light version" of the [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared) dotnet package, some functions are limited or non-functional
   When the newest [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)-[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
   doesn't have dotnet [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks) problems anymore, the installer might switch to the full dotnet installation**
 

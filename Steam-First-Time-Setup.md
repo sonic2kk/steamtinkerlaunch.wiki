@@ -2,11 +2,11 @@
 
 **install [Regular](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Regular-First-Time-Setup) or [Custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) First-Time-Setups on the fly**
 
-**stl** is able to start the `first time setup` *(aka `Steamworks Shared` or `CommonRedist`)* game dependency installation using `iscriptevaluator`,
+**stl** is able to start the `first time setup` game dependency installation using `iscriptevaluator`,
 which usually is triggered by steam "magically" without any obvious traces.
 
 Being able to control `iscriptevaluator` programatically not only opens the door to many new useful features,
-but also offers the possibility to enhance the steam-default install-mechanism of Steamworks Shared/CommonRedist dependencies.
+but also offers the possibility to enhance the steam-default install-mechanism of [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared) dependencies.
 
 # Regular First Time Setup without stl:
 
@@ -51,8 +51,8 @@ If the file is already found there it is directly used and the capture is skippe
 
 The captured `EVALSC` can't be used directly with `iscriptevaluator`,
 as the path to the directory which holds the corresponding installer file is unknown.
-It can be either in the gamedir or in the `Steamworks Shared` path *(or in the stl Download Dir '$STLDLDIR', when rolling a [custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) own one)*.
-Fortunately the gamedir is inside a variable and `Steamworks Shared` is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
+It can be either in the gamedir or in the [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared) path *(or in the stl Download Dir '$STLDLDIR', when rolling a [custom](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Custom-First-Time-Setup) own one)*.
+Fortunately the gamedir is inside a variable and [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared) is hardcoded and can't be changed by the user, and therefore always is `"$STEAM_COMPAT_CLIENT_INSTALL_PATH/steamapps/common/Steamworks Shared"`
 *(which should resolve to `~/.local/share/Steam/steamapps/common/Steamworks Shared` on most systems)*
 **stl** does some magic to find and set the correct winepath for each of the install packages and inserts it as `linux_install_path` variable in `EVALSC` *(which is empty by default)*
 (found a hint to the formerly used `foreign_install_path` string in [this excellent wiki](https://steamcommunity.com/sharedfiles/filedetails/?id=2386287653) - **Read it!**)

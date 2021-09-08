@@ -4,7 +4,7 @@
 *(not limited to the [compatibility list](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm#games-that-work-with-the-unlocker))* and provides a nice configuration gui for changing/manipulation UE4 internal settings.
 
 The gui requires at least the .Net function `Windows.Foundation.UniversalApiContract`
-which is not shipped with dotnet 4.7.2 from [Steamworks Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup).
+which is not shipped with dotnet 4.7.2 from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared).
 Means a full dotnet 4.7.2 installation is required.
 This currently leads to the same problems like the Vortex installation has (see [winetricks wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks))
 
