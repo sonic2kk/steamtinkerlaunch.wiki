@@ -12,7 +12,7 @@ and is still actively developed by the open source community.
 
 **site-note**: **stl** also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 
-##### Features
+## Features
 
 MO2 is windows only, but **stl** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
@@ -35,13 +35,13 @@ _(a successful test via `stl mo2 s` _(the command for starting MO2)_
 **without any stl or MO2 installation or configuration**
 did all steps above automatically and preconfigured all 26 MO2 supported games installed here ootb, but you're welcome to find and report bugs of course :))_
 
-##### Installation
+## Installation
 MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 either by using
 - `stl mo2 i` _(to only install it)_
 - `stl mo2 s` _(to install, configure all above automations and start it directly)_
 
-##### Starting
+## Starting
 `stl mo2 s` via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 or by enabling it per game either in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
 or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes])_
@@ -52,7 +52,7 @@ because the MO2 own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/
 
 When started via Steam with `MO2MODE` set to `gui` _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes])_, the game can also be started with the MO2 internal start game button.
 
-##### Options
+## Options
 
 Although being zero-config, **stl** has several configuration options for MO2
 _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus))_
@@ -62,7 +62,7 @@ _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wi
 - the start mod of MO2 can be enabled per game - see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes]
 - the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see (MO2-Requester)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester]
 
-##### MO2-Modes
+# MO2 Modes
 **stl** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
 the mode _(`MO2MODE`)_ can be either
 - `disabled` _(default - MO2 is not used)_
@@ -71,7 +71,7 @@ the mode _(`MO2MODE`)_ can be either
 
 _(when using the `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories), the Mode is set to `gui`)_
 
-####### MO2 Requester
+# MO2 Requester
 If the timeout value `WAITMO2` is greater 0 _(default is 2)_ and `MO2MODE` is not `disabled`, a requester will open when starting the game with following options:
 - `MO2 GUI` _(set the `MO2MODE` mode to `gui` for this run - so start the MO2 gui before launching the game)_
 - `MO2 SILENT` _(set the `MO2MODE` mode to `silent` for this run - so start the game with silently applying enabled mods using MO2)_
@@ -81,10 +81,10 @@ If the timeout value `WAITMO2` is greater 0 _(default is 2)_ and `MO2MODE` is no
 - if starting a game via [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR), the user can seamlessly start the game without having to interact with the gui.
 - if using the `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories), it is still possible to apply mods silently, by letting the requester timeout
 
-###### Command line options
+## Command line options
 There are several more `MO2` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options besides those mentioned above.
 
-##### Files
+## Files
 As there is no _(?)_ official way to list all games supported by MO2 with its name and [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)
 **stl** ships and utilizes an own _hardcoded_ list with supported games to make above automations even possible, which includes
 two variants of the game name, the [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) and the Nexusmods gamename _(used to categorize the nxm downloads)_
