@@ -42,15 +42,27 @@ either by using
 - `stl mo2 s` _(to install, configure all above automations and start it directly)_
 
 ## Starting
-`stl mo2 s` via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
-or by enabling it per game either in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
-or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
 
-**!** When started from command line _(and possibly later via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon))_,
-starting the game of the currently used MO2 instance is not possible,
-because the MO2 own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) is used here
+MO2 can be started either in regular [Game Mode](#Game-Mode) or in [Standalone Mode](#Standalone-Mode)
 
-When started via Steam with `MO2MODE` set to `gui` _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_, the game can also be started with the MO2 internal start game button.
+# Game Mode
+When MO2 is started through a regular game launch via Steam, it is started in "Game Mode", means
+- if using the `gui` [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), the game can be started from inside the MO2 gui,
+- if using the `silent` [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), the game is started automatically with the enabled mods applied silently using MO2
+
+The game mode can be enabled by setting the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) to either `gui` or `silent`
+per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
+
+or by simply dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
+_(which will set the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) automatically to `gui`)_
+
+# Standalone Mode
+
+When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`stl mo2 s` )_
+ _(and possibly later via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon))_,
+MO2 is started in standalone mode in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata).
+In standalone mode MO2 is started as `gui` automatically, and starting any game from inside MO2 instance is not possible, this mode is only meant to configure mods for one or multiple games - not to start one!
+It is not recommendable to press the `Start` button in this mode, because the start attempt will use the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) **!!**
 
 ## Options
 
