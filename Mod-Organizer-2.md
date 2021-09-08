@@ -36,6 +36,7 @@ _(a successful test via `stl mo2 s` _(the command for starting MO2)_
 did all steps above automatically and preconfigured all 26 MO2 supported games installed here ootb, but you're welcome to find and report bugs of course :))_
 
 ## Installation
+
 MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 either by using
 - `stl mo2 i` _(to only install it)_
@@ -106,3 +107,8 @@ As there is no _(?)_ official way to list all games supported by MO2 with its na
 two variants of the game name, the [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) and the Nexusmods gamename _(used to categorize the nxm downloads)_
 The file can be found in the global misc dir of the **stl** installation _(regularly in `/usr/share/stl/misc/mo2games.txt`)_
 and needs to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is missing in the list _(some games have different ids in different countries)_
+
+## Notes
+MO2 regularly uses dotnet _(4.8)_
+Apart from several _(minor/cosmetical?)_ warnings, it seems to work fine though with preinstalled mono,
+so dotnet48 is not automatically installed when creating the standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
