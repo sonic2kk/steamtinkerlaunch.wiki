@@ -71,6 +71,8 @@ It is not recommendable to press the `Start` button in this mode, because the st
 
 ## Options
 
+![Mod-Organizer 2 Options](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2.jpg)
+
 Although being zero-config, **stl** has several configuration options for MO2
 _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus))_
 
