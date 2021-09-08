@@ -5,6 +5,9 @@ collect several packages, which are often a dependency for games and install tho
 Those are for example multiple dotnet, vcredist or physx versions _(see [here](https://steamdb.info/app/228980/depots/))_
 The automatic installation is regularly done via the [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup), which is triggered on every game launch.
 
+**(the described feature is not yet committed yet publically!)**
+
+
 **stl** offers the option to manually trigger and also modify the [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup),
 but also is able to install the Steamworks Shared packages easily into any
 [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) using any [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
