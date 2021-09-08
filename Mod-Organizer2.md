@@ -5,7 +5,7 @@
 - [Project Page](https://github.com/ModOrganizer2/modorganizer)
 - [Nexusmods Page](https://www.nexusmods.com/skyrimspecialedition/mods/6194)
 
-Mod Organizer 2 _(MO2)_ is a mod manager for multiple games mostly _(mostly for mods from [nexusmods](https://wiki.nexusmods.com))_
+Mod Organizer 2 _(MO2)_ is a mod manager for multiple games _(mostly for mods from [nexusmods](https://wiki.nexusmods.com))_.
 It is the successor of the [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 and is still actively developed by the open source community.
 
