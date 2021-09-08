@@ -29,29 +29,28 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 - create and update the nxm-protocol mime type for directly opening nxm with MO2 _(renaming that from [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) when found)_
 - every supported game can start MO2 with its own instance directly from steam before starting the game
   - either by starting the MO2 gui
-   -or by silently load the game with MO2 mods enabled
+  - or by silently load the game with MO2 mods enabled
 
 _(a successful test via `stl mo2 s` _(the command for starting MO2)_
 **without any stl or MO2 installation or configuration**
-did all steps above automatically and preconfigured all 26 MO2 supported games installed here ootb)_
+did all steps above automatically and preconfigured all 26 MO2 supported games installed here ootb, but you're welcome to find and report bugs of course :))_
 
 ##### Installation
 MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 either by using
-`stl mo2 i` _(to only install it)_
-or with
-`stl mo2 s` _(to install, configure all above automations and start it directly)_
+- `stl mo2 i` _(to only install it)_
+- `stl mo2 s` _(to install, configure all above automations and start it directly)_
 
 ##### Starting
 `stl mo2 s` via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 or by enabling it per game either in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
-or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see (Modes)[#Modes])_
+or by dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#Modes])_
 
 **!** When started from command line _(and possibly later via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon))_,
 starting the game of the currently used MO2 instance is not possible,
 because the MO2 own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) is used here
 
-When started via Steam with MO2MODE set to `gui` _(see (Modes)[#Modes])_, the game can also be started with the MO2 internal start game button.
+When started via Steam with `MO2MODE` set to `gui` _(see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#Modes])_, the game can also be started with the MO2 internal start game button.
 
 ##### Options
 
@@ -60,8 +59,8 @@ _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wi
 
 - the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/stl/mo2/compatdata/`)_
 - the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured _(default is that from default template config)_
-- the start mod of MO2 can be enabled per game - see (Modes)[#Modes]
-- the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see (MO2-Requester)[#MO2-Requester]
+- the start mod of MO2 can be enabled per game - see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#Modes]
+- the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see (MO2-Requester)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester]
 
 ###### Modes
 **stl** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
