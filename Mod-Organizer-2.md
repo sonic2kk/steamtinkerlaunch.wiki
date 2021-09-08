@@ -59,7 +59,7 @@ _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wi
 
 - the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/stl/mo2/compatdata/`)_
 - the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured _(default is that from default template config)_
-- the start mod of MO2 can be enabled per game - see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#Modes]
+- the start mod of MO2 can be enabled per game - see (Modes)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#modes]
 - the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see (MO2-Requester)[https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester]
 
 ##### Modes
