@@ -10,6 +10,8 @@ Mod Organizer 2 _(MO2)_ is a mod manager for multiple games _(mostly for mods fr
 It is the successor of the [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 and is still actively developed by the open source community.
 
+![Mod-Organizer 2](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2-gui.jpg)
+
 **site-note**: **stl** also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 
 ## Features
