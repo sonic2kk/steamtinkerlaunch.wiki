@@ -45,6 +45,10 @@ either by using
 
 MO2 can be started either in regular [Game Mode](#Game-Mode) or in [Standalone Mode](#Standalone-Mode)
 
+# Quick Start
+- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **stl** of course)_ 
+- [Standalone Mode](#Standalone-Mode): `stl mo2 s`
+
 # Game Mode
 When MO2 is started through a regular game launch via Steam, it is started in "Game Mode", means
 - if using the `gui` [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), the game can be started from inside the MO2 gui,
