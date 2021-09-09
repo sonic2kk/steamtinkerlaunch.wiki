@@ -7,7 +7,7 @@
 
 Mod Organizer 2 _(MO2)_ is a mod manager for multiple games _(mostly for mods from [nexusmods](https://wiki.nexusmods.com))_.
 
-It is the successor of the [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+It is the predecessor of the [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 and is still actively developed by the open source community.
 
 ![Mod-Organizer 2](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2-gui.jpg)
@@ -75,6 +75,9 @@ with its own [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wik
 In standalone mode MO2 is started as `gui` automatically, and starting any game from inside MO2 instance is not possible.
 This mode is only meant to configure mods for one or multiple games - not to start one!
 It is not recommendable to press the `Start` button in this mode, because the start attempt will use the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) **!!**
+
+No matter which mode is used, all MO2 data _(configs, downloads...)_ are stored in the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
+and just symlinked into the game [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) when using the "Game Mode".
 
 ## Options
 
