@@ -39,8 +39,7 @@ did all steps above automatically and preconfigured all 26 MO2 supported games i
 
 ## Installation
 
-MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
-either by using
+MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) by using
 - `stl mo2 i` _(to only install it)_
 - `stl mo2 s` _(to install, configure all above automations and start it directly)_
 
@@ -63,12 +62,18 @@ per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/
 or by simply dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
 _(which will set the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) automatically to `gui`)_
 
+In "Game Mode" MO2 is started inside the game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
+using the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) like the game.
+
+
 # Standalone Mode
 
 When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`stl mo2 s` )_
  _(and possibly later via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon))_,
-MO2 is started in standalone mode in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata).
-In standalone mode MO2 is started as `gui` automatically, and starting any game from inside MO2 instance is not possible, this mode is only meant to configure mods for one or multiple games - not to start one!
+MO2 is started in standalone mode in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
+with its own [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) 
+In standalone mode MO2 is started as `gui` automatically, and starting any game from inside MO2 instance is not possible.
+This mode is only meant to configure mods for one or multiple games - not to start one!
 It is not recommendable to press the `Start` button in this mode, because the start attempt will use the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) **!!**
 
 ## Options
@@ -88,7 +93,7 @@ _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wi
 the mode _(`MO2MODE`)_ can be either
 - `disabled` _(default - MO2 is not used)_
 - `gui` _(MO2 is started as a gui)_
-- `silent` _(the game starts directly with MO2 applying enabled mods silently)_
+- `silent` _(the game starts directly with MO2 applying enabled mods silently - if no mod is enabled `gui` mode is forced)_
 
 _(when using the `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories), the Mode is set to `gui`)_
 
