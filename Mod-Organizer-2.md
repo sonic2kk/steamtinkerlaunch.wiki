@@ -1,6 +1,6 @@
 # [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 
-**(the described feature is not yet committed yet publically!)**
+**!!! some functions are currently WIP - see [here](https://github.com/frostworx/steamtinkerlaunch/issues/304) !!!**
 
 - [Project Page](https://github.com/ModOrganizer2/modorganizer)
 - [Nexusmods Page](https://www.nexusmods.com/skyrimspecialedition/mods/6194)
