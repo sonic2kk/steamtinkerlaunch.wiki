@@ -23,3 +23,5 @@ The upstream variable `MANGOHUD_CONFIGFILE` is exported pointing to `$MHIC`, so 
 A symlink `~/.config/stl/mangohud/id/$GAMENAME.conf` pointing to `$MHIC` is automatically created.
 
 Both `$MAHUTMPL` and `$MHIC` will be added automatically to the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) when found
+
+Both enabling `MANGOHUD` and `USEMANGOHUDSTLCFG` is also possible by simply dragging the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
