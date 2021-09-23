@@ -3,10 +3,7 @@
 [UniversalUE4Unlocker](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm) is a mighty tool, which also (re-)enables the dev console in UE4 games
 *(not limited to the [compatibility list](https://framedsc.github.io/GeneralGuides/universal_ue4_consoleunlocker.htm#games-that-work-with-the-unlocker))* and provides a nice configuration gui for changing/manipulation UE4 internal settings.
 
-The gui requires at least the .Net function `Windows.Foundation.UniversalApiContract`
-which is not shipped with dotnet 4.7.2 from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared).
-Means a full dotnet 4.7.2 installation is required.
-This currently leads to the same problems like the Vortex installation has (see [winetricks wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks))
+The gui requires [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet), so isn't used currently - maybe later.
 
 The tool ships a `UniversalUE4Unlocker.dll` though, which can be automatically injected per game via **stl** using [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector)
 by simply enabling `UUUSEIGCS` in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)

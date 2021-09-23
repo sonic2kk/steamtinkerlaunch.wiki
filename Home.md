@@ -177,3 +177,4 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Wine Debug](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Debug): configure wine debug settings via gui
 * [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry): auto apply registry files
 * [Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR): FidelityFX SuperResolution (FSR) support
+* [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet): Install dotnet48 into any pfx _(upcoming! XXXXX)_

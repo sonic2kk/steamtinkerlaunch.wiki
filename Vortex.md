@@ -19,13 +19,11 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 
 ![Install Vortex Gui](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
 
-**[It is recommended](#Additional-Vortex-Notes) (see also [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)) to use an old enough or new enough wine/proton version
-for at least installing the dotnet dependency - installation with other proton/wine versions will likely hang!
-Vortex usually also starts without or with a broken dotnet installation, but it won't work correctly then.
-If it shows a red ".Net installation broken" notice, the dotnet installation failed.
-Finding a good proton versions constellation for installing and then playing can be picky - I hope this fixes automatically when proton wine version is new enough.
-
-What worked fine in a test was using Proton 5.0 for the full installation (including dotnet) and for using Vortex Proton 6.3!
+**NOTE: wine versions below 6.6 have issues with installing dotnet48, which isrequired for Vortex!
+if an incompatible wine version is configured (currently - 2021.09 - the official proton wine version is 6.3, so not compatible),
+stl opens an requester, where an automatic switch to a compatible proton version can be selected (an timeout it will be selected automatically)
+When switching, the latest proton TKG build will be downloaded, extracted, configured and used for Vortex automatically
+(Proton-6.16-GE-1: doesn't have "UIAutomationCore.DLL" which is needed by L"C:\Program Files\Black Tree Gaming Ltd\Vortex\Vortex.exe")
 **
 
 If Vortex is not yet installed yet, it will be installed on the first launch of a game configured to use it.
@@ -97,21 +95,17 @@ When **stl** detects one of those "SE exe" files in the game dir, a requester wi
 - start the found "SE exe"
 - start the found "SE exe" and save the decision (so don't ask again)
 
-When choosing "SE exe" make sure the [selected Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) is can actually run the exe!
+When choosing "SE exe" make sure the [selected Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) can actually run the exe!
 
 *(The "don't ask again" option `SELAUNCH` can't be set in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 and must be removed manually from the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) -f.e. via [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)*
 
 ##### Additional Vortex Notes
 
-- An initial Vortex installation from scratch can take a very long time, depending on the current wine/dotnet situation
+- An initial Vortex installation from scratch can takes some time, without download a full installation and start from zero stl configuration to the vortex gui showing up should be below 2 minutes
 - stl *(atm?)* doesn't have a status requester, so be patient and take care of the notifier popping up!
-- On the first start Vortex warns that it is started with admin privileges. Very likely wine related, just click it away, it won't pop up again
 - I tested ~25 games and they worked ootb, feel free to open an issue for a not *(automatically)* working game if you think this is a **stl** bug. *(Nehrim doesn't seem to work (yet))*
-- It was pretty much work to get this into the current state, but although I tested a lot there still might be glitches and problems.
-  Also Vortex can stop working under linux/wine anytime after an update *(as it already did before)*.
+- Vortex can stop working under linux/wine anytime after an update *(as it already did before)*.
   Don't complain and rant when it doesn't work as expected *(anymore)* *(as it happened already before with other Vortex-linux solutions)*,
   but try to help fixing the issue instead then *(no offense, but imho linux already had better times regarding this!)* **!**
-- Vortex depends on dotnet48. See [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks) for initial installation & check your winetricks.log
-  *(Vortex installs and works fine with wine from Proton 4.11)*
-- If Vortex refuses to start, although dotnet is installed correctly [a Proton fix](https://github.com/ValveSoftware/Proton/issues/4808#issuecomment-835416513) might be required
+- Vortex depends on dotnet48. See **bold NOTE** and [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet)
