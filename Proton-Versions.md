@@ -41,3 +41,9 @@ If `AUTOPULLPROTON` is enabled *(it is by default)* **stl** will automatically d
 
 ###### One time Proton version
 To quickly choose a different Proton version than the configured one for one game run see [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton)
+
+###### Switching the Proton version for all games using **stl**
+This can be simply done via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
+**Example:*
+
+`stl set USEPROTON all "Proton-6.18-GE-2"`
