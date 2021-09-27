@@ -23,6 +23,7 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 
 - download of the latest version
 - installation into an own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
+- the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured in [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
 - find all supported installed games from Steam
   - by autogenerating an own `libraryfolders.vdf` pointing to all real Steam Library Paths
   - by creating registry entries pointing to to game dirs _(if required - most Bethesda games)_
