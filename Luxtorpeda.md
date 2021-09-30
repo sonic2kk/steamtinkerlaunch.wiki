@@ -6,10 +6,10 @@ The global configs `LUXTORPEDACMD` and `LUXTORPEDAARGS` in the [Global Config](h
 It should not be necessary to change the default `LUXTORPEDAARGS`.
 
 Defaults are:
-**
-LUXTORPEDACMD=$HOME/.local/share/Steam/compatibilitytools.d/luxtorpeda/luxtorpeda
-LUXTORPEDAARGS=wait-before-run
-**
+
+`LUXTORPEDACMD=$HOME/.local/share/Steam/compatibilitytools.d/luxtorpeda/luxtorpeda`
+`LUXTORPEDAARGS=wait-before-run`
+
 which is at least valid if you installed luxtorpeda manually.
 
 To start a game with luxtorpeda either set `USELUXTORPEDA` in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)  *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* or put the game into the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) **"Luxtorpeda"**
