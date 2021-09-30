@@ -7,8 +7,8 @@ It should not be necessary to change the default `LUXTORPEDAARGS`.
 
 Defaults are:
 
-`LUXTORPEDACMD=$HOME/.local/share/Steam/compatibilitytools.d/luxtorpeda/luxtorpeda`
-`LUXTORPEDAARGS=wait-before-run`
+`LUXTORPEDACMD=$HOME/.local/share/Steam/compatibilitytools.d/luxtorpeda/luxtorpeda
+LUXTORPEDAARGS=wait-before-run`
 
 which is at least valid if you installed luxtorpeda manually.
 
