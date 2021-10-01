@@ -1,9 +1,16 @@
 # [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet)
 
-Many 3rd party tools require dotnet _(mostly dotnet48)_ to be installed _(f.e. [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex), but many others as well)_
+Many 3rd party tools require dotnet _(mostly dotnet48)_ to be installed _(f.e. [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex), but many others as well)_.
+
 wine versions below 6.6 have issues with installing dotnet48 _(see https://bugs.winehq.org/show_bug.cgi?id=49897 (ff) for more info)_
 
 Currently _(2021.09)_ the official proton wine version is 6.3, so not compatible,
-Proton-GE *might* work, but f.e. doesn't have "UIAutomationCore.DLL" which is at least needed by [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+and all custom Proton versions (Proton-GE, Proton-tkg) with a new enough wine version aren't compatible as well,
+as they all do use wine staging which doesn't install dotnet48 correctly as well.
 
-Proton-TKG works fine _(tested Proton-tkg 6.17.r0.g5f19a815.release)_
+Using vanilla wine 6.16 and 6.17 _(6.18 has a [blocking bug](https://github.com/frostworx/steamtinkerlaunch/issues/312) at the time of writing - 2021.10)_ f.e. from [Kron4ek](https://github.com/Kron4ek/Wine-Builds)
+do install dotnet48 correctly, but don't use the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser), but the regular linux user and therefore is at least no solution for **stl**.
+
+The only options I currently see is
+- wait for official proton wine version >=6.6
+- roll a custom proton with an up2date vanilla wine
