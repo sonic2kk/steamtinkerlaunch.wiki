@@ -18,5 +18,5 @@ The only options I currently see are
 There doesn't seem to be any pre-compiled custom proton with vanilla wine.
 I uploaded a self-rolled _(using TKG)_ proton without staging `wine-6.17.r0.ga8583acae95 ( TkG Plain Esync )` [here](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Proton-6.17-STL-1)
 which installs dotnet48 correctly.
-Using this as default dotnetproton version for [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) and possibly also [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
-until official problem doesn't work.
+Using this as default dotnet proton version for [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) and possibly also [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
+until official proton doesn't work.
