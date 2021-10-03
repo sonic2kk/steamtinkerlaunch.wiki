@@ -18,8 +18,21 @@ If `add` is selected and stl is started from a different path than before, the s
 
 **Proton versions for a game can only be changed from inside stl when using it as Steam Compatibility Tool - the function is disabled when using stl as  [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) **
 
-**I've been using stl globally for all games *(by selecting it in Steam under "Settings/SteamPlay/Use for all other titles")* for a while now and haven't recognized any problems.
+**I'm using stl globally for all games *(by selecting it in Steam under "Settings/SteamPlay/Use for all other titles")* and haven't recognized any problems.
 although it works, it is not visible in above Setting though after having saved it...)**
+**Someone reported [here](https://github.com/frostworx/steamtinkerlaunch/issues/278#issuecomment-932826852), that it didn't work globally:**
+Their fix was to manually set the name manually under `"0"`-> `"CompatToolMapping"` -> `"name"` in `~/.local/share/Steam/config/config.vdf`:
 
-*(It doesn't make any sense, but a game also works, when stl is set both as Launch Option and as Steam Compatibility Tool)*
+`"CompatToolMapping"
+{
+	"0"
+	{
+		"name"		"Proton-stl"
+		"config"		""
+		"Priority"		"75"
+	}
+}
+`
+
+_(this manual step was not necessary previously)_
 
