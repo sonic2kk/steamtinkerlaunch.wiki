@@ -27,6 +27,7 @@
 - **added [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) configuration options _(fixes #307)_**
 - added automatic support for [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda) (Runtime)
 - downloading a custom wine build now also has a "latest" option
+- **added initial [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) support** _(broken in proton, but convenient for debugging)_
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
