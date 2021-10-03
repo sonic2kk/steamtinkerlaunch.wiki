@@ -2,10 +2,10 @@
 
 _("Special K is an extensive game modifying framework allowing for various forms of in-depth tweaking of a game.")_
 
-[project page](https://wiki.special-k.info/)
-[pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
+- [project page](https://wiki.special-k.info/)
+- [pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
 
-**Currently (2021.10) SpecialK doesn't seem to work via Proton - so the minimal stl implenentation is disarmed - see end of text @DISARMED**
+**Currently (2021.10) SpecialK doesn't seem to work via Proton - so the minimal stl implementation is disarmed - see end of text @DISARMED**
 
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
