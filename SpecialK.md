@@ -5,7 +5,7 @@ _("Special K is an extensive game modifying framework allowing for various forms
 - [project page](https://wiki.special-k.info/)
 - [pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
 
-**Currently (2021.10) SpecialK doesn't seem to work via Proton - so the minimal stl implementation is disarmed - see end of text @DISARMED**
+**Currently (2021.10) SpecialK `stable` and `testing` _(see below)_ don't seem to work via Proton - so stl uses the `old` version - see end of text @DISABLED**
 
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
@@ -18,7 +18,10 @@ Additionally the version `SPEKVERS` used can be configured. SpecialK doesn't hav
 - old
 
 Where `stable` and `test` are used from [here](https://discourse.differentk.fyi/t/download-special-k/1461)
-and the `old` version `0.8.66` _(which is said to have been working once via proton)_ from [here](https://github.com/Kaldaien/SpecialK/releases/tag/sk_0_8_50)
+and the `old` version `0.8.66` from [here](https://github.com/Kaldaien/SpecialK/releases/tag/sk_0_8_50)
+
+The default version used by **stl** is _(currently)_ the `old` version, because both `stable` and `test` need _(at least)_ this missing function:
+`wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting` _(see @DISABLED below)_
 
 When SpecialK is enabled for a game, **stl** will
 - download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
@@ -26,17 +29,13 @@ When SpecialK is enabled for a game, **stl** will
 - download/update the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) if required
 - read the Render Api used by the game from above List
 - copy the matching _(32 or 64 bit)_ SpecialK dll under the correct name _(depending on the render api `dxgi.dll`, `d3d9.dll` or `opengl32.dll`)_ into the gamedir
+- install `dxsetup` _(and vcrun2019)_ from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared)
 
-**DISARMED**
-SpecialK doesn't seem to work via Proton anymore currently, that's why
-- any further automated setup is not implemented _(a ini file for the copied dll needs to be created/modified)_
-- the copied destination dll is disabled by appending a_DISARMED suffix to the filename _(else the game would crash on start)_
-- for testing just comment out the `SPEKDST="${SPEKDST}_DISARMED"` line in **stl**
-
-With enabled SpecialK but without curresponding ini file, the game will close immediately, and will create a template ini in the game dir.
-
-The reason for currentt stable/testing not working might be
-`wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting`,
-the old version doesn't use that dll/function.
+**DISABLED**
+`stable` and `test` SpecialK versions don't seem to work via Proton anymore currently _(at least because of the missing function PowerSettingRegisterNotification mentioned above)_,
+that's why
+- any further automated setup is not implemented _(possible tweaks to the ini file for the copied dll)_
+- the copied  `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
+- for testing just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**
 
 If someone finds out something useful feel free to report!
