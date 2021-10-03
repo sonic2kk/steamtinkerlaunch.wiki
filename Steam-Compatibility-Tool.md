@@ -23,7 +23,8 @@ although it works, it is not visible in above Setting though after having saved 
 **Someone reported [here](https://github.com/frostworx/steamtinkerlaunch/issues/278#issuecomment-932826852), that it didn't work globally:**
 Their fix was to manually set the name manually under `"0"`-> `"CompatToolMapping"` -> `"name"` in `~/.local/share/Steam/config/config.vdf`:
 
-`"CompatToolMapping"
+```
+"CompatToolMapping"
 {
 	"0"
 	{
@@ -32,7 +33,7 @@ Their fix was to manually set the name manually under `"0"`-> `"CompatToolMappin
 		"Priority"		"75"
 	}
 }
-`
+```
 
 _(this manual step was not necessary previously)_
 
