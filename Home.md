@@ -80,6 +80,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo): extract information from appinfo.vdf
 * [Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments): fully customizable game command line options
 * [Game Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Files): xdg-open game files easily
+* [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK): SpecialK support _(currently "disarmed")_
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
   *(one central place for all system paths used in **stl**)*
