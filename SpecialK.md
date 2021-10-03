@@ -7,6 +7,10 @@ _("Special K is an extensive game modifying framework allowing for various forms
 
 **Currently (2021.10) SpecialK `stable` and `testing` _(see below)_ don't seem to work via Proton - so stl uses the `old` version - see end of text @DISABLED**
 
+**Additionally SpecialK `old` does not work with current stable Proton 6.3-7, because it is missing several required dlls  - f.e. api-ms-win-crt-string-l1-1-0.dll, api-ms-win-crt-stdio-l1-1-0.dll...**
+
+**Proton-GE-6.18-GE-2 does have those dlls _(probably all Protons with staging wine do)_ and was tested successful! stl won't switch the proton version automatically!**
+
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
 SpecialK can be enabled in **stl** by enabling `USESPECIALK` either in the  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
