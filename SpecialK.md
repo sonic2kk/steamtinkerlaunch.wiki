@@ -35,5 +35,8 @@ SpecialK doesn't seem to work via Proton anymore currently, that's why
 
 With enabled SpecialK but without curresponding ini file, the game will close immediately, and will create a template ini in the game dir.
 
+The reason for currentt stable/testing not working might be
+`wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting`,
+the old version doesn't use that dll/function.
 
 If someone finds out something useful feel free to report!
