@@ -30,7 +30,7 @@
 - **added [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) support**
 - [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) DLLS and [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management) shaders are now automatically copied into the
   absolute game exe path and not into the top level game directory _(useful for games where the game exe is in a relative subdirectory)_
-- **major rewrite of [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) support _(fixes #306)_**
+- **major rewrite of [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) support _(fixes #306)_**
 
 
 ## Changes in "6.15 - Double vacc'd!"
