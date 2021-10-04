@@ -43,7 +43,6 @@ Vortex is installed into its own [Wineprefix](https://github.com/frostworx/steam
 
 The the nxm-protocol mime type is automatically configured and updated for directly opening nxm with Vortex _(renaming that from [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) when found)_
 
-
 # Quick Start
 - Drag a supported game into a _(self created)_ "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **stl** of course)_ 
 - [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `stl vortex start` or `stl vortex s`

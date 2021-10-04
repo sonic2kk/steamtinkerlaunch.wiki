@@ -21,9 +21,16 @@ Additionally the version `SPEKVERS` used can be configured. SpecialK doesn't hav
 - stable
 - test
 - old
+- discord
 
 Where `stable` and `test` are used from [here](https://discourse.differentk.fyi/t/download-special-k/1461)
 and the `old` version `0.8.66` from [here](https://github.com/Kaldaien/SpecialK/releases/tag/sk_0_8_50)
+
+# discord Version
+The newest SpecialK version can only be found on the SpecialK discord channel and therefore needs to be installed manually
+to `~/.config/stl/downloads/specialk/discord/SpecialK.7z` when using `discord`
+This version is does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
+
 
 When SpecialK is enabled for a game, **stl** will
 - download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
@@ -39,8 +46,6 @@ The default version used by **stl** is _(currently)_ the `old` version, because 
 That's why the copied `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
 _(for testing `stable` or `test` just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
 
-This might change whenever [this](https://gitlab.special-k.info/Kaldaien/SpecialK/-/merge_requests/4) `UsingWINE` PR gets merged upstream, which basically disabled inimplemented functions when enabled.
-No idea when this happens, my question if this is already in the latest release was ignored and my initial thread was hidden as spam...
 I'm not interested in spending more time in enhancing the current implementation for obvious reasons, so
 I only tested 4 games, two `64-bit` and 2 `32-bit` games:
 both `64-bit` games worked:
