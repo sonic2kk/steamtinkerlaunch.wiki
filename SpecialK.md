@@ -25,9 +25,6 @@ Additionally the version `SPEKVERS` used can be configured. SpecialK doesn't hav
 Where `stable` and `test` are used from [here](https://discourse.differentk.fyi/t/download-special-k/1461)
 and the `old` version `0.8.66` from [here](https://github.com/Kaldaien/SpecialK/releases/tag/sk_0_8_50)
 
-The default version used by **stl** is _(currently)_ the `old` version, because both `stable` and `test` need _(at least)_ this missing function:
-`wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting` _(see @DISABLED below)_
-
 When SpecialK is enabled for a game, **stl** will
 - download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
 - determine the architecture of the game exe
@@ -37,6 +34,9 @@ When SpecialK is enabled for a game, **stl** will
 - install `dxsetup` _(and vcrun2019)_ from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared)
 
 **DISABLED**
-`stable` and `test` SpecialK versions don't seem to work via Proton anymore currently _(at least because of the missing function PowerSettingRegisterNotification mentioned above)_,
-that's why the copied  `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
-_(for testing just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
+The default version used by **stl** is _(currently)_ the `old` version, because both `stable` and `test` need _(at least)_ this missing function:
+`wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting` _(see @DISABLED below)_
+_(this might change whenever [this](https://gitlab.special-k.info/Kaldaien/SpecialK/-/merge_requests/4) `UsingWINE` PR gets merged upstream)_
+
+That's why the copied `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
+_(for testing `stable` or `test` just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
