@@ -29,7 +29,7 @@ and the `old` version `0.8.66` from [here](https://github.com/Kaldaien/SpecialK/
 # discord Version
 The newest SpecialK version can only be found on the SpecialK discord channel and therefore needs to be installed manually
 to `~/.config/stl/downloads/specialk/discord/SpecialK.7z` when using `discord`
-This version is does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
+This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
 
 
 When SpecialK is enabled for a game, **stl** will
