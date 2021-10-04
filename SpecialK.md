@@ -38,9 +38,5 @@ When SpecialK is enabled for a game, **stl** will
 
 **DISABLED**
 `stable` and `test` SpecialK versions don't seem to work via Proton anymore currently _(at least because of the missing function PowerSettingRegisterNotification mentioned above)_,
-that's why
-- any further automated setup is not implemented _(possible tweaks to the ini file for the copied dll)_
-- the copied  `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
-- for testing just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**
-
-If someone finds out something useful feel free to report!
+that's why the copied  `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
+_(for testing just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
