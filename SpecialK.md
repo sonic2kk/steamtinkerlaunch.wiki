@@ -36,7 +36,18 @@ When SpecialK is enabled for a game, **stl** will
 **DISABLED**
 The default version used by **stl** is _(currently)_ the `old` version, because both `stable` and `test` need _(at least)_ this missing function:
 `wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting` _(see @DISABLED below)_
-_(this might change whenever [this](https://gitlab.special-k.info/Kaldaien/SpecialK/-/merge_requests/4) `UsingWINE` PR gets merged upstream)_
-
 That's why the copied `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
 _(for testing `stable` or `test` just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
+
+This might change whenever [this](https://gitlab.special-k.info/Kaldaien/SpecialK/-/merge_requests/4) `UsingWINE` PR gets merged upstream, which basically disabled inimplemented functions when enabled.
+No idea when this happens, my question if this is already in the latest release was ignored and my initial thread was hidden as spam...
+I'm not interested in spending more time in enhancing the current implementation for obvious reasons, so
+I only tested 4 games, two `64-bit` and 2 `32-bit` games:
+both `64-bit` games worked:
+- `Witcher 3`
+- `Saints Row The Third Remastered`
+
+both `32-bit` games did not work:
+- `Alien: Isolation`
+- `Bayonetta`
+
