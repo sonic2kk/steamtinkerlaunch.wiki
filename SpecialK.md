@@ -32,6 +32,7 @@ When SpecialK is enabled for a game, **stl** will
 - `Bayonetta`
 - `Dishonored 2`
 - `Fallout 4`
+- `Thief`
 
 _(looks like all games from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to work)_
 
