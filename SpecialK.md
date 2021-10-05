@@ -5,6 +5,11 @@ _("Special K is an extensive game modifying framework allowing for various forms
 - [project page](https://wiki.special-k.info/)
 - [pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
 
+**NOTE:**
+SpecialK currently requires a Proton version which ships at least the `api-ms-win-crt-string-l1-1-0.dll`,
+only tested with Proton-6.18-GE-2, but latest Experimental, TKG, STL probably work as well.
+**stl** won't automatically change the Proton version, but warns _(log & notifier)_ that above dll wasn't found.
+
 
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
@@ -55,6 +60,9 @@ This version does work, as it has a `UsingWINE` configuration option, which disa
 
 The new `discord` version seems to work pretty good:
 Sucessfully tested so far:
-- Witcher 3
-- Alien: Isolation
--
+- `Witcher 3`
+- `Alien: Isolation`
+- `Saints Row The Third Remastered`
+- `Bayonetta`
+- `Dishonored 2`
+
