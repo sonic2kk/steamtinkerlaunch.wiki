@@ -11,19 +11,7 @@ _("Special K is an extensive game modifying framework allowing for various forms
 SpecialK can be enabled in **stl** by enabling `USESPECIALK` either in the  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
 or by adding the game to a `SpecialK` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
 
-**stl** distinguishes between four different SpecialK versions `SPEKVERS`:
-- `stable` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
-- `test` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
-- `old` _(automatically downloadable, pretty ancient, but works via Proton. This version is used by default, but **stl** automatically switches to `discord` if that is available)_
-- `discord` _(not automatically downloadable, needs to be manually downloaded from SpecialK discord and placed into `~/.config/stl/downloads/specialk/discord/SpecialK.7z`)_
-
-# discord Version
-The newest SpecialK version can only be found on the SpecialK discord channel and therefore needs to be installed manually
-to `~/.config/stl/downloads/specialk/discord/SpecialK.7z` when using `discord`
-When found there it is used automatically.
-This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
-This option currently needs to be set manually in the `ini`, but I'll add an automation _(if possible)_.
-
+# Features
 When SpecialK is enabled for a game, **stl** will
 - download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` _(!=`discord` - see above)_ if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
 - determine the architecture of the game exe
@@ -32,14 +20,22 @@ When SpecialK is enabled for a game, **stl** will
 - copy the matching _(32 or 64 bit)_ SpecialK dll under the correct name _(depending on the render api `dxgi.dll`, `d3d9.dll` or `opengl32.dll`)_ into the gamedir
 - install `dxsetup` _(and vcrun2019)_ from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared)
 
-**DISABLED**
-The default version used by **stl** is _(currently)_ the `old` version, because both `stable` and `test` need _(at least)_ this missing function:
+# Versions
+**stl** distinguishes between four different SpecialK versions `SPEKVERS`:
+- `stable` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
+- `test` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
+- `old` _(automatically downloadable, pretty ancient, but works via Proton. This version is used by default, but **stl** automatically switches to `discord` if that is available)_
+- `discord` _(not automatically downloadable, needs to be manually downloaded from SpecialK discord and placed into `~/.config/stl/downloads/specialk/discord/SpecialK.7z`)_
+
+## stable and test Version
+**DISABLED**, because both `stable` and `test` need _(at least)_ this missing function:
 `wine: Call from 7BC321D0 to unimplemented function POWRPROF.dll.PowerSettingRegisterNotification, aborting` _(see @DISABLED below)_
-and the _(best/newest)_ `discord` version can't be downloaded automatically.
 That's why the copied `stable` and `test` destination dll is disabled by appending DISABLED suffix to the filename _(else the game would crash on start)_
 _(for testing `stable` or `test` just comment out the `SPEKDST="${SPEKDST}_DISABLED"` line in **stl**)_
 
-
+## old Version
+The default version used by **stl**, because it is the only _(partily)_ working version which can be downloaded automatically.
+It is recommended to use the [discord-Version](#discord-Version) though.
 I only tested 4 games, two `64-bit` and 2 `32-bit` games with the `old` version:
 both `64-bit` games worked:
 - `Witcher 3`
@@ -49,4 +45,16 @@ both `32-bit` games did not work:
 - `Alien: Isolation`
 - `Bayonetta`
 
-Likely the functional _(only tested Witcher 3)_ `discord` version works much better!
+## discord Version
+**recommended version**
+The newest SpecialK version can only be found on the SpecialK discord channel and therefore needs to be installed manually
+to `~/.config/stl/downloads/specialk/discord/SpecialK.7z` when using `discord`
+When found there it is used automatically, no matter which Version is currently configured for the game.
+This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
+**stl** auto-enables the `UsingWINE` configuration option.
+
+The new `discord` version seems to work pretty good:
+Sucessfully tested so far:
+- Witcher 3
+- Alien: Isolation
+-
