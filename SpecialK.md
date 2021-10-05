@@ -25,6 +25,15 @@ When SpecialK is enabled for a game, **stl** will
 - copy the matching _(32 or 64 bit)_ SpecialK dll under the correct name _(depending on the render api `dxgi.dll`, `d3d9.dll` or `opengl32.dll`)_ into the gamedir
 - install `dxsetup` _(and vcrun2019)_ from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared)
 
+# Sucessfully tested so far _(with the `discord` version)_:
+- `Witcher 3`
+- `Alien: Isolation`
+- `Saints Row The Third Remastered`
+- `Bayonetta`
+- `Dishonored 2`
+- `Fallout 4`
+_(looks like all games from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to work)_
+
 # Versions
 **stl** distinguishes between four different SpecialK versions `SPEKVERS`:
 - `stable` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
@@ -57,12 +66,4 @@ to `~/.config/stl/downloads/specialk/discord/SpecialK.7z` when using `discord`
 When found there it is used automatically, no matter which Version is currently configured for the game.
 This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
 **stl** auto-enables the `UsingWINE` configuration option.
-
-The new `discord` version seems to work pretty good:
-Sucessfully tested so far:
-- `Witcher 3`
-- `Alien: Isolation`
-- `Saints Row The Third Remastered`
-- `Bayonetta`
-- `Dishonored 2`
 
