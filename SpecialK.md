@@ -69,3 +69,8 @@ When found there it is used automatically, no matter which Version is currently 
 This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
 **stl** auto-enables the `UsingWINE` configuration option.
 
+# using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) together
+SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash _(currently)_.
+The functionality is already implemented _(apart from auto-adding ReShade to the SpecialK ini if enabled)_, but commented out because it crashes.
+Edit `function setShadDestDir` if you want to play with it.
+
