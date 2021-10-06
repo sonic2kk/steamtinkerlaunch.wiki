@@ -1,5 +1,9 @@
 [CheatEngine](https://github.com/cheat-engine/cheat-engine)
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
+
+_(there are people linking here, who claim that this function is broken since some time. it is not - it just works -
+those people either can't read or stupidly refuse to understand where the actual problem is, or try to put their own "solution" into a better light)_
+
 Set `RUN_CHEATENGINE` to 1 to automatically start CheatEngine when the game starts.
 When the game exits CheatEngine will be closed automatically as well.
 
