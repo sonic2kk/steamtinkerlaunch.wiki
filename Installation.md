@@ -14,6 +14,7 @@ Some are [Hard Dependencies](#Hard-Dependencies) and others [Optional Dependenci
 
 Most [Hard Dependencies](#Hard-Dependencies) should be available in the package management of every distribution.
 As an example this Ubuntu command should cover most of those which are not installed by default on a Desktop installation:
+
 `sudo apt-get install -y git make gawk xdotool`
 
 The main problem for several distributions is the lack of an up-to-date yad package.
