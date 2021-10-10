@@ -16,5 +16,21 @@ For dotnet installation problems see [DotNet](https://github.com/frostworx/steam
 A nice winetricks configuration gui where packages and proton version can be selected can also be directly opened from the main settings menu:
 
 ![winetricks configuration gui](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui1.jpg)
+
+# Category and Proton selection
+A little extra gui for configuring several winetricks related options:
+Here the user can configure which [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
+is supposed to be used for installing the selected packages into the current [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix).
+The selection can optionally be saved for later use.
+
+Choose from the "Winetricks category" dropdown menu which _(winetricks internal category)_ packages should be opened in the [Package selection](#Package-selection) by clicking the `SELECT` button
+All packages selected for Installation will be listed under "Currently selected packages".
+
+The menu can be exited by using the `DONE` button. If any selected packages were not isntalled yet, they will be installed before the next game launch.
+Using the `INSTALL` buton it is possible to install all selected packages at once, so they won't be installed before the next game launch but just right now.
+
+## Package selection
+The package selection gui looks more or less like the original winetricks counterpart.
+
 ![winetricks configuration gui](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui2.jpg)
 
