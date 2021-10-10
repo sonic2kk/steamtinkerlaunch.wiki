@@ -46,6 +46,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Gui-Hide-Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Hide-Categories)
 * [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)
 * [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey): F1-Hotkey
+* [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad)
 
 ### [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 * [Multiple Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) are available from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
