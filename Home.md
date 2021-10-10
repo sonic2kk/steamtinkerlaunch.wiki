@@ -7,7 +7,8 @@ which allows customizing and start tools and options for games quickly on the fl
 
 By using a versatile configuration structure it is both easy to set up and flexible.
 
-Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, installation, and basic usage.
+Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, and basic usage,
+and the [Installation wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation) for installation.
 
 ## Features
 
