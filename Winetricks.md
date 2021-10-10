@@ -27,7 +27,7 @@ Choose from the "Winetricks category" dropdown menu which _(winetricks internal 
 All packages selected for Installation will be listed under "Currently selected packages".
 
 The menu can be exited by using the `DONE` button. If any selected packages were not isntalled yet, they will be installed before the next game launch.
-Using the `INSTALL` buton it is possible to install all selected packages at once, so they won't be installed before the next game launch but just right now.
+Using the `INSTALL` button it is possible to install all selected packages at once, so they won't be installed before the next game launch but just right now.
 
 ## Package selection
 The package selection gui looks more or less like the original winetricks counterpart.
