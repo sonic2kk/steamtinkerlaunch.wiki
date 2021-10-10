@@ -17,7 +17,7 @@ A nice winetricks configuration gui where packages and proton version can be sel
 
 ![winetricks configuration gui](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui1.jpg)
 
-# Category and Proton selection
+## Category and Proton selection
 A little extra gui for configuring several winetricks related options:
 Here the user can configure which [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
 is supposed to be used for installing the selected packages into the current [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix).
