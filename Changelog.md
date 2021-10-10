@@ -33,6 +33,8 @@
 - **major rewrite of [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) support _(fixes #306)_**
 - added British English to the languages thanks @jake770321
 - updated [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation) manual _(also for [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad))_ 
+- removed the duplicate of the current selection in all dropdown menus
+
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
