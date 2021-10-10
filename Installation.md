@@ -3,6 +3,7 @@
 ## Package Management
 Some distributions offer either official or community maintained steamtinkerlaunch packages.
 Several are listed here, but you might find other packages in the wild as well.
+
 [![Packaging status](https://repology.org/badge/vertical-allrepos/steamtinkerlaunch.svg)](https://repology.org/project/steamtinkerlaunch/versions)
 
 # Manual Installation:
