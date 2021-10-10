@@ -107,7 +107,7 @@
 - Custom scripts with bat suffix are started with proton now
 - Added option to directly restart the game with different settings when the playtime was too short ([CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess))
 - removed DOS:2 tweak (fixed in Proton 6.3)
-- **Systemwide Yad installation no longer mandatory - Added [easy to use option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Yad) to use AppImage or Conty instead**
+- **Systemwide Yad installation no longer mandatory - Added [easy to use option](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) to use AppImage or Conty instead**
 - **Added initial advanced [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup) Integration (fixes #209)**
 - The SteamGameID and the Game Title can be found by command line with the counterpart as argument
 - Fixed Launch of Origin Urls (#fixes #211)
