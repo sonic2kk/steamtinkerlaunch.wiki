@@ -19,9 +19,10 @@ A nice winetricks configuration gui where packages and proton version can be sel
 ![winetricks configuration gui](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui1.jpg)
 
 Following options ar eavailable:
-The user can configure which [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
-is supposed to be used for installing the selected packages into the current [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix).
-The selection can optionally be saved for later use.
+By default the [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) used for installing packages into the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) is the same which the game currently uses.
+The gui offers the option to override the "winetricks" version via dropdown menu.
+If the optional "Save winetricks proton" box is checked, the selected override will be used automatically by default _(in this gui)_ to `INSTALL` additional packages later
+_(so the user doesn't have to remember which version was used before and doesn't have to set it again)_
 
 Choose from the "Winetricks category" dropdown menu which _(winetricks internal category)_ packages should be opened in the [Package selection](#Package-selection) by clicking the `SELECT` button
 All packages selected for Installation will be listed under "Currently selected packages".
