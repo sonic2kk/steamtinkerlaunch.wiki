@@ -13,13 +13,13 @@ Set `DLWINETRICKS` to 1 download/and automatically update winetricks instead of 
 
 For dotnet installation problems see [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet)
 
+## Category and Proton selection
 A nice winetricks configuration gui where packages and proton version can be selected can also be directly opened from the main settings menu:
 
 ![winetricks configuration gui](https://github.com/frostworx/repo-assets/blob/master/pics/winetricks-gui1.jpg)
 
-## Category and Proton selection
-A little extra gui for configuring several winetricks related options:
-Here the user can configure which [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
+Following options ar eavailable:
+The user can configure which [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)/[Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) version
 is supposed to be used for installing the selected packages into the current [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix).
 The selection can optionally be saved for later use.
 
