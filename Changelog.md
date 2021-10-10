@@ -32,6 +32,7 @@
   absolute game exe path and not into the top level game directory _(useful for games where the game exe is in a relative subdirectory)_
 - **major rewrite of [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) support _(fixes #306)_**
 - added British English to the languages thanks @jake770321
+- updated [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation) manual _(also for [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad))_ 
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
