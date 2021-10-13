@@ -41,7 +41,7 @@ which makes a global/system wide yad installation no longer a hard dependency _(
 
 Valid parameters for `<YAD>` in `stl yad <YAD>` are:
 - an absolute path to custom binary _(f.e `stl yad /path/to/custom/yad`)_
-- `conty` _(so simply `stl yad conty` - if not found the latest [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) release will be downloaded automatically and a yad symlink pointing to it will be defined as yad)_  **huge download**
-- `ai` or `appimage` _(so simply `stl yad ai` or `stl yad appimage` - if not found @kadogos appimage from [here](https://github.com/frostworx/steamtinkerlaunch/issues/119#issuecomment-717888312) will be downloaded and defined as yad binary automatically)_ **small download**
-
+- `conty` _(so simply `stl yad conty`_) .If not found the latest [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) release will be downloaded automatically and a yad symlink pointing to it will be defined as yad  **huge download**
+- `ai` or `appimage` _(so simply `stl yad ai` or `stl yad appimage`)_ If not found @kadogos appimage from [here](https://github.com/frostworx/steamtinkerlaunch/issues/119#issuecomment-717888312) will be downloaded and defined as yad binary automatically)_ **small download**
+  _(I found out indirectly that this appimage doesn't exit properly, ymmv)_
 If you have no own custom yad binary, and not planning to use [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) as 32bit container, probably simply using `stl yad ai` is the best option, although the used yad version is *(currently)* not up to date _(7.3)_
