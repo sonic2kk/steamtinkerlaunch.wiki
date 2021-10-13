@@ -9,6 +9,7 @@ If this applies for your distribution you have following options to fix this:
 - _(find or be a maintainer for yad for your distribution)_
 - [compile](#Compile-Yad) from source
 - use a [custom Yad](#Custom-Yad)
+_(for further yad related information [this old discussion[https://github.com/frostworx/steamtinkerlaunch/issues/98] might be interesting)_
 
 # Compile Yad
 Compiling yad from source is not that hard:

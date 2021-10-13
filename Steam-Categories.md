@@ -21,25 +21,27 @@ where some category files are already preconfigured *(list might not always be u
 - **BlockInternet** game is started with access to the internet blocked [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet)
 - **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
 - **Conty** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
+- **DelCompat** [delete compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) before game launch
+- **Dependencies** game is automatically started with the debugging tool [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program)
 - **DOSBox** game is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
 - **FSR** the game is started with enabled FidelityFX SuperResolution ([FSR]([Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR))) support
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
+- **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
+- **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **stl** internal MangoHud config
+- **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
 - **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
+- **Regedit** the [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) can be edited on game start easily
+- **ReShade** game is started automatically using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 - **ReShadeVR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 - **SBS-VR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode without Shader (for games with built-in Stereoscopic3D support)
 - **ScummVM** game is started automatically with linux native scummvm provided by [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta)
+- **SortGameArgs** [unlock Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments)
+- **SpecialK** game is started automatically using [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) if available/downloadable
 - **Vortex** game is started automatically with the [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) Mod Manager
 - **Wine** game is started using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support) instead of Proton
 - **Wineconsole** a [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole) is opened instead of the game
 - **x64dbg** game is started automatically with the debugger [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support)
-- **DelCompat** [delete compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) before game launch
-- **SortGameArgs** [unlock Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments)
-- **Regedit** the [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) can be edited on game start easily
-- **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
-- **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
-- **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **stl** internal MangoHud config
-
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
 All settings which are also configured in `$STLGAMECFG` are overridden *(but not overwritten)*.
