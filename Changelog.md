@@ -34,6 +34,7 @@
 - added British English to the languages thanks @jake770321
 - updated [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation) manual _(also for [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad))_ 
 - removed the duplicate of the current selection in all dropdown menus
+- fully updated Italian language thanks @Stefino76
 
 
 ## Changes in "6.15 - Double vacc'd!"
