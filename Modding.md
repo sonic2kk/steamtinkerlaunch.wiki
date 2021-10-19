@@ -15,8 +15,12 @@ contributed by niiyoooom [via reddit](https://www.reddit.com/r/SteamTinkerLaunch
 
 "I found out how to get FNIS working... create a symlink from the Skyrim Data folder to the FNIS tools folder. Example;"
 
-```cd '/home/user/.steam/steam/steamapps/common/Skyrim Special Edition/Data/'
-ln -s '/home/user/.config/stl/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools```
+```
+cd '/home/user/.steam/steam/steamapps/common/Skyrim Special Edition/Data/'
+ln -s '/home/user/.config/stl/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools
+```
 
-"And if anyone can't seem to install FNIS because of an error or if FNIS refuses to launch (I forget the error code;;) try deleting all of the files in the GenerateFNIS_for_Users/Languages folder,
-except for the English file (some computers might not be able to understand some of the languages). If you can't install it, unzip the mod, delete those files, then rezip it and install with MO2"
+"And if anyone can't seem to install FNIS because of an error or if FNIS refuses to launch (I forget the error code;;)
+try deleting all of the files in the GenerateFNIS_for_Users/Languages folder,
+except for the English file (some computers might not be able to understand some of the languages).
+If you can't install it, unzip the mod, delete those files, then rezip it and install with MO2"
