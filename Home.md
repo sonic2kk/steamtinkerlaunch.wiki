@@ -157,17 +157,15 @@ Every category listed here also exists as the **stl** internal [Category](https:
 ### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
   *(*one central place to view or edit all urls used in **stl**)*
 
-### VR [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
+### [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
   *(multiple automations and configuration options for VR)*
 * [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR): inject VR mode into several regular UE4 games
 * [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): play regular flat games in Stereoscopic3D in VR
 * [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR): automatic support for openvr_fsr
 
-### [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-  *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*
-
-### [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
-  *(automatic download, install, autoconfigure and seamlessly integrate Mod Organizer 2)*
+### [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
+* [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*
+* [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) *(automatic download, install, autoconfigure and seamlessly integrate Mod Organizer 2)*
   
 ### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
    *(multiple wine related options)*
