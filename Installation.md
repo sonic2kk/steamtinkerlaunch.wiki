@@ -26,7 +26,7 @@ Check the separate [Yad wiki](https://github.com/frostworx/steamtinkerlaunch/wik
 *(no special order)*
 
 Programs required for a full internal functionality:
-- awk *(gawk)*
+- awk *(gawk fully tested, mawk might work as well)*
 - bash *(only shell tested)*
 - git
 - pgrep

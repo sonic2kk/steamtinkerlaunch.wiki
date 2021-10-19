@@ -35,7 +35,8 @@
 - updated [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation) manual _(also for [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad))_ 
 - removed the duplicate of the current selection in all dropdown menus
 - fully updated Italian language thanks @Stefino76
-
+- removed 'which' dependency, so only using 'command -v' now _(finally)_
+- 'gawk' should no longer be required as 'mawk' should work as well _(reports welcome)_
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
