@@ -38,6 +38,7 @@
 - removed 'which' dependency, so only using 'command -v' now _(finally)_
 - 'gawk' should no longer be required as 'mawk' should work as well _(reports welcome)_
 - 'improved game OS detection by no longer relying completely on incoming variables which can be wrong/misleading _(fixes #321)_'
+- removed optdepend openssl
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
