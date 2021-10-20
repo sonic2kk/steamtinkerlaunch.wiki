@@ -26,13 +26,12 @@ Check the separate [Yad wiki](https://github.com/frostworx/steamtinkerlaunch/wik
 *(no special order)*
 
 Programs required for a full internal functionality:
-- awk *(gawk fully tested, mawk might work as well)*
+- awk *(gawk fully tested, mawk should work as well)*
 - bash *(only shell tested)*
 - git
 - pgrep
 - unzip
 - wget
-- which
 - xdotool
 - xprop
 - xrandr
@@ -65,4 +64,3 @@ Programs needed for optional external features *(no special order)*:
 - jq *(used to extract game names from the steam api)*
 - convert, identify from imagemagick *(currently used to scale a custom installed game header picture and for converting [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files))*
 - rsync *(for backup support)*
-- openssl *(currently only used to generate a random hex string for [Non-Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game) `appid`)*
