@@ -39,6 +39,7 @@
 - 'gawk' should no longer be required as 'mawk' should work as well _(reports welcome)_
 - 'improved game OS detection by no longer relying completely on incoming variables which can be wrong/misleading _(fixes #321)_'
 - removed optdepend openssl
+- **added option to forcefully use (previous) [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime) and [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper) although none was provided by command line** _(might be useful in certain constellations)_
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
