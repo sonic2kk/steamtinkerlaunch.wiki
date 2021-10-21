@@ -18,8 +18,10 @@ When using `stl` as [Steam Launch Option](https://github.com/frostworx/steamtink
 which in turn also triggers the currently in-Steam-selected Proton _(before `stl` is even touched)_.
 Then the game starts regularly _(likely it is not even using SLR here, but SLR just closed after its Proton launch attempt exited and stl starts the game afterwards - just guessing)_
 
-With an updated v2 `toolmanifest.vdf` _(back in Steam Compatibility Tool mode)_, SLR starts as well, but any system access to system files is rejected from the SLR container, so `stl` can't be used _(not only `/usr/share/stl/ is inaccessible, but also all _(optional)_ 3rd party tools)_.
+With an updated v2 `toolmanifest.vdf` _(back in Steam Compatibility Tool mode)_, SLR autostarts as well, but any system access to system files is rejected from the SLR container, so `stl` can't be used _(not only `/usr/share/stl/ is inaccessible, but also all _(optional)_ 3rd party tools)_.
 Files in `$HOME` are accessible in theory, but copying _(or symlinking if even possible)_ all `/usr/share/stl/` and 3rd party tools f.e. to `~/.config/stl/global/` is no sane option, because it can be restricted anytime as well.
+
+By using the per-game option `FORCESLR` it is possible to forcefully start the game with the SLR, although it was not provided as game command line parameter, by reusing the last used SLR command `LASTSLR`, which is always automatically updated in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config)
 
 Both the v1 `toolmanifest.vdf` and the Steam Launch Option can be closed down upstream any time _(assuming this is a goal when using a container)_,
 which _(probably)_ would kill Steam Tinker Launch _(and of course every other tool which works similar)_ forever.
