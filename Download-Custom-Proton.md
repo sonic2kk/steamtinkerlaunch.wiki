@@ -19,3 +19,6 @@ for proton packages. Currently, the following Custom builds are parsed *(feel fr
 - [Proton TKG](https://github.com/Frogging-Family/wine-tkg-git)
 
 Packages *(`tar.*`, `zip`)* containing a `proton` file will be extracted and added to the List of available Proton Builds.
+
+By default the archives are extracted to `~/.config/stl/proton/custom`, with enabled `CUPROTOCOMPAT` in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
+they are extracted into the [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) directly.
