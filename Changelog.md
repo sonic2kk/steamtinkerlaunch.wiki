@@ -43,6 +43,7 @@
 - fully updated Polish language thanks @Faalagorn
 - added desktop shortcut for the settings menu
 - the list of available Proton versions is now updated for the running session, when [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton) was launched from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button)
+- added partial Dutch translation thanks @JSvanVeen
 
 ## Changes in "6.15 - Double vacc'd!"
 - added automatic download for [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR)
