@@ -64,3 +64,4 @@ Programs needed for optional external features *(no special order)*:
 - jq *(used to extract game names from the steam api)*
 - convert, identify from imagemagick *(currently used to scale a custom installed game header picture and for converting [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files))*
 - rsync *(for backup support)*
+- 7zip _(to extract [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) archives)_
