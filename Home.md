@@ -83,6 +83,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments): fully customizable game command line options
 * [Game Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Files): xdg-open game files easily
 * [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK): _(partial)_ SpecialK support
+* [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen): FlawlessWidescreen support
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
   *(one central place for all system paths used in **stl**)*

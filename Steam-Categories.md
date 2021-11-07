@@ -25,6 +25,7 @@ where some category files are already preconfigured *(list might not always be u
 - **Dependencies** game is automatically started with the debugging tool [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program)
 - **DOSBox** game is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
 - **FSR** the game is started with enabled FidelityFX SuperResolution ([FSR]([Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR))) support
+- **FWS** the game is started automatically with [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) support
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
 - **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game

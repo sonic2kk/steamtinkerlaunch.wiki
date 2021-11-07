@@ -1,5 +1,9 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in git
+- added options to enable winecfg and winetricks for Vortex
+- added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)
+
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
 - **added option to easily [delete the compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) on game launch, so Steam recreates an updated fresh one**
