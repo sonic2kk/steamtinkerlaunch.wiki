@@ -2,7 +2,7 @@
 
 ## Changes in git
 - added options to enable winecfg and winetricks for Vortex
-- added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)
+- added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) - thx @undeadbydawn for testing
 
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
