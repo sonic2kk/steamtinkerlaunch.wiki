@@ -3,6 +3,7 @@
 ## Changes in git
 - added options to enable winecfg and winetricks for Vortex
 - added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) - thx @undeadbydawn for testing
+- added stl vortex url <url> command by @MattSturgeon
 
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
