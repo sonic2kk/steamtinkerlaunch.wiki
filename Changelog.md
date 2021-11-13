@@ -4,6 +4,18 @@
 - added options to enable winecfg and winetricks for Vortex
 - added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) - thx @undeadbydawn for testing
 - added stl vortex url <url> command by @MattSturgeon
+- added dynamic status windows for
+  - [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support) installation
+  - [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program) installation
+  - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) installation
+  - [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) installation
+  - [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) installation
+  - [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) shader updates
+  - [Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton) download/installation
+  - [Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine) download/installation
+  - [CheatEngine](https://github.com/cheat-engine/cheat-engine) download
+  - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) download
+  - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) installation
 
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
