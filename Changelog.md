@@ -16,6 +16,7 @@
   - [CheatEngine](https://github.com/cheat-engine/cheat-engine) download
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) download
   - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) installation
+  - added a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
 
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
