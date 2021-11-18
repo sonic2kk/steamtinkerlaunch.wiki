@@ -16,8 +16,15 @@
   - [CheatEngine](https://github.com/cheat-engine/cheat-engine) download
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) download
   - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) installation
-  - added a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
-
+- replaced bloated Proton bump with a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
+- fixed two [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) regressions. recreating the compatdata might be possible
+- added download progress for all downloads (and removed old wgetgui option)
+- added checksum checks for several downloads (where the checksum is available upstream)
+  - [Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
+  - [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)
+  - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+  - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty)
+   
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
 - **added option to easily [delete the compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) on game launch, so Steam recreates an updated fresh one**
