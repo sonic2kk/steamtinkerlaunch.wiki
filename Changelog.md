@@ -2,9 +2,9 @@
 
 ## Changes in git
 - added options to enable winecfg and winetricks for Vortex
-- added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) - thx @undeadbydawn for testing
+- **added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)** - thx @undeadbydawn for testing
 - added steamtinkerlaunch vortex url <url> command by @MattSturgeon
-- added dynamic status windows for
+- **added dynamic status windows** for
   - [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support) installation
   - [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program) installation
   - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) installation
@@ -18,12 +18,13 @@
   - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) installation
 - replaced bloated Proton bump with a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
 - fixed two [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) regressions. recreating the compatdata might be possible
-- added download progress for all downloads (and removed old wgetgui option)
-- added checksum checks for several downloads (where the checksum is available upstream)
+- **added download progress for all downloads** (and removed old wgetgui option)
+- **added checksum checks for several downloads** (where the checksum is available upstream)
   - [Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
   - [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)
   - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty)
+- **migrated the main executable stl to steamtinkerlaunch (see (here)[https://github.com/frostworx/steamtinkerlaunch/issues/350])**
    
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
