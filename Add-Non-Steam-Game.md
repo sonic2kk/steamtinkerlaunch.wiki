@@ -1,7 +1,7 @@
 
 # [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game)
 
-Adding a Non-Steam Game to Steam using **stl** can be done either completely via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) or via Gui.
+Adding a Non-Steam Game to Steam using **steamtinkerlaunch** can be done either completely via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) or via Gui.
 
 The Gui can either be started via commandline using the `addnonsteamgame` *(ansg)* parameter without any further arguments
 or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter
@@ -23,13 +23,13 @@ For [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-L
 
 
 A working example for a bare minimum command line is:
-`stl ansg -ep=/media/B4-1/GOG/Pirates\!/start.sh`
+`steamtinkerlaunch ansg -ep=/media/B4-1/GOG/Pirates\!/start.sh`
 *(the game will be added with Title start.sh to the Games Library as no `-an` was provided, as `-sd` the game directory will be used automatically)*
 
 ***NOTICE: Steam needs to be restarted to make a newly added Game available.
 When Tags are selected for the new game the command `steam steam://resetcollections`
 must be run and confirmed afterwards in the Steam Client to active them.
-(or alternatively with 'stl src' or directly within the stl [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu**
+(or alternatively with 'steamtinkerlaunch src' or directly within the steamtinkerlaunch [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu**
 
 If the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) 'Non-Steam' exists *(at least one regular game needs to have this category else it can't be found currently)*,
 the checkbox for the corresponding tag is auto-enabled.

@@ -2,7 +2,7 @@
 
 *(Yad Project Page: [Yad](https://github.com/v1cont/yad))*
 
-All GUI elements in stl use yad _(>=7.2)_
+All GUI elements in steamtinkerlaunch use yad _(>=7.2)_
 
 Several distributions don't have an up2date yad package and/or a yad package maintainer *(f.e. debian/ubuntu/mint flavours)*.
 If this applies for your distribution you have following options to fix this:
@@ -24,7 +24,7 @@ Compiling yad from source is not that hard:
   automake --force-missing --add-missing
   intltoolize
   ```
-- create the `Makefile` _(using the compiler flags from the Arch Linux `PKGBUILD`, some options ware not required for **stl**)_
+- create the `Makefile` _(using the compiler flags from the Arch Linux `PKGBUILD`, some options ware not required for **steamtinkerlauncheamtinkerlaunch**)_
   `./configure --prefix=/usr/local --enable-html --enable-icon-browser --enable-html --enable-gio --enable-spell --enable-sourceview`
 - compile the program
 
@@ -36,12 +36,12 @@ Compiling yad from source is not that hard:
 - _(check the installed `yad` with `yad --version`)_
 
 # Custom Yad
-stl has an option to directly define a yad binary from command line
+**steamtinkerlaunch** has an option to directly define a yad binary from command line
 which makes a global/system wide yad installation no longer a hard dependency _(won't change the Arch `PKGBUILD` though)_
 
-Valid parameters for `<YAD>` in `stl yad <YAD>` are:
-- an absolute path to custom binary _(f.e `stl yad /path/to/custom/yad`)_
-- `conty` _(so simply `stl yad conty`_) .If not found the latest [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) release will be downloaded automatically and a yad symlink pointing to it will be defined as yad  **huge download**
-- `ai` or `appimage` _(so simply `stl yad ai` or `stl yad appimage`)_ If not found @kadogos appimage from [here](https://github.com/frostworx/steamtinkerlaunch/issues/119#issuecomment-717888312) will be downloaded and defined as yad binary automatically)_ **small download**
+Valid parameters for `<YAD>` in `steamtinkerlaunch yad <YAD>` are:
+- an absolute path to custom binary _(f.e `steamtinkerlaunch yad /path/to/custom/yad`)_
+- `conty` _(so simply `steamtinkerlaunch yad conty`_) .If not found the latest [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) release will be downloaded automatically and a yad symlink pointing to it will be defined as yad  **huge download**
+- `ai` or `appimage` _(so simply `steamtinkerlaunch yad ai` or `steamtinkerlaunch yad appimage`)_ If not found @kadogos appimage from [here](https://github.com/frostworx/steamtinkerlaunch/issues/119#issuecomment-717888312) will be downloaded and defined as yad binary automatically)_ **small download**
   _(I found out indirectly that this appimage doesn't exit properly, ymmv)_
-If you have no own custom yad binary, and not planning to use [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) as 32bit container, probably simply using `stl yad ai` is the best option, although the used yad version is *(currently)* not up to date _(7.3)_
+If you have no own custom yad binary, and not planning to use [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) as 32bit container, probably simply using `steamtinkerlaunch yad ai` is the best option, although the used yad version is *(currently)* not up to date _(7.3)_

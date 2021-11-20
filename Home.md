@@ -1,8 +1,8 @@
 # [Home](https://github.com/frostworx/steamtinkerlaunch/wiki/Home)
 
-<img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **stl**) is a Linux wrapper tool for use with the Steam client">
+<img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **steamtinkerlaunch**) is a Linux wrapper tool for use with the Steam client">
 
-**Steam Tinker Launch** (short **stl**) is a Linux wrapper tool for use with the Steam client
+**Steam Tinker Launch** (short **steamtinkerlaunch**) is a Linux wrapper tool for use with the Steam client
 which allows customizing and start tools and options for games quickly on the fly *(see [Features](#Features) below)*
 
 By using a versatile configuration structure it is both easy to set up and flexible.
@@ -12,7 +12,7 @@ and the [Installation wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki
 
 ## Features
 
-Here is the category list of the available options and features of stl. For details simply follow the corresponding urls and/or see the corresponding settings window *(screenshot)*
+Here is the category list of the available options and features of steamtinkerlaunch. For details simply follow the corresponding urls and/or see the corresponding settings window *(screenshot)*
 Several features might be missing in the documentation, but all of those should be self-explanatory.
 Others might be expected in different categories and/or could be found in two different ones, because they fit *(partly)* into multiple ones.
 
@@ -20,11 +20,11 @@ If you want to get an overview over some of the Steam Tinker Launch features, bu
 you might want to read this excellent [Boiling Steam article](https://boilingsteam.com/supercharge-steam-with-steamtinkerlaunch-stl) by @podiki
 
 All pages can also be found on the sidebar.
-*(also almost every **stl** window opens its corresponding wiki page when pressing the [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey))*
+*(also almost every **steamtinkerlaunch** window opens its corresponding wiki page when pressing the [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey))*
 
 Please feel free to open an issue for any corrections or additions to the wiki.
 
-Every category listed here also exists as the **stl** internal [Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
+Every category listed here also exists as the **steamtinkerlaunch** internal [Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 
 ### [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui)
   *(all directly or indirectly Gui related settings can be found here)*
@@ -86,7 +86,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen): FlawlessWidescreen support
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
-  *(one central place for all system paths used in **stl**)*
+  *(one central place for all system paths used in **steamtinkerlaunch**)*
 
 ### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
   *(a broad range on Proton customization options)*
@@ -123,8 +123,8 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
 * [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
-* [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **stl** as Compatibility Tool
-* [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **stl** as Steam Launch Option
+* [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **steamtinkerlaunch** as Compatibility Tool
+* [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **steamtinkerlaunch** as Steam Launch Option
 * [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
 * [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper): the Steam Reaper can be disabled optionally
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
@@ -156,7 +156,7 @@ Every category listed here also exists as the **stl** internal [Category](https:
 * [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program): optionally start the selected game automatically with the *(auto-installed)* debugger Dependencies *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 
 ### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
-  *(*one central place to view or edit all urls used in **stl**)*
+  *(*one central place to view or edit all urls used in **steamtinkerlaunch**)*
 
 ### [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
   *(multiple automations and configuration options for VR)*

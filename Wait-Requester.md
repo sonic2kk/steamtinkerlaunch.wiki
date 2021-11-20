@@ -1,6 +1,6 @@
 # [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
 
-The initial Wait Requester acts as gate to all **stl** configuration options.
+The initial Wait Requester acts as gate to all **steamtinkerlaunch** configuration options.
 
 If selected within a [timeout](#timeout) the [Start Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Menu) *(by default the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu))* will open,
 else the game starts seamlessly with all configurations set.
@@ -16,7 +16,7 @@ It also
 
 The [Wait requester](#Wait-requester) will wait `WAITEDITOR` seconds for User input *(either Space or press `OK`)*
 
-When `WAITEDITOR` is set to 0 *(in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* **stl** will directly start the game with the current configuration.
+When `WAITEDITOR` is set to 0 *(in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* **steamtinkerlaunch** will directly start the game with the current configuration.
 If `MAXASK` in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global Menu))* is defined, the requester can be cancelled maximal `MAXASK` times
 before `WAITEDITOR` is automatically set to 0 for the selected game.
 Letting the requester timeout does not count as cancelled.

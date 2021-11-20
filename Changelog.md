@@ -3,7 +3,7 @@
 ## Changes in git
 - added options to enable winecfg and winetricks for Vortex
 - added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) - thx @undeadbydawn for testing
-- added stl vortex url <url> command by @MattSturgeon
+- added steamtinkerlaunch vortex url <url> command by @MattSturgeon
 - added dynamic status windows for
   - [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support) installation
   - [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program) installation
@@ -114,10 +114,10 @@
 - Added a [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton) function in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 - Minimalistic re-implemenation of [Tweaks](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks) support
 - Every occurrence of 'compdata' was replaced with 'compatdata' - make sure to update your VORTEXCOMPDATA accordingly if you already installed [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-- Added option to disable the Virtual Desktop mode again, when it was enabled before via stl
+- Added option to disable the Virtual Desktop mode again, when it was enabled before via steamtinkerlaunch
 - The default resolution for windows without a configured resolution is now 75% of the current screen resolution (untested, feel free to submit test results, improvements, suggestions)
 - **Added [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect) which allows to map the compdata dir to the used Proton version either per game or globally**
-- **Added [Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Wiki) [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey) function for almost every stl window**
+- **Added [Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Wiki) [F1-Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey) function for almost every steamtinkerlaunch window**
 - **Added option to open the [Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Wiki) via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) and [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button)**
 - Added tempfile auto-cleanup on version change
 - Updated 32bit d3dcompiler_47.dll url
@@ -159,7 +159,7 @@
 - Removed self-maintaining function
 - Added some editable gamescope options as dropdown menu
 - **The Crash Guess Requester now has the option to open a customizable [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url) in the browser**
-- the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess) Requester is skipped now, when stl started a game outside Steam *(caused fork based false triggers)*
+- the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess) Requester is skipped now, when steamtinkerlaunch started a game outside Steam *(caused fork based false triggers)*
 - **[Re-Create Compdata and Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Re-Create-Compdata-and-Wineprefix) *(including First Time Setup)* for the game on the fly easily**
 - **The original 'First Time Setup' can be replaced by an own [custom or complemented by an own additional one](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#Create-Custom-First-Time-Setup)**
 - **Custom 'First Time Setup' scripts can be created with a few clicks (as replacement or as addition installfile) and installed immediately** 
@@ -200,11 +200,11 @@
 - **Added support for [Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine) packages by Kron4ek**
 - Removed support for custom lutris wine packages *(might be re-added later)*
 - multiple fixes and improvements (part of #217)
--  outsourced the Kill Switch function to a `/dev/shm/stl/KillSwitch` script which can be called from anywhere _(yay, a StreamDeck Proton-Kill-Switch)_
+-  outsourced the Kill Switch function to a `/dev/shm/steamtinkerlaunch/KillSwitch` script which can be called from anywhere _(yay, a StreamDeck Proton-Kill-Switch)_
 -  fixed a Vortex stages bug
 - **[ Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton): easily start any exe using a custom proton in its own compdata and WINEPREFIX without steam**
 - [Download-Custom-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton) [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) now has an option to download the latest custom Proton version:
-    The command line `stl dcp l` will download and extract the lastest available custom Proton and integrate it into the list of available proton version in Steam Tinker Launch
+    The command line `steamtinkerlaunch dcp l` will download and extract the lastest available custom Proton and integrate it into the list of available proton version in Steam Tinker Launch
 - Screen resolution is detected now for the 2nd monitor on a dual-head setup, when the mouse position is there
 
 ## Changes in v4.0 - Four Play
@@ -253,7 +253,7 @@
 - Search **game config files** under pfx/drive_c/users/steamuser and offer them for **editing**
   including separate message in the guis (fixes #179)
 - List of available Proton versions is also created on a dry standalone launch now
-- Added Proton and stl logs to the Editor Dialog
+- Added Proton and steamtinkerlaunch logs to the Editor Dialog
 - Added option to generate/update basic game **metadata** for all games via command line via 'meta' or 'menu' argument
 - Added a **basic Settings Selection Menu** - might expand later (#181)
 - Updated Depth3D to match name change

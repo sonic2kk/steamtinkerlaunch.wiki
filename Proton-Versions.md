@@ -4,12 +4,12 @@
 
 A specific Proton Version can be easily selected per game, by simply selecting one from an auto-generated dropdown Menu in
 the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
-**The selected Proton version is only used when stl was started as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
-and ignored when stl was used as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**
+**The selected Proton version is only used when steamtinkerlaunch was started as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
+and ignored when steamtinkerlaunch was used as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**
 
-The List of available Proton Versions is generated on the first **stl** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.
+The List of available Proton Versions is generated on the first **steamtinkerlaunch** launch *(in `/dev/shm`)* and recreated when a new Proton Version was added on the fly.
 
-**stl** searches in the following sources for Proton Versions to generate the list:
+**steamtinkerlaunch** searches in the following sources for Proton Versions to generate the list:
 - user installed compatibility tools *(~/.steam/steam/compatibilitytools.d/)*
 - system-wide compatibility tools *(/usr/share/steam/compatibilitytools.d)*
 - official proton versions installed via Steam in default SteamLibrary *(~/.steam/steam/steamapps/common/)*
@@ -27,7 +27,7 @@ There are several methods to add new entries to the list
 
 ###### Adding local Custom Proton
 a locally installed Custom Proton can be added
-- via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `stl addcustomproton` or just `stl acp` 
+- via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `steamtinkerlaunch addcustomproton` or just `steamtinkerlaunch acp` 
   *(accepting an absolute path to a proton executable as optional argument)*
 
 A `proton` file can be selected via file-requester
@@ -37,13 +37,13 @@ and an optional "proton version name" can be entered in a separate field.
 
 ###### Automatic Proton version
 Using the variable `WANTPROTON` in configs and tweaks it is possible to automatically request a specific proton version to be used with the corresponding game.
-If `AUTOPULLPROTON` is enabled *(it is by default)* **stl** will automatically download the specific proton version and install it.
+If `AUTOPULLPROTON` is enabled *(it is by default)* **steamtinkerlaunch** will automatically download the specific proton version and install it.
 
 ###### One time Proton version
 To quickly choose a different Proton version than the configured one for one game run see [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton)
 
-###### Switching the Proton version for all games using **stl**
+###### Switching the Proton version for all games using **steamtinkerlaunch**
 This can be simply done via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 **Example:*
 
-`stl set USEPROTON all "Proton-6.18-GE-2"`
+`steamtinkerlaunch set USEPROTON all "Proton-6.18-GE-2"`

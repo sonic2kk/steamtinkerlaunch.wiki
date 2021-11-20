@@ -1,6 +1,6 @@
 # [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 
-**stl** has a built in shader management with the following features:
+**steamtinkerlaunch** has a built in shader management with the following features:
 - [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select Shader repositories
 
 - Shader Selection Menu

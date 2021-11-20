@@ -3,7 +3,7 @@
 Automatic support for games using GFWL
 
 Some games still depend on GFWL which is discountinued and doesn't work under wine.
-With the variable `NOGFWL` set to 1 for a game **stl** takes care that
+With the variable `NOGFWL` set to 1 for a game **steamtinkerlaunch** takes care that
 everything is configured automatically to start the game ootb.
 *(only in [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 If the dependant xlive.dll is missing it will be downloaded automatically *(from [Ultimate-ASI-Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases))*

@@ -1,6 +1,6 @@
 # [Downloads](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads)
 
-The `STLDLDIR` *( usually ~/.config/stl/downloads)* directory stores all downloads started through **stl**
+The `STLDLDIR` *( usually ~/.config/steamtinkerlaunch/downloads)* directory stores all downloads started through **steamtinkerlaunch**
 
 To name a few those are
 * [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D) shader files

@@ -1,6 +1,6 @@
 # [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier)
 
-**stl** does multiple things in the background.
+**steamtinkerlaunch** does multiple things in the background.
 For notifying about the most important ones *(like f.e. download start/stop)*
 the system notifier *(notify-send)* is used.
 

@@ -15,7 +15,7 @@ everything else is done (almost) automatically:
 
 # Games with built-in Stereo3D support
 
-The following games *(SteamAppid order)* with **built in** side-by-side mode are tested and working great in Stereoscopic3D under Linux *(using the stl tweaks)*:
+The following games *(SteamAppid order)* with **built in** side-by-side mode are tested and working great in Stereoscopic3D under Linux *(using the steamtinkerlaunch tweaks)*:
 
 * [Trine Enchanted Edition](https://store.steampowered.com/app/35700)
 * [Trine 2: Complete Story](https://store.steampowered.com/app/35720)
@@ -41,18 +41,18 @@ There are also a quickstart option `SBSVRRS` to directly start regular games in 
 by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
 set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 
-Before Starting SteamVR **stl** checks if a HMD is present *(using lsusb)*.
+Before Starting SteamVR **steamtinkerlaunch** checks if a HMD is present *(using lsusb)*.
 If none was found the SBS VR mode is cancelled and if `SBSVRRS` was supposed to start ReShade is disabled as well.
 The game starts regularly in pancake mode subsequently.
 
-**stl** goes through several functions to automatically find the current window id
+**steamtinkerlaunch** goes through several functions to automatically find the current window id
 *(and for later use also the game window name, to make starting SBS VR for the game faster)*
 This works mostly very good, but some games start own launchers before the actual game.
 Then autodetecting the correct window is almost impossible, and the window name has to be set manually as `GAMEWINDOW`.
 If autodetecting failed for whatever reason, it is still possible to pick the game window name again, by using the [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
 
-The vr-video-player author was so kind to accept a little patch, to work better with **stl**.
-It is possible to live zoom in and out and the zoom state is written into a temporary file, which **stl** picks up.
+The vr-video-player author was so kind to accept a little patch, to work better with **steamtinkerlaunch**.
+It is possible to live zoom in and out and the zoom state is written into a temporary file, which **steamtinkerlaunch** picks up.
 The value is stored in the internal [SBS Tweak](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks#sbs-tweaks) config (also when changed) and read from there from now on.
 
 To make switching between game- and vr-video-player window easier (with hmd) there is also the option [Toggle Open Windows](https://github.com/frostworx/steamtinkerlaunch/wiki/Toggle-Open-Windows)
@@ -64,7 +64,7 @@ It is also enabled by default in the **SBS-VR** [Steam Category](https://github.
 # other implementations which hopefully do work one day using Linux/Proton:
 * [Helix Vision](https://steamcommunity.com/app/1127310) **[current problem](https://steamcommunity.com/app/1127310/discussions/0/3106889614412452696/?ctp=3#c3105766884434054003)**
 * [Vk3DVision](http://3dsurroundgaming.com/Vk3DVision.html), [Vk3DVision github](https://github.com/helifax/Vk3DVision-Public) *(no sourcecode yet)*, [main support thread](https://www.mtbs3d.com/phpbb/viewtopic.php?f=105&t=25068):
-In my latest attempts, it was at least possible to start Vk3DVision via stl before the game (Detroit) and the game started as well. this didn't work [before](https://www.mtbs3d.com/phpbb/viewtopic.php?p=173623#p173623)
+In my latest attempts, it was at least possible to start Vk3DVision via steamtinkerlaunch before the game (Detroit) and the game started as well. this didn't work [before](https://www.mtbs3d.com/phpbb/viewtopic.php?p=173623#p173623)
 When creating the directory "ProgramData/Vk3DVision" in the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) manually, Vk3DVision also extract all its self-containing data correctly into it and applies required registry entries.
 Haven't tried any further so far, but maybe it is possible to inject the dlls or the vulkan Implicit Layer Vk3DVision64.json on a different way(?)
 

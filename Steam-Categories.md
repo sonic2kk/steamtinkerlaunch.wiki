@@ -2,7 +2,7 @@
 
 **simply enable different features by simply dragging the game into the corresponding Steam Category**
 
-**stl** parses the Steam categories of the started game and examines if a associated **stl** configuration file exists
+**steamtinkerlaunch** parses the Steam categories of the started game and examines if a associated **steamtinkerlaunch** configuration file exists
 under the same name (case-sensitive, but written uppercase in Steam **!**)
 
 If a configuration file is found it is initialized as additional config file.
@@ -29,7 +29,7 @@ where some category files are already preconfigured *(list might not always be u
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
 - **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
-- **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **stl** internal MangoHud config
+- **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **steamtinkerlaunch** internal MangoHud config
 - **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
 - **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
 - **Regedit** the [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) can be edited on game start easily

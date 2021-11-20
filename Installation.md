@@ -7,9 +7,9 @@ Several are listed here, but you might find other packages in the wild as well.
 [![Packaging status](https://repology.org/badge/vertical-allrepos/steamtinkerlaunch.svg)](https://repology.org/project/steamtinkerlaunch/versions)
 
 # Manual Installation:
-If **stl** is not in your package management yet, just `sudo make install`
+If **steamtinkerlaunch** is not in your package management yet, just `sudo make install`
 
-**stl** depends on several other programs which need to be installed as well.
+**steamtinkerlaunch** depends on several other programs which need to be installed as well.
 Some are [Hard Dependencies](#Hard-Dependencies) and others [Optional Dependencies](#Optional-Dependencies)
 
 Most [Hard Dependencies](#Hard-Dependencies) should be available in the package management of every distribution.
@@ -39,7 +39,7 @@ Programs required for a full internal functionality:
 - xwininfo
 - [Yad](https://github.com/v1cont/yad) All GUI elements like [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu), [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon), the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
   and all other windows use yad. **A new enough version *(>=7.2; see [here](https://github.com/frostworx/steamtinkerlaunch/issues/98))* is required**
-  **Instead of a global/system wide installation, stl also supports easy to use [custom solutions](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad)**
+  **Instead of a global/system wide installation, steamtinkerlaunch also supports easy to use [custom solutions](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad)**
 
 ## Optional Dependencies
    

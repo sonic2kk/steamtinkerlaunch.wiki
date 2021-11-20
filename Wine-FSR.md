@@ -6,7 +6,7 @@ it has [FidelityFX SuperResolution (FSR)](https://github.com/frostworx/steamtink
 - `WINE_FULLSCREEN_FSR` *(to actually enable the feature)* and
 - `WINE_FULLSCREEN_FSR_STRENGTH` *(0-5, for sharpening, default 5)*
 
-**stl** offers both options in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
+**steamtinkerlaunch** offers both options in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
 and FSR can also be simply enabled by dragging the corresponding game into the `FSR` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 
 A [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) with `FSR` support needs to be selected separately manually *(so it won't be changed automatically with enabling FSR)*.

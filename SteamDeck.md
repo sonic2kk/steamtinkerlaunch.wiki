@@ -1,6 +1,6 @@
 # [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
 
-If nothing fundamentally changes until the Steck Deck is released, I assume that **stl** will work on it from day one.
+If nothing fundamentally changes until the Steck Deck is released, I assume that **steamtinkerlaunch** will work on it from day one.
 
 There's not much which can be prepared for now:
 - collect some ideas in an [extra issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues/272)

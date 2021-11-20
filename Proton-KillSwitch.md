@@ -1,7 +1,7 @@
 # [Proton Kill-Switch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch)
 
-When starting a [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) game **stl**
-automatically generated a Kill-Switch script *(under `/dev/shm/stl/KillSwitch`)*
+When starting a [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) game **steamtinkerlaunch**
+automatically generated a Kill-Switch script *(under `/dev/shm/steamtinkerlaunch/KillSwitch`)*
 which will stop the started Proton game immediately by stopping its `wineserver`.
 This works very fine and closes all game processes reliably.
 

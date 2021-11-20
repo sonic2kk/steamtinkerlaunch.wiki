@@ -15,7 +15,7 @@ Available options are:
 
 # texteditor
 
-If xdg-open is configured as `STLEDITOR` or if the configured editor is not found, **stl** tries to autoconfigure an installed texteditor.
+If xdg-open is configured as `STLEDITOR` or if the configured editor is not found, **steamtinkerlaunch** tries to autoconfigure an installed texteditor.
 *(first trying to find it through 'xdg-mime query', then check binary availability in this order: geany, gedit, leafpad, kwrite)*
 
 If a [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url) is defined, this Url is opened automatically in the browser for the current SteamGame.

@@ -2,7 +2,7 @@
 
 Of course every game has several game files, both inside the game directory and outside.
 
-**stl** offers an option to automatically open a menu with following game files and directories found, to easily open the selected ones using `xdg-open`:
+**steamtinkerlaunch** offers an option to automatically open a menu with following game files and directories found, to easily open the selected ones using `xdg-open`:
 - "Gamedir"
 - "Wineprefix"
 - "Appmanifest"

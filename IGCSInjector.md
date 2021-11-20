@@ -6,11 +6,11 @@ More info and camera-settings for multiple games can be found on the [Injectable
 
 Injecting dlls won't work with every game or could lead to a ban *(afaik mostly multiplayer)*, so **be careful with injecting**!
 
-When enabling `USEIGCS` per game in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), **stl**
+When enabling `USEIGCS` per game in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), **steamtinkerlaunch**
 - automatically downloads IGCSInjector from the project page and extracts it
 - copies the IGCSInjector exe into the game directory
 - creates an initial `IGCSInjector.ini` in the game directory and automatically configures the game executable as exe to be injected.
-  *(when using `UUUSEIGCS` stl tries to find a `-Win64-Shipping.exe` in the game directory instead first)*
+  *(when using `UUUSEIGCS` steamtinkerlaunch tries to find a `-Win64-Shipping.exe` in the game directory instead first)*
 - if no dll is defined in `IGCSInjector.ini` yet at all, or the defined one is not available in the game directory, a filerequester automatically opens.
   the selected dll will be copied into the game directory then and added/updated in the `IGCSInjector.ini`
 - the IGCSInjector will wait for the game exe and wait optionally another `IGCSWAIT` seconds *(configurable in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) as well)* and then will start the injection

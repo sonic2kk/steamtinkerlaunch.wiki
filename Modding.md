@@ -1,6 +1,6 @@
 # [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
 
-**stl** currently has support for the following modding tools:
+**steamtinkerlaunch** currently has support for the following modding tools:
 
 - [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 - [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
@@ -17,7 +17,7 @@ contributed by niiyoooom [via reddit](https://www.reddit.com/r/SteamTinkerLaunch
 
 ```
 cd '/home/user/.steam/steam/steamapps/common/Skyrim Special Edition/Data/'
-ln -s '/home/user/.config/stl/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools
+ln -s '/home/user/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools
 ```
 
 "And if anyone can't seem to install FNIS because of an error or if FNIS refuses to launch (I forget the error code;;)

@@ -10,7 +10,7 @@ In the same Menu the general Grid Download behaviour can be configured.
 ![gui steamgriddb](https://github.com/frostworx/repo-assets/blob/master/pics/stl-steamgriddb.jpg)
 
 Both all query Parameters of the [SteamGridDB Api](https://www.steamgriddb.com/api/v2#operation/getGridsByPlatformId) like Styles, Dimensions, Types, NSFW, Humor are available
-and also some **stl** specific options can be set:
+and also some **steamtinkerlaunch** specific options can be set:
 - Checkbox: Choose to **"Download Grid to Steam"**
   - if checked the downloads are stored directly into the Steam dir `~/.steam/steam/userdata/$STEAMUSERID/config/grid/`
   - if not checked, the downloads wil be stored into `STLDLDIR/steamgriddb` for manual review
@@ -25,5 +25,5 @@ and also some **stl** specific options can be set:
   - no_meta (only trigger the download if no generic meta file for the game exists yet)
  
 To download Grids, besides above automatic method the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) can be used.
-`stl update grid <SteamAppID>`
+`steamtinkerlaunch update grid <SteamAppID>`
 With a SteamAppID as parameter only the grid for that single game will be downloaded, without Grids for all **installed games** will be pulled at once.

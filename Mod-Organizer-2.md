@@ -10,11 +10,11 @@ and is still actively developed by the open source community.
 
 ![Mod-Organizer 2](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2-gui.jpg)
 
-**site-note**: **stl** also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+**site-note**: **steamtinkerlaunch** also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
 
 ## Features
 
-MO2 is windows only, but **stl** tries to close this gap as good as possible
+MO2 is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
 
 **All processes are zero-config and fully automated:**
@@ -37,9 +37,9 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 ## Installation
 
 MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) by using
-- `stl mo2 install` or `stl mo2 i` _(to only install it)_
+- `steamtinkerlaunch mo2 install` or `steamtinkerlaunch mo2 i` _(to only install it)_
 
-When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`stl mo2 start` or `stl mo2 s`)_,
+When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`steamtinkerlaunch mo2 start` or `steamtinkerlaunch mo2 s`)_,
 [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon),
 althout it is not installed yet, it is automatically installed and all above automations are applied before it is started._
 
@@ -48,8 +48,8 @@ althout it is not installed yet, it is automatically installed and all above aut
 MO2 can be started either in regular [Game Mode](#Game-Mode) or in [Standalone Mode](#Standalone-Mode)
 
 # Quick Start
-- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **stl** of course)_ 
-- [Standalone Mode](#Standalone-Mode): `stl mo2 start` or `stl mo2 s`
+- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **steamtinkerlaunch** of course)_ 
+- [Standalone Mode](#Standalone-Mode): `steamtinkerlaunch mo2 start` or `steamtinkerlaunch mo2 s`
 
 # Game Mode
 When MO2 is started through a regular game launch via Steam, it is started in "Game Mode", means
@@ -64,12 +64,12 @@ _(which will set the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/w
 
 In "Game Mode" MO2 is started inside the game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 using the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) like the game 
-[DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) is **not** automatically installed into that pfx by **stl**, so MO2 likely is started with built-in Mono.
+[DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) is **not** automatically installed into that pfx by **steamtinkerlaunch**, so MO2 likely is started with built-in Mono.
 
 
 # Standalone Mode
 
-When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`stl mo2 s` )_,
+When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`steamtinkerlaunch mo2 s` )_,
 [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon),
 MO2 is started in standalone mode in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 with its own [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions).
@@ -86,17 +86,17 @@ and just symlinked into the game [Compatdata](https://github.com/frostworx/steam
 
 ![Mod-Organizer 2 Options](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2.jpg)
 
-Although being zero-config, **stl** has several configuration options for MO2
+Although being zero-config, **steamtinkerlaunch** has several configuration options for MO2
 _(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus))_
 
-- the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/stl/mo2/compatdata/`)_
+- the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/steamtinkerlaunch/mo2/compatdata/`)_
 - the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured _(default is a [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton.
   Please read the link before changing the Proton version, as it might break dotnet compatibility!)_
 - the start mod of MO2 can be enabled per game - see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes)
 - the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see [MO2 Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester)
 
 # MO2 Modes
-**stl** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
+**steamtinkerlaunch** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
 the mode _(`MO2MODE`)_ can be either
 - `disabled` _(default - MO2 is not used)_
 - `gui` _(MO2 is started as a gui)_
@@ -119,14 +119,14 @@ There are several more `MO2` [Command Line](https://github.com/frostworx/steamti
 
 ## Files
 As there is no _(?)_ official way to list all games supported by MO2 with its name and [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)
-**stl** ships and utilizes an own _hardcoded_ list with supported games to make above automations even possible, which includes
+**steamtinkerlaunch** ships and utilizes an own _hardcoded_ list with supported games to make above automations even possible, which includes
 two variants of the game name, the [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) and the Nexusmods gamename _(used to categorize the nxm downloads)_
-The file can be found in the global misc dir of the **stl** installation _(regularly in `/usr/share/stl/misc/mo2games.txt`)_
+The file can be found in the global misc dir of the **steamtinkerlaunch** installation _(regularly in `/usr/share/steamtinkerlaunch/misc/mo2games.txt`)_
 and needs to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is missing in the list _(some games have different ids in different countries)_
 
 ## Notes
 MO2 regularly uses dotnet _(4.8)_
 Apart from several _(minor/cosmetical?)_ warnings, it seems to work fine though with preinstalled mono.
 When MO2 is installed into its own standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata),
-**stl** automatically/by default uses an own [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton version for the pfx and also installs [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) automatically.
+**steamtinkerlaunch** automatically/by default uses an own [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton version for the pfx and also installs [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) automatically.
 

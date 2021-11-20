@@ -1,6 +1,6 @@
 # [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery)
 
-**start/stop ReplaySorcery per game**
+**steamtinkerlaunchart/stop ReplaySorcery per game**
 
 *(Project Page: [ReplaySorcery](https://github.com/matanui159/ReplaySorcery))*
 

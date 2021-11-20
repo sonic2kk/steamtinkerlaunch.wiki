@@ -12,12 +12,12 @@ this Url will be automatically opened in various situations, which are _(current
 - a file is opened with a text editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
 - retry was selected in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 
-The sourcelist for the available urls for the dropdown menu comes from the `[helpurls.txt](https://github.com/frostworx/steamtinkerlaunch/blob/master/misc/helpurls.txt)` file in `$GLOBALMISCDIR` *(usually `/usr/share/stl/misc`)*_,
-but it can be overridden with an own `helpurls.txt` in `$STLCFGDIR` *(~/.config/stl/)*.
+The sourcelist for the available urls for the dropdown menu comes from the `[helpurls.txt](https://github.com/frostworx/steamtinkerlaunch/blob/master/misc/helpurls.txt)` file in `$GLOBALMISCDIR` *(usually `/usr/share/steamtinkerlaunch/misc`)*_,
+but it can be overridden with an own `helpurls.txt` in `$STLCFGDIR` *(~/.config/steamtinkerlaunch/)*.
 Additionally both the metacritic page and the game manual are available if they were found in the [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo)
 and stored in the general  [Metadata](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support).
 
-If opening the Url opens a new browser session, stl tries to detect this using a `KillBrowser file` *(`$STLSHM/KillBrowser-$AID.txt`)*
+If opening the Url opens a new browser session, steamtinkerlaunch tries to detect this using a `KillBrowser file` *(`$STLSHM/KillBrowser-$AID.txt`)*
 and kills the browser when 'exit' is selected and a `KillBrowser file` is found to close the game session properly.
 The `KillBrowser file` is removed on exit.
 

@@ -1,6 +1,6 @@
 # [Gui](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui)
 
-**stl** uses [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) for the gui
+**steamtinkerlaunch** uses [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) for the gui
 
 In the `Gui` [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 the following options and components can be configured *(list might be incomplete)*

@@ -15,9 +15,9 @@ where the restore trigger is customizable.
 
 # symlink
 
-**stl** also gives the option in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) to symlink the `steamuser` directory into a central location - either
-- per game *(`~/.config/stl/proton/steamuser/$SteamAppID` [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) - `USESUSYM`)*
-- or globally *(`~/.config/stl/proton/steamuser/global -`USEGLOBSUSYM` - requires `USESUSYM` to be set as well)*
+**steamtinkerlaunch** also gives the option in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) to symlink the `steamuser` directory into a central location - either
+- per game *(`~/.config/steamtinkerlaunch/proton/steamuser/$SteamAppID` [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) - `USESUSYM`)*
+- or globally *(`~/.config/steamtinkerlaunch/proton/steamuser/global -`USEGLOBSUSYM` - requires `USESUSYM` to be set as well)*
 
 Using the latter option it is possible to use one single `steamuser` directory for all [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) games together
 

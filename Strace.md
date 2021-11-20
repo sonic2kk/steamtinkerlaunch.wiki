@@ -1,7 +1,7 @@
 # [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace)
 
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
-If `STRACERUN` is set to 1 **stl** will write a strace log of the launched game
+If `STRACERUN` is set to 1 **steamtinkerlaunch** will write a strace log of the launched game
 strace is launched with the commandline arguments found in `STRACEOPTS`.
 
 When `STRACERUN` is enabled make sure

@@ -2,4 +2,4 @@
 
 *(Project Page: [vkBasalt](https://github.com/DadSchoorse/vkBasalt))*
 
-- `ENABLE_VKBASALT`: set `ENABLE_VKBASALT` to 1 to start the game with vkbasalt *(does nothing in stl itself, but just exports the upstream variable)*
+- `ENABLE_VKBASALT`: set `ENABLE_VKBASALT` to 1 to start the game with vkbasalt *(does nothing in steamtinkerlaunch itself, but just exports the upstream variable)*

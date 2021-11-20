@@ -12,4 +12,4 @@ Currently "only" the [packages provided by Kron4ek](https://github.com/Kron4ek/W
 
 The Requester can either be opened via [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu),
 automatically when no Wine version could be determined *(see above)*
-or via [Command Line](https://github.com/frostworx/wiki/Command-Line): `stl dlwine|dw <url>` *(accepting direct download URL as optional argument)*.
+or via [Command Line](https://github.com/frostworx/wiki/Command-Line): `steamtinkerlaunch dlwine|dw <url>` *(accepting direct download URL as optional argument)*.

@@ -1,6 +1,6 @@
 # [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files)
 
-**stl** creates/uses two different desktop files:
+**steamtinkerlaunch** creates/uses two different desktop files:
 
 ## Game Launcher Desktop Files:
 
@@ -9,9 +9,9 @@ Those Desktop-Files are [auto-generated Game Data](https://github.com/frostworx/
 
 ## real Desktop Files:
 
-When the tool [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo) is available, **stl** searches the game icon hashname *(in [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo))*,
+When the tool [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo) is available, **steamtinkerlaunch** searches the game icon hashname *(in [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo))*,
 extracts/converts the corresponding [game icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) and creates an internally *(functional, but unused)* desktop file
-in `STLIDFD` *(`~/.config/stl/games/desktopfiles/` as [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID).desktop)*
+in `STLIDFD` *(`~/.config/steamtinkerlaunch/games/desktopfiles/` as [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID).desktop)*
 - when starting a game
 - via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 
@@ -25,7 +25,7 @@ by
 - setting `CREATEDESKTOPICON` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) to the corresponding value
 - appending the corresponding value to the createdesktopicon|cdi [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) option
   Example:
-  `stl cdi 780280 3`
+  `steamtinkerlaunch cdi 780280 3`
   creates an internal desktop file, if not available and then creates a Desktop file and an Application Menu for "Summer Funland" (780280).
   If the [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support) for a game exists and has a valid `GAMENAME`
   the correct game title can be used instead of the [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) as well.

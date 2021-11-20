@@ -1,18 +1,18 @@
 # [Configuration Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files) 
 
-**stl** uses both systemwide and user configuration files.
+**steamtinkerlaunch** uses both systemwide and user configuration files.
 This text is just some basic info and not all configs are convered, as nobody uses the config files directly anyway and it wouldn't make sense to always update this text when a new config was added.
-If you're interested just take a look into your `STLCFGDIR` *(see below)* for user configs and `SYSTEMSTLCFGDIR` *(/usr/share/stl/)* for system wide configs.
+If you're interested just take a look into your `STLCFGDIR` *(see below)* for user configs and `SYSTEMSTLCFGDIR` *(/usr/share/steamtinkerlaunch/)* for system wide configs.
 
 # User Configuration
 
 The main user configuration directory `STLCFGDIR` can be found under
-`$HOME/.config/stl` (or `XDG_CONFIG_HOME/stl` if `XDG_CONFIG_HOME` is set).
+`$HOME/.config/steamtinkerlaunch` (or `XDG_CONFIG_HOME/steamtinkerlaunch` if `XDG_CONFIG_HOME` is set).
 
-When started for the first time **stl** will initially create a default configuration structure in its configdir `STLCFGDIR`
+When started for the first time **steamtinkerlaunch** will initially create a default configuration structure in its configdir `STLCFGDIR`
 
 ## Game-Config
-The main game-specific config is stored in the `gamecfgs/id` sub-directory under `STLCFGDIR` using the `SteamAppID` *(called `AID` in stl)* for the filename.
+The main game-specific config is stored in the `gamecfgs/id` sub-directory under `STLCFGDIR` using the `SteamAppID` *(called `AID` in steamtinkerlaunch)* for the filename.
 A symlink with the gamename to that file also ist created in the `gamecfgs/title` sub-directory.
 All configuration options for that config can be configured within the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
 which can be found in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu).
@@ -38,7 +38,7 @@ which both can be found in the [Main Menu](https://github.com/frostworx/steamtin
 
 ## Url Config
 `STLURLCFG` *(`$STLCFGDIR/url.conf`)*
-For a transparent and easy overview all URLs available in **stl** are stored in here.
+For a transparent and easy overview all URLs available in **steamtinkerlaunch** are stored in here.
 The file can always be selected in the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu), but [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls) is also of of the categories available in the [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
 
 ## Favorites Config
@@ -49,7 +49,7 @@ The config can be configured with the [Favorites Selection](https://github.com/f
 
 
 # Systemwide Configuration
-The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/usr/share/$PROGCMD` *(/usr/share/stl/)*
+The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/usr/share/$PROGCMD` *(/usr/share/steamtinkerlaunch/)*
 
 All configs used here are read first, so user configs override them if required.
 System-wide configs help to keep configuration easy and get things to work ootb.

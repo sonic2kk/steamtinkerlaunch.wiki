@@ -1,6 +1,6 @@
 # [ProtonDB-Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating)
  
-**stl** can optionally download and show the ProtonDB rating for a game.
+**steamtinkerlaunch** can optionally download and show the ProtonDB rating for a game.
 By using `USEPDBRATING` in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu) *(or in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config))*
 *(enabled by default)*
 Using the `PDBRATINGCACHE` variable, it is also possible to define how many days the downloaded data is used cached, before downloading it again *(default 1 day)*

@@ -1,11 +1,11 @@
 # [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
 
-**stl** offers a broad range on Proton customization options
+**steamtinkerlaunch** offers a broad range on Proton customization options
 Most options can be found in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 or directly in the [Proton Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus) *(see picture)*
 This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
 
-![stl proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
+![steamtinkerlaunch proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
 
 * [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game

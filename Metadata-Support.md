@@ -2,7 +2,7 @@
 
 **Collect as much as possible gamedata locally to make further automations easier and faster**
 
-To improve and speedup existing and further automations and functions **stl** collects as much useful metadata as possible.
+To improve and speedup existing and further automations and functions **steamtinkerlaunch** collects as much useful metadata as possible.
 
 The base storage directory for all metadata is `STLCFGDIR/meta` with subdirectories 
 - id
@@ -26,7 +26,7 @@ Currently `custom` metadata are only the [Wineprefix](https://github.com/frostwo
 
 ##### General Metadata
 `general` metadata stored are `GAMEID` and `GAMENAME`, depending on the detection function `GAMEEXE`, `GAMEARCH` and `GAMEWINDOW` will be stored as well.
-**stl** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
+**steamtinkerlaunch** tries to autodetect the `GAMEWINDOW` automatically in the background, but it can also be picked via [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon) menu item.
 Additionally the `general` metadata are used to store all found [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo) data.
  
 ##### Eval Metadata
@@ -37,7 +37,7 @@ Additionally a symlink with the `GAMENAME` is created on `closeSTL` under `eval/
 When metadata is created via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) *(either directly using the `meta` or indirectly the `menu` command line argument)*
 only the `GAMEID`, `GAMENAME`, [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) and the `GAMEDIR` are created/updated,
 as `GAMEEXE`, `GAMEWINDOW` and probably any other value are simply not available outside steam.
-When launching a game via steam using **stl** *(here it doesn't matter if the game is actually started, or the user exists the launch via stl)*
+When launching a game via steam using **steamtinkerlaunch** *(here it doesn't matter if the game is actually started, or the user exists the launch via steamtinkerlaunch)*
 the additional values are stored as well when entering the `closeSTL` function *(so usually after the game has exited)*
 
 ##### Backup using commandline:

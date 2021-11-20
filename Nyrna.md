@@ -1,6 +1,6 @@
 # [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna)
 
-**start/stop Nyrna per game**
+**steamtinkerlaunchart/stop Nyrna per game**
 
 *(Project Page: [Nyrna](https://github.com/Merrit/nyrna))*
 

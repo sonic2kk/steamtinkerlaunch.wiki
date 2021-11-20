@@ -6,11 +6,11 @@
 Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [nexusmods](https://wiki.nexusmods.com)
 It is the successor of the [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2).
 
-**site-note**: **stl** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
+**site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 
 ## Features
 
-Vortex is windows only, but **stl** tries to close this gap as good as possible
+Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
 
 **All processes are zero-config and fully automated:**
@@ -31,7 +31,7 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 ![Install Vortex Gui](https://github.com/frostworx/repo-assets/blob/master/pics/InstallVortexGui.jpg)
 
 Vortex can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) by using
-- `stl vortex install` or `stl vortex i`_(to only install it)_
+- `steamtinkerlaunch vortex install` or `steamtinkerlaunch vortex i`_(to only install it)_
 
 When [starting Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex#Starting-Vortex) via either available option and it is not installed yet, 
 it is installed automatically and all above automations and applied automatically before it is started.
@@ -44,8 +44,8 @@ Vortex is installed into its own [Wineprefix](https://github.com/frostworx/steam
 The the nxm-protocol mime type is automatically configured and updated for directly opening nxm with Vortex _(renaming that from [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) when found)_
 
 # Quick Start
-- Drag a supported game into a _(self created)_ "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **stl** of course)_ 
-- [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `stl vortex start` or `stl vortex s`
+- Drag a supported game into a _(self created)_ "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **steamtinkerlaunch** of course)_ 
+- [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `steamtinkerlaunch vortex start` or `steamtinkerlaunch vortex s`
 
 ##### Vortex Configuration Options
 Most of the Vortex options can either be configured via the Vortex [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
@@ -57,7 +57,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 ![Vortex Options](https://github.com/frostworx/repo-assets/blob/master/pics/VortexOptions.jpg)
 
 ##### Starting Vortex
-Vortex can be used without any **stl** configuration and will work ootb without zero configuration.
+Vortex can be used without any **steamtinkerlaunch** configuration and will work ootb without zero configuration.
 
 There are multiple different ways to start Vortex:
 
@@ -74,7 +74,7 @@ Enable `USEVORTEX` in the [Game Menu](https://github.com/frostworx/steamtinkerla
 
 ##### Vortex Game Gui
 A Vortex Gui, where one can en-/disable Vortex for all supported and installed Games can be opened
-using the `stl vortex games` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
+using the `steamtinkerlaunch vortex games` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 
 ![vortex-list-gui](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
 
@@ -85,18 +85,18 @@ In that case simply remove it regularly from the Steam Category using the Steam 
 
 ##### Vortex [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
 
-##### stl Vortex gif
-![stl Vortex in action](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-vortex.gif)
+##### steamtinkerlaunch Vortex gif
+![steamtinkerlaunch Vortex in action](https://github.com/frostworx/repo-assets/blob/master/gifs/stl-vortex.gif)
 
 ##### Vortex Stages
 
 Vortex uses 2 main [Deployment_Methods](https://wiki.nexusmods.com/index.php/Deployment_Methods) to enable Mods for the managed games.
-"Hardlink Deployment" and "Symlink Deployment". Symlink Deployment doesn't work under wine, so Hardlink is required (and automatically set for every game from **stl**, although it is default anyway)
+"Hardlink Deployment" and "Symlink Deployment". Symlink Deployment doesn't work under wine, so Hardlink is required (and automatically set for every game from **steamtinkerlaunch**, although it is default anyway)
 Those "Hardlinks" only work if the "Staging directory" is on the same partition as the game (yes the same physical partition, not the same "windows drive in wine).
 As Steam Library directories can be on multiple partitions a "Staging directory" is required for every one of them.
 
 ###### Automated (zeroconf) `VORTEXSTAGELIST` configuration
-When you start a game **stl** will parse on which mount point it actually lies.
+When you start a game **steamtinkerlaunch** will parse on which mount point it actually lies.
 Then it tests if it can create/write a "Vortex" directory in the root directory of the partition.
 If it fails to create a directory in the previous step, it tests next if it can create/write a "Vortex" directory
 directly in the "Steam Library" directory of the started game besides the "steamapps" directory.
@@ -113,7 +113,7 @@ If you don't want that automation just set `DISABLE_AUTOSTAGES` to 1 and set the
 ##### Script Extender
 Several games *(Skyrim, Fallout flavours)* have many mods which depends on a special "Script Extender" program ("SE").
 Unfortunately those "SE" programs don't [work with default proton since some time](https://github.com/ValveSoftware/Proton/issues/170).
-When **stl** detects one of those "SE exe" files in the game dir, a requester will pop up with the following options:
+When **steamtinkerlaunch** detects one of those "SE exe" files in the game dir, a requester will pop up with the following options:
 - start the regular game exe
 - start the regular game exe and save the decision (so don't ask again)
 - start the found "SE exe"
@@ -126,16 +126,16 @@ and must be removed manually from the [Game Config](https://github.com/frostworx
 
 ##### Additional Vortex Notes
 
-- An initial Vortex installation from scratch can takes some time, without download a full installation and start from zero stl configuration to the vortex gui showing up should be below 2 minutes
-- stl *(atm?)* doesn't have a status requester, so be patient and take care of the notifier popping up!
-- I tested ~25 games and they worked ootb, feel free to open an issue for a not *(automatically)* working game if you think this is a **stl** bug. *(Nehrim doesn't seem to work (yet))*
+- An initial Vortex installation from scratch can takes some time, without download a full installation and start from zero steamtinkerlaunch configuration to the vortex gui showing up should be below 2 minutes
+- steamtinkerlaunch *(atm?)* doesn't have a status requester, so be patient and take care of the notifier popping up!
+- I tested ~25 games and they worked ootb, feel free to open an issue for a not *(automatically)* working game if you think this is a **steamtinkerlaunch** bug. *(Nehrim doesn't seem to work (yet))*
 - Vortex can stop working under linux/wine anytime after an update *(as it already did before)*.
   Don't complain and rant when it doesn't work as expected *(anymore)* *(as it happened already before with other Vortex-linux solutions)*,
   but try to help fixing the issue instead then *(no offense, but imho linux already had better times regarding this!)* **!**
 - Vortex depends on dotnet48 [see DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet).
   Unlike [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), Vortex does not work with Mono instead,
   so Vortex is always used inside its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-  **stl** automatically/by default uses an own [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton version for that pfx
+  **steamtinkerlaunch** automatically/by default uses an own [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton version for that pfx
   and also installs [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) automatically.
-- To simplify finding installed Vortex compatible, **stl** ships a gamelist _(`/usr/share/stl/misc/vortexgames.txt`)_. This list needs to be updated of course for all games added in the future.
+- To simplify finding installed Vortex compatible, **steamtinkerlaunch** ships a gamelist _(`/usr/share/steamtinkerlaunch/misc/vortexgames.txt`)_. This list needs to be updated of course for all games added in the future.
 

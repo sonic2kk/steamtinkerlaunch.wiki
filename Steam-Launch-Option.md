@@ -8,13 +8,13 @@ it is also possible to use it as Steam Launch Option
 
 To do so, just add it to your Steam Game Launch Option command line like this:
 
-`stl %command%`
+`steamtinkerlaunch %command%`
 
 ![Steam-Launch-Option](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Launch-Option.gif)
 
-**For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use stl with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
+**For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use steamtinkerlaunch with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
 
 When using the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option),
-- the proton version used is always the one configured in Steam directly, so stl interal proton versions are ignored
+- the proton version used is always the one configured in Steam directly, so steamtinkerlaunch interal proton versions are ignored
 - the [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime) can be en/disabled *(better than before)*
 - the [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper) command can be en/disabled

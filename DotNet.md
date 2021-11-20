@@ -9,7 +9,7 @@ and all custom Proton versions (Proton-GE, Proton-tkg) with a new enough wine ve
 as they all do use wine staging which doesn't install dotnet48 correctly as well.
 
 Using vanilla wine 6.16 and 6.17 _(6.18 has a [blocking bug](https://github.com/frostworx/steamtinkerlaunch/issues/312) at the time of writing - 2021.10)_ f.e. from [Kron4ek](https://github.com/Kron4ek/Wine-Builds)
-do install dotnet48 correctly, but don't use the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser), but the regular linux user and therefore is at least no solution for **stl**.
+do install dotnet48 correctly, but don't use the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser), but the regular linux user and therefore is at least no solution for **steamtinkerlaunch**.
 
 The only options I currently see are
 - wait for official proton wine version >=6.6

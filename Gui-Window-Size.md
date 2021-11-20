@@ -1,14 +1,14 @@
 # [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size)
 
-When `SAVESETSIZE` is enabled in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu))* *(by default it is)* resolution changes of every **stl** window are automatically saved
+When `SAVESETSIZE` is enabled in the [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config) *(f.e. via [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu))* *(by default it is)* resolution changes of every **steamtinkerlaunch** window are automatically saved
 when the corresponding window is closed. This function requires xwininfo to work.
 The config files are either used globally or per game, depending on the configuration:
 If `USEGENGUICFG` is disabled, the window sizes are stored per game into `$STLGUIDIR/${SCREENRES}/${AID}/$WINDOWTITLE.conf`
 using `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` as template,
 if `USEGENGUICFG` is enabled only `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` is used.
 
-If the template config `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` is not available yet as well, **stl** checks if it has an own systemwide
-template in `/usr/share/stl/guicfgs/${SCREENRES}/template/$WINDOWTITLE.conf`.
+If the template config `$STLGUIDIR/${SCREENRES}/template/$WINDOWTITLE.conf` is not available yet as well, **steamtinkerlaunch** checks if it has an own systemwide
+template in `/usr/share/steamtinkerlaunch/guicfgs/${SCREENRES}/template/$WINDOWTITLE.conf`.
 If that is missing too, a basic initial window size is *guessed* based on the current screen resolution.
 As the user-customized size is stored at once, this should me more than enough.
 

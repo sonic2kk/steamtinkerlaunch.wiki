@@ -12,7 +12,7 @@ Alternatively `AUTOCONTY` can also be enabled, by simply dropping a game into th
 
 If Conty is enabled either way, the `conty.sh` executable will be searched in this order:
 - `CUSTCONTY` - A variable pointing to an absolute path to a `conty.sh` executable *(can be set in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu) or in the 'requester' described below)*
-- `$CONTYDLDIR/$CONTY` (usually resolves to `~/.config/stl/downloads/conty/conty.sh`) *(this is the place where stl autodownloads the executable - see 'requester' below)*
+- `$CONTYDLDIR/$CONTY` (usually resolves to `~/.config/steamtinkerlaunch/downloads/conty/conty.sh`) *(this is the place where steamtinkerlaunch autodownloads the executable - see 'requester' below)*
 - in `$PATH` *(`conty.sh` in `$PATH` will be used)*
 
 requester:
