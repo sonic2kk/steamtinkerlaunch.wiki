@@ -10,7 +10,7 @@ MangoHud configuration options in **steamtinkerlaunch**:
 If enabling `USEMANGOHUDSTLCFG` _("MangoHud config" in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))_
 **steamtinkerlaunch** uses `$MHIC` _(`~/.config/steamtinkerlaunch/mangohud/id/$SteamAppId.conf`)_ as MangoHud config.
 
-if `$MHIC` is not found, **steamtinkerlaunch** will use `$MAHUTMPL` _(`~/.config/steamtinkerlaunch/mangohud/mangohud-stl-template.conf`)_ as template for `$MHIC`
+if `$MHIC` is not found, **steamtinkerlaunch** will use `$MAHUTMPL` _(`~/.config/steamtinkerlaunch/mangohud/mangohud-steamtinkerlaunch-template.conf`)_ as template for `$MHIC`
 if the steamtinkerlaunch template can't be found as well, steamtinkerlaunch uses the upstream `/usr/share/doc/mangohud/MangoHud.conf.example` as template
 
 - on initial `$MAHUTMPL` creation, the MangoHud logfile `output_folder` will be automatically set to `/.config/steamtinkerlaunch/logs/mangohud/id/XXX`.
