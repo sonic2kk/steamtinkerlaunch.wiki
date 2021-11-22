@@ -25,7 +25,8 @@
   - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty)
 - **migrated the main executable stl to steamtinkerlaunch (see (here)[https://github.com/frostworx/steamtinkerlaunch/issues/350])**
-   
+- better logging
+
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**
 - **added option to easily [delete the compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) on game launch, so Steam recreates an updated fresh one**
