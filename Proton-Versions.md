@@ -39,9 +39,6 @@ and an optional "proton version name" can be entered in a separate field.
 Using the variable `WANTPROTON` in configs and tweaks it is possible to automatically request a specific proton version to be used with the corresponding game.
 If `AUTOPULLPROTON` is enabled *(it is by default)* **steamtinkerlaunch** will automatically download the specific proton version and install it.
 
-###### One time Proton version
-To quickly choose a different Proton version than the configured one for one game run see [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton)
-
 ###### Switching the Proton version for all games using **steamtinkerlaunch**
 This can be simply done via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line).
 **Example:*

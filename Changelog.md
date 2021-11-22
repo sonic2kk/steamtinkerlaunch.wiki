@@ -26,6 +26,7 @@
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty)
 - **migrated the main executable stl to steamtinkerlaunch (see (here)[https://github.com/frostworx/steamtinkerlaunch/issues/350])**
 - better logging
+- removed the One-Time-Proton function
 
 ## Changes in "7.0 - Upgrayedd"
 - **added [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer) support**

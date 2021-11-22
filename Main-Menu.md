@@ -3,7 +3,7 @@
 The Main Menu is the central menu.
 From where all other submenus can be reached directly or indirectly.
 
-Besides several infos about the current game on the top, the [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton) menu and the [Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) 
+Besides several infos about the current game on the top and the [Extra Buttons](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) 
 it *(currently)* has the following options *(main buttons)*:
 
 - **EXIT** - Exit the program. If started from Steam the game launch will be canceled as well

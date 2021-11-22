@@ -28,10 +28,6 @@ If the regular [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/
 - renamed *(with random backup suffix)* if it is a real directory and the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) does not match
 - re-created if it is already a symlink, but points to a [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) using a different [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions)
 
-The single-proton mode also works perfectly fine in combination with the mighty [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton).
-**When using this option switching between different proton versions can no longer harm a [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)**
-
-
 # global-proton
 
 This option works basically almost identical to the [single-proton](#single-proton), but the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
