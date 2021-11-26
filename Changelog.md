@@ -24,7 +24,7 @@
   - [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)
   - [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty)
-- **migrated the main executable stl to steamtinkerlaunch (see (here)[https://github.com/frostworx/steamtinkerlaunch/issues/350])**
+- **migrated the main executable stl to steamtinkerlaunch (see [here](https://github.com/frostworx/steamtinkerlaunch/issues/350))**
 - better logging
 - removed the One-Time-Proton function
 
