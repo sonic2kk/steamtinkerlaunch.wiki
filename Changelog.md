@@ -2,6 +2,8 @@
 
 ## Changes in git master
 - added support for [CheatEngine](https://github.com/cheat-engine/cheat-engine) **7.2** using the wayback machine - thanks @SaifRushdHadad for the contribution!
+- fixed usage of multiple DXVK options and added DXVK_SCALE option
+- several minor fixes
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
