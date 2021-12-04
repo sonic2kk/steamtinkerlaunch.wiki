@@ -4,6 +4,7 @@
 - added support for [CheatEngine](https://github.com/cheat-engine/cheat-engine) **7.2** using the wayback machine - thanks @SaifRushdHadad for the contribution!
 - fixed usage of multiple DXVK options and added DXVK_SCALE option
 - several minor fixes
+- added support for [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis)
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex

@@ -32,6 +32,7 @@ where some category files are already preconfigured *(list might not always be u
 - **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **steamtinkerlaunch** internal MangoHud config
 - **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
 - **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
+- **PEV** use all supported [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis) tools on the game exe
 - **Regedit** the [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) can be edited on game start easily
 - **ReShade** game is started automatically using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 - **ReShadeVR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
