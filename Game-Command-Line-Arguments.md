@@ -21,7 +21,7 @@ as `SLOARGS` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/w
 To enable the "unlock" mode, the option `SORTGARGS` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) needs to be enabled.
 The option can also be activated via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
 
-By default is is disabled, as the function needs further testing.
+By default this is disabled, as the function needs further testing.
 For example if Steam offers an option menu when starting a game, it likely has multiple different arguments.
 **steamtinkerlaunch** only reads the first one found, in which case it might be possible that it falsely categorized as `SLOARGS` argument,
 in which case the argument could not be disabled.
