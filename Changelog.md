@@ -8,7 +8,8 @@
 - existing gameconfig retrieve their missing options now from the [default config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Default-Config) when being updated
   _(so not only it is created from scratch)_
 - added a checksum check for already downloaded Proton archives where available
-  
+- hide the annoying wget-1.21.2 `SSL_INIT` [stderr bug](https://savannah.gnu.org/bugs/?61125)
+ 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
 - **added support for [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen)** - thx @undeadbydawn for testing
