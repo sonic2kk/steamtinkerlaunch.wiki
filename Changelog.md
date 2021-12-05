@@ -7,6 +7,7 @@
 - added support for [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis)
 - existing gameconfig retrieve their missing options now from the [default config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Default-Config) when being updated
   _(so not only it is created from scratch)_
+- added a checksum check for already downloaded Proton archives where available
   
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
