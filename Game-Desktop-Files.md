@@ -9,7 +9,7 @@ Those Desktop-Files are [auto-generated Game Data](https://github.com/frostworx/
 
 ## real Desktop Files:
 
-When the tool [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo) is available, **steamtinkerlaunch** searches the game icon hashname *(in [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo))*,
+**steamtinkerlaunch** searches the game icon hashname *(in [Appinfo](https://github.com/frostworx/steamtinkerlaunch/wiki/Appinfo))*,
 extracts/converts the corresponding [game icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) and creates an internally *(functional, but unused)* desktop file
 in `STLIDFD` *(`~/.config/steamtinkerlaunch/games/desktopfiles/` as [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID).desktop)*
 - when starting a game
