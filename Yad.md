@@ -45,9 +45,9 @@ Valid parameters for `<YAD>` in `steamtinkerlaunch yad <YAD>` are:
 - an absolute path to custom binary _(f.e `steamtinkerlaunch yad /path/to/custom/yad`)_
 - `conty` _(so simply `steamtinkerlaunch yad conty`_) .If not found the latest [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) release will be downloaded automatically and a yad symlink pointing to it will be defined as yad  **huge download**
 
-~~- `ai` or `appimage` _(so simply `steamtinkerlaunch yad ai` or `steamtinkerlaunch yad appimage`)_ If not found @kadogos appimage from [here](https://github.com/frostworx/steamtinkerlaunch/issues/119#issuecomment-717888312) will be downloaded and defined as yad binary automatically)_ **small download**
-~~_(I found out indirectly that this appimage doesn't exit properly, ymmv)_~~
-**Unfortunately that old appimage is broken meanwhile and therefore no longer is an option**
-**help welcome!**
+~~- `ai` or `appimage` _(so simply `steamtinkerlaunch yad ai` or `steamtinkerlaunch yad appimage`)_ If not found an appimage will be downloaded from [here](https://github.com/frostworx/steamtinkerlaunch-tweaks/tags)_
+
+**The yad (10.90 (GTK+ 3.24.30)) appimage was built on Arch Linux using https://github.com/kadogo/easy-builder _(the author initially contributed the first yad appimage used in steamtinkerlaunch)_
+The built yad has built-in support for WebKit, so the appimage is pretty big.
+I won't be able to support and/or maintain custom appimages, so you're welcome to help here!**
   
-If you have no own custom yad binary, and not planning to use [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) as 32bit container, probably simply using `steamtinkerlaunch yad ai` is the best option, although the used yad version is *(currently)* not up to date _(7.3)_
