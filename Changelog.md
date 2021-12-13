@@ -10,6 +10,7 @@
 - added a checksum check for already downloaded Proton archives where available
 - hide the annoying wget-1.21.2 `SSL_INIT` [stderr bug](https://savannah.gnu.org/bugs/?61125)
 - **added French translation by @tl-pierre** 
+- **added support for [self-rolled yad AppImage](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage) using yad 10.90**
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
