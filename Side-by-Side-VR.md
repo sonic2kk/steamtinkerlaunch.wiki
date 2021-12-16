@@ -31,6 +31,11 @@ The following games *(SteamAppid order)* with **built in** side-by-side mode are
 * [Shadow of the Tomb Raider: Definitive Edition](https://store.steampowered.com/app/750920)
 * [Crysis 3](https://store.steampowered.com/app/1282690)
 
+Those games have **built in** side-by-side mode as well, but I didn't test them under Linux _(thanks @bo3b for suggesting them)_
+* [Avatar](https://steamdb.info/app/33280/) _(removed from steam, so url points to steamdb.info )_
+* [Elite Dangerous](https://store.steampowered.com/app/359320) _(also has native VR mode)_
+
+
 Tweaks for above games are stored in the [system-wide](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Systemwide-Configuration) *(`GLOBALSBSTWEAKS`)*
 own ones are storeds in the [User Configurations](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#User-Configuration) *(`SBSTWEAKDIR`)*
 
