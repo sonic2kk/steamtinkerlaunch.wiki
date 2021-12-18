@@ -9,7 +9,7 @@ using innoextract if available or with wine as fallback.
 For the latter an own temporary [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) is created and removed after successful extraction of the CheatEngine directory.
 In both cases the productive directory is inside the `STLCEDIR` and is used from there without any active installation into the corresponding game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix).
 
-If the CheatEngine Installer Setup can't be found, ~~it will be downloaded automatically~~ *(see **INFO 1)** below)*
+If the CheatEngine Installer Setup can't be found, it will be downloaded automatically *(see **INFO 1)** below)*
 The CheatEngine Version `CHEATENGINEVERSION` and the corresponding md5sum `CHEATENGINEMD5SUM` can be found in the [global.conf](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config).
 
 Enabling CheatEngine is also possible by simply adding the game to the "CheatEngine" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
