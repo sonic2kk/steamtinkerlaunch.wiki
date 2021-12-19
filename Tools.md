@@ -11,6 +11,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
+* [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support): start a game directly with the gdb debugger
 * [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
