@@ -21,6 +21,8 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks): fix and/or unsymlink symlinks 
 * [Proton KillSwitch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch): easily stop gracefully any proton game
 * [Compatdata Delete](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete): easily delete the compatdata on game launch, so Steam recreates an updated fresh one
+* [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS): easily enable all options required for DLSS at once or separately
+* [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing): easily enable all options required for Raytracing at once or separately
 
 Also category related but available as [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu):
 
@@ -34,6 +36,9 @@ Also category related but located in a different category internally:
 
 - in [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools):
   * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+
+-  [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d): easily configure all available vkd3d-proton options 
+
 
 
 Also category related but only available manually:

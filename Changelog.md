@@ -13,7 +13,9 @@
 - **added more options for using [Yad AppImages](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#AppImage)**
 - **added initial support for debugging with [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support)**
 - several minor fixes
-
+- **added support for [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS)**
+- **added support for [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing)**
+- **added all [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d) configuration options**
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex

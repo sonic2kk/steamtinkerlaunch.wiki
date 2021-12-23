@@ -21,11 +21,13 @@ where some category files are already preconfigured *(list might not always be u
 - **BlockInternet** game is started with access to the internet blocked [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet)
 - **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
 - **Conty** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
+- **DLSS** [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS) enable all required options required for DLSS
 - **DelCompat** [delete compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) before game launch
 - **Dependencies** game is automatically started with the debugging tool [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program)
 - **DOSBox** game is started automatically with linux native dosbox provided by [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron)
 - **FSR** the game is started with enabled FidelityFX SuperResolution ([FSR]([Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR))) support
 - **FWS** the game is started automatically with [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) support
+- **GDB** game is started automatically with the debugger [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support)
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
 - **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
@@ -33,6 +35,7 @@ where some category files are already preconfigured *(list might not always be u
 - **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
 - **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
 - **PEV** use all supported [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis) tools on the game exe
+- **Raytracing** enable automatically all options required for [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing)
 - **Regedit** the [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) can be edited on game start easily
 - **ReShade** game is started automatically using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 - **ReShadeVR** game is started automatically in [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) mode using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)

@@ -105,6 +105,10 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks): fix and/or unsymlink symlinks 
 * [Proton KillSwitch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch): easily stop gracefully any proton game
 * [Compatdata Delete](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete): easily delete the compatdata on game launch, so Steam recreates an updated fresh one
+* [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS): easily enable all options required for DLSS at once or separately
+* [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing): easily enable all options required for Raytracing at once or separately
+
+### [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d): easily configure all available vkd3d-proton options 
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader)
   *(multiple configurations options for downloading/installing/updatingmanaging shaders)*
