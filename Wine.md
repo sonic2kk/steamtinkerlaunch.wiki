@@ -14,6 +14,9 @@ see also:
 * [Registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry): auto apply registry files
 * [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix): short explanation
 * [Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR): FidelityFX SuperResolution (FSR) support
+* [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet): Install dotnet48 easily
+* [Wine-Virtual-Desktop](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Virtual-Desktop): configure a virtual desktop easily
+
 
 and of course all [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) configuration options
 which particilarly have the same settings for obvious reasons.

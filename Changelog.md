@@ -26,6 +26,7 @@
 - added [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) command line options and [Command Line option ](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) to test it
 - removed helper function for stl->steamtinkerlaunch transition 
 - **improved [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) toggling**
+- **added option to configure the resolution of the [Wine-Virtual-Desktop](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Virtual-Desktop)**
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
