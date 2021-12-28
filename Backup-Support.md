@@ -42,4 +42,3 @@ The following modes are available
                                                  *(likely nobody wants this, but offering it to cover almost every constellation)*
 * "restore-if-dst-is-empty"					:   Automatically restore, if `dst` doesn't have any files
                                                  *(apparently the safest option to auto-recover old configs for a clean [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix))*
-												 This mode is automatically used when using the `REDIRSTEAMUSER` mode with [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect)

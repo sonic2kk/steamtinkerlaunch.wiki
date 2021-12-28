@@ -21,7 +21,4 @@ where the restore trigger is customizable.
 
 Using the latter option it is possible to use one single `steamuser` directory for all [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) games together
 
-Both [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect) modes have a specific `REDIRSTEAMUSER` option, which can be either set to
-[symlink](#symlink) or [restore-backup](#restore-backup) - see [SteamUser-Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect#SteamUser-Redirect)
-
 For other Symlink Options see [Symlinks](https://github.com/frostworx/steamtinkerlaunch/wiki/Symlinks)
