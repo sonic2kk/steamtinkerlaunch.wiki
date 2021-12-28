@@ -1,14 +1,14 @@
 # [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 
 **steamtinkerlaunch** has a built in shader management with the following features:
-- [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select Shader repositories
+- [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select used Shader repositories
 
 - Shader Selection Menu
-  - all available Shaders , which are not inside a blocked repo *(see [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories))* are automatically listed
-  - all Shaders already installed in the current game directory are checked
-  - all checked Shaders will be installed into the current game directory
-  - all unchecked Shaders will be removed from the current game directory
-  - all installed Shaders which belong to a blocked repo *(see [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories))* are removed automatically
+  - all available shaders repos are automatically listed
+  - all shaders repos already installed in the current game directory are checked
+  - all checked shaders repos will be installed into the current game directory using symlinks
+  - all unchecked shaders repos will be removed from the current game directory using symlinks
+  - all installed shaders repos which belong to a blocked repo *(see [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories))* are removed automatically
   - The Shader Selection Menu can be started
     - via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(with any directory as destination path)_
     - directly from the [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)

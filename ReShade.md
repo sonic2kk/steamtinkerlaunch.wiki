@@ -16,14 +16,8 @@ of course you can install all files manually as well. make sure to rename all fi
 The required architecture is autodetected from the game.exe and the matching files are copied from `RESHADESRCDIR` into the selected game dir
 both downloadfiles and basic configuration were taken from [r/linux_gaming](https://www.reddit.com/r/linux_gaming/comments/b2hi3g/reshade_working_in_wine_43) 
 
-If `USERESHADE` is disabled and the corresponding game is started, the previously installed ReShade dll will be renamed, so ReShade is disabled when the game starts.
-When `USERESHADE` is re-enabled the renamed dll will be re-activated.
-
-##### ReShade-Presets
-Available ReShade Presets can be selected via Dropdown Menu in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) per game,
-to automatically create a default ReShade configuration on the first launch.
-
-The bundled minimal SuperDepth3D_VR ReShade Preset is automatically used when [SBSVRRS](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) *(f.e. via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))* is enabled
+If `USERESHADE` is disabled and the corresponding game is started, all previously installed ReShade files will be renamed, so ReShade is disabled when the game starts.
+When `USERESHADE` is re-enabled the renamed files will be re-activated.
 
 ##### ReShade-Auto-Update
 With `RESHADEUPDATE` being enabled *(per game)* in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)

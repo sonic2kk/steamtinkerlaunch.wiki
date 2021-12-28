@@ -18,10 +18,12 @@ A Shader-Repositories Dialog can be opened via
 Here all  available Shader repositories are listed with
 url, name, author and description and can be en- and disabled using the checkbox.
 
-When a repo is disabled *(so unchecked)*
+When a repo is disabled/blocked *(so unchecked)*
 - it is not downloaded/updated at all
-- its shaders are excluded from the list of available shaders in the [Game Shaders Dialog](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
+- its shaders are not installed for a game, even when enabled in the [Game Shaders Dialog](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 - its shaders are automatically removed from a game-installation when using the [Game Shaders Dialog](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 - it is listed in the `repoblocklist.txt` *(in `STLSHADDIR`)*
+
+repos can be also (un)blocked via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 
 ![Shader-Repositories dialog](https://github.com/frostworx/repo-assets/blob/master/pics/Shader-Repositories.jpg)

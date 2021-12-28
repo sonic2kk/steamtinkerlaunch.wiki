@@ -16,6 +16,16 @@
 - **added support for [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS)**
 - **added support for [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing)**
 - **added all [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d) configuration options**
+- recheck configured [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) path to see if it changed
+- removed unused and confusing ReShade preset functions
+- **rewrote [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)**
+  - now whole shader repos can be en/de activated per game
+  - shaders and textures are no longer copied but symlinked
+  - shaders are installed into an own reshade-shaders subdirectory in the game dir
+  - shader repos can be (de-)activated from [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
+- added [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) command line options and [Command Line option ](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) to test it
+- removed helper function for stl->steamtinkerlaunch transition 
+- **improved [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) toggling**
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
