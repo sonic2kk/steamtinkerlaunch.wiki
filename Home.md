@@ -108,7 +108,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS): easily enable all options required for DLSS at once or separately
 * [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing): easily enable all options required for Raytracing at once or separately
 
-### [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d): easily configure all available vkd3d-proton options 
+### [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d)
 
 ### [Shader](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader)
   *(multiple configurations options for downloading/installing/updatingmanaging shaders)*
