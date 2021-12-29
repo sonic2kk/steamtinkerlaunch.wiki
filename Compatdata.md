@@ -6,5 +6,8 @@ It can be found in the "compatdata" directory in the steam library besides the "
 
 Proton uses the variable `STEAM_COMPAT_DATA_PATH` for this directory.
 
-**steamtinkerlaunch** offers an easy option to [Recreate Proton compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix)
+Possible breakage of a compatdata directory can be circumvented by using a [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect) option
+With a 2nd [Compatdata Redirect](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Redirect) option it s also possible to use one compatdata for multiple games.
+
+**steamtinkerlaunch** also offers an easy option to [Recreate Proton compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup#re-create-compatdata-and-wineprefix)
 or simply [delete it](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete)
