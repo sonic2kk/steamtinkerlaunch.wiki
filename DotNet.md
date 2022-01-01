@@ -20,3 +20,6 @@ I uploaded a self-rolled _(using TKG)_ proton without staging `wine-6.17.r0.ga85
 which installs dotnet48 correctly _(no changes were made to the original source code)_.
 Using this as default dotnet proton version for [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) and possibly also [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 until official proton doesn't work.
+[This upstream warning](https://github.com/Frogging-Family/wine-tkg-git/releases/tag/6.17.r0.g5f19a815) also applies for this custom build,
+so if it doesn't work on your system, you need to compile it yourself.
+
