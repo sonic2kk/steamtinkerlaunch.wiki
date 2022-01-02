@@ -18,7 +18,7 @@ or by adding the game to a `SpecialK` [Steam Category](https://github.com/frostw
 
 # Features
 When SpecialK is enabled for a game, **steamtinkerlaunch** will
-- download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` _(!=`discord` - see above)_ if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
+- download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` _(!=`discord` - see below)_ if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
 - determine the architecture of the game exe
 - download/update the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) if required
 - read the Render Api used by the game from above List
@@ -41,7 +41,7 @@ _(looks like all games from the [Compatibility List](https://www.pcgamingwiki.co
 - `stable` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
 - `test` _(automatically downloadable, but doesn't work via Proton currently - see **DISABLED** below)_
 - `old` _(automatically downloadable, pretty ancient, but works via Proton. This version is used by default, but **steamtinkerlaunch** automatically switches to `discord` if that is available)_
-- `discord` _(not automatically downloadable, needs to be manually downloaded from SpecialK discord and placed into `~/.config/steamtinkerlaunch/downloads/specialk/discord/SpecialK.7z`)_
+- `discord` _(not automatically downloadable, needs to be manually downloaded from SpecialK discord and placed into `~/.config/steamtinkerlaunch/downloads/specialk/discord/` - either as `SpecialK.7z` or `Special_K.7z`)_
 
 ## stable and test Version
 **DISABLED**, because both `stable` and `test` need _(at least)_ this missing function:
@@ -64,7 +64,8 @@ both `32-bit` games did not work:
 ## discord Version
 **recommended version**
 The newest SpecialK version can only be found on the SpecialK discord channel and therefore needs to be installed manually
-to `~/.config/steamtinkerlaunch/downloads/specialk/discord/SpecialK.7z` when using `discord`
+to `~/.config/steamtinkerlaunch/downloads/specialk/discord/SpecialK.7z` when using `discord`.
+Upstream calls the archive `Special_K.7z` since mid 2021.11, **steamtinkerlaunch** should find and prefer archives with that name automatically.
 When found there it is used automatically, no matter which Version is currently configured for the game.
 This version does work, as it has a `UsingWINE` configuration option, which disables all non-working functions automatically.
 **steamtinkerlaunch** auto-enables the `UsingWINE` configuration option.
