@@ -29,6 +29,7 @@
 - **added option to configure the resolution of the [Wine-Virtual-Desktop](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Virtual-Desktop)**
 - **fix symlinks not generating when steamlibrary has spaces or the target directories are also links by @MattSturgeon**
 - some [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) enhancements
+- **added [Standalone-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Launcher) support for non-steam linux and windows games**
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex
