@@ -48,3 +48,6 @@ The gui has the following options for this:
   Optional game command line parameters for above exe
 * **Run Game**
   A checkbox. If unchecked the changes made are simply saved into the config without actually starting the game when pressing **RUN**
+
+See also [Standalone-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Launcher)
+for a similar solution.

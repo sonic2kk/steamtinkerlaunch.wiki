@@ -4,8 +4,8 @@
 - added support for [CheatEngine](https://github.com/cheat-engine/cheat-engine) **7.2** using the wayback machine - thanks @SaifRushdHadad for the contribution!
 - fixed usage of multiple DXVK options and added DXVK_SCALE option
 - added support for [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis)
-- existing gameconfig retrieve their missing options now from the [default config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Default-Config) when being updated
-  _(so not only it is created from scratch)_
+- existing gameconfigs retrieve their missing options now from the [default config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Default-Config) when being updated
+  _(so not only if is created from scratch)_
 - added a checksum check for already downloaded Proton archives where available
 - hide the annoying wget-1.21.2 `SSL_INIT` [stderr bug](https://savannah.gnu.org/bugs/?61125)
 - **added French translation by @tl-pierre** 
