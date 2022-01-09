@@ -37,6 +37,16 @@ When starting **steamtinkerlaunch** like
 `steamtinkerlaunch play gui`
 a menu opens where any previously added standalone game can be easily picked and started with one click.
 
+## editor
+When starting **steamtinkerlaunch** like
+`steamtinkerlaunch play ed [AppID or title]`
+a menu opens where the following parameters can be changed for an already installed game:
+
+- Game executable
+- Game name
+- Keep game name
+- Compatdata dir
+- Game Icon
 
 See also [Standalone-Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Proton)
 for a similar solution.
