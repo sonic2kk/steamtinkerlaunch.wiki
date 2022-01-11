@@ -1,5 +1,7 @@
 # [Standalone-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Launcher)
 
+**barely tested**
+
 **steamtinkerlaunch** can be used to start any linux or windows program completely standalone without using Steam at all.
 Every game uses its own configuration files and has all features available like a regular Steam game.
 As usual the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) opens before the actual program launch.
@@ -7,6 +9,7 @@ As usual the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wik
 The "unique" AppID used always has 12 digits, where start and stop always is '99'
 and the remaining 8 digits in the middle are generated from the filename of the executable used
 _(appending '1' when the name is to short)_
+
 
 Launching any program through **steamtinkerlaunch** is easy
 and can be done via [command line](#command-line) or via [gui](#gui)
