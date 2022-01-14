@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in git master
+## Changes in "9.0 - Lionheart"
 - added support for [CheatEngine](https://github.com/cheat-engine/cheat-engine) **7.2** using the wayback machine - thanks @SaifRushdHadad for the contribution!
 - fixed usage of multiple DXVK options and added DXVK_SCALE option
 - added support for [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis)
@@ -14,11 +14,11 @@
 - **added initial support for debugging with [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support)**
 - several minor fixes
 - **added support for [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS)**
-- **added support for [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing)**
+- **added support for [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing)** - thx @Bananaman for testing DLSS+Raytracing
 - **added all [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d) configuration options**
 - recheck configured [Yad](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) path to see if it changed
 - removed unused and confusing ReShade preset functions
-- **rewrote [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)**
+- **rewrote [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)** - thx @Bananaman for testing
   - now whole shader repos can be en/de activated per game
   - shaders and textures are no longer copied but symlinked
   - shaders are installed into an own reshade-shaders subdirectory in the game dir
@@ -31,6 +31,7 @@
 - some [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) enhancements
 - **added [Standalone-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Launcher) support for non-steam linux and windows games**
 - updated Polish translation by @Faalagorn
+- replace real config paths with placeholders in all configs
 
 ## Changes in "8.0 - Green fryDay 🥶"
 - added options to enable winecfg and winetricks for Vortex

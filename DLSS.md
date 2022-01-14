@@ -11,3 +11,7 @@ all options required for DLSS are enabled automatically.
 
 Also check [Raytracing](https://github.com/frostworx/steamtinkerlaunch/wiki/Raytracing) _(works on Nvidia and AMD)_
 
+Test result by @Bananaman _([via](https://github.com/frostworx/steamtinkerlaunch/issues/384#issuecomment-1012284661))_
+
+- Without setting anything in SteamTinkerLaunch: I do not see DLSS in game.
+- Enabled "Use DLSS" checkbox (I didn't enable "Use NVAPI"): DLSS is visible in the game and I can use it. I confirm that it works. When I set it to lowest quality I got a very blurry image, and when I set it to max quality I got a sharp image.

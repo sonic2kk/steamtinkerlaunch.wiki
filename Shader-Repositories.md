@@ -27,3 +27,13 @@ When a repo is disabled/blocked *(so unchecked)*
 repos can be also (un)blocked via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
 
 ![Shader-Repositories dialog](https://github.com/frostworx/repo-assets/blob/master/pics/Shader-Repositories.jpg)
+
+@Bananaman [wrote](https://github.com/frostworx/steamtinkerlaunch/issues/383#issuecomment-1012466312):
+
+the most "essential" shader collections are:
+
+- `reshade-shaders`: This is the core set of utility-shaders, mainly used to get the "DisplayDepth" debugging effect to ensure that depth buffer is read correctly. Lots of effects use the depth buffer. This is a must-have.
+- `quint`: This is the best shader collection of them all. The man is a genius and created highly optimized must-have shaders such as Lightroom. Everyone uses these. https://github.com/martymcmodding/qUINT/
+- `prod80 reshade repository`: Another genius, this guy has a ton of high quality effects for various special effects, color grading, etc.
+- `shaders (brussell1)`: Mainly used for his "EyeAdaptation" shader which is able to brighten or darken a scene based on how light it is. Very useful when creating shaders that end up darkening some areas too much, then you can simply brighten just the dark rooms with this shader.
+- `astrayfx`: These are pretty good, especially his "RadiantGI" which is basically a freeware version of the same techniques used in the popular Patreon "raytracing" shader. It's not the exact same result, but it's good. It's the same guy that made the depth3d filters, and I've talked to him a few times on his discord. He's a nice guy.
