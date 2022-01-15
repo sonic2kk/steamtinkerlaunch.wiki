@@ -23,7 +23,7 @@
   - shaders and textures are no longer copied but symlinked
   - shaders are installed into an own reshade-shaders subdirectory in the game dir
   - shader repos can be (de-)activated from [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line)
-- added [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) command line options and [Command Line option ](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) to test it
+- added [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) command line options and [Command Line option](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) to test it
 - removed helper function for stl->steamtinkerlaunch transition 
 - **improved [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) toggling**
 - **added option to configure the resolution of the [Wine-Virtual-Desktop](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Virtual-Desktop)**
