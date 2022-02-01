@@ -1,5 +1,12 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in git-master
+- add app name to default notifier - thanks @sonic2kk for the contribution!
+- bump ReShade to v5.0
+
+## Changes in "9.0.1"
+- internal version bump...
+
 ## Changes in "9.0 - Lionheart"
 - added support for [CheatEngine](https://github.com/cheat-engine/cheat-engine) **7.2** using the wayback machine - thanks @SaifRushdHadad for the contribution!
 - fixed usage of multiple DXVK options and added DXVK_SCALE option
