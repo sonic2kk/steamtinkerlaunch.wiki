@@ -4,6 +4,7 @@
 - add app name to default notifier - thanks @sonic2kk for the contribution!
 - bump ReShade to v5.0
 - french translation update by @tl-pierre
+- polish translation update by @Faalagorn
 
 ## Changes in "9.0.1"
 - internal version bump...
