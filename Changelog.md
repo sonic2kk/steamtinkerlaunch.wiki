@@ -5,6 +5,7 @@
 - bump ReShade to v5.0
 - french translation update by @tl-pierre
 - polish translation update by @Faalagorn
+- fix a possible duplicate waitforexitandrun
 
 ## Changes in "9.0.1"
 - internal version bump...
