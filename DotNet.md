@@ -23,3 +23,7 @@ until official proton doesn't work.
 [This upstream warning](https://github.com/Frogging-Family/wine-tkg-git/releases/tag/6.17.r0.g5f19a815) also applies for this custom build,
 so if it doesn't work on your system, you need to compile it yourself.
 
+Update 2022.02:
+Installation seemed to work fine using Proton-7.2-GE-2, the dotnet installation _(mscorsvw.exe)_ caused a coredump though.
+Anyway the installed dotnet/vortex combo seems to work, all [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) compatible installed games were added as expected as well. haven't started any game or mod.
+Default USEVORTEXPROTON will remain Proton-6.17-STL-1 anyway for now _(see #393)_
