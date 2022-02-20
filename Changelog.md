@@ -6,7 +6,8 @@
 - french translation update by @tl-pierre
 - polish translation update by @Faalagorn
 - fix a possible duplicate waitforexitandrun
-- initial fix for vortex mod installpath issues - f.e. for Fallout New Vegas, SkyrimSE, others
+- multiple fixes for vortex mod installpath issues - f.e. for Fallout New Vegas, SkyrimSE, others
+- added game fixes for Giana Sisters games (223220) and (246960)'
 
 ## Changes in "9.0.1"
 - internal version bump...
