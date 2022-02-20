@@ -45,3 +45,5 @@ before and can be reactivated by using an older steam depot using DepotDownloade
   *(`dotnet DepotDownloader.dll -app 1506640 -depot 1506641 -manifest  2972482185570779622 -username XXX -password YYY`)*
   *(injection works and in game vr view is correct - keyboard input didn't react anymore after enabling VR - probably can be resetted with an other ue4 command?)*
 - more?
+
+_(as of lack of feedback, I probably won't update above list, but if you read this, you might be interested in the [steam curator 'Can I VR it'](https://store.steampowered.com/curator/34439254-Can-I-VR-it/))_
