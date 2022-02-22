@@ -8,6 +8,7 @@
 - fix a possible duplicate waitforexitandrun
 - multiple fixes for vortex mod installpath issues - f.e. for Fallout New Vegas, SkyrimSE, others
 - added game fixes for Giana Sisters games (223220) and (246960)
+- enhanced SteamGridDB downloads by @Lucki
 
 ## Changes in "9.0.1"
 - internal version bump...
