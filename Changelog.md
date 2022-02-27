@@ -9,6 +9,9 @@
 - multiple fixes for vortex mod installpath issues - f.e. for Fallout New Vegas, SkyrimSE, others
 - added game fixes for Giana Sisters games (223220) and (246960)
 - enhanced SteamGridDB downloads by @Lucki
+- fixed possible duplicates in listAppManifests, which could have causes several problems #422
+- launcher menu for installed games are no longer based on menus for steam tags #422
+- fixed ugly bug in createDesktopIconFile #422 - thx @wing798213 for testing
 
 ## Changes in "9.0.1"
 - internal version bump...
