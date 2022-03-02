@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in git-master
+## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
 - bump ReShade to v5.0
 - french translation update by @tl-pierre
