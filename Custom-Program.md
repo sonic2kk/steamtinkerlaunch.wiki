@@ -22,6 +22,8 @@ In the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu
 If only `USECUSTOMCMD` is enabled, but `CUSTOMCMD` is empty, a requester will open where a executable file can be selected.
 *(the selected file is automatically written into the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 
+_(of course this function does not guarantee that the selected program works correctly - it is up to the user to install dependencies and possibly debug this)_
+
 If string `CUSTOMCMD` can't be found as file in either `PATH`, in game dir or as absolute filepath the requester will open as well.
 
 See also [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run) for quickly starting a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) once
