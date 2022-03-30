@@ -5,9 +5,9 @@
 - the default FSR strength value is now 2 - thanks @sonic2kk
 - added Zink support - thanks @sonic2kk for testing
 - fixed Shader Repo window glitch
-- removed useless SteamDeck default window resolutions
+- removed useless Steam Deck default window resolutions
 - find renamed GE proton as compatibility tool
-- **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck) support**
+- **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!

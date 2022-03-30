@@ -1,29 +1,29 @@
-# [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
+# [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
 
 *The implementation is WIP and incomplete. Pretty much already works fine, but expect issues _(see incomplete #Issues)_*
 
 _(this wiki assumes steamtinkerlaunch is started directly from Steam. it might behave differently when started from Desktop)_
 
-**For SteamDeck related issues, suggestions, discussions please use this [extra Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272) or directly [this](https://github.com/frostworx/steamtinkerlaunch/pulls)**
+**For Steam Deck related issues, suggestions, discussions please use this [extra Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272) or directly [this](https://github.com/frostworx/steamtinkerlaunch/pulls)**
 _(for flatpak [this one](https://github.com/frostworx/steamtinkerlaunch/issues/27))_
 
 
 Installing steamtinkerlaunch and its dependencies _(or in fact anything)_ is not the best option, as it will be removed with upcoming "firmware" updates.
 One solution to circumvent this would be using flatpak _(if you're interested in contributing, please discuss [in this flatpak issue](https://github.com/frostworx/steamtinkerlaunch/issues/27))_.
-The alternative idea is, to use a special SteamDeck detect function, which automatically changes several configuration options required for the SteamDeck
+The alternative idea is, to use a special Steam Deck detect function, which automatically changes several configuration options required for the Steam Deck
 and also installs missing dependencies into a seperate directory within the home directory.
 Fortunately most hard-dependencies are already preinstalled in the official steamos installation, so just a few additional packages need to be installed.
 
 
-# How to install on SteamDeck
+# How to install on Steam Deck
 
 Simply download the main `steamtinkerlaunch` script and start it as deck `user`.
 _(the downloaded script can be removed afterwards, as it creates a new full installation itself - see below)_
 
 # Steam Deck Support Features
 
-The script will automatically configure everything required to make using `steamtinkerlaunch` a seamless experience on the SteamDeck, by automatically applying the following
-configurations when the running system is a SteamDeck _(simple grep for "steamdeck" in "/etc/os-release" for now)_:
+The script will automatically configure everything required to make using `steamtinkerlaunch` a seamless experience on the Steam Deck, by automatically applying the following
+configurations when the running system is a Steam Deck _(simple grep for "steamdeck" in "/etc/os-release" for now)_:
 
 - the script will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the steamtinkerlaunch` git project
 - _(for now)_ this installation will always be updated to the latest commit automatically on every `steamtinkerlaunch` launch
@@ -31,11 +31,11 @@ configurations when the running system is a SteamDeck _(simple grep for "steamde
   _(in fact this is currently only `wget`)_
 - yad, the main missing dependency, will be automatically installed from the default AppImage into `/home/deck/stl/deps/`
 - `steamtinkerlaunch` will be automatically added a "Steam Compatibility Tool" by using a symlink to the `steamtinkerlaunch` executable in the `/home/deck/stl/prefix/` directory
-- the default resolution for all steamtinkerlaunch windows without a resolution preset will be 1280x800 _(SteamDeck screen resolution)_
+- the default resolution for all steamtinkerlaunch windows without a resolution preset will be 1280x800 _(Steam Deck screen resolution)_
 - all notifiers are automatically disabled, they seem to conflict with Steam running
 - window-resolution functions are completely disabled, because they all have 1280x800
 - the `~/.config/gtk-3.0/gtk.css` will be automatically expanded with a bigger scrollbar on start and the change will be reverted on exit
-- some features might not be available at all on the SteamDeck(?)
+- some features might not be available at all on the Steam Deck(?)
 - some I forgot
 
 

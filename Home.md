@@ -123,7 +123,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 
 ### [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam)
   *(all settings which are directly related to Steam can be found here)*
-* [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck): Multiple settings optimized for the SteamDeck
+* [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck): Multiple settings optimized for the Steam Deck
 * [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
@@ -136,7 +136,6 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 * [SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
 * [SteamUserID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUserID)
-* [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck)
 * [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer): support for the Steam library categorizing tool
 
 ### [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools)
