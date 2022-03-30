@@ -47,6 +47,7 @@ where some category files are already preconfigured *(list might not always be u
 - **Wine** game is started using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support) instead of Proton
 - **Wineconsole** a [Wineconsole](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineconsole) is opened instead of the game
 - **x64dbg** game is started automatically with the debugger [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support)
+- **Zink** OpenGL game is started automatically using Zink [Zink](https://github.com/frostworx/steamtinkerlaunch/wiki/Zink)
 
 Multiple Category Configuration Files are possible, they are loaded one after another, with the last one overriding settings also found in the previous files.
 All settings which are also configured in `$STLGAMECFG` are overridden *(but not overwritten)*.

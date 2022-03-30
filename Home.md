@@ -123,7 +123,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 
 ### [Steam](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam)
   *(all settings which are directly related to Steam can be found here)*
-
+* [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamDeck): Multiple settings optimized for the SteamDeck
 * [SteamGridDB Support](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB): Add custom grids from SteamGridDB manually or automatically for one or all installed games
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
