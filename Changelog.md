@@ -9,6 +9,7 @@
 - find renamed GE proton as compatibility tool
 - **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
 - added FSR option to Gamescope - thanks @sonic2kk
+- added option for Nearest Neighbor filtering to Gamescope - thanks @sonic2kk
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
