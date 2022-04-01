@@ -23,7 +23,7 @@ _(the downloaded script can be removed afterwards, as it creates a new full inst
 
 # Steam Deck Support Features
 
-The script will automatically configure everything required to make using `steamtinkerlaunch` a seamless experience on the Steam Deck, by automatically applying the following
+`steamtinkerlaunch` will automatically configure everything required to make it a seamless experience on the Steam Deck, by automatically applying the following
 configurations when the running system is a Steam Deck _(simple grep for "steamdeck" in "/etc/os-release" for now)_:
 
 - the script will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the steamtinkerlaunch` git project
