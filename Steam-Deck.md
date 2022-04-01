@@ -26,7 +26,7 @@ _(the downloaded script can be removed afterwards, as it creates a new full inst
 `steamtinkerlaunch` will automatically configure everything required to make it a seamless experience on the Steam Deck, by automatically applying the following
 configurations when the running system is a Steam Deck _(simple grep for "steamdeck" in "/etc/os-release" for now)_:
 
-- the script will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the steamtinkerlaunch` git project
+- it will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the `steamtinkerlaunch` git project
 - _(for now)_ this installation will always be updated to the latest commit automatically on every `steamtinkerlaunch` launch
 - missing dependencies _(maybe also some optional)_ will be automatically downloaded and installed and extracted into `/home/deck/stl/deps/` and the `PATH` is expanded using it automatically
   _(in fact this is currently only `wget`)_
@@ -41,6 +41,8 @@ configurations when the running system is a Steam Deck _(simple grep for "steamd
 
 
 # Issues
+_(some are not steamtinkerlaunch related, but it is affected)_
+
 - not every function is working yet, some will be rewritten to be functional, some others might not be available at all _(mostly because of bigger missing dependencies)_
 - gamescope seems to have issues sometimes with multiple windows open - a rare jittering can occur then
 - I'm still looking for an option to seamlessly add joypad button controls for steamtinkerlaunch _(and revert those settings when steamtinkerlaunch closes)_
@@ -56,12 +58,12 @@ _(incomplete, not everything tested - to be filled, depending on reports)_
 
 
 # What works
-- most functions/features should work :)
+- most functions/features should just work
 
 # What does not work
-- Wiki # the yad appimage does not have webkit support
-- MO2 installation # see #Issues
-- gamescope functions are diabled, because it is already globally running
+- Wiki _(the yad appimage does not have webkit support)_
+- MO2 installation _(see #Issues)_
+- gamescope functions are disabled, because it is already globally running
 - the trayicon is not available
 - every optional feature which requires external, not available programs.
   missing external programs:
