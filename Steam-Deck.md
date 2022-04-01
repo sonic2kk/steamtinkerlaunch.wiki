@@ -8,7 +8,8 @@ _(this wiki assumes steamtinkerlaunch is started directly from Steam. it might b
 _(for flatpak [this one](https://github.com/frostworx/steamtinkerlaunch/issues/27))_
 
 
-Installing steamtinkerlaunch and its dependencies _(or in fact anything)_ is not the best option, as it will be removed with upcoming "firmware" updates.
+Installing steamtinkerlaunch and its dependencies _(or in fact anything)_ to the root filesystem is not the best option,
+as it will be removed with upcoming "firmware" updates.
 One solution to circumvent this would be using flatpak _(if you're interested in contributing, please discuss [in this flatpak issue](https://github.com/frostworx/steamtinkerlaunch/issues/27))_.
 The alternative idea is, to use a special Steam Deck detect function, which automatically changes several configuration options required for the Steam Deck
 and also installs missing dependencies into a seperate directory within the home directory.
