@@ -1,17 +1,19 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in master
-- change Integer Scaling flag to reflect updated gamescope code #435 - thanks @sonic2kk
-- the default FSR strength value is now 2 - thanks @sonic2kk
+- **multiple new gamescope features and options - thanks @sonic2kk for all of them!**
+  - change Integer Scaling flag to reflect updated gamescope code #435
+  - the default FSR strength value is now 2 
+  - added FSR option to Gamescope
+  - added option for Nearest Neighbor filtering to Gamescope
+  - added Gamescope FSR sharpness numberbox
 - added Zink support - thanks @sonic2kk for testing
 - fixed Shader Repo window glitch
 - removed useless Steam Deck default window resolutions
 - find renamed GE proton as compatibility tool
 - **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
-- added FSR option to Gamescope - thanks @sonic2kk
-- added option for Nearest Neighbor filtering to Gamescope - thanks @sonic2kk
 - get correct latest GE-Proton with two-digits 
- 
+
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
 - bump ReShade to v5.0
