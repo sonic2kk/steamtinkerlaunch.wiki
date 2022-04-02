@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in master
+## Changes in "next - Bagatelle"
 - **multiple new gamescope features and options - thanks @sonic2kk for all of them!**
   - change Integer Scaling flag to reflect updated gamescope code #435
   - the default FSR strength value is now 2 
