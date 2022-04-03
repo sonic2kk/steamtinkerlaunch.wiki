@@ -14,6 +14,7 @@
 - find renamed GE proton as compatibility tool
 - **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
 - get correct latest GE-Proton with two-digits 
+- polish translation update by @Faalagorn
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
