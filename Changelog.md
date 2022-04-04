@@ -8,7 +8,7 @@
   - added option for Nearest Neighbor filtering to Gamescope
   - added Gamescope FSR sharpness numberbox
   - added option for Steam integration with -e flag, for working around a Gamescope bug
-  - brand new [Gamescop wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
+  - brand new [Gamescope wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 - added Zink support - thanks @sonic2kk for testing
 - fixed Shader Repo window glitch
 - removed useless Steam Deck default window resolutions
