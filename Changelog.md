@@ -8,6 +8,7 @@
   - added option for Nearest Neighbor filtering to Gamescope
   - added Gamescope FSR sharpness numberbox
   - added option for Steam integration with -e flag, for working around a Gamescope bug
+  - brand new [Gamescop wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 - added Zink support - thanks @sonic2kk for testing
 - fixed Shader Repo window glitch
 - removed useless Steam Deck default window resolutions
@@ -15,6 +16,14 @@
 - **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
 - get correct latest GE-Proton with two-digits 
 - polish translation update by @Faalagorn
+- **multiple improvements for Mod Organizer 2 and Vortex**
+  - custom STL proton removed as requirement for installing DotNet
+  - several installer enhancements
+  - high speed MO2 auto installation/configuration
+    - DotNet is not even required for MO2 _(confirmation welcome)_ and therefore no longer installed
+    - MO2 can be optionally installed using innoextract _(used when installed)_
+  - both Vortex and Mod Organizer 2 install and auto-configure without any configuration on the Steam Deck
+- **added pretty solid, (_still WIP and undocumented)_ steam controller controls for Steam Deck**
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!

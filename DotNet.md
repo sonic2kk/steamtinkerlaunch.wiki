@@ -27,3 +27,8 @@ Update 2022.02:
 Installation seemed to work fine using Proton-7.2-GE-2, the dotnet installation _(mscorsvw.exe)_ caused a coredump though.
 Anyway the installed dotnet/vortex combo seems to work, all [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) compatible installed games were added as expected as well. haven't started any game or mod.
 Default USEVORTEXPROTON will remain Proton-6.17-STL-1 anyway for now _(see #393)_
+
+Update 2022.04:
+Installation seems to work fine using GE-Proton7-13 and Vortex using it seems to work as well.
+MO2 no longer seems to require DotNet at all.
+I'll leave this wiki for a while here, and either remove it completely later or cross it out for the future.

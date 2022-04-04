@@ -44,12 +44,10 @@ configurations when the running system is a Steam Deck _(simple grep for "steamd
 _(some are not steamtinkerlaunch related, but it is affected)_
 
 - not every function is working yet, some will be rewritten to be functional, some others might not be available at all _(mostly because of bigger missing dependencies)_
-- gamescope seems to have issues sometimes with multiple windows open - a rare jittering can occur then
-- I'm still looking for an option to seamlessly add joypad button controls for steamtinkerlaunch _(and revert those settings when steamtinkerlaunch closes)_
-- because of missing joypad functions steamtinkerlaunch needs to be controlled via touchpad currently
+- Steam Deck built-in gamescope seems to have issues sometimes with multiple windows open - a rare jittering can occur then
+- steamtinkerlaunch needs to be controlled via touchpad initially _(a working, but WIP and undocumented function which automatically maps controller settings is already incuded though)_
 - the steam touchpad sometimes is not recognized at the screen border (f.e. clicking a button at the bottom right is complicated/impossible)
-- sometimes a subwindow is openend behind the main settings window (looks randomly, so I assume it is caused by some double tab on the touchscreen). of course this window can't be accessed until the settinsg menu is open, because alt+tabing between multiple windows doesn't work
-- Vortex installation and start seems to work fine, MO2 installation does not work yet though using the same changes in the installer required(?) to also get the Vortex installation running
+- sometimes a subwindow is openend behind the main settings window (looks randomly, so I assume it is caused by some double tab on the touchscreen). of course this window can't be accessed until the settings menu is open, because alt+tabing between multiple windows doesn't work
 - steamtinkerlaunch usually uses system notifiers for status updates of (install) processes. As those do not work on the Steam Deck, it is currently impossible to know if an installation is still running or of it silently crashed _(ssh is your friend)_
   _(f.e. initially installing all shader repos requires its time (~3GB))_
 
@@ -62,7 +60,6 @@ _(incomplete, not everything tested - to be filled, depending on reports)_
 
 # What does not work
 - Wiki _(the yad appimage does not have webkit support)_
-- MO2 installation _(see #Issues)_
 - gamescope functions are disabled, because it is already globally running
 - the trayicon is not available
 - every optional feature which requires external, not available programs.
