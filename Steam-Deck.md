@@ -18,7 +18,7 @@ Fortunately most hard-dependencies are already preinstalled in the official stea
 
 # How to install on Steam Deck
 
-Simply download the main `steamtinkerlaunch` script and start it as deck `user`.
+Simply download the main `steamtinkerlaunch` script and start it as deck `user` _(ssh is fine, no need to switch to the desktop)_.
 _(the downloaded script can be removed afterwards, as it creates a new full installation itself - see below)_
 
 # Steam Deck Support Features
@@ -36,8 +36,55 @@ configurations when the running system is a Steam Deck _(simple grep for "steamd
 - all notifiers are automatically disabled, they seem to conflict with Steam running
 - window-resolution functions are completely disabled, because they all have 1280x800
 - the `~/.config/gtk-3.0/gtk.css` will be automatically expanded with a bigger scrollbar on start and the change will be reverted on exit
+- optionally enabled joypad/controller controls for the steamtinkerlaunch menus _(see ##Controller-Mapping below)_
 - some features might not be available at all on the Steam Deck(?)
-- some I forgot
+
+## Controller Mapping 
+
+`steamtinkerlaunch` optionally uses an unusual, but pretty fine working workaround to enable controller controls for its menus:
+By default it generates the config file `/home/deck/.config/steamtinkerlaunch/steamdeck.conf`
+with the default _(dummy)_ value `STLCTLID="31337"`
+
+This file is loaded on every game start on Steam Deck.
+When the value is default _(so `31337`)_ loading any controller configs is completely skipped and `steamtinkerlaunch` needs to be controlled via touchscreen.
+
+**while testing it was sometimes required to reset the controls manually via ssh. You should know how to do this on your own, in case something goes wrong!**
+
+The command line to load the controller mapping for a specific SteamAppId using steam is
+`steam steam://forceinputappid/$SteamAppId`
+
+to reset to the current default value use
+`steam steam://forceinputappid/0` _(doesn't seem to be needed here though)_
+
+to load the Steam Deck Interface controller mapping
+`steam steam://forceinputappid/769` _("ValveTestApp769")_
+
+To enable controller support, the user needs to replace the `31337` with a SteamAppID of their choice.
+The game for that SteamAppID needs to be owned, because it needs to a pseudo user configured controller mapping and ideally should be a game, which the user does not even play _(with joypad)_:
+
+The default local/user created controller mappings are stored under `/home/deck/.local/share/Steam/steamapps/common/Steam Controller Configs/$STEAMUSERID/config/$SteamAppID/controller_neptune.vdf`
+
+`steamtinkerlaunch` replaces that config file with a shipped one `/home/deck/stl/prefix/misc/stl-steamdeck-control.vdf` which has _(currently very basic)_ joypad/controller mappings to make steamtinkerlaunch controllable.
+_(TODO: the idea is to add a revision check for that config later, so an autoupdate should work seamlessly for later improvements)_
+
+Unfortunately this file actually has to be created by the user, as it is completely ignored otherwise.
+So the user needs to create a custom controller mapping for their chosen game `STLCTLID` and configure _(at least)_ one random button _(shouldn't matter which, as it is overwritten anyway)_
+
+From now on `steamtinkerlaunch` checks for `/home/deck/.local/share/Steam/steamapps/common/Steam Controller Configs/$STEAMUSERID/config/$STLCTLID/controller_neptune.vdf` _(creates a backup, if it doesn't contain 'Steam Tinker Launch')_
+and loads that controller mapping directly before the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) appears.
+The requester can now be accepted with **A**
+
+# Mappings
+Controls for `steamtinkerlaunch` are currently _(currently)_ like this:
+**A**   : key_press SPACE
+**B**   : key_press ESCAPE
+**X**   : key_press TAB
+**dpad**: cursor keys
+
+_(PRs for improved configs are very welcome, I'm no joypad person)_
+
+When done with configuring and starting the game, the controller mappings for the started game are explicitly loaded automatically.
+When exiting the game the controller mappings for the Steam Deck interface are automatically loaded as well.
 
 
 # Issues
@@ -56,7 +103,7 @@ _(incomplete, not everything tested - to be filled, depending on reports)_
 
 
 # What works
-- most functions/features should just work
+- most functions/features [wiki](https://github.com/frostworx/steamtinkerlaunch/wiki) should just work
 
 # What does not work
 - Wiki _(the yad appimage does not have webkit support)_
