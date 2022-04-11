@@ -1,12 +1,10 @@
 # [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
 
-*The implementation is WIP and incomplete. Pretty much already works fine, but expect issues _(see incomplete #Issues)_*
-
-_(this wiki assumes steamtinkerlaunch is started directly from Steam. it might behave differently when started from Desktop)_
-
+**Steam Tinker Launch Steam Deck support is still in early stages _(see incomplete #Issues)_ and might improve later when user reports start**
 **For Steam Deck related issues, suggestions, discussions please use this [extra Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272) or directly [this](https://github.com/frostworx/steamtinkerlaunch/pulls)**
 _(for flatpak [this one](https://github.com/frostworx/steamtinkerlaunch/issues/27))_
 
+_(this wiki assumes steamtinkerlaunch is started directly from Steam. it might behave differently when started from Desktop)_
 
 Installing steamtinkerlaunch and its dependencies _(or in fact anything)_ to the root filesystem is not the best option,
 as it will be removed with upcoming "firmware" updates.
@@ -65,7 +63,7 @@ The game for that SteamAppID needs to be owned, because it needs to a pseudo use
 The default local/user created controller mappings are stored under `/home/deck/.local/share/Steam/steamapps/common/Steam Controller Configs/$STEAMUSERID/config/$SteamAppID/controller_neptune.vdf`
 
 `steamtinkerlaunch` replaces that config file with a shipped one `/home/deck/stl/prefix/misc/stl-steamdeck-control.vdf` which has _(currently very basic)_ joypad/controller mappings to make steamtinkerlaunch controllable.
-_(TODO: the idea is to add a revision check for that config later, so an autoupdate should work seamlessly for later improvements)_
+When the revision of the shipped config is greater than the current one, the current one will be updated automatically.
 
 Unfortunately this file actually has to be created by the user, as it is completely ignored otherwise.
 So the user needs to create a custom controller mapping for their chosen game `STLCTLID` and configure _(at least)_ one random button _(shouldn't matter which, as it is overwritten anyway)_
@@ -81,7 +79,7 @@ Controls for `steamtinkerlaunch` are currently _(currently)_ like this:
 **X**   : key_press TAB
 **dpad**: cursor keys
 
-_(PRs for improved configs are very welcome, I'm no joypad person)_
+_(PRs, suggestiopns for improved configs are very welcome, I'm no joypad person)_
 
 When done with configuring and starting the game, the controller mappings for the started game are explicitly loaded automatically.
 When exiting the game the controller mappings for the Steam Deck interface are automatically loaded as well.
@@ -92,22 +90,20 @@ _(some are not steamtinkerlaunch related, but it is affected)_
 
 - not every function is working yet, some will be rewritten to be functional, some others might not be available at all _(mostly because of bigger missing dependencies)_
 - Steam Deck built-in gamescope seems to have issues sometimes with multiple windows open - a rare jittering can occur then
-- steamtinkerlaunch needs to be controlled via touchpad initially _(a working, but WIP and undocumented function which automatically maps controller settings is already incuded though)_
+- steamtinkerlaunch needs to be controlled via touchpad initially _(see ##Controller-Mapping above for optional controller support)_
 - the steam touchpad sometimes is not recognized at the screen border (f.e. clicking a button at the bottom right is complicated/impossible)
 - sometimes a subwindow is openend behind the main settings window (looks randomly, so I assume it is caused by some double tab on the touchscreen). of course this window can't be accessed until the settings menu is open, because alt+tabing between multiple windows doesn't work
 - steamtinkerlaunch usually uses system notifiers for status updates of (install) processes. As those do not work on the Steam Deck, it is currently impossible to know if an installation is still running or of it silently crashed _(ssh is your friend)_
   _(f.e. initially installing all shader repos requires its time (~3GB))_
 
-
 _(incomplete, not everything tested - to be filled, depending on reports)_
-
 
 # What works
 - most functions/features [wiki](https://github.com/frostworx/steamtinkerlaunch/wiki) should just work
 
 # What does not work
 - Wiki _(the yad appimage does not have webkit support)_
-- gamescope functions are disabled, because it is already globally running
+- gamescope functions are disabled, because gamescope is started globally together with wayland and can't be modified by the user officially _(yet?)_
 - the trayicon is not available
 - every optional feature which requires external, not available programs.
   missing external programs:

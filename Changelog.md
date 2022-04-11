@@ -1,6 +1,9 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in "next - Bagatelle"
+- **added initial Steam Deck support**
+  - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
+  - added pretty solid, but optional steam controller controls for Steam Deck
 - **multiple new gamescope features and options - thanks @sonic2kk for all of them!**
   - change Integer Scaling flag to reflect updated gamescope code #435
   - the default FSR strength value is now 2 
@@ -13,7 +16,6 @@
 - fixed Shader Repo window glitch
 - removed useless Steam Deck default window resolutions
 - find renamed GE proton as compatibility tool
-- **added initial [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) support**
 - get correct latest GE-Proton with two-digits 
 - polish translation update by @Faalagorn
 - **multiple improvements for Mod Organizer 2 and Vortex**
@@ -23,8 +25,7 @@
     - DotNet is not even required for MO2 _(confirmation welcome)_ and therefore no longer installed
     - MO2 can be optionally installed using innoextract _(used when installed)_
   - both Vortex and Mod Organizer 2 install and auto-configure without any configuration on the Steam Deck
-- **added pretty solid, (_still WIP and undocumented)_ steam controller controls for Steam Deck**
-- added Side-by-Side ReShade and native support for 3D monitors (untested, for #443)
+- added Side-by-Side ReShade and native support for 3D monitors (see #443)
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
