@@ -27,7 +27,9 @@ configurations when the running system is a Steam Deck _(simple grep for "steamd
 - it will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the `steamtinkerlaunch` git project
 - _(for now)_ this installation will always be updated to the latest commit automatically on every `steamtinkerlaunch` launch
 - missing dependencies _(maybe also some optional)_ will be automatically downloaded and installed and extracted into `/home/deck/stl/deps/` and the `PATH` is expanded using it automatically
-  _(in fact this is currently only `wget`)_
+  _(in fact this is currently only `wget` and `innoextract`)_
+- added `LD_PRELOAD="/usr/lib/libcurl.so.4"` for the curl commands downloading above dependencies, because it is currently _(2022.04.13)_ broken in the steam-runtime:
+  `curl: /home/deck/.local/share/Steam/ubuntu12_32/steam-runtime/pinned_libs_64/libcurl.so.4: version `CURL_OPENSSL_4' not found (required by curl)`
 - yad, the main missing dependency, will be automatically installed from the default AppImage into `/home/deck/stl/deps/`
 - `steamtinkerlaunch` will be automatically added a "Steam Compatibility Tool" by using a symlink to the `steamtinkerlaunch` executable in the `/home/deck/stl/prefix/` directory
 - the default resolution for all steamtinkerlaunch windows without a resolution preset will be 1280x800 _(Steam Deck screen resolution)_
@@ -114,7 +116,6 @@ _(incomplete, not everything tested - to be filled, depending on reports)_
   - p7zip
   - nyrna
   - imagemagick
-  - innoextract
   - gameconqueror
   - boxtron
   - more?
