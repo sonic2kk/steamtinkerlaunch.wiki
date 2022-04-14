@@ -4,3 +4,4 @@
 
 - [Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR) and
 - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR)
+- [Gamescope FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope/)
