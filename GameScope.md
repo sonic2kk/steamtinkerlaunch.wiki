@@ -11,8 +11,6 @@ GameScope can be easily configured *(and enabled)* with the built in GameScope G
 
 ![GameScopeGui](https://github.com/frostworx/repo-assets/blob/master/pics/GameScopeGui.jpg)
 
-**Currently, enabling both Gamescope and [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) at the same time from Steam Tinker Launch will likely cause games to crash**. Please make sure MangoHud is disabled before using Gamescope.
-
 ## Features
 Gamescope has various useful features:
 - Spoofing game resolutions to force running at higher/lower/exotic resolutions (such as Ultrawide)
