@@ -26,6 +26,7 @@
     - MO2 can be optionally installed using innoextract _(used when installed)_
   - both Vortex and Mod Organizer 2 install and auto-configure without any configuration on the Steam Deck
 - added Side-by-Side ReShade and native support for 3D monitors (see #443)
+- added support for winesync - thanks @Moonl1ghter
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
