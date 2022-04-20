@@ -28,6 +28,7 @@
 - added Side-by-Side ReShade and native support for 3D monitors (see #443)
 - added support for winesync - thanks @Moonl1ghter
 - added option for creating user-customized variables
+- **comprehensive [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) re-implementation - thanks @sonic2kk for testing and the new wiki!**
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
