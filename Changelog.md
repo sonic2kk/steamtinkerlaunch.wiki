@@ -27,8 +27,9 @@
   - both Vortex and Mod Organizer 2 install and auto-configure without any configuration on the Steam Deck
 - added Side-by-Side ReShade and native support for 3D monitors (see #443)
 - added support for winesync - thanks @Moonl1ghter
-- added option for creating user-customized variables
+- added option for creating user-customized [ENV Variables](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables)
 - **comprehensive [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) re-implementation - thanks @sonic2kk for testing and the new wiki!**
+- fixed steamwebhelper toggle (#456) - thanks @zany130 for continous testing and reporting
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
