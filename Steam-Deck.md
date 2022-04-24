@@ -30,7 +30,7 @@ configurations when the running system is a Steam Deck _(simple grep for "steamd
   _(in fact this is currently only `wget` and `innoextract`)_
 - added `LD_PRELOAD="/usr/lib/libcurl.so.4"` for the curl commands downloading above dependencies, because it is currently _(2022.04.13)_ broken in the steam-runtime:
   `curl: /home/deck/.local/share/Steam/ubuntu12_32/steam-runtime/pinned_libs_64/libcurl.so.4: version `CURL_OPENSSL_4' not found (required by curl)`
-- added the same LD_PRELOAD for git to make automatic git update of the steamtinkerlaunch project functional
+- added the same LD_PRELOAD to the gitUpdate function (f.e. to make automatic git update of the steamtinkerlaunch project functional)
 - yad, the main missing dependency, will be automatically installed from the default AppImage into `/home/deck/stl/deps/`
 - `steamtinkerlaunch` will be automatically added a "Steam Compatibility Tool" by using a symlink to the `steamtinkerlaunch` executable in the `/home/deck/stl/prefix/` directory
 - the default resolution for all steamtinkerlaunch windows without a resolution preset will be 1280x800 _(Steam Deck screen resolution)_
