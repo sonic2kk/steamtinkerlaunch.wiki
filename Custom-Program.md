@@ -26,5 +26,7 @@ _(of course this function does not guarantee that the selected program works cor
 
 If string `CUSTOMCMD` can't be found as file in either `PATH`, in game dir or as absolute filepath the requester will open as well.
 
+The Steam user Arttu wrote a [nice guide on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2800355160) "how to install & play TruckersMP on linux using Steam Tinker Launch and Proton!"
+
 See also [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run) for quickly starting a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) once
 or [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends
