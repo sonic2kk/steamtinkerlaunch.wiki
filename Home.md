@@ -2,7 +2,7 @@
 
 <img align="left" width="64" height="64" src="https://github.com/frostworx/repo-assets/blob/master/pics/steamtinkerlaunch-logo_64px.png" alt="**SteamTinkerLaunch** (short **steamtinkerlaunch**) is a Linux wrapper tool for use with the Steam client">
 
-**Steam Tinker Launch** (short **steamtinkerlaunch**) is a Linux wrapper tool for use with the Steam client
+**Steam Tinker Launch** is a Linux wrapper tool for use with the Steam client
 which allows customizing and start tools and options for games quickly on the fly *(see [Features](#Features) below)*
 
 By using a versatile configuration structure it is both easy to set up and flexible.
