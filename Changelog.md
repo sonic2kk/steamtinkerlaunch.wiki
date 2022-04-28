@@ -32,6 +32,7 @@
 - fixed steamwebhelper toggle (#456) - thanks @zany130 for continous testing and reporting
 - better use of absolute game exe path - helps f.e. with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)/[Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 - added dxvk-async support
+- added flatpak helper **thanks @TheEvilSkeleton for working on flatpak support!**
 
 ## Changes in "9.2 - ☮"
 - add app name to default notifier - thanks @sonic2kk for the contribution!
