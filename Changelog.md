@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in "next - Bagatelle"
+## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
   - added pretty solid, but optional steam controller controls for Steam Deck
