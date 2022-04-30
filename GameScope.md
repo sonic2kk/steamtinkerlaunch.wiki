@@ -49,7 +49,7 @@ A basic, low-overhead method of upscaling. It is good for most games that don't 
 #### **AMD FidelityFX SuperResolution (FSR) 1.0**
 An [open-source](https://github.com/GPUOpen-Effects/FidelityFX-FSR) upscaling technique developed by AMD for better upscaling quality. While keeping relatively low performance overhead, depending on hardware, the sharpness value and base resolution (for Gamescope, the internal game resolution), there may be a noticeable performance hit. Running a game with maximum sharpness, an internal resolution of 720p and upscaling to 1440p can incur some performance cost and latency.
 
-The default FSR sharpness value for Gamescope is 2. This can be adjusted from the Gamescope menu using the FSR Sharpness setting, with values between 0 (minimum sharpening) and 20 (maximum sharpening).
+The default FSR sharpness value for Gamescope is 2. This can be adjusted from the Gamescope menu using the FSR Sharpness setting, with values between 0 (maximum sharpening) and 20 (minimum sharpening).
 
 Gamescope can be toggled on and off in-game with `Super+U` and can be increased with `Super+I` and decreased with `Super+O`.
 
