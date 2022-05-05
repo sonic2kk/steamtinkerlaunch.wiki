@@ -1,5 +1,8 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in "master"
+- frensh translation update by @tl-pierre
+
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions

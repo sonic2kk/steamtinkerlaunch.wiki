@@ -16,7 +16,7 @@ If `add` is selected and steamtinkerlaunch is started from a different path than
 
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use steamtinkerlaunch with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
 
-**Proton versions for a game can only be changed from inside steamtinkerlaunch when using it as Steam Compatibility Tool - the function is disabled when using steamtinkerlaunch as  [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) **
+**Proton versions for a game can only be changed from inside steamtinkerlaunch when using it as Steam Compatibility Tool - the function is disabled when using steamtinkerlaunch as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**
 
 **I'm using steamtinkerlaunch globally for all games *(by selecting it in Steam under "Settings/SteamPlay/Use for all other titles")* and haven't recognized any problems.
 although it works, it is not visible in above Setting though after having saved it...)**
