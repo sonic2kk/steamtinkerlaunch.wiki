@@ -16,7 +16,7 @@ Fortunately most hard-dependencies are already preinstalled in the official stea
 
 # How to install on Steam Deck
 
-Simply download the main `steamtinkerlaunch` script and start it as deck `user` _(ssh is fine, no need to switch to the desktop)_.
+Simply download the main `steamtinkerlaunch` script and start it as _deck_ `user` _(ssh is fine, no need to switch to the desktop)_.
 _(the downloaded script can be removed afterwards, as it creates a new full installation itself - see below)_
 
 # Steam Deck Support Features

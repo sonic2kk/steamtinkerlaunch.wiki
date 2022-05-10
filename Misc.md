@@ -24,7 +24,6 @@ Also category related but available as [Extra Button](https://github.com/frostwo
 
 Also misc but informational:
 * [Native Games](https://github.com/frostworx/steamtinkerlaunch/wiki/Native-Games): support native Linux games
-* [Game-Launch-Speed](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launch-Speed): a few hints how a game launch could be faster
 * [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata locally to make further automations easier and faster
 * [Downloads](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads)
 * [ENV Variables](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
