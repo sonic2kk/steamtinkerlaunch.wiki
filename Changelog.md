@@ -2,7 +2,6 @@
 
 ## Changes in "master"
 - frensh translation update by @tl-pierre
-- removed all Steam-Linux-Runtime and Reaper related tweaks #324
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**

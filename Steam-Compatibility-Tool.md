@@ -12,6 +12,8 @@ If `add` is selected and steamtinkerlaunch is started from a different path than
 
 ![Steam-Compatibility-Tool](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Compatibility-Tool.gif)
 
+**All programs used as custom Compatibility Tool *(of course including steamtinkerlaunch)* are started without the [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime)!**
+
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use steamtinkerlaunch with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
 
 **Proton versions for a game can only be changed from inside steamtinkerlaunch when using it as Steam Compatibility Tool - the function is disabled when using steamtinkerlaunch as [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)**

@@ -71,6 +71,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Pause-Unpause](https://github.com/frostworx/steamtinkerlaunch/wiki/Pause-Unpause): option to Pause/Unpause specific processes on game start/stop
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Native Games](https://github.com/frostworx/steamtinkerlaunch/wiki/Native-Games): support native Linux games
+* [Game-Launch-Speed](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launch-Speed): a few hints how a game launch could be faster
 * [Metadata Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Metadata-Support): Collect as much as possible gamedata locally to make further automations easier and faster
 * [Downloads](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads)
 * [ENV Variables](https://github.com/frostworx/steamtinkerlaunch/wiki/ENV-Variables): can be easily set for every single game (e.g. `PROTON`* , `DXVK`* , `MANGOHUD`, `RADV_PERFTEST`, `WINE`...)
@@ -130,6 +131,8 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **steamtinkerlaunch** as Compatibility Tool
 * [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **steamtinkerlaunch** as Steam Launch Option
+* [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
+* [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper): the Steam Reaper can be disabled optionally
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 * [SteamAppID.txt](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID.txt)
 * [SteamUserID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUserID)
