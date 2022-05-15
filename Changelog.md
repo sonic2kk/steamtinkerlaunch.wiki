@@ -2,7 +2,9 @@
 
 ## Changes in "master"
 - frensh translation update by @tl-pierre
-
+- polish translation update by @Faalagorn 
+- chinese translation added by @ling0412 
+ 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
