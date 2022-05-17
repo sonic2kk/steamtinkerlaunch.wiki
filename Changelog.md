@@ -7,6 +7,9 @@
 - rewrite of the launch command concatenation
 - added logging of game launch commands
 - added PrimeRun option
+- added option to automatically bump the used official Proton version per game _([wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate))_
+
+
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
@@ -107,7 +110,7 @@
   - [CheatEngine](https://github.com/cheat-engine/cheat-engine) download
   - [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) download
   - [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) installation
-- replaced bloated Proton bump with a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate)
+- replaced bloated Proton bump with a simplified and better Proton-GE autobump [option](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate)
 - fixed two [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) regressions. recreating the compatdata might be required
 - **added download progress for all downloads** (and removed old wgetgui option)
 - **added checksum checks for several downloads** (where the checksum is available upstream)

@@ -94,7 +94,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
   *(a broad range on Proton customization options)*
 
 * [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
-* [Custom Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Proton-Autoupdate): optionally Download/Install/Enable version bumps of Custom Proton version per game
+* [Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate): optionally Download/Install/Enable version bumps of custom and/or regular Proton version per game
 * [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
 * [Proton Versions](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions): switch between Proton-Versions, automatically download custom Proton builds...
