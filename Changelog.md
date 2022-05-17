@@ -4,7 +4,10 @@
 - frensh translation update by @tl-pierre
 - polish translation update by @Faalagorn 
 - chinese translation added by @ling0412 
- 
+- rewrite of the launch command concatenation
+- added logging of game launch commands
+- added PrimeRun option
+
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
