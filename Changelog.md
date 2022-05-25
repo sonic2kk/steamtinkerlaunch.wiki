@@ -8,7 +8,7 @@
 - added logging of game launch commands
 - added PrimeRun option
 - added option to automatically bump the used official Proton version per game _([wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate))_
-
+- added Gamescope option for NVIDIA Image Scaling v1.0.2 by @sonic2kk again :)
 
 
 ## Changes in "10.0 - Bagatelle"
