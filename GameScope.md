@@ -18,7 +18,7 @@ GameScope can be easily configured *(and enabled)* with the built in GameScope G
 Gamescope has various useful features:
 - Spoofing game resolutions to force running at higher/lower/exotic resolutions (such as Ultrawide)
 - Focused and Unfocused Framerate Limits
-- Upscaling using AMD FidelityFX SuperResolution 1.0 for Wine/Proton **and** native Linux games
+- Upscaling using AMD FidelityFX SuperResolution 1.0 (FSR) or NVIDIA Image Scaling v1.0.2 (NIS) for Wine/Proton **and** native Linux games
 
 There are other, more technical options that can be passed to Gamescope manually. In the Game Menu the Gamescope arguments can be manually adjusted. Refer to the Gamescope help screen by running `gamescope --help` from a Terminal for specifics on these options.
 
