@@ -2,7 +2,10 @@
 
 *(Project Page: [GameScope](https://github.com/Plagman/gamescope))*
 
-Gamescope is a tool from Valve that allows for games to run in an isolated Xwayland instance. It currently only supports AMD and Intel.
+Gamescope is a tool from Valve that allows for games to run in an isolated Xwayland instance, and supports AMD, Intel and Nvidia GPUs. Relatively up-to-date GPU drivers are required for Gamescope to work correctly:
+- AMD: Mesa 20.3 or above
+- Intel: Mesa 21.2 or above
+- Nvidia: NVIDIA 515.43.04 or above, and the `nvidia-drm.modeset=1` kernel parameter
 
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well.
