@@ -8,7 +8,7 @@ Gamescope is a tool from Valve that allows for games to run in an isolated Xwayl
 - Nvidia: NVIDIA 515.43.04 or above, and the `nvidia-drm.modeset=1` kernel parameter
 
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
-Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well.
+Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well. Some Gamescope features exposed in SteamTinkerLaunch are very new and may require a version of Gamescope built from the latest Git release.
 
 GameScope can be easily configured *(and enabled)* with the built in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 
@@ -39,7 +39,11 @@ On Wayland with Vsync enabled desktop-wide (such as on KDE Plasma Wayland), you 
 ### Upscaling
 In the context of Gamescope, upscaling is running a game with a window size larger than the internal resolution. This could be running a game fullscreen on a 1080p display with an internal resolution set to the default of 720p, which can have a significantly lower performance overhead at the cost of visual fidelity. Gamescope gives you the ability to use various filters to mitigate the loss of visual quality, making a game look better when running at a lower internal resolution on a higher resolution window.
 
-The filter used is dependent on the order that they are passed, meaning the last filter passed will get priority and other filters will be **inactive**. In the case of SteamTinkerLaunch, checking Integer Scaling, Nearest Neighbor and FSR will result in only FSR being used. Toggling FSR off after launch in this case will result in Nearest Neighbor taking priority, and that being disabled will result in Integer Scaling being used. **The last filter in will be the only one active**, so there is really no reason to have more than one of these options selected.
+With the exception of NVIDIA Image Scaling (NIS), the active filter used is dependent on the order that they are passed, meaning the last filter passed will get priority and other filters will be **inactive**. In the case of SteamTinkerLaunch, checking Integer Scaling, Nearest Neighbor and FSR will result in only FSR being used. Toggling FSR off after launch in this case will result in Nearest Neighbor taking priority, and that being disabled will result in Integer Scaling being used. **The last filter in will be the only one active**, so there is really no reason to have more than one of these options selected.
+
+NVIDIA Image Scaling has different and seemingly undocumented behaviour than listed above. It can be applied in addition to existing filters such as Integer Scaling or Nearest Neighbor so that they can be used together. Keep in mind that Integer Scaling and Nearest Neighbor will still overwrite each other, so you can only use one of these effects with NIS. However, NIS will *overwrite* FSR if it is in use. This means if you try to use NIS and FSR together, only the last one passed to Gamescope will be used and disabling it with a keyboard shortcut will *not* fall back to the other. In SteamTinkerLaunch's case, if you enable NIS and FSR, NIS will always be passed last. Disabling it using the `Super+Y` shortcut at runtime will **not** fall back to using FSR and will instead overwrite it. The order of other filters will be preserved however, so in the case of enabling Integer Scaling, Nearest Neighbor, and NIS, and then enabling FSR, disabling FSR will fall back on Nearest Neighbor, and disabling Nearest Neighbor will fall back on Integer Scaling.
+
+The default sharpness value for NIS and FSR is 2. This can be adjusted from the Gamescope menu using the "Upscaler Sharpness" setting, accepting values between 0 (maximum sharpening) and 20 (minimum sharpening). It can be increased with `Super+I` and decreased with `Super+O` when a game using Gamescope is running. If no upscaler method is checked, the Upscaler Sharpness value will default back to 2.
 
 Gamescope offers various methods of improving visual quality when upscaling using filters:
 
@@ -49,12 +53,11 @@ This filter may be good for pixel art games running at higher internal resolutio
 #### **Nearest Neighbor**
 A basic, low-overhead method of upscaling. It is good for most games that don't benefit from Integer Scaling. It can be toggled after launch with the `Super+N` shortcut.
 
-#### **AMD FidelityFX SuperResolution (FSR) 1.0**
-An [open-source](https://github.com/GPUOpen-Effects/FidelityFX-FSR) upscaling technique developed by AMD for better upscaling quality. While keeping relatively low performance overhead, depending on hardware, the sharpness value and base resolution (for Gamescope, the internal game resolution), there may be a noticeable performance hit. Running a game with maximum sharpness, an internal resolution of 720p and upscaling to 1440p can incur some performance cost and latency.
+#### **AMD FidelityFX SuperResolution 1.0 (FSR)**
+An [open-source](https://github.com/GPUOpen-Effects/FidelityFX-FSR) upscaling technique developed by AMD for better upscaling quality. While keeping relatively low performance overhead, depending on hardware, the sharpness value and base resolution (for Gamescope, the internal game resolution), there may be a noticeable performance hit. Running a game with maximum sharpness, an internal resolution of 720p and upscaling to 1440p can incur some performance cost and latency. FSR can be toggled on and off in-game with `Super+U`. Note that enabling it will overwrite NIS.
 
-The default FSR sharpness value for Gamescope is 2. This can be adjusted from the Gamescope menu using the FSR Sharpness setting, with values between 0 (maximum sharpening) and 20 (minimum sharpening).
-
-Gamescope can be toggled on and off in-game with `Super+U` and can be increased with `Super+I` and decreased with `Super+O`.
+#### **NVIDIA Image Scaling v1.0.2 (NIS)**
+An [open source](https://github.com/NVIDIAGameWorks/NVIDIAImageScaling) upscaling technique developed by Nvidia as a cross-vendor, low-overhead alternative to their proprietary DLSS solution, meaning it works on AMD and Intel GPUs as well as Nvidia GPUs. NIS serves a similar purpose to FSR 1.0. It takes the same sharpness values as FSR and may have similar performance impacts when scaling up from much lower resolutions to much higher resolutions. NIS can be toggled on and off in-game with `Super+Y`. Note that enabling it will overwrite FSR.
 
 #### Steam Integration
 Steam integration is currently used to workaround a Gamescope+Proton 7.0 bug ([Plagman/gamescope#438](https://github.com/Plagman/gamescope/issues/438), [Plagman/gamescope#420](https://github.com/Plagman/gamescope/issues/420)) preventing mouse and controller input. According to [Plagman/gamescope#388](https://github.com/Plagman/gamescope/issues/388#issuecomment-1030680724), when asking what the option is meant to be used for:
