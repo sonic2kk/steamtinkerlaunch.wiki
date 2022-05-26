@@ -8,7 +8,8 @@
 This wiki page is meant to become a little collection of tutorials on how to get certain moddings tools/components working.
 So if you have any hints which might be helpful for others feel free to share them.
 
-# FNIS
+## General
+### FNIS
 _(Modding tool for Skyrim SE)_
 
 contributed by niiyoooom [via reddit](https://www.reddit.com/r/SteamTinkerLaunch/comments/qaf5dj/comment/hh5tr42/?utm_source=reddit&utm_medium=web2x&context=3):
@@ -24,3 +25,35 @@ ln -s '/home/user/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/ste
 try deleting all of the files in the GenerateFNIS_for_Users/Languages folder,
 except for the English file (some computers might not be able to understand some of the languages).
 If you can't install it, unzip the mod, delete those files, then rezip it and install with MO2"
+
+## MO2
+### Mod-Manager-Specific files
+Several mods for various older Bethesda games such as *Oblivion* or *Fallout: New Vegas* may have mod-manager-specific installer files (such as **FOMOD** or **OMOD**) or archives (such as **`.7z`** files) designed to be used with a specific mod manager (such as **OBMM**, **Wyre Bash** or **FOMM**). While these mod managers can be launched and used from MO2 on Windows and Linux, MO2 can install them too, but on Linux there is an extra step required that is not normally required on Windows.
+
+When installing one of these mods, you will see a prompt different from that of a "regular" mod. Below is an example, using the Mod Configuration Menu for Fallout: New Vegas
+
+![Screenshot_20220526_035532](https://user-images.githubusercontent.com/7917345/170406386-0a986876-1a83-4843-97e0-2180ece21290.png)
+
+To install a mod like this, simply clicking "Start" may fail and may in fact produce undesirable results. For example, if you're trying to install your mod while MO2 is running in [Game Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#game-mode), it will likely fail and MO2 may start showing errors such as "failed to update mod list". This can prevent you from using LOOT and creates annoying error dialogs while trying to use MO2. The "Use NCC" option may or may not work either.
+
+**The best way to install these kinds of mod files is to select the "Manual" button.** When clicked it will show you the structure of the FOMOD file as shown below:
+
+![Screenshot_20220526_040327](https://user-images.githubusercontent.com/7917345/170407277-75a1574f-07e8-4bb8-921d-80c40b7fb786.png)
+
+You do not need to do anything else here and you can safely click "OK" to install the mod. No manual installation configuration is actually required provided you see text telling you the content of `<data>` looks valid. Some mods may require manual installation for a specific reason even on Windows. Refer to that mod's documentation if this is the case, but manual configuration should not be necessary in the majority of cases.
+
+If you experience the mod list error messages, see the below section on how to fix it.
+
+### Errors around "Failed to update mod list: Failed to save '{}'"...
+(*Thanks to* ***17hoehbr*** *for their comment on [this issue](https://github.com/rockerbacon/modorganizer2-linux-installer/issues/316#issuecomment-1069312879) for figuring out how to fix this! The image shown is from their issue.*)
+
+This is a semi-common problem with MO2 and even seems to occur on Windows from time to time. One cause is if a mod-manager-specific mod fails to install as mentioned above. It creates annoying error dialogs that will get in the way, prevent you from using LOOT and it gets in the way of installing other mods. You can still launch your game if you want, but your mods may become unstable. Below is an example of the error you might see:
+
+![mo2error](https://user-images.githubusercontent.com/1351017/158636115-66c20c21-ad6e-4bd3-83ce-8f7869af5bc0.png)
+
+The cause is that either MO2 expects there to be a folder in `C:\users\username` called `Temp` and it is not present, or it is present but it contains bad data and needs to be deleted. In the case of Wine/Proton, this path would be either:
+
+- `/path/to/steamapps/compatdata/appid/pfx/drive_c/users/steamuser/Temp` if running MO2 in [Game Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#game-mode) (clicking the "MO2 GUI" option when starting a game)
+- `~/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/steamuser/Temp` if running MO2 in [Standalone Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#standalone-mode) (using MO2 through the option on the Main Menu)
+
+SteamTinkerLaunch attempts to mitigate this issue by having an option to delete this folder when SteamTinkerLaunch is closed, and also creates the `Temp` folder within the Game Mode path when MO2 is launched if it doesn't already exist. These should mitigate the problem of corrupted or `Temp` folders, but it is not perfect as sometimes the `Temp` folder goes missing while installing mods such as mod-manager-specific mod files. If this happens, you can manually create the `Temp` folder (or delete and re-create if applicable) at one or both of the listed paths above. **You will need to restart MO2 after this if it is running** for your changes to take effect. After that you should be able to use MO2 normally again.
