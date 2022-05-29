@@ -9,8 +9,9 @@
 - added PrimeRun option
 - added option to automatically bump the used official Proton version per game _([wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate))_
 - added Gamescope option for NVIDIA Image Scaling v1.0.2 by @sonic2kk again :)
-
-
+- added option to manually refresh the Proton list via tray icon and command line
+- added some flatpak improvements 
+ 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
