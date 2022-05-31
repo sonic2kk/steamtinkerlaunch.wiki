@@ -11,7 +11,8 @@
 - added Gamescope option for NVIDIA Image Scaling v1.0.2 by @sonic2kk again :)
 - added option to manually refresh the Proton list via tray icon and command line
 - added some flatpak improvements 
- 
+- updated and fixed automatic game detection and activation in Vortex
+
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
   - see [Steam Deck Wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for Steam Deck specific functions
