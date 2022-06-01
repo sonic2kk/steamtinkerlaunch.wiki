@@ -22,3 +22,19 @@ before `WAITEDITOR` is automatically set to 0 for the selected game.
 Letting the requester timeout does not count as cancelled.
 The "Cancelled counter" is stored directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) as `ASKCNT`
 and is resetted to 0 when `MAXASK` was reached and `WAITEDITOR` was set to 0.
+
+The Wait Requester can also be altered via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) using the waitrequester|wr command line option with an additional argument:
+
+`waitrequester|wr <option>`
+where `<option>`
+can be one of:
+- `e` : <e>nable the waitrequester for the launched game.
+        _(only useful for games where it has been permanently via `WAITEDITOR` set to 0 (see above))_
+- `s` : <s>kip the Wait Requester temporarily _(*1)_ for all upcoming games
+- `u` : <u>nskip the temporary(*1) waitrequester skip
+        _(only useful if it temporary sip was activated before)_
+
+
+*1: The Wait Requester is automatically skipped if the file `/dev/shm/steamtinkerlaunch/SWR.txt` does exist.
+This file is created via `steamtinkerlaunch wr s`
+and removed via `steamtinkerlaunch wr u`

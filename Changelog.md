@@ -12,6 +12,7 @@
 - added option to manually refresh the Proton list via tray icon and command line
 - added some flatpak improvements 
 - updated and fixed automatic game detection and activation in Vortex
+- added temporary (un)skip options for the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
