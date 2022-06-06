@@ -14,28 +14,8 @@ If this applies for your distribution you have following options to fix this:
 _(for further yad related information [this old discussion[https://github.com/frostworx/steamtinkerlaunch/issues/98] might be interesting)_
 
 # Compile Yad
-Compiling yad from source is not that hard:
-- download the sourcecode from the [yad project page](https://github.com/v1cont/yad), extract it, cd into it
-- install some _(build)_ dependencies and headers _(the following example is for ubuntu, adjust the tools accordingly to your distro)_
-
-  `sudo apt-get install -y automake libtool libglib2.0-dev intltool gtk3++-dev libgtksourceview-3.0-dev libwebkit2gtk-4.0-dev libgspell-1-dev`
-- prepare/update the automake build system to match your system:
-  ```
-  libtoolize --copy --force
-  autoreconf
-  automake --force-missing --add-missing
-  intltoolize
-  ```
-- create the `Makefile` _(using the compiler flags from the Arch Linux `PKGBUILD`, some options ware not required for **steamtinkerlauncheamtinkerlaunch**)_
-  `./configure --prefix=/usr/local --enable-html --enable-icon-browser --enable-html --enable-gio --enable-spell --enable-sourceview`
-- compile the program
-
-  `make`
-- install the compiled program _(manual installation usually goes into `/usr/local` to not conflict with system packages)_
-
-  `sudo make install`
-
-- _(check the installed `yad` with `yad --version`)_
+Compiling yad from source is not that hard.
+Simply follow the upstream instructions oin the [yad project page](https://github.com/v1cont/yad#building-git-version)
 
 # Custom Yad
 **steamtinkerlaunch** has an option to directly define a yad binary from command line
