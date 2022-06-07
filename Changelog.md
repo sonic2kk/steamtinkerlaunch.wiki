@@ -15,6 +15,8 @@
 - added temporary (un)skip options for the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
 - add DXVK Framerate Limiter option to Game Menu by @sonic2kk
 - fixed replay sorcery check by @zany130 
+- DXVK HUD Options menu fixed
+- added [Ubuntu wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu) by @Fornball 
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**

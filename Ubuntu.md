@@ -1,3 +1,5 @@
+# [Ubuntu](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu)
+
 ### Install instructions for Ubuntu and Ubuntu-based distros(Pop!_OS, Linux Mint...):  
 1. Install dependencies: `sudo apt install -y git make gawk xdotool`
 2. Install yad systemwide(as described [here](https://github.com/v1cont/yad/issues/180)):  
