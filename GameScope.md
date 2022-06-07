@@ -7,6 +7,8 @@ Gamescope is a tool from Valve that allows for games to run in an isolated Xwayl
 - Intel: Mesa 21.2 or above
 - Nvidia: NVIDIA 515.43.04 or above, and the `nvidia-drm.modeset=1` kernel parameter
 
+SteamTinkerLaunch exposes various Gamescope features, including those that may not yet be available in a distribution's stable repositories. If you are experiencing issues with Gamescope and SteamTinkerLaunch, double check that the feature you are trying to use is available in the version of Gamescope you have installed. A good way to check this is to run `gamescope --help` in a Terminal. If this feature is available, there may be a bug in SteamTinkerLaunch, and you should check the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues) to see if it's been reported, or open a new issue. 
+
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well. Some Gamescope features exposed in SteamTinkerLaunch are very new and may require a version of Gamescope built from the latest Git release.
 
