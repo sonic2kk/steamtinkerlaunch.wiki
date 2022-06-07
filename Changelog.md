@@ -14,6 +14,7 @@
 - updated and fixed automatic game detection and activation in Vortex
 - added temporary (un)skip options for the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
 - add DXVK Framerate Limiter option to Game Menu by @sonic2kk
+- fixed replay sorcery check by @zany130 
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
