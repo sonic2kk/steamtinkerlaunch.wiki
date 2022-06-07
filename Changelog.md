@@ -10,7 +10,7 @@
 - added option to automatically bump the used official Proton version per game _([wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate))_
 - added Gamescope option for NVIDIA Image Scaling v1.0.2 by @sonic2kk again :)
 - added option to manually refresh the Proton list via tray icon and command line
-- added some flatpak improvements 
+- added multiple flatpak improvements thanks to all contributing to [flatpak support](https://github.com/frostworx/steamtinkerlaunch/issues/27) especially @HanPrower and @TheEvilSkeleton 
 - updated and fixed automatic game detection and activation in Vortex
 - added temporary (un)skip options for the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester)
 - add DXVK Framerate Limiter option to Game Menu by @sonic2kk
