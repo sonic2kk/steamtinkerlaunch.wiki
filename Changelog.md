@@ -17,6 +17,7 @@
 - fixed replay sorcery check by @zany130 
 - DXVK HUD Options menu fixed
 - added [Ubuntu wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu) by @Fornball 
+- added [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) support thanks to @HanPrower and @TheEvilSkeleton
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**

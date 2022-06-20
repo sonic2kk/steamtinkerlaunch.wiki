@@ -1,3 +1,5 @@
+# [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) 
+
 [Flatpak](https://flatpak.org/) is a utility for software deployment and package management. It offers a sandbox environment in which users can run applications in isolation from the rest of the system.
 
 The Flathub repository for the tool is here: https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch

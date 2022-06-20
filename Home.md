@@ -85,6 +85,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK): _(partial)_ SpecialK support
 * [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen): FlawlessWidescreen support
 * [Standalone-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Standalone-Launcher): easily start any linux or windows exe with its own **steamtinkerlaunch** configs automatically 
+* [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak): Flatpak support
 
 
 ### [Paths](https://github.com/frostworx/steamtinkerlaunch/wiki/Paths)
