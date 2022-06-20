@@ -9,7 +9,7 @@ The Flathub repository for the tool is here: https://github.com/flathub/com.valv
 * It doesn't bundle every possible binary/application that is listed on the [Features](https://github.com/frostworx/steamtinkerlaunch/wiki#features) page, as that's just not viable. It does bundle general dependencies such as `git`, `jq`, `imagemagick`, and `rsync`, but doesn't bundle applications such as `MangoHud`, or `Nyrna`. You'll need to install their Flatpak's seperately (if available).
 * If a software application isn't available as a Flatpak it can't be leveraged by SteamTinkerLaunch. If you're desperate for an application to be supported in Flatpak, you'd would need to approach the relevant software developer and **_politely_** ask them for Flatpak support.
 * STL currently doesn't show up in the system's application menu, so must either be launched via the command line, or via Flatpak Steam.
-* Certain functionality, such as using Vortex, or other Windows software STL can install, may not working exactly as expected (i.e. missing mime-type support, or inaccessibility to parts of the system).
+* Certain functionality, such as using Vortex, or other Windows software STL can install, may not work exactly as expected (i.e. missing mime-type support, or inaccessibility to parts of the system).
 
 ## Installation
 
