@@ -18,6 +18,8 @@
 - DXVK HUD Options menu fixed
 - added [Ubuntu wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu) by @Fornball 
 - added [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) support thanks to @HanPrower and @TheEvilSkeleton
+- [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) - Add ability to choose specific version of innoextract and downgrade innoextract from latest to 1.9-5 by @damian-anlauf
+
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
