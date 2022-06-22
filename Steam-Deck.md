@@ -24,7 +24,7 @@ _(the downloaded script can be removed afterwards, as it creates a new full inst
 `steamtinkerlaunch` will automatically configure everything required to make it a seamless experience on the Steam Deck, by automatically applying the following
 configurations when the running system is a Steam Deck _(simple grep for "steamdeck" in "/etc/os-release" for now)_:
 
-- it will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the `steamtinkerlaunch` git project
+- it will create a new full `steamtinkerlaunch` installation into the `/home/deck/stl/prefix/` by cloning the current master from the `steamtinkerlaunch` git project _(the directory is not added to `$PATH` automatically!)_
 - _(for now)_ this installation will always be updated to the latest commit automatically on every `steamtinkerlaunch` launch
 - missing dependencies _(maybe also some optional)_ will be automatically downloaded and installed and extracted into `/home/deck/stl/deps/` and the `PATH` is expanded using it automatically
   _(in fact this is currently only `wget` and `innoextract`)_
