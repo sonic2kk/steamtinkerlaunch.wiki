@@ -1,7 +1,7 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in "master"
-- frensh translation update by @tl-pierre
+- french translation update by @tl-pierre
 - polish translation update by @Faalagorn 
 - chinese translation added by @ling0412 
 - rewrite of the launch command concatenation
@@ -19,7 +19,12 @@
 - added [Ubuntu wiki ](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu) by @Fornball 
 - added [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) support thanks to @HanPrower and @TheEvilSkeleton
 - [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) - Add ability to choose specific version of innoextract and downgrade innoextract from latest to 1.9-5 by @damian-anlauf
-
+- added an innoextract minimal version check for the MO2 installer
+- stdout/stderr of external programs is now logged to /dev/shm/steamtinkerlaunch/
+- Cheat Engine
+  - default version is 7.4
+  - default download url is from the [ScoopInstaller](https://github.com/ScoopInstaller/Binary/tree/master/cheat-engine) project now
+  - no longer requires innoextract, but 7z
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
