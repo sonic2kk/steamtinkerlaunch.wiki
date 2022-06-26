@@ -25,6 +25,9 @@
   - default version is 7.4
   - default download url is from the [ScoopInstaller](https://github.com/ScoopInstaller/Binary/tree/master/cheat-engine) project now
   - no longer requires innoextract, but 7z
+- added DXVK and MangoHud config files to Game Files list by @sonic2kk
+- improved internal dxvk config handling
+
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
