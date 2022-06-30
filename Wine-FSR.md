@@ -72,7 +72,7 @@ You don't necessarily need to worry about how these values are calculated, just 
   <hr>
 </details>
 
-By default, this option is set to `none`. SteamTinkerLaunch provides this `none` value as a convenient way of disabling FSR Upscaling Resolution Mode.  This option corresponds to the `WINE_FSR_FULLSCREEN_MODE` variable. Please make sure your release of Wine/Proton supports this.
+By default, this option is set to `none`. SteamTinkerLaunch provides this `none` value as a convenient way of disabling FSR Upscaling Resolution Mode.  This option corresponds to the `WINE_FULLSCREEN_FSR_MODE` variable. Please make sure your release of Wine/Proton supports this.
 
 ## FSR Custom Mode Resolution
 **Note**: Make especially sure your build of Proton supports this variable. Also, this variable has a few quirks and is intended for specific setups. In most cases, the above Upscaling Resolution Mode should suffice. This option will **override** FSR Upscaling Resolution Mode (you are entering your own Performance/Balanced/Quality/Ultra resolution preset with this option, so the standard option is ignored).
@@ -103,7 +103,7 @@ To calculate the correct preset to upscale from, you divide your resolution by t
 
 Therefore, on a 16:9 5k display, if you wanted the equivalent of a Balanced preset, you would enter `3012x1694` for your Custom Mode. You can enter custom resolutions regardless of your monitor's resolution or aspect ratio, this means you could enter a 32:9 Custom Mode on a 16:9 display, or a 16:9 Custom Mode on a 16:10 display.
 
-This option corresponds to the `WINE_FSR_FULLSCREEN_CUSTOM_MODE` variable. Please make sure your selected Wine/Proton version supports this.
+This option corresponds to the `WINE_FULLSCREEN_FSR_CUSTOM_MODE` variable. Please make sure your selected Wine/Proton version supports this.
 
 **Note**: Some games have been observed to not display Custom Mode resolutions correctly, even if it is a common or preset resolution such as `1280x720`. In testing, this has been safe to ignore. Your game's resolution should still be set and upscaled from correctly. If not, please [search for an open issue](https://github.com/frostworx/steamtinkerlaunch/issues) or [create a new one](https://github.com/frostworx/steamtinkerlaunch/issues/new?assignees=&labels=&template=note.md&title=).
 
