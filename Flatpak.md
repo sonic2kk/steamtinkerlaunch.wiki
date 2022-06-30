@@ -7,7 +7,7 @@ The Flathub repository for the tool is here: https://github.com/flathub/com.valv
 ## Caveats of the Flatpak version of SteamTinkerLaunch
 
 * It will only work with the [Flatpak version of Steam](https://flathub.org/apps/details/com.valvesoftware.Steam).
-* Currently Flathub doesn't list addons/extensions of runtimes on their website, so it must be installed via the command line.
+* Currently Flathub doesn't list addons/extensions of runtimes on their website, so it must be installed via the command line or a tool such as [KDE's Discover](https://apps.kde.org/discover/).
 * It doesn't bundle every possible binary/application that is listed on the [Features](https://github.com/frostworx/steamtinkerlaunch/wiki#features) page, as that's just not viable. It does bundle general dependencies such as `git`, `jq`, `imagemagick`, and `rsync`, but doesn't bundle applications such as `MangoHud`, or `Nyrna`. You'll need to install their Flatpak's seperately (if available).
 * If a software application isn't available as a Flatpak it can't be leveraged by SteamTinkerLaunch. If you're desperate for an application to be supported in Flatpak, you would need to approach the relevant software developer and **_politely_** ask them for Flatpak support.
 * STL currently doesn't show up in the system's application menu, so must either be launched via the command line, or via Flatpak Steam.
@@ -17,7 +17,7 @@ The Flathub repository for the tool is here: https://github.com/flathub/com.valv
 
 1. Setup Flatpak on your system as directed in the [Flathub setup guide](https://flatpak.org/setup/).
 2. Install the [Steam Flatpak](https://flathub.org/apps/details/com.valvesoftware.Steam).
-3. Open your favourite terminal/console application and run `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
+3. Open your favourite terminal/console application and run `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`, or a GUI tool like [KDE's Discover](https://apps.kde.org/discover/).
 4. Run Steam either via your application menu or via the command line with `flatpak run com.valvesoftware.Steam`.
 5. In order to use the tool read the [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) page.
 
