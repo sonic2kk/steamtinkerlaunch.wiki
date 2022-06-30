@@ -28,6 +28,7 @@
 - added DXVK and MangoHud config files to Game Files list by @sonic2kk
 - improved internal dxvk config handling
 - added option for new FSR options added in GE-Proton7-24 and up by @sonic2kk elaborated together with @zany130
+- removed pressure vessel options
 
 
 ## Changes in "10.0 - Bagatelle"

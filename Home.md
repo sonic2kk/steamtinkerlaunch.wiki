@@ -67,7 +67,6 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [PlayTime](https://github.com/frostworx/steamtinkerlaunch/wiki/Playtime): optional logging of the netto PlayTime in seconds.
 * [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)*: optional open a requester when the game possibly crashed, to retry with different settings, optionally with opening a [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url)
 * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): open a Help Url from various places
-* [PressureVessel](https://github.com/frostworx/steamtinkerlaunch/wiki/Pressure-Vessel): some pressure vessel options
 * [Pause-Unpause](https://github.com/frostworx/steamtinkerlaunch/wiki/Pause-Unpause): option to Pause/Unpause specific processes on game start/stop
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Native Games](https://github.com/frostworx/steamtinkerlaunch/wiki/Native-Games): support native Linux games
