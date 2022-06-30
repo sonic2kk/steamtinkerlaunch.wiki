@@ -29,7 +29,7 @@
 - improved internal dxvk config handling
 - added option for new FSR options added in GE-Proton7-24 and up by @sonic2kk elaborated together with @zany130
 - removed pressure vessel options
-
+- major [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) rewrite
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
