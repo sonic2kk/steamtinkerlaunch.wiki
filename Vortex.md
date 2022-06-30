@@ -128,12 +128,11 @@ and must be removed manually from the [Game Config](https://github.com/frostworx
 Vortex doesn't start? This can always happen _(see #Additional-Vortex-Notes below)_
 
 For troubleshooting/reporting a bug you might want to do the following clean test:
-for a clean test do the following:
 
 1) rename `~/.config/steamtinkerlaunch` # to make sure no changed configuration conflict
 2) delete `/dev/shm/steamtinkerlaunch` recursively # to make sure temp files do not conflict
 3) `steamtinkerlaunch vortex start`
-4) wait, many things happen under the hood, so be patient. the more modable games are installed, the longer it takes.watch the status windows. you might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
+4) wait, many things happen under the hood, so be patient. The more modable games are installed, the longer it takes. Watch the status windows. You might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
 5) either see vortex start or check/upload at least the just created `steamtinkerlaunch.log` in `/dev/shm/steamtinkerlaunch/` _(`installDotNet.log` might be interesting as well)_
 
 
