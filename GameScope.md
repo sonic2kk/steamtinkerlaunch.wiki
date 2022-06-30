@@ -1,6 +1,6 @@
 # [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 ____
-**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as cheat engine.See this [issue](https://github.com/frostworx/steamtinkerlaunch/issues/490#) For details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue**
+**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as cheat engine. See this [issue](https://github.com/frostworx/steamtinkerlaunch/issues/490#) for details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue.**
 ______ 
 *(Project Page: [GameScope](https://github.com/Plagman/gamescope))*
 
