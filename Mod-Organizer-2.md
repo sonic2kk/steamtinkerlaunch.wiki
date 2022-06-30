@@ -124,6 +124,20 @@ two variants of the game name, the [SteamAppID](https://github.com/frostworx/ste
 The file can be found in the global misc dir of the **steamtinkerlaunch** installation _(regularly in `/usr/share/steamtinkerlaunch/misc/mo2games.txt`)_
 and needs to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is missing in the list _(some games have different ids in different countries)_
 
+
+##### Troubleshooting
+MO2 doesn't start? _(maybe dotnet related -see #Notes)_
+
+For troubleshooting/reporting a bug you might want to do the following clean test:
+for a clean test do the following:
+
+1) rename `~/.config/steamtinkerlaunch` # to make sure no changed configuration conflict
+2) delete `/dev/shm/steamtinkerlaunch` recursively # to make sure temp files do not conflict
+3) `steamtinkerlaunch mo2 start`
+4) wait, many things happen under the hood, so be patient. the more modable games are installed, the longer it takes.watch the status windows. you might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
+5) either see mo2 start or check/upload at least the just created `steamtinkerlaunch.log` in `/dev/shm/steamtinkerlaunch/` _(`installDotNet.log` might be interesting as well)_
+
+
 ## Notes
 MO2 regularly uses dotnet _(4.8)_
 Apart from several _(minor/cosmetical?)_ warnings, it seems to work fine though with preinstalled mono.
