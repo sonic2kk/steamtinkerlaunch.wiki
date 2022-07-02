@@ -1,6 +1,8 @@
 # [MangoApp](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoApp)
 
 *(Project Page: [MangoHud](https://github.com/flightlessmango/MangoHud))*
+
+
 MangoApp is an application that transparently renders over gamescope. This comes with a few advantages such as greater compatibility with games as well as communicating with gamescope features such as fsr.
 __________________________
 Some neat things it can currently that couldn't be done with mangohud are
