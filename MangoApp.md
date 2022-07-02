@@ -19,3 +19,5 @@ __________________
 **NOTE**:
 
 steamtinkerlaunch will automatically enable gamescope and disable mangohud behind the scenes when toggling this.
+
+Also some options that work on mangohud may not work here as it may no longer be possible/needed as mangohud is no longer injected into the game 
