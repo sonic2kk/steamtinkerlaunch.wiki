@@ -14,3 +14,8 @@ There are a few undocumented parameters that you can use with mangoapp here are 
 
 * `fsr` to show fsr status and sharpness
 * `hide_fsr_sharpness` to hide sharpness
+
+__________________
+**NOTE**:
+
+steamtinkerlaunch will automatically enable gamescope and disable mangohud behind the scenes when toggling this.
