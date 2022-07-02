@@ -1,9 +1,7 @@
 # [MangoApp](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoApp)
 
 *(Project Page: [MangoHud](https://github.com/flightlessmango/MangoHud))*
-According to flightlessmango [here](https://github.com/flightlessmango/MangoHud/issues/625#issuecomment-961378077)
-
-"Mangoapp is a transparent background opengl application with a built in mangohud. It's designed to be run inside a gamescope instance which will display mangoapp ontop of gamescopes output. It also takes frame information from gamescope. The purpose of this is to "easily" make mangohud compatible with any application, or at least any application that gamescope can run. This solves issues with some OpenGL games and certain ports that have stdc++ issues as it's no longer directly injected into the game..."
+MangoApp is an application that transparently renders over gamescope. This comes with a few advantages such as greater compatibility with games as well as communicating with gamescope features such as fsr.
 __________________________
 Some neat things it can currently that couldn't be done with mangohud are
 * Display the current gamescope upscale method (For now only FSR)
