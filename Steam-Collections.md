@@ -32,6 +32,7 @@ where some collection files are already preconfigured *(list might not always be
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
 - **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
 - **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **steamtinkerlaunch** internal MangoHud config
+- **MangoApp** enable [MangoApp](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoApp) for the game
 - **MO2** start [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) before starting the _(supported)_ game
 - **OpenVR-FSR** enable automatically [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR) for the game. *(apparently without effect, if the game doesn't use openvr)*
 - **PEV** use all supported [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis) tools on the game exe

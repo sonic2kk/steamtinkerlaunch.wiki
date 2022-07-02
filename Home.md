@@ -150,6 +150,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support): start a game directly with the gdb debugger
 * [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
+* [MangoApp](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoApp)
 * [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet): block internet access per game
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
