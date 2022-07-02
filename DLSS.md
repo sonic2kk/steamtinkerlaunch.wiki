@@ -1,7 +1,7 @@
 # [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS)
 
 By enabling `USEDLSS` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
-or by simply putting the game into the "DLSS" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+or by simply putting the game into the "DLSS" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 all options required for DLSS are enabled automatically.
 
 - the bundled `/usr/share/steamtinkerlaunch/misc/dxvk-no-nvapiHack.conf`, which sets `dxgi.nvapiHack = False`

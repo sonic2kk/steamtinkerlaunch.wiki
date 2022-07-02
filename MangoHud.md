@@ -49,4 +49,4 @@ If a per-game config file is found at the correct path, Steam Tinker Launch also
 
 Steam Tinker Launch generates a Per-Game MangoHud Log based on the game's AppId, for example `~/.config/steamtinkerlaunch/logs/mangohud/id/638970.log`. When a template file is generated for MangoHud, it is stored at `~/.config/steamtinkerlaunch/logs/mangohud/id/XXX`. Like with the MangoHud Per-Game configuration file, a symlink for the MangoHud Per-Game log file is created based on the game name at the path `~/.config/steamtinkerlaunch/logs/mangohud/title/Yakuza 0.log`.
 
-Both enabling `USEMANGOHUD` and `USEMANGOHUDSTLCFG` is also possible by simply dragging the game into the corresponding [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+Both enabling `USEMANGOHUD` and `USEMANGOHUDSTLCFG` is also possible by simply dragging the game into the corresponding [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).

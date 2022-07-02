@@ -10,4 +10,4 @@ You might want to read [this](https://unix.stackexchange.com/a/370484) if you ha
 
 Of course, not every game works without internet access.
 
-The option can also be enabled by putting the game into the BlockInternet [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+The option can also be enabled by putting the game into the BlockInternet [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)

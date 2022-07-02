@@ -8,7 +8,7 @@ This can be enabled by either enabling `AUTOCONTY` *(in this case Conty will alw
 or by enabling `USECONTY` *(in which case Conty will be used, no matter which architecture the game exe has - for example useful for games using start scripts)*
 Both options can be found in the corresponding [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
 
-Alternatively `AUTOCONTY` can also be enabled, by simply dropping a game into the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) `Conty`
+Alternatively `AUTOCONTY` can also be enabled, by simply dropping a game into the [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) `Conty`
 
 If Conty is enabled either way, the `conty.sh` executable will be searched in this order:
 - `CUSTCONTY` - A variable pointing to an absolute path to a `conty.sh` executable *(can be set in the [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu) or in the 'requester' described below)*

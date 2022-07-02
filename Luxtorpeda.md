@@ -12,8 +12,8 @@ Defaults are:
 
 which is at least valid if you installed luxtorpeda manually.
 
-To start a game with luxtorpeda either set `USELUXTORPEDA` in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)  *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* or put the game into the [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) **"Luxtorpeda"**
-Alternatively duplicate the file to a different name which you want to use as category name, ideally into `STLCATEGORYDIR` *(see [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*.
+To start a game with luxtorpeda either set `USELUXTORPEDA` in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)  *(f.e. via [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))* or put the game into the [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) **"Luxtorpeda"**
+Alternatively duplicate the file to a different name which you want to use as collection name, ideally into `STLCOLLECTIONDIR` *(see [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*.
 The luxtorpeda-dev dev was so kind to add a manual-download option in v20, so if native game files are missing they are downloaded before the actual game launch now.
 Therefore it is recommended to use the lastest luxtorpeda-dev version.
 

@@ -93,7 +93,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 ### [Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton)
   *(a broad range on Proton customization options)*
 
-* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate): optionally Download/Install/Enable version bumps of custom and/or regular Proton version per game
 * [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
@@ -128,7 +128,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Add Non Steam Game](https://github.com/frostworx/steamtinkerlaunch/wiki/Add-Non-Steam-Game): Add Non-Steam games either via command line or via Gui
 * [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run): quickly start a custom exe inside the games [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
-* [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
+* [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) simply enable different features by simply dragging the game into the corresponding Steam Collection
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **steamtinkerlaunch** as Compatibility Tool
 * [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **steamtinkerlaunch** as Steam Launch Option
 * [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally
@@ -141,26 +141,26 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 ### [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools)
   *(all external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options)*
 
-* [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
-* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
-* [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
-* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
+* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
+* [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
+* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
 * [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support): start a game directly with the gdb debugger
-* [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+* [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
 * [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet): block internet access per game
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
 * [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis): analyse PE32 files _(windows exe)_ automatically using multiple pev tools
 * [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
-* [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+* [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 * [Strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace): for easily debugging a game
-* [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [IGCSInjector](https://github.com/frostworx/steamtinkerlaunch/wiki/IGCSInjector): inject a dll into a running game exe
 * [UniversalUE4Unlocker](https://github.com/frostworx/steamtinkerlaunch/wiki/UniversalUE4Unlocker): inject UniversalUE4Unlocker into a running UE4 game exe
-* [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program): optionally start the selected game automatically with the *(auto-installed)* debugger Dependencies *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Dependencies-Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Dependencies-Program): optionally start the selected game automatically with the *(auto-installed)* debugger Dependencies *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 
 ### [Urls](https://github.com/frostworx/steamtinkerlaunch/wiki/Urls)
   *(*one central place to view or edit all urls used in **steamtinkerlaunch**)*

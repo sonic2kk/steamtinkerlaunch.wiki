@@ -30,6 +30,8 @@
 - added option for new FSR options added in GE-Proton7-24 and up by @sonic2kk elaborated together with @zany130
 - removed pressure vessel options
 - major [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) rewrite
+- added MangoApp support
+- renamed "Steam Category" to "Steam Collection" everywhere
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
@@ -224,8 +226,8 @@
 - several fixes
 
 ## Changes since 6.8 - Break break
-- Finding installed games is now based on found appmanifest files instead of "installed" steam category
-- Fixed several [Game-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher) problems, mostly caused by using the "installed" steam category
+- Finding installed games is now based on found appmanifest files instead of "installed" steam collection
+- Fixed several [Game-Launcher](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Launcher) problems, mostly caused by using the "installed" steam collection
 - Fixed a recently introduced possible yad misconfiguration reported in #239
 - Removed option "recommend proton"
 - Added a [One Time Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Proton) function in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
@@ -269,7 +271,7 @@
 - Fixed Launch of Origin Urls (#fixes #211)
 - **Added Setup support for installers from the gamedir - f.e. Origin** (see #210)
 - The compdata and the Game Dir can be found by command line providing either SteamGameID or Game Title
-- **Added option to just open a wineconsole instead of the game - option also as [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)**
+- **Added option to just open a wineconsole instead of the game - option also as [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)**
 - **Restructured configs for the Gui Resolutions - see [Gui Window Size](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Window-Size) (fixes #213)**
 - Removed the dotnet warn requester for the recently closed winehq bug 49897
 - fixed SteamGridDB Download before starting the game and start the download in the background
@@ -291,7 +293,7 @@
 - **Added complete Polish translation and English fixes thanks to @Faalagorn**
 - Opened [discussion board](https://github.com/frostworx/steamtinkerlaunch/discussions) on the project page
 - **Replaced submenus with buttons directly in the main menu** (part of #217, #222)
-- Added ReShade [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+- Added ReShade [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 - **Moved all bundled tweaks into the separate [steamtinkerlaunch-tweaks](https://github.com/frostworx/steamtinkerlaunch-tweaks) repo** (part of #217)
 - Removed Lutris and Protonfixes tweak import and added autoimported tweaks to [steamtinkerlaunch-tweaks](https://github.com/frostworx/steamtinkerlaunch-tweaks) (part of #217)
 - **Added option to [Pause-Unpause](https://github.com/frostworx/steamtinkerlaunch/wiki/Pause-Unpause) steamwebhelper processes on game start and continue when game exists** (fixes #219)

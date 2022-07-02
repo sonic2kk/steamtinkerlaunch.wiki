@@ -3,7 +3,7 @@
 ## Backup:
 
 With enabling `BACKUPSTEAMUSER` *(either directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) or [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)
-or by adding the game to the `Backup` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+or by adding the game to the `Backup` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 all directories with files from the [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) inside the Proton `pfx` will be backed *(using `rsync`)* when closing the game.
 The destination directory is `STLCFGDIR/backup/steamuser/id/$AID`. 
 A `backup-timestamp` file with the current epoch time is written in the same directory, which is optionally used to [restore](#Restore) the [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) data.

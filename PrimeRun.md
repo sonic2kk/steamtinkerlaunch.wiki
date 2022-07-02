@@ -10,4 +10,4 @@ When enabled the following variables are exported automatically:
 
 _(idea taken from [r/SteamTinkerLaunch](https://www.reddit.com/r/SteamTinkerLaunch/comments/up98nw/primerun/))_
 
-Enabling PrimeRun is also possible by simply adding the game to the "PrimeRun" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+Enabling PrimeRun is also possible by simply adding the game to the "PrimeRun" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).

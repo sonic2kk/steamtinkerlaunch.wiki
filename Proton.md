@@ -7,7 +7,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 
 ![steamtinkerlaunch proton category](https://github.com/frostworx/repo-assets/blob/master/pics/proton-category.jpg)
 
-* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+* [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support): optionally automatic backup/restore the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory per Proton game *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [Proton Autoupdate](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Autoupdate): optionally Download/Install/Enable version bumps of custom and/or regular Proton version per game
 * [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton): download/extract/install custom proton packages via gui
 * [Dxvk Hud Options](https://github.com/frostworx/steamtinkerlaunch/wiki/Dxvk-Hud-Options): easily set Dxvk Hud options with a gui
@@ -36,7 +36,7 @@ Also category related but located in a different category internally:
   * [Help-Url](https://github.com/frostworx/steamtinkerlaunch/wiki/Help-Url): choose from a list of helpful urls, to open automatically as Help-Url when opening the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), the editor from the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu) or when choosing retry in the [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess)
 
 - in [Tools](https://github.com/frostworx/steamtinkerlaunch/wiki/Tools):
-  * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories))*
+  * [X64dbg](https://github.com/frostworx/steamtinkerlaunch/wiki/X64dbg-Support): optionally start the selected game automatically with the *(auto-installed)* debugger x64dbg *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 
 -  [Vkd3d](https://github.com/frostworx/steamtinkerlaunch/wiki/Vkd3d): easily configure all available vkd3d-proton options 
 

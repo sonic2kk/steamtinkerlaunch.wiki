@@ -6,4 +6,4 @@
 Using Zink OpenGL games are rendered via Vulkan.
 This feature is only available via mesa _(AMD/Intel)_
 
-Enabling Zink is also possible by simply adding the game to the "Zink" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+Enabling Zink is also possible by simply adding the game to the "Zink" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).

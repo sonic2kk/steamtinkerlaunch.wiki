@@ -15,4 +15,4 @@ directly before the game is started. **Steam will create a fresh one automatical
 
 It is always a good idea to have [Backup Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support) enabled, but when `DELPFX` is enabled, **steamtinkerlaunch** also creates a backup of the current [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory, if no backup was found.
 
-This function is also available as [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+This function is also available as [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)

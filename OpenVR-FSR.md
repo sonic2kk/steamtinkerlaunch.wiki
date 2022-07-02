@@ -17,4 +17,4 @@ If the installation succeeded, the `openvr_mod.cfg` file will be added automatic
 for further [configuration](https://github.com/fholger/openvr_fsr#configuration).
 **steamtinkerlaunch** also creates a `openvr_fsr-stl-enabled.txt` in the game directory, which will be used to revert the openvr_fsr installation and recover the original `openvr_api.dll`
 
-and OpenVR-FSR can also be simply enabled by dragging the corresponding game into the `OpenVR-FSR` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+and OpenVR-FSR can also be simply enabled by dragging the corresponding game into the `OpenVR-FSR` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)

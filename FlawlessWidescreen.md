@@ -4,7 +4,7 @@
 "to craft fixes and patches to get games functioning correctly in UltraWide/Surround/Eyefinity gaming resolutions"
 
 Support for `fws` can be enabled per game in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
-or by adding the game into a `FWS` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+or by adding the game into a `FWS` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 
 When enabled, **steamtinkerlaunch** will
 

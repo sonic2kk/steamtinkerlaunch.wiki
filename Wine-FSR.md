@@ -109,7 +109,7 @@ This option corresponds to the `WINE_FULLSCREEN_FSR_CUSTOM_MODE` variable. Pleas
 
 <hr>
 
-FSR can optionally be simply enabled by dragging the corresponding game into the `FSR` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+FSR can optionally be simply enabled by dragging the corresponding game into the `FSR` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 
 A [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) with `FSR` support needs to be selected separately manually *(so it won't be changed automatically with enabling FSR)*.
 Above or a newer `GE` version can be easily [downloaded and installed](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton) as usual.

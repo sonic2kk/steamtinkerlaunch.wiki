@@ -48,7 +48,7 @@ althout it is not installed yet, it is automatically installed and all above aut
 MO2 can be started either in regular [Game Mode](#Game-Mode) or in [Standalone Mode](#Standalone-Mode)
 
 # Quick Start
-- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **steamtinkerlaunch** of course)_ 
+- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) & start the game _(using **steamtinkerlaunch** of course)_ 
 - [Standalone Mode](#Standalone-Mode): `steamtinkerlaunch mo2 start` or `steamtinkerlaunch mo2 s`
 
 # Game Mode
@@ -59,7 +59,7 @@ When MO2 is started through a regular game launch via Steam, it is started in "G
 The game mode can be enabled by setting the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) to ~~either~~ `gui` ~~or `silent`~~
 per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
 
-or by simply dragging a supported game into a `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
+or by simply dragging a supported game into a `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
 _(which will set the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) automatically to `gui`)_
 
 In "Game Mode" MO2 is started inside the game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
@@ -102,7 +102,7 @@ the mode _(`MO2MODE`)_ can be either
 - `gui` _(MO2 is started as a gui)_
 - ~~`silent` _(the game starts directly with MO2 applying enabled mods silently - if no mod is enabled `gui` mode is forced)_~~
 
-_(when using the `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories), the Mode is set to `gui`)_
+_(when using the `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections), the Mode is set to `gui`)_
 
 # MO2 Requester
 If the timeout value `WAITMO2` is greater 0 _(default is 2)_ and `MO2MODE` is not `disabled`, a requester will open when starting the game with following options:
@@ -112,7 +112,7 @@ If the timeout value `WAITMO2` is greater 0 _(default is 2)_ and `MO2MODE` is no
 
 ~~**!** If the requester timeouts, the mode is automatically set to `MO2 SILENT` for the following reasons:~~
 ~~- if starting a game via [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR), the user can seamlessly start the game without having to interact with the gui.~~
-~~- if using the `MO2` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories), it is still possible to apply mods silently, by letting the requester timeout~~
+~~- if using the `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections), it is still possible to apply mods silently, by letting the requester timeout~~
 
 ## Command line options
 There are several more `MO2` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options besides those mentioned above.

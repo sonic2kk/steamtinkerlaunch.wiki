@@ -15,7 +15,7 @@ where `STLCEDIR is the location of steamtinkerlaunch config directory (by defaul
 If the CheatEngine archive can't be found, it will be downloaded automatically *(see #Notes)** below)*
 The CheatEngine Version `CHEATENGINEVERSION` and the corresponding md5sum `CHEATENGINEMD5SUM` can be found in the [global.conf](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config).
 
-Enabling CheatEngine is also possible by simply adding the game to the "CheatEngine" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+Enabling CheatEngine is also possible by simply adding the game to the "CheatEngine" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
 
 Some games *(afaik primarily multiplayer)* are not cheat-safe and could lead to a ban, so **cheat responsibly **!
 

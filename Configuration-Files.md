@@ -53,7 +53,7 @@ The system wide configuration directory `SYSTEMSTLCFGDIR` can be found under `/u
 
 All configs used here are read first, so user configs override them if required.
 System-wide configs help to keep configuration easy and get things to work ootb.
-f.e. there are preconfigured [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories),
+f.e. there are preconfigured [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections),
 custom per-game [registry](https://github.com/frostworx/steamtinkerlaunch/wiki/Registry) files, which are autodetected and applied *(when `REGEDIT` is 1)*, and
 optionally some [Tweak files](https://github.com/frostworx/steamtinkerlaunch/wiki/Tweaks)
 

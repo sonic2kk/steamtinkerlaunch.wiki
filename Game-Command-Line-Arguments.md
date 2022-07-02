@@ -19,7 +19,7 @@ are not modifiable from within **steamtinkerlaunch** as it simply doesn't make a
 as `SLOARGS` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
 
 To enable the "unlock" mode, the option `SORTGARGS` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) needs to be enabled.
-The option can also be activated via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+The option can also be activated via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
 
 By default this is disabled, as the function needs further testing.
 For example if Steam offers an option menu when starting a game, it likely has multiple different arguments.

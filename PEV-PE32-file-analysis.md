@@ -21,4 +21,4 @@ Every enabled tool will automatically extract its data into its correpsonding su
 even before the **steamtinkerlaunch** [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) appears.
 The tools are started forked _(so using `&`)_ and therefore do not block the further progress and are skipped automatically, if the destination file already exists.
 
-All supported tools can be used automatically on the game exe, by dropping the game into a "PEV" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories)
+All supported tools can be used automatically on the game exe, by dropping the game into a "PEV" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)

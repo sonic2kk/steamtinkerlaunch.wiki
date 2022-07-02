@@ -9,4 +9,4 @@ If `REGEDIT` is
   - the registry opens for manual configuration
 
 When `$SteamAppId.reg` was applied, `REGEDIT` will be set to "0" in the game config, to skip regedit on the following game starts.
-`REGEDIT` can be enabled either via  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+`REGEDIT` can be enabled either via  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).

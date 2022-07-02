@@ -44,7 +44,7 @@ Vortex is installed into its own [Wineprefix](https://github.com/frostworx/steam
 The the nxm-protocol mime type is automatically configured and updated for directly opening nxm with Vortex _(renaming that from [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) when found)_
 
 # Quick Start
-- Drag a supported game into a _(self created)_ "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) & start the game _(using **steamtinkerlaunch** of course)_ 
+- Drag a supported game into a _(self created)_ "Vortex" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) & start the game _(using **steamtinkerlaunch** of course)_ 
 - [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `steamtinkerlaunch vortex start` or `steamtinkerlaunch vortex s`
 
 ##### Vortex Configuration Options
@@ -61,8 +61,8 @@ Vortex can be used without any **steamtinkerlaunch** configuration and will work
 
 There are multiple different ways to start Vortex:
 
-###### Start Vortex using Steam Category
-Just create a "Vortex" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) and add your *(Vortex compatible)* game to it and start the game regularly.
+###### Start Vortex using Steam Collection
+Just create a "Vortex" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) and add your *(Vortex compatible)* game to it and start the game regularly.
 Vortex will start, with the selected game preconfigured and ready to mod.
 When you exit Vortex the selected game will start normally *(with your mods)*.
 
@@ -78,8 +78,8 @@ using the `steamtinkerlaunch vortex games` [Command Line](https://github.com/fro
 
 ![vortex-list-gui](https://github.com/frostworx/repo-assets/blob/master/pics/vortex-list-gui.jpg)
 
-It is not possible from here to disable Vortex for Games which have it enabled via [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
-In that case simply remove it regularly from the Steam Category using the Steam Client.
+It is not possible from here to disable Vortex for Games which have it enabled via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
+In that case simply remove it regularly from the Steam Collection using the Steam Client.
 
 ##### Vortex [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button)
 

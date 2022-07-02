@@ -14,7 +14,7 @@ only tested with Proton GE, but latest Experimental, TKG, probably work as well.
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
 SpecialK can be enabled in **steamtinkerlaunch** by enabling `USESPECIALK` either in the  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
-or by adding the game to a `SpecialK` [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+or by adding the game to a `SpecialK` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
 
 # Features
 When SpecialK is enabled for a game, **steamtinkerlaunch** will

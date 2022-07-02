@@ -18,7 +18,7 @@ The default values are
 # Usage
 
 A game can automatically be started using the debugger gdb [gdb](https://www.sourceware.org/gdb/)
-either by enabling "Debug with gdb" in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) or by simply putting the game into the "GDB" [Steam Category](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories).
+either by enabling "Debug with gdb" in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) or by simply putting the game into the "GDB" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
 
 # Functions
 When enabled gdb is activated like this:

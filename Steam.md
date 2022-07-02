@@ -13,7 +13,7 @@ Also category related but available as [Extra Button](https://github.com/frostwo
 * [Steam First Time Setup](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-First-Time-Setup): advanced support for 'Steam First Time Setup'
 
 Also category related but informational:
-* [Steam Categories](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Categories) simply enable different features by simply dragging the game into the corresponding Steam Category
+* [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) simply enable different features by simply dragging the game into the corresponding Steam Collection
 * [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool): using  **steamtinkerlaunch** as Compatibility Tool
 * [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option): using **steamtinkerlaunch** as Steam Launch Option
 * [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime): the Steam Linux Runtime can be disabled optionally

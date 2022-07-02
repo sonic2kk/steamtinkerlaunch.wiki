@@ -15,7 +15,7 @@
     - automatically before game start
     - via [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch#Tray-Icon) _(so Shaders could be installed while the game is already running)_
 - for games with launchers not being in the same path as the actual game exe the destination path can be overridden _(used for both Shaders and [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade))_
-- added ShaderMenu Steam Category which installs [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) into the game directory and opens the Shader Selection Menu
+- added ShaderMenu Steam Collection which installs [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) into the game directory and opens the Shader Selection Menu
 - additional files required by installed Shaders (f.e. textures) are automatically installed as well into the game directory
 
 ![shader dialog](https://github.com/frostworx/repo-assets/blob/master/pics/shader-dialog.jpg)
