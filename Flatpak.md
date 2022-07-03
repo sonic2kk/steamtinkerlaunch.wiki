@@ -24,7 +24,7 @@ The Flathub repository for the tool is here: https://github.com/flathub/com.valv
 ## Uninstalling
 
 1. Disable the compatibility tool for any items in Steam you enabled it for.
-2. Run via the command line `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
+2. Run via the command line `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`, or you can use a GUI tool like [KDE's Discover](https://apps.kde.org/discover/).
     * You may also want to delete `~/.var/app/com.valvesoftware.Steam/.config/steamtinkerlaunch/`.
 
 ## Reporting Issues
