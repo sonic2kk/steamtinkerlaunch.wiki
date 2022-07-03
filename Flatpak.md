@@ -17,7 +17,7 @@ The Flathub repository for the tool is here: https://github.com/flathub/com.valv
 
 1. Setup Flatpak on your system as directed in the [Flathub setup guide](https://flatpak.org/setup/).
 2. Install the [Steam Flatpak](https://flathub.org/apps/details/com.valvesoftware.Steam).
-3. Open your favourite terminal/console application and run `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`, or a GUI tool like [KDE's Discover](https://apps.kde.org/discover/).
+3. Open your favourite terminal/console application and run `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`, or you can use a GUI tool like [KDE's Discover](https://apps.kde.org/discover/).
 4. Run Steam either via your application menu or via the command line with `flatpak run com.valvesoftware.Steam`.
 5. In order to use the tool read the [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) page.
 
