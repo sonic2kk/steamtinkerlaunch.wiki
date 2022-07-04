@@ -32,6 +32,8 @@
 - major [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) rewrite
 - added MangoApp support
 - renamed "Steam Category" to "Steam Collection" everywhere
+- update old Reshade detection of dll conflicts between dxgi.dll and d3d9.dll by @Bananaman
+- use proton bundled winecfg.exe directly without relying on separate winecfg script
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
