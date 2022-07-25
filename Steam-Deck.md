@@ -16,8 +16,15 @@ Fortunately most hard-dependencies are already preinstalled in the official stea
 
 # How to install on Steam Deck
 
-Simply download the main `steamtinkerlaunch` script and start it as deck `user` _(ssh is fine, no need to switch to the desktop)_.
+Simply download the main `steamtinkerlaunch` [script](https://raw.githubusercontent.com/frostworx/steamtinkerlaunch/master/steamtinkerlaunch) and start it as deck `user` _(ssh is fine, no need to switch to the desktop)_.
 _(the downloaded script can be removed afterwards, as it creates a new full installation itself - see below)_
+
+After installation Steam needs to be restarted, because Steam doesn't detect newly added compatibility tools on the fly automatically!
+If you want to use steamtinkerlaunch as steam launch option and not as compatibility tool for whatever reason,
+be aware that steamtinkerlaunch does not automatically add its installation directory to `$PATH` and therefore the program steamtinkerlaunch in `steamtinkerlaunch %command%`
+can't be found. To circumvent this you can either use `/home/deck/stl/prefix/steamtinkerlaunch %command%` as launch option
+or append `PATH=$PATH:/home/deck/stl/prefix/` to your `~/.bash_profile`, so the installation directory is automatically added to PATH in the future when the deck user logs in.
+It is recommended to simply use steamtinkerlaunch as compatibility tool though (see [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) and [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool))
 
 # Steam Deck Support Features
 

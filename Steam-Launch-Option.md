@@ -10,6 +10,8 @@ To do so, just add it to your Steam Game Launch Option command line like this:
 
 `steamtinkerlaunch %command%`
 
+(Steam Deck users also read [the Steam Deck wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck))
+
 ![Steam-Launch-Option](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Launch-Option.gif)
 
 **For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use steamtinkerlaunch with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
