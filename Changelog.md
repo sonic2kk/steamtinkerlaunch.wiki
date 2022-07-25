@@ -34,6 +34,9 @@
 - renamed "Steam Category" to "Steam Collection" everywhere
 - update old Reshade detection of dll conflicts between dxgi.dll and d3d9.dll by @Bananaman
 - use proton bundled winecfg.exe directly without relying on separate winecfg script
+- Fall back to xdg-open in general for EDITOR or BROWSER for #519 by @HanPrower
+- Slightly dirty fix for config "none" settings by @HanPrower
+- Fix WINE_FSR_CUSTOM_RESOLUTIONS 1080p Performance resolution by @HanPrower
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
