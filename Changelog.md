@@ -37,6 +37,7 @@
 - Fall back to xdg-open in general for EDITOR or BROWSER for #519 by @HanPrower
 - Slightly dirty fix for config "none" settings by @HanPrower
 - Fix WINE_FSR_CUSTOM_RESOLUTIONS 1080p Performance resolution by @HanPrower
+- chinese translation update by @ling0412 
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
