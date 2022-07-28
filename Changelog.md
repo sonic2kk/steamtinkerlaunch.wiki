@@ -39,6 +39,8 @@
 - Fix WINE_FSR_CUSTOM_RESOLUTIONS 1080p Performance resolution by @HanPrower
 - chinese translation update by @ling0412 
 - fixed game start using native wine
+- added option to wait with starting a forked custom program
+- added geo-11 support (including automatic geo-11 sbs VR mode)
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**

@@ -46,6 +46,12 @@ There are also a quickstart option `SBSVRRS` to directly start regular games in 
 by auto-enabling side-by-side with the shader [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D):
 set to 1 as shortcut to enable all required flags for SBSVR with [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
 
+# Playing games in Stereo3D using [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11)
+
+Alternatively it is possible to enable `SBSVRGEOELF` _(also in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu))_,
+which automatically enables `USEGEOELF` and directly starts it in [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
+`SBSVRGEOELF` can also be enabled by dropping the game into the `Geo11-VR` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
+
 Before Starting SteamVR **steamtinkerlaunch** checks if a HMD is present *(using lsusb)*.
 If none was found the SBS VR mode is cancelled and if `SBSVRRS` was supposed to start ReShade is disabled as well.
 The game starts regularly in pancake mode subsequently.

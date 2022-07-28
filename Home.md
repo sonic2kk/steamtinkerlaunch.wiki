@@ -171,6 +171,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR): inject VR mode into several regular UE4 games
 * [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR): play regular flat games in Stereoscopic3D in VR
 * [OpenVR-FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/OpenVR-FSR): automatic support for openvr_fsr
+* [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11): automatic support for geo-11 optionally directly opening in [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR)
 
 ### [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
 * [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*

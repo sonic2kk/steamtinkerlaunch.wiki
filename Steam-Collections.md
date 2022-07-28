@@ -29,6 +29,8 @@ where some collection files are already preconfigured *(list might not always be
 - **FWS** the game is started automatically with [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) support
 - **GDB** game is started automatically with the debugger [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support)
 - **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
+- **Geo11** the game is automatically started using [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11) 
+- **Geo11-VR** the game is automatically started in [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) using [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11) 
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
 - **MangoHud** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game
 - **MangoHudCfg** enable [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud) for the game and use the **steamtinkerlaunch** internal MangoHud config
