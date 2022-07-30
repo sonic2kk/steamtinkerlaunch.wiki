@@ -41,6 +41,7 @@
 - fixed game start using native wine
 - added option to wait with starting a forked custom program
 - added geo-11 support (including automatic geo-11 sbs VR mode)
+- workaround Origin games crashing when too many env vars exist #508
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
