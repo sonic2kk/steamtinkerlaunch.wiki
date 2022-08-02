@@ -39,10 +39,11 @@
 - Fix WINE_FSR_CUSTOM_RESOLUTIONS 1080p Performance resolution by @HanPrower
 - chinese translation update by @ling0412 
 - fixed game start using native wine
-- added option to wait with starting a forked custom program
 - added geo-11 support (including automatic geo-11 sbs VR mode)
 - workaround Origin games crashing when too many env vars exist #508
 - improved Origin integration #508
+- added an option to wait for the custom command before continuing with starting the game
+- added an option to start the game through obs-vkcapture
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
