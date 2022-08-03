@@ -44,6 +44,7 @@
 - improved Origin integration #508
 - added an option to wait for the custom command before continuing with starting the game
 - added an option to start the game through obs-vkcapture
+- fixed MangoHud arguments
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
