@@ -45,6 +45,7 @@
 - added an option to wait for the custom command before continuing with starting the game
 - added an option to start the game through obs-vkcapture
 - fixed MangoHud arguments
+- fixed installing Steamworks Shared on the very first game run - even with zero config
 
 ## Changes in "10.0 - Bagatelle"
 - **added initial Steam Deck support**
