@@ -19,6 +19,9 @@ Fortunately most hard-dependencies are already preinstalled in the official stea
 Simply download the main `steamtinkerlaunch` [script](https://raw.githubusercontent.com/frostworx/steamtinkerlaunch/master/steamtinkerlaunch) and start it as deck `user` _(ssh is fine, no need to switch to the desktop)_.
 _(the downloaded script can be removed afterwards, as it creates a new full installation itself - see below)_
 
+It doesn't matter from which device you download the script, but it needs to be _(copied and)_ started directly from the Steam Deck.
+Make sure leave the scriptname untouched (so `steamtinkerlaunch`). Do not rename it or, when downloaded from the toy-os windows make sure to remove any suffix it might have added automatically.
+
 After installation Steam needs to be restarted, because Steam doesn't detect newly added compatibility tools on the fly automatically!
 If you want to use steamtinkerlaunch as steam launch option and not as compatibility tool for whatever reason,
 be aware that steamtinkerlaunch does not automatically add its installation directory to `$PATH` and therefore the program steamtinkerlaunch in `steamtinkerlaunch %command%`
