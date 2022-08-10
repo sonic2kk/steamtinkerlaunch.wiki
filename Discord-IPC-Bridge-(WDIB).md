@@ -1,6 +1,6 @@
 # Discord IPC Bridge
 
-The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridge) (WDIB) is a program that enables other programs which are running under Wine to send its own Rich Presence data to a Linux Discord client.  It works by bridging the gap between Windows named pipes (`\\.\pipe\discord-ipc-0`) and Unix domain sockets (`/run/user/{userid}/discord-ipc-0`).
+The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridge) (WDIB) is a program that enables other programs which are running under Wine to send its own Rich Presence data to a Linux Discord client.  It works by bridging the gap between Windows named pipes (`\\.\pipe\discord-ipc-0`) and Unix domain sockets (`/run/user/$UID/discord-ipc-0`).
 
 Steamtinkerlaunch can automate this process using `USE_WDIB` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu).
 
