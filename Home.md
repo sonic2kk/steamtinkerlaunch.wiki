@@ -144,6 +144,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 * [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
+* [Discord IPC Bridge (WDIB)](https://github.com/frostworx/steamtinkerlaunch/wiki/Discord-IPC-Bridge-(WDIB)): enables a game to send its own Rich Presence data to a Linux Discord client.
 * [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
@@ -151,7 +152,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 * [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda): support via `Luxtorpeda` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
 * [MangoApp](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoApp)
-* [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet): block internet access per game
+* [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block-Internet): block internet access per game
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
 * [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis): analyse PE32 files _(windows exe)_ automatically using multiple pev tools
