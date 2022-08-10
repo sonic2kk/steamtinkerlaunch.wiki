@@ -4,7 +4,7 @@ The [Wine Discord IPC Bridge](https://github.com/0e4ef622/wine-discord-ipc-bridg
 
 Steamtinkerlaunch can automate this process using `USE_WDIB` in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Default Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Default-Menu).
 
-<details><summary>Screenshot</summary><p>
+<details><summary>Screenshots</summary><p>
 
 ![image](https://user-images.githubusercontent.com/26621899/183982359-f20e78b2-5604-49cf-a8b1-26918443ea6f.png)
 
@@ -62,6 +62,6 @@ You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) b
 
 ![image](https://user-images.githubusercontent.com/26621899/183972310-28cb938d-54e1-4055-994f-2c0d328b2636.png)
 
-![image](https://user-images.githubusercontent.com/26621899/183972381-ff1df6a0-8139-43b9-ac6e-d38e1af36fec.png)
+![image](https://user-images.githubusercontent.com/26621899/183984315-5bb1bcc1-7f7a-41f8-af55-070906bd7ab0.png)
 
 </p></details>
