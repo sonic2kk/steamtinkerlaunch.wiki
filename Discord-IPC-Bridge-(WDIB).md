@@ -51,7 +51,7 @@ Lastly, there may be issues involving mixing and matching of native vs flatpak S
 
 ## Alternative (rpc-wine)
 
-You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) bridge as well. Although this isn't supported directly by steamtinkerlaunch. Following [this guide](https://libredd.it/r/linux_gaming/comments/mcy80d/enabling_discord_rpc/), you can use the rpc-wine by:
+You can also use the older [rpc-wine](https://github.com/mellowagain/rpc-wine) bridge as well, although this isn't supported directly by steamtinkerlaunch. Following [this guide](https://libredd.it/r/linux_gaming/comments/mcy80d/enabling_discord_rpc/), you can use the rpc-wine by:
 
 1. Download the [latest release](https://github.com/mellowagain/rpc-wine/releases) ([direct link](https://github.com/mellowagain/rpc-wine/releases/download/1.0.0/rpc-wine.tar.gz))
 2. Extract it to a directory readable by Steam
