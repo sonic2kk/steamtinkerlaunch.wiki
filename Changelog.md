@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in "master"
+## Changes in "11.0 - (And I feel fine)"
 - french translation update by @tl-pierre
 - polish translation update by @Faalagorn 
 - chinese translation added by @ling0412 
