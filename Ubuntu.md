@@ -1,6 +1,12 @@
 # [Ubuntu](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu)
 
-### Install instructions for Ubuntu and Ubuntu-based distros(Pop!_OS, Linux Mint...):  
+/u/RandoMcGuvins:
+
+**Available via pacstall for ubuntu. It does the latest yad as well.**
+
+([via reddit](https://www.reddit.com/r/SteamTinkerLaunch/comments/wkyqv1/comment/ijtp15f/?utm_source=reddit&utm_medium=web2x&context=3))
+
+### manual Install instructions for Ubuntu and Ubuntu-based distros(Pop!_OS, Linux Mint...):  
 1. Install dependencies: `sudo apt install -y git make gawk xdotool`
 2. Install yad systemwide(as described [here](https://github.com/v1cont/yad/issues/180)):  
 **Optionally** steamtinkerlaunch can use a [custom binary](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#custom-yad) or an [appimage](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#appimage), refer to the linked wiki pages for install instructions(and skip step 2).  
