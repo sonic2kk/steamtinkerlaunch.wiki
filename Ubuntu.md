@@ -2,7 +2,7 @@
 
 /u/RandoMcGuvins:
 
-**Available via pacstall for ubuntu. It does the latest yad as well.**
+**Available via [pacstall](https://github.com/pacstall/pacstall) for [ubuntu](https://pacstall.dev/packages/steamtinkerlaunch-git). It does the latest yad as well.**
 
 ([via reddit](https://www.reddit.com/r/SteamTinkerLaunch/comments/wkyqv1/comment/ijtp15f/?utm_source=reddit&utm_medium=web2x&context=3))
 
