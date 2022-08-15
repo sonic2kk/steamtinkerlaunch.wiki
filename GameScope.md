@@ -73,7 +73,7 @@ With versions of Proton older than 7.0 or with Native Linux games, the bug shoul
 
 
 ____
-**PROTIP: while troubleshooting issues with certain launch commands being added before gamescope causing crashes I realized you can add custom launch commands after gamescope like this
+**PROTIP**: while troubleshooting issues with certain launch commands being added before gamescope causing crashes I realized you can add custom launch commands after gamescope like this
 ![image](https://user-images.githubusercontent.com/25832539/184712802-59809b3d-5727-4b4b-9692-9e255ea21044.png)
 
 replace `obs-vkcapture` with whatever launch command you want it has to go after the `--` followed by a single space then the command. (no need for `%command%` at the end that's for when you add it as a steam launch command.)
