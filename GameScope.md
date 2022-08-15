@@ -69,3 +69,12 @@ Steam integration is currently used to workaround a GameScope+Proton 7.0 bug ([P
 > You don't right now. There is no version of Steam available publicly that interfaces with the stuff for it.
 
 With versions of Proton older than 7.0 or with Native Linux games, the bug should not be present.
+
+
+
+____
+**PROTIP: while troubleshooting issues with certain launch commands being added before gamescope causing crashes I realized you can add custom launch commands after gamescope like this
+![image](https://user-images.githubusercontent.com/25832539/184712802-59809b3d-5727-4b4b-9692-9e255ea21044.png)
+
+replace `obs-vkcapture` with whatever launch command you want it has to go after the `--` followed by a single space then the command. (no need for `%command%` at the end that's for when you add it as a steam launch command.)
+______ 
