@@ -14,7 +14,7 @@ SteamTinkerLaunch exposes various GameScope features, including those that may n
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command-line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well. Some GameScope features exposed in SteamTinkerLaunch are very new and may require a version of GameScope built from the latest Git release.
 
-GameScope can be easily configured *(and enabled)* with the built-in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
+GameScope can be easily configured *(and enabled)* with the built-in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu). **Please note that GameScope options are disabled on Steam Deck.**
 
 ![GameScopeGui](https://github.com/frostworx/repo-assets/blob/master/pics/GameScopeGui.jpg)
 
@@ -70,11 +70,43 @@ Steam integration is currently used to workaround a GameScope+Proton 7.0 bug ([P
 
 With versions of Proton older than 7.0 or with Native Linux games, the bug should not be present.
 
+## Limitations/Bugs
+There are some limitations with using GameScope currently. These are not specific to SteamTinkerLaunch but are still worth watching out for.
 
+### Nested Session Only
+Currently, SteamTinkerLaunch only supports configuring GameScope as a **nested** session, where GameScope runs on top of your current desktop environment as another window. As a result, there _may_ be a performance overhead when using GameScope with some desktop environments, distros, and/or compositors.
+
+If you want to run GameScope in an embedded session (such as from a TTY) you will have to configure this manually without SteamTinkerLaunch.
+
+### Performance issues/graphical artifacts 
+There are open issues for GameScope performance problems and artifacting on AMD, Intel and Nvidia GPUs alike. Usually the best course of action is to use the most up-to-date graphics drivers and the most bleeding-edge release of GameScope you can get your hands on (e.g., Nvidia beta drivers and Mesa-git for AMD/Intel).
+
+There are some instances where bugs may not be resolved though, and there are a few troubleshooting steps below. If these do not solve your problem, you may want to search the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues) for an open bug report, or open a new bug report if your issue is not listed.
+
+### Don't use GameScope's Meta+F fullscreen shortcut
+GameScope has a shortcut for fullscreening applications, but this has been known to cause some performance penalties and artifacting ([Plagman/gamescope504](https://github.com/Plagman/gamescope/issues/504)). To work around this, you should launch your game in fullscreen with SteamTinkerLaunch's GameScope Fullscreen option (this adds the `-f` flag to the GameScope command).
+
+If you need to switch between windowed and fullscreen, you should manage this with your window manager. For example, KDE Plasma's KWin allows for setting a keyboard shortcut to fullscreen applications, and has an option for manually toggling whether a window is fullscreen or not from a window menu.
+
+### NVIDIA Driver support
+GameScope supports Nvidia's proprietary drivers, but there may still be some hiccups. Refer to the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues?q=is%3Aissue+is%3Aopen+Nvidia+) for bugs related to Nvidia.
+
+### No Window Switching
+There is currently no way to allow for setting/switching the active window with GameScope nested sessions (see [#490](https://github.com/frostworx/steamtinkerlaunch/issues/490)). Some GameScope sessions such as the one used by the Steam Deck's Game Mode may allow for this though.
+
+### Wayland-native Applications
+Currently, GameScope nested sessions do not support Wayland-Native applications on a Wayland desktop session (such as Plasma Wayland or GNOME), and as noted above SteamTinkerLaunch only supports nested GameScope sessions. Wayland-Native applications will not run inside a Wayland session. In cases where a game launcher may be Wayland but the game itself runs on Xwayland, the launcher will not use GameScope but the Xwayland game _will_.
+
+This also holds true for embedded sessions if you are logged into a desktop session. For example, using an embedded Steam + GameScope session from a TTY while logged into a Plasma Wayland session and then attempting to using a Wayland-native application with GameScope, will put your Wayland application window on the Plasma Wayland session. If an Xwayland window is opened from this application (e.g., a launcher which is Wayland-native and a game which is Xwayland) then the Xwayland window will run through GameScope on the embedded GameScope session.
+
+There is an open GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
 
 ____
-**PROTIP**: while troubleshooting issues with certain launch commands being added before gamescope causing crashes I realized you can add custom launch commands after gamescope like this
+
+**PROTIP**: While troubleshooting issues with certain launch commands being added before GameScope causing crashes, I realized you can add custom launch commands after GameScope like this:
+
 ![image](https://user-images.githubusercontent.com/25832539/184712802-59809b3d-5727-4b4b-9692-9e255ea21044.png)
 
-replace `obs-vkcapture` with whatever launch command you want it has to go after the `--` followed by a single space then the command. (no need for `%command%` at the end that's for when you add it as a steam launch command.)
+Replace `obs-vkcapture` with whatever launch command you want. It has to go after the `--` followed by a single space then the command. No need for `%command%` at the end, that's for when you add it as a Steam launch command.
+
 ______ 
