@@ -1,11 +1,10 @@
-# [Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) 
+# [Steam Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Flatpak) 
 
 [Flatpak](https://flatpak.org/) is a utility for software deployment and package management. It offers a sandbox environment in which users can run applications in isolation from the rest of the system.
 
-The Flathub repository for the tool is here: https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch
+SteamTinkerLaunch can be installed as a Flatpak for Steam Flatpak. The Flathub repository for the tool is here: https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch
 
 ## Caveats of the Flatpak version of SteamTinkerLaunch
-
 * It will only work with the [Flatpak version of Steam](https://flathub.org/apps/details/com.valvesoftware.Steam).
 * Currently Flathub doesn't list addons/extensions of runtimes on their website, so it must be installed via the command line or a tool such as [KDE's Discover](https://apps.kde.org/discover/).
 * It doesn't bundle every possible binary/application that is listed on the [Features](https://github.com/frostworx/steamtinkerlaunch/wiki#features) page, as that's just not viable. It does bundle general dependencies such as `git`, `jq`, `imagemagick`, and `rsync`, but doesn't bundle applications such as `MangoHud`, or `Nyrna`. You'll need to install their Flatpak's seperately (if available).
