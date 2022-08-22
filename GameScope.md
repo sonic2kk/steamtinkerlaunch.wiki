@@ -78,19 +78,6 @@ Currently, SteamTinkerLaunch only supports configuring GameScope as a **nested**
 
 If you want to run GameScope in an embedded session (such as from a TTY) you will have to configure this manually without SteamTinkerLaunch.
 
-### Performance issues/graphical artifacts 
-There are open issues for GameScope performance problems and artifacting on AMD, Intel and Nvidia GPUs alike. Usually the best course of action is to use the most up-to-date graphics drivers and the most bleeding-edge release of GameScope you can get your hands on (e.g., Nvidia beta drivers and Mesa-git for AMD/Intel).
-
-There are some instances where bugs may not be resolved though, and there are a few troubleshooting steps below. If these do not solve your problem, you may want to search the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues) for an open bug report, or open a new bug report if your issue is not listed.
-
-### Don't use GameScope's Meta+F fullscreen shortcut
-GameScope has a shortcut for fullscreening applications, but this has been known to cause some performance penalties and artifacting ([Plagman/gamescope504](https://github.com/Plagman/gamescope/issues/504)). To work around this, you should launch your game in fullscreen with SteamTinkerLaunch's GameScope Fullscreen option (this adds the `-f` flag to the GameScope command).
-
-If you need to switch between windowed and fullscreen, you should manage this with your window manager. For example, KDE Plasma's KWin allows for setting a keyboard shortcut to fullscreen applications, and has an option for manually toggling whether a window is fullscreen or not from a window menu.
-
-### NVIDIA Driver support
-GameScope supports Nvidia's proprietary drivers, but there may still be some hiccups. Refer to the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues?q=is%3Aissue+is%3Aopen+Nvidia+) for bugs related to Nvidia.
-
 ### No Window Switching
 There is currently no way to allow for setting/switching the active window with GameScope nested sessions (see [#490](https://github.com/frostworx/steamtinkerlaunch/issues/490)). Some GameScope sessions such as the one used by the Steam Deck's Game Mode may allow for this though.
 
@@ -100,6 +87,34 @@ Currently, GameScope nested sessions do not support Wayland-Native applications 
 This also holds true for embedded sessions if you are logged into a desktop session. For example, using an embedded Steam + GameScope session from a TTY while logged into a Plasma Wayland session and then attempting to using a Wayland-native application with GameScope, will put your Wayland application window on the Plasma Wayland session. If an Xwayland window is opened from this application (e.g., a launcher which is Wayland-native and a game which is Xwayland) then the Xwayland window will run through GameScope on the embedded GameScope session.
 
 There is an open GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
+
+### Performance issues/graphical artifacts 
+There are open issues for GameScope performance problems and artifacting on AMD, Intel and Nvidia GPUs alike. Usually the best course of action is to use the most up-to-date graphics drivers and the most bleeding-edge release of GameScope you can get your hands on (e.g., Nvidia beta drivers and Mesa-git for AMD/Intel).
+
+There are some instances where bugs may not be resolved though, and there are a few troubleshooting steps below. If these do not solve your problem, you may want to search the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues) for an open bug report, or open a new bug report if your issue is not listed.
+
+#### Don't use GameScope's Meta+F fullscreen shortcut
+GameScope has a shortcut for fullscreening applications, but this has been known to cause some performance penalties and artifacting ([Plagman/gamescope504](https://github.com/Plagman/gamescope/issues/504)). To work around this, you should launch your game in fullscreen with SteamTinkerLaunch's GameScope Fullscreen option (this adds the `-f` flag to the GameScope command).
+
+If you need to switch between windowed and fullscreen, you should manage this with your window manager. For example, KDE Plasma's KWin allows for setting a keyboard shortcut to fullscreen applications, and has an option for manually toggling whether a window is fullscreen or not from a window menu.
+
+#### Setting GameScope process priority
+(Credits to [u/Pipyui on Reddit](https://www.reddit.com/r/linux_gaming/comments/w4u69f/my_gamescope_was_too_nice_and_yours_is_too/) for documenting this!)
+
+Sometimes GameScope stuttering can be solved by changing its process priority. This is done at a system-level. When launching GameScope from the command line you may see an error mentioning `CAP_SYS_NICE` not being set. It is possible to solve this by setting this value with the following command:
+
+```sh
+sudo setcap 'CAP_SYS_NICE=eip' $(which gamescope)
+```
+
+This can help resolve performance problems. If you want to undo this for any reason, you can do so by changing the priority back to its original state with the following command:
+
+```sh
+sudo setcap 'CAP_SYS_NICE-eip' $(which gamescope)
+```
+
+#### NVIDIA Driver support
+GameScope supports Nvidia's proprietary drivers, but there may still be some hiccups. Refer to the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues?q=is%3Aissue+is%3Aopen+Nvidia+) for bugs related to Nvidia.
 
 ____
 
