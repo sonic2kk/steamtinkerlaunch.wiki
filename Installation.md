@@ -12,7 +12,7 @@ Don't forget to install SteamTinkerLaunch as a [Compatibility Tool](https://gith
 ## Manual Installation
 If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. Please note that a manual installation has no easy uninstallation unlike other methods such as using a package manager. Therefore it is not a preferred way of installing, see [#483](https://github.com/frostworx/steamtinkerlaunch/issues/483).
 
-There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for GameScope to build and install.
+There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for SteamTinkerLaunch to build and install.
 
 ### Dependencies
 #### Hard Dependencies
