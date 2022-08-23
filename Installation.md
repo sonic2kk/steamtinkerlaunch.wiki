@@ -50,9 +50,9 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [ImageMagick](https://imagemagick.org/) | Command line image editing suite.<br />Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A|
 | [innoextract](https://github.com/dscharrer/innoextract) | Extracts setup executables.<br />Currently only required for SteamTinkerLaunch to install [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine). | N/A |
 | [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
-| [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
+| [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications.<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
 | [MangoHud](https://github.com/flightlessmango/MangoHud) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
-| [net-tools](https://net-tools.sourceforge.io/) | Allows for game network activity monitoring | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring). |
+| [net-tools](https://net-tools.sourceforge.io/) | Allows for game network activity monitoring. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring). |
 | [Nyrna](https://github.com/Merrit/nyrna) | Utility for putting games and applications to sleep to free up resources. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna). |
 | [p7zip](http://p7zip.sourceforge.net/) | Command line port of 7-Zip to Unix-like systems.<br />Required for extracting [SpecialK](https://wiki.special-k.info/) archives. | N/A |
 | [pev](https://pev.sourceforge.io/) | Extracts data from game executables. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis). |
@@ -61,7 +61,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [ScummVM](https://www.scummvm.org/) | Runs classic graphical adventure games and RPGs.<br />Required for starting ScummVM games natively via [Roberta](https://github.com/dreamer/roberta). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta). |
 | [strace](https://strace.io/) | Diagnostic and debugging utility used for writing game logs.  | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace). |
 | [usbutils](https://github.com/gregkh/usbutils) | USB utilities library (including `lsusb`).<br />Used for checking if a VR headset presence check. | N/A |
-| [vkBasalt](https://github.com/DadSchoorse/vkBasalt) | Vulkan post-processing (shader) layer similar and mostly compatible with ReShade shaders. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt). |
+| [vkBasalt](https://github.com/DadSchoorse/vkBasalt) | Vulkan post-processing (shader) layer similar to and mostly compatible with ReShade shaders. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt). |
 | [vr-video-player](https://git.dec05eba.com/vr-video-player) | Virtual reality video player for playing stereoscopic videos, regular videos and games. | N/A |
 | [Wine](https://winehq.org/) | Runs Windows applications on Unix systems.<br />Used for running applications with system Wine and performing associated Wine configurations. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine). |
 | [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks). |
@@ -117,7 +117,7 @@ Although the SteamTinkerLaunch Flatpak is hosted on Flathub, currently Flathub d
 To install SteamTinkerLaunch for Flatpak Steam from the command line:
 1. Set up Flatpak on your system as directed in the [Flathub setup guide](https://flatpak.org/setup/).
 2. Install [Flatpak Steam](https://flathub.org/apps/details/com.valvesoftware.Steam) if it isn't already installed.
-3. Install SteamTinkerLaunch Flatpak as a Compatibility Tool for Flatpak Steam with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`
+3. Install SteamTinkerLaunch Flatpak as a Compatibility Tool for Flatpak Steam with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
 4. Launch Steam and select "Steam Tinker Launch" as a Compatibility Tool from the dropdown list.
 
 ### Software Center frontends
@@ -147,11 +147,11 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
     - [Install the Yad AppImage](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#appimage).
     - [Use a custom Yad binary](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#custom-yad), if you have one. 
 3. Download SteamTinkerLaunch either by:
-    - Using the latest stable from the [GitHub releases page](https://github.com/frostworx/steamtinkerlaunch/releases)
+    - Using the latest stable from the [GitHub releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
     - Using latest bleeding-edge Git release from the [main repository page](https://github.com/frostworx/steamtinkerlaunch) by pressing the green "Code" button and clicking "Download ZIP".
 4. Open a Terminal and navigate to the folder where you installed SteamTinkerLaunch. For example, if you downloaded it to your home folder, you would type `cd steamtinkerlaunch`.
     - You can verity that you are in the correct folder by typing `pwd`. If the path you see ends with `steamtinkerlaunch`, then you are likely in the correct folder.
-5. Compile and install SteamTinkerLaunch by running `sudo make install`
-6. Update GTK Icons with `gtk-update-icon-cache`
-7. Run `steamtinkerlaunch compat add`
+5. Compile and install SteamTinkerLaunch by running `sudo make install`.
+6. Update GTK Icons with `gtk-update-icon-cache`.
+7. Run `steamtinkerlaunch compat add`.
 8. Restart Steam to refresh the list of Compatibility Tools.
