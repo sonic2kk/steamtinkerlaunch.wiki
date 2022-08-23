@@ -10,7 +10,9 @@ The preferred method is to use the package provided by your package manager, tho
 Don't forget to install SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
 
 ## Manual Installation
-If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for GameScope to build and install.
+If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. Please note that a manual installation has no easy uninstallation unlike other methods such as using a package manager. Therefore it is not a preferred way of installing, see [#483](https://github.com/frostworx/steamtinkerlaunch/issues/483).
+
+There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for GameScope to build and install.
 
 ### Dependencies
 #### Hard Dependencies
@@ -65,7 +67,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks). |
 | [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/) | Desktop environment application integration, such as for opening default browsers or text editors. | N/A |
 
-### Installation
+### Build and Install
 Once all of the **Hard Dependencies** and all of the **desired Optional Dependencies** are satisfied, you can install SteamTinkerLaunch manually by running the following command:
 
 ```sh
