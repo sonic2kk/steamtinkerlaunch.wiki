@@ -38,7 +38,7 @@ Most distributions should have the required hard dependencies, however not all d
 #### Optional Dependencies
 As SteamTinkerLaunch offers a lot of third-party functionality, there are a number of optional dependencies which may be installed. These are not strictly needed for SteamTinkerLaunch to run but may be needed to use various functionality. Flatpak variations of these dependencies may be available but may not work with SteamTinkerLaunch. 
 
-**NOTE**: You do not require ***all*** of these dependencies, but if there is any functionality of SteamTinkerLaunch you would like you will need to install any required dependencies before it will be available. **These can be installed after SteamTinkerLaunch is installed**, so you can expand/remove SteamTinkerLaunch dependencies as you desire them.
+**NOTE**: SteamTinkerLaunch does not require ***all*** of these dependencies, but if there is any functionality of SteamTinkerLaunch you would like you will need to install any required dependencies before it will be available. **These can be installed after SteamTinkerLaunch is installed**, so you can expand/remove SteamTinkerLaunch dependencies as you desire them.
 
 | Package/Program | Description | SteamTinkerLaunch Wiki Page |
 | --------------  | ----------- | --------------------------- |
@@ -120,7 +120,7 @@ To install SteamTinkerLaunch for Flatpak Steam from the command line:
 3. Install SteamTinkerLaunch Flatpak as a Compatibility Tool for Flatpak Steam with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
 4. Launch Steam and select "Steam Tinker Launch" as a Compatibility Tool from the dropdown list.
 
-### Software Center frontends
+### Software Center Frontends
 Some Software Center GUI frontends that allow you to search Flathub, such as KDE Discover or GNOME Software, may allow you to find and install SteamTinkerLaunch for Flatpak Steam even though it is not yet listed on the Flathub website. You can install it from these frontends, but do keep in mind that regardless of how you install it, **Flatpak SteamTinkerLaunch is only for Flatpak Steam!**
 
 ## Distro-Specific
