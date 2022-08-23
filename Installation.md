@@ -149,7 +149,7 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 3. Download SteamTinkerLaunch either by:
     - Using the latest stable from the [GitHub releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
     - Using latest bleeding-edge Git release from the [main repository page](https://github.com/frostworx/steamtinkerlaunch) by pressing the green "Code" button and clicking "Download ZIP".
-4. Open a Terminal and navigate to the folder where you installed SteamTinkerLaunch. For example, if you downloaded it to your home folder, you would type `cd steamtinkerlaunch`.
+4. Open a Terminal and navigate to the folder where you downloaded SteamTinkerLaunch. For example, if you downloaded it to your home folder, you would type `cd steamtinkerlaunch`.
     - You can verity that you are in the correct folder by typing `pwd`. If the path you see ends with `steamtinkerlaunch`, then you are likely in the correct folder.
 5. Compile and install SteamTinkerLaunch by running `sudo make install`.
 6. Update GTK Icons with `gtk-update-icon-cache`.
