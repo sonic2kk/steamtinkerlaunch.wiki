@@ -7,7 +7,7 @@ The preferred method is to use the package provided by your package manager, tho
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/steamtinkerlaunch.svg)](https://repology.org/project/steamtinkerlaunch/versions)
 
-Don't forget to install SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
+Don't forget to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
 
 ## Manual Installation
 If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. Please note that a manual installation has no easy uninstallation unlike other methods such as using a package manager. Therefore it is not a preferred way of installing, see [#483](https://github.com/frostworx/steamtinkerlaunch/issues/483).
@@ -47,7 +47,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [GameMode](https://github.com/FeralInteractive/gamemode) | Configurable game optimization tool from Feral Interactive. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode). |
 | [GameScope](https://github.com/Plagman/gamescope) | Tool from Valve for running games in an isolated Xwayland instance. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). |
 | [GDB](https://www.gnu.org/software/gdb/) | Debugging utility for programs from GNU. | N/A |
-| [ImageMagick](https://imagemagick.org/) | Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A|
+| [ImageMagick](https://imagemagick.org/) | Command line image editing suite.<br />Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A|
 | [innoextract](https://github.com/dscharrer/innoextract) | Extracts setup executables.<br />Currently only required for SteamTinkerLaunch to install [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine). | N/A |
 | [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
 | [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
@@ -76,4 +76,4 @@ $ sudo make install
 
 This will install SteamTinkerLaunch system-wide, usually in `/usr/bin/steamtinkerlaunch`.
 
-After installation, be sure to install SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
+After installation, be sure to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
