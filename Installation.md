@@ -1,6 +1,6 @@
 # [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation)
 
-There are a number of ways to install SteamTinkerLaunch.
+There are a number of ways to install SteamTinkerLaunch. Please remember to restart Steam after any of these installation methods, as Steam will not refresh the list of available Compatibility Tools until it has been restarted.
 
 ## Package Manager
 The preferred method is to use the package provided by your package manager, though they may not always be available or up-to-date. Some distributions offer either official or community maintained SteamTinkerLaunch packages. Several are listed below, but you might find other community packages in the wild as well.
@@ -77,3 +77,81 @@ $ sudo make install
 This will install SteamTinkerLaunch system-wide, usually in `/usr/bin/steamtinkerlaunch`.
 
 After installation, be sure to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
+
+## Steam Deck
+SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
+
+### Download
+#### Latest Stable
+To install the latest stable release of SteamTinkerLaunch on Steam Deck, download the latest release from the [GitHub Releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
+
+#### Development Release
+To install the absolute latest, bleeding-edge release of SteamTinkerLaunch, press the green "Code" button on the [main repository page](https://github.com/frostworx/steamtinkerlaunch) and select "Download ZIP."
+
+As this is the latest development release of SteamTinkerLaunch, you'll get the latest fixes and features but may encounter some bugs and regressions not present in the stable release. Once again, report any issues you encounter to the issue tracker.
+
+### Install
+Installing SteamTinkerLaunch on Steam Deck is different than on a regular Linux desktop, as you *do not need to install it system wide*.
+1. Open the folder where you installed SteamTinkerLaunch
+2. Right click on the file `steamtinkerlaunch` and go to Properties (Alt+Enter with the file highlighted if you have a keyboard attached)
+3. Go to the "Permissions" tab and check the "Is Executable" checkbox, then press "Ok"
+4. On an empty part of the folder, right click and select "Open Terminal" (Shift+F4 if you have a keyboard attached).
+5. From here, you can run `./steamtinkerlaunch`. You can simply type `./steamt` and press "Tab" to autocomplete (either with a physical keyboard or your on-screen keyboard)
+6. Wait for the script to finish, and then run `steamtinkerlaunch compat add` to ensure SteamTinkerLaunch is added as a compatibility tool in Steam. 
+
+Once again, remember to restart Steam and/or your Steam Deck after installing SteamTinkerLaunch to ensure the list of Compatibility Tools in Steam is updated.
+
+### Usage
+SteamTinkerLaunch supports being launched from with games from Steam in Desktop Mode and in Game Mode. SteamTinkerLaunch may behave differently if launched from the command line.
+
+Also, by default, using SteamTinkerLaunch as a Steam Launch Option is not enabled. See the wiki page for steps on how to set this up. 
+
+## Steam Flatpak
+(Credit to the SteamTinkerLaunch Flatpak authors for the installation documentation!)
+
+SteamTinkerLaunch can be installed as a Flatpak **only for Steam Flatpak**. See the [Steam Flatpak wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak) for more information.
+
+Although the SteamTinkerLaunch Flatpak is hosted on Flathub, currently Flathub doesn't list addons/extensions of runtimes on their website. Therefore you will either have to install the SteamTinkerLaunch Flatpak through the command line, or through a software center such as [KDE Discover](https://apps.kde.org/discover/). 
+
+### Command Line
+To install SteamTinkerLaunch for Flatpak Steam from the command line:
+1. Set up Flatpak on your system as directed in the [Flathub setup guide](https://flatpak.org/setup/).
+2. Install [Flatpak Steam](https://flathub.org/apps/details/com.valvesoftware.Steam) if it isn't already installed.
+3. Install SteamTinkerLaunch Flatpak as a Compatibility Tool for Flatpak Steam with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`
+4. Launch Steam and select "Steam Tinker Launch" as a Compatibility Tool from the dropdown list.
+
+### Software Center frontends
+Some Software Center GUI frontends that allow you to search Flathub, such as KDE Discover or GNOME Software, may allow you to find and install SteamTinkerLaunch for Flatpak Steam even though it is not yet listed on the Flathub website. You can install it from these frontends, but do keep in mind that regardless of how you install it, **Flatpak SteamTinkerLaunch is only for Flatpak Steam!**
+
+## Distro-Specific
+### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
+(Credit to [apacelus](https://github.com/apacelus) and /u/RandoMcGuvins for the original Ubuntu wiki page information)
+
+SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distros either via the [Pacstall](https://github.com/pacstall/pacstall) package manager, or it can be installed manually. You may still need to run `steamtinkerlaunch compat add` after installing with either of these methods.
+
+#### Pacstall
+SteamTinkerLaunch can be installed via the Pacstall package manager with the following command:
+
+```sh
+$ pacstall -I steamtinkerlaunch-git
+```
+
+This will install SteamTinkerLaunch with its dependencies, including an up-to-date version of Yad. This packages a Git release of SteamTinkerLaunch, meaning it should be a bleeding-edge release and may have some bugs. Please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues), noting that you are using Ubuntu and Pacstall.
+
+#### Manual
+SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps:
+
+1. Install some missing core dependencies with `sudo apt install -y git make gawk xdotool`.
+2. Install Yad in **one** of the following ways:
+    - [Yad from source systemwide](https://github.com/v1cont/yad/issues/180).
+    - [Install the Yad AppImage](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#appimage).
+    - [Use a custom Yad binary](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#custom-yad), if you have one. 
+3. Download SteamTinkerLaunch either by:
+    - Using the latest stable from the [GitHub releases page](https://github.com/frostworx/steamtinkerlaunch/releases)
+    - Using latest bleeding-edge Git release from the [main repository page](https://github.com/frostworx/steamtinkerlaunch) by pressing the green "Code" button and clicking "Download ZIP".
+4. Open a Terminal and navigate to the folder where you installed SteamTinkerLaunch. For example, if you downloaded it to your home folder, you would type `cd steamtinkerlaunch`.
+    - You can verity that you are in the correct folder by typing `pwd`. If the path you see ends with `steamtinkerlaunch`, then you are likely in the correct folder.
+5. Compile and install SteamTinkerLaunch by running `sudo make install`
+6. Update GTK Icons with `gtk-update-icon-cache`
+7. Run `steamtinkerlaunch compat add`
+8. Restart Steam to refresh the list of Compatibility Tools.
