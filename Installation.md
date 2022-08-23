@@ -43,7 +43,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | Package/Program | Description | SteamTinkerLaunch Wiki Page |
 | --------------  | ----------- | --------------------------- |
 | [Boxtron](https://github.com/dreamer/boxtron) | Steam Compatibility Tool for running DOSBox games natively. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron). |
-| [GameConqueror/scanmem](https://github.com/scanmem/scanmem) | Cheat/Debugging Utility (scanmeem) with optional frontend (GameConqueror). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror). |
+| [GameConqueror/scanmem](https://github.com/scanmem/scanmem) | Cheat/Debugging Utility (scanmem) with optional frontend (GameConqueror). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror). |
 | [GameMode](https://github.com/FeralInteractive/gamemode) | Configurable game optimization tool from Feral Interactive. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode). |
 | [GameScope](https://github.com/Plagman/gamescope) | Tool from Valve for running games in an isolated Xwayland instance. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). |
 | [GDB](https://www.gnu.org/software/gdb/) | Debugging utility for programs from GNU. | N/A |
