@@ -1,67 +1,77 @@
 # [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation)
 
-## Package Management
-Some distributions offer either official or community maintained steamtinkerlaunch packages.
-Several are listed here, but you might find other packages in the wild as well.
+There are a number of ways to install SteamTinkerLaunch.
+
+## Package Manager
+The preferred method is to use the package provided by your package manager, though they may not always be available or up-to-date. Some distributions offer either official or community maintained SteamTinkerLaunch packages. Several are listed below, but you might find other community packages in the wild as well.
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/steamtinkerlaunch.svg)](https://repology.org/project/steamtinkerlaunch/versions)
 
-# Manual Installation:
-If **steamtinkerlaunch** is not in your package management yet, just `sudo make install`
+Don't forget to install SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
 
-**steamtinkerlaunch** depends on several other programs which need to be installed as well.
-Some are [Hard Dependencies](#Hard-Dependencies) and others [Optional Dependencies](#Optional-Dependencies)
+## Manual Installation
+If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for GameScope to build and install.
 
-Most [Hard Dependencies](#Hard-Dependencies) should be available in the package management of every distribution.
-As an example this Ubuntu command should cover most of those which are not installed by default on a Desktop installation:
+### Dependencies
+#### Hard Dependencies
+The following packages are required to build and install SteamTinkerLaunch:
 
-`sudo apt-get install -y git make gawk xdotool`
+| Package    | Notes                                            |
+| ---------- | ------------------------------------------------ |
+| `awk`      | `gawk` fully tested, `mawk` should work as well. |
+| `bash`     | Only shell tested.                               |
+| `git`      |                                                  |
+| `pgrep`    |                                                  |
+| `unzip`    |                                                  |
+| `wget`     |                                                  |
+| `xdotool`  |                                                  |
+| `xprop`    |                                                  |
+| `xrandr`   |                                                  |
+| `xxd`      | Part of `vim`.                                   |
+| `xwininfo` |                                                  |
+| `yad`      | GUI toolkit. Version 7.2 or higher required (see [#98](https://github.com/frostworx/steamtinkerlaunch/issues/98)). <br /> As well as system-wide installs, SteamTinkerLaunch also supports [Custom Yad installs](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#custom-yad) and the [Yad AppImage](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#appimage). |
 
-The main problem for several distributions is the lack of an up-to-date yad package.
-Check the separate [Yad wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) to read how to fix this.
+Most distributions should have the required hard dependencies, however not all distributions package an up-to-date Yad version. Check the [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) for information on resolving this.
 
-# Dependencies
+#### Optional Dependencies
+As SteamTinkerLaunch offers a lot of third-party functionality, there are a number of optional dependencies which may be installed. These are not strictly needed for SteamTinkerLaunch to run but may be needed to use various functionality. Flatpak variations of these dependencies may be available but may not work with SteamTinkerLaunch. 
 
-## Hard Dependencies
-*(no special order)*
+**NOTE**: You do not require ***all*** of these dependencies, but if there is any functionality of SteamTinkerLaunch you would like you will need to install any required dependencies before it will be available. **These can be installed after SteamTinkerLaunch is installed**, so you can expand/remove SteamTinkerLaunch dependencies as you desire them.
 
-Programs required for a full internal functionality:
-- awk *(gawk fully tested, mawk should work as well)*
-- bash *(only shell tested)*
-- git
-- pgrep
-- unzip
-- wget
-- xdotool
-- xprop
-- xrandr
-- xxd *(part of vim)*
-- xwininfo
-- [Yad](https://github.com/v1cont/yad) All GUI elements like [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu), [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon), the [Editor Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Editor-Menu)
-  and all other windows use yad. **A new enough version *(>=7.2; see [here](https://github.com/frostworx/steamtinkerlaunch/issues/98))* is required**
-  **Instead of a global/system wide installation, steamtinkerlaunch also supports easy to use [custom solutions](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad)**
+| Package/Program | Description | SteamTinkerLaunch Wiki Page |
+| --------------  | ----------- | --------------------------- |
+| [Boxtron](https://github.com/dreamer/boxtron) | Steam Compatibility Tool for running DOSBox games natively. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron). |
+| [GameConqueror/scanmem](https://github.com/scanmem/scanmem) | Cheat/Debugging Utility (scanmeem) with optional frontend (GameConqueror). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror). |
+| [GameMode](https://github.com/FeralInteractive/gamemode) | Configurable game optimization tool from Feral Interactive. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode). |
+| [GameScope](https://github.com/Plagman/gamescope) | Tool from Valve for running games in an isolated Xwayland instance. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). |
+| [GDB](https://www.gnu.org/software/gdb/) | Debugging utility for programs from GNU. | N/A |
+| [ImageMagick](https://imagemagick.org/) | Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A|
+| [innoextract](https://github.com/dscharrer/innoextract) | Extracts setup executables.<br />Currently only required for SteamTinkerLaunch to install [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine). | N/A |
+| [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
+| [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
+| [MangoHud](https://github.com/flightlessmango/MangoHud) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
+| [net-tools](https://net-tools.sourceforge.io/) | Allows for game network activity monitoring | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring). |
+| [Nyrna](https://github.com/Merrit/nyrna) | Utility for putting games and applications to sleep to free up resources. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna). |
+| [p7zip](http://p7zip.sourceforge.net/) | Command line port of 7-Zip to Unix-like systems.<br />Required for extracting [SpecialK](https://wiki.special-k.info/) archives. | N/A |
+| [pev](https://pev.sourceforge.io/) | Extracts data from game executables. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis). |
+| [ReplaySorcery](https://github.com/matanui159/ReplaySorcery) | Low-overhead instant-replay solution for Linux, similar to AMD ReLive/Nvidia ShadowPlay/OBS Replay Buffer. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery.) |
+| [rsync](https://rsync.samba.org/) | Versatile file copying and backup utility.<br />Used for backing up and restoring the [`steamuser`](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) folder of a Proton prefix. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support).  |
+| [ScummVM](https://www.scummvm.org/) | Runs classic graphical adventure games and RPGs.<br />Required for starting ScummVM games natively via [Roberta](https://github.com/dreamer/roberta). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta). |
+| [strace](https://strace.io/) | Diagnostic and debugging utility used for writing game logs.  | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace). |
+| [usbutils](https://github.com/gregkh/usbutils) | USB utilities library (including `lsusb`).<br />Used for checking if a VR headset presence check. | N/A |
+| [vkBasalt](https://github.com/DadSchoorse/vkBasalt) | Vulkan post-processing (shader) layer similar and mostly compatible with ReShade shaders. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt). |
+| [vr-video-player](https://git.dec05eba.com/vr-video-player) | Virtual reality video player for playing stereoscopic videos, regular videos and games. | N/A. |
+| [Wine](https://winehq.org/) | Runs Windows applications on Unix systems.<br />Used for running applications with system wine and performaing associated Wine configurations. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine). |
+| [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks). |
+| [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/) | Desktop environment application integration, such as for opening default browsers or text editors. | N/A |
 
-## Optional Dependencies
-   
-Programs needed for optional external features *(no special order)*:
-- [strace](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace)
-- [Gamemode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode)
-- [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
-- [winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)
-- vr-video-player for playing regular games side-by-side in VR ([SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR))
-- a graphical text editor and optionally an internet browser see [Global Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Global-Config)
-- [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt)
-- [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna)
-- [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery)
-- netstat from net-tools for basic network monitoring
-- [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron) and dosbox to optionally start dos games with linux native dosbox
-- ScummVM to optionally start compatible games natively using [Roberta](https://github.com/dreamer/roberta)
-- [luxtorpeda-dev](https://github.com/luxtorpeda-dev/luxtorpeda) or [Luxtorpeda](https://github.com/dreamer/luxtorpeda) to optionally start supported games with a linux native binary
-- [GameConqueror/scanmem](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) to optionally cheat
-- [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
-- innoextract *(currently only used to extract the [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) setup exe - with wine as fallback)*
-- lsusb *(for an optional [SBS-VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) check if a VR HMD was found)*
-- jq *(used to extract game names from the steam api)*
-- convert, identify from imagemagick *(currently used to scale a custom installed game header picture and for converting [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game-Desktop-Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files))*
-- rsync *(for backup support)*
-- 7zip _(to extract [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) archives)_
+### Installation
+Once all of the **Hard Dependencies** and all of the **desired Optional Dependencies** are satisfied, you can install SteamTinkerLaunch manually by running the following command:
+
+```sh
+$ sudo make install
+```
+
+This will install SteamTinkerLaunch system-wide, usually in `/usr/bin/steamtinkerlaunch`.
+
+After installation, be sure to install SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
