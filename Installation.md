@@ -62,8 +62,8 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [strace](https://strace.io/) | Diagnostic and debugging utility used for writing game logs.  | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Strace). |
 | [usbutils](https://github.com/gregkh/usbutils) | USB utilities library (including `lsusb`).<br />Used for checking if a VR headset presence check. | N/A |
 | [vkBasalt](https://github.com/DadSchoorse/vkBasalt) | Vulkan post-processing (shader) layer similar and mostly compatible with ReShade shaders. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt). |
-| [vr-video-player](https://git.dec05eba.com/vr-video-player) | Virtual reality video player for playing stereoscopic videos, regular videos and games. | N/A. |
-| [Wine](https://winehq.org/) | Runs Windows applications on Unix systems.<br />Used for running applications with system wine and performaing associated Wine configurations. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine). |
+| [vr-video-player](https://git.dec05eba.com/vr-video-player) | Virtual reality video player for playing stereoscopic videos, regular videos and games. | N/A |
+| [Wine](https://winehq.org/) | Runs Windows applications on Unix systems.<br />Used for running applications with system Wine and performing associated Wine configurations. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine). |
 | [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks). |
 | [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/) | Desktop environment application integration, such as for opening default browsers or text editors. | N/A |
 
