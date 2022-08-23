@@ -24,11 +24,11 @@ For easier editing both files are also available via the [Editor Menu](https://g
 The restoration of the backed up [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) offers multiple modes, which can be configured per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
 The configured mode only has an effect, when a [backup](#Backup) was found and when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is defined.
 **This could be dangerous for your [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files, so be careful what you select and you use it at your own risk!**
-*(When removing a proton game from steam, the whole [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) dir *(including the [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files)*
+*(When removing a proton game from steam, the whole [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) dir (including the [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files)
 are automatically removed as well by steam, without any possibility to backup them before, so...)*
 
 The following modes are available
-*(`dst` stands for "the currently used `[steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser)` dir in [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)")*:
+*(`dst` stands for "the currently used [`steamuser`](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) dir in [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)")*:
 
 * "none"									:   Don't try to restore any [steamuser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) data *(default)*
 * "ask-always"								:   Always ask, never restore from the backup to `dst` automatically
