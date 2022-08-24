@@ -67,16 +67,57 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [Winetricks](https://github.com/Winetricks/winetricks) | Provides workarounds for various problems with Wine.<br />Used for installing Winetricks workarounds/verbs on Wine/Proton prefixes. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks). |
 | [xdg-utils](https://www.freedesktop.org/wiki/Software/xdg-utils/) | Desktop environment application integration, such as for opening default browsers or text editors. | N/A |
 
+### Download
+#### Latest Stable
+If you want to use the latest stable release of SteamTinkerLaunch, download to the [Releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
+
+#### Development Release
+Optionally, you can download the latest bleeding-edge development release of SteamTinkerLaunch from the [main repository page](https://github.com/frostworx/steamtinkerlaunch) by clicking the green "Code" button and selecting "Download ZIP."
+
+Keep in mind that this will install a version of SteamTinkerLaunch with the very latest changes, including the latest features and bug fixes. The cost of this is that there may be regressions or broken functionality from the last stable build. Choose whichever version you think best fits your needs.
+
 ### Build and Install
-Once all of the **Hard Dependencies** and all of the **desired Optional Dependencies** are satisfied, you can install SteamTinkerLaunch manually by running the following command:
+Once all of the **Hard Dependencies** and all of the **desired Optional Dependencies** are satisfied, and you have downloaded SteamTinkerLaunch, you can install SteamTinkerLaunch either system-wide or locally.
+
+Extract SteamTinkerLaunch to a folder of your choice, and navigate into that folder from the command line. For example, if you have downloaded SteamTinkerLaunch to your Downloads folder, you might run `cd ~/Downloads/steamtinkerlaunch`. 
+
+#### System-Wide
+To install SteamTinkerLaunch system-wide, simply run the following command:
 
 ```sh
 $ sudo make install
 ```
 
-This will install SteamTinkerLaunch system-wide, usually in `/usr/bin/steamtinkerlaunch`.
+This will usually install SteamTinkerLaunch to `/usr/bin/steamtinkerlaunch`. To find out where it is on your system, you can run `which steamtinkerlaunch` to find the exact path. Please keep in mind that manual system-wide installation offers no simple uninstallation method.
 
-After installation, be sure to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
+After installation, make sure to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) by running `steamtinkerlaunch compat add`, then restart steam.
+
+#### Local (Non-Root)
+It may be possible to use SteamTinkerLaunch locally, without having to install it system-wide, as proposed by [#548](https://github.com/frostworx/steamtinkerlaunch/issues/548). This is a relatively untested way of installing and using SteamTinkerLaunch, but some users have reported that it works well. One of the benefits of installing locally is simple uninstallation compared to system-wide manual installation.
+
+Below are the steps to install SteamTinkerLaunch locally:
+
+1. Navigate to your downloaded SteamTinkerLaunch folder from the command line.
+2. Set the language for SteamTinkerLaunch by running `steamtinkerlaunch lang=lang/langfile.txt`, replacing `langfile.txt` with the name of a language file from the `lang` folder.
+    - For example, if you wanted to set your language to Dutch, you would run `steamtinkerlaunch lang=lang/dutch.txt`.
+    - SteamTinkerLaunch's languages are mostly community-maintained and may be incomplete. If you want to update existing translations or translate SteamTinkerLaunch into your language, PRs are welcome!
+3. Run `steamtinkerlaunch compat add` to add SteamTinkerLaunch as a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
+4. Add the path to the `steamtinkerlaunch` script to your `PATH` variable so that you can use the SteamTinkerLaunch launch option for native Linux games and run SteamTinkerLaunch commands from anywhere. Refer to your distribution/shell documentation for specific steps on how to do this, but some general steps are listed below.
+    - The specific steps to do this vary between shells/distributions, but the `PATH` variable is usually defined in your shell profile (such as `~/.zshrc` or `~/.bash_profile`).
+    - If you downloaded SteamTinkerLaunch to your Downloads folder, on a regular distribution your path might be something like `/home/gaben/Downloads/steamtinkerlaunch/steamtinkerlaunch`.
+    - You'll want to add a line that resembles `export PATH=`, and add the path to the `steamtinkerlaunch` script to the end of it, with a colon separating it from the rest of the path.
+    - The path variable should end up looking something like `export PATH=/usr/bin/:/usr/local/bin:/home/gaben/Downloads/steamtinkerlaunch/steamtinkerlaunch`. **This is not an exact path** and shouldn't be copied, but should give you a general idea of how to add SteamTinkerLaunch to your `PATH`.
+5. Restart Steam so that SteamTinkerLaunch shows up as an available compatibility tool.
+
+Please keep in mind that there may or may not be some missing or broken functionality when running SteamTinkerLaunch locally. It has gone mostly untested.
+
+##### Uninstalling
+Below is a general guide on how to remove a **local installation** of SteamTinkerLaunch:
+
+1. Remove SteamTinkerLaunch as a Compatibility Tool with `steamtinkerlaunch compat del`.
+2. Remove the SteamTinkerLaunch configuration folder (usually `~/.config/steamtinkerlaunch`).
+3. Remove the `/dev/shm/steamtinkerlaunch` folder to remove any cached files, if it exists.
+4. Remove the downloaded SteamTinkerLaunch folder.
 
 ## Steam Deck
 SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
@@ -104,7 +145,7 @@ Once again, remember to restart Steam and/or your Steam Deck after installing St
 ### Usage
 SteamTinkerLaunch supports being launched from with games from Steam in Desktop Mode and in Game Mode. SteamTinkerLaunch may behave differently if launched from the command line.
 
-Also, by default, using SteamTinkerLaunch as a Steam Launch Option is not enabled. See the wiki page for steps on how to set this up. 
+Also, by default, using SteamTinkerLaunch as a Steam Launch Option is not enabled. See the [wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for steps on how to set this up. 
 
 ## Steam Flatpak
 (Credit to the SteamTinkerLaunch Flatpak authors for the installation documentation!)
@@ -159,7 +200,7 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 ### Fedora/Nobara
 There are packages for SteamTinkerLaunch hosted on [Fedora Copr](https://copr.fedorainfracloud.org/), a 3rd party hosting repository made for Fedora, which are not listed on the Repology widget. While there are several available, the most up-to-date SteamTinkerLaunch package is part of GloriousEggroll's [`game-utils`](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils) repository. This also hosts various other tools which SteamTinkerLaunch can hook into such as newer versions of [vkBasalt](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/vkBasalt/), [GameScope](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/gamescope/), and [MangoHud](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/mangohud/).
 
-While repository is made with [Nobara](https://nobaraproject.org/) users in mind, it can be enabled on Fedora as well by running `dnf copr enable gloriouseggroll/game-utils`. Once enabled, SteamTinkerLaunch can be installed on Fedora/Nobara with:
+While this repository is made with [Nobara](https://nobaraproject.org/) users in mind, it can be enabled on Fedora as well by running `dnf copr enable gloriouseggroll/game-utils`. Once enabled, SteamTinkerLaunch can be installed on Fedora/Nobara with:
 
 ```sh
 $ sudo dnf install steamtinkerlaunch
