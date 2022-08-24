@@ -97,7 +97,7 @@ It may be possible to use SteamTinkerLaunch locally, without having to install i
 
 Below are the steps to install SteamTinkerLaunch locally:
 
-1. Navigate to your downloaded SteamTinkerLaunch folder from the command line.
+1. Navigate to your downloaded SteamTinkerLaunch folder from the command line, and make SteamTinkerLaunch executable if it is not already with `chmod +x steamtinkerlaunch`.
 2. Set the language for SteamTinkerLaunch by running `steamtinkerlaunch lang=lang/langfile.txt`, replacing `langfile.txt` with the name of a language file from the `lang` folder.
     - For example, if you wanted to set your language to Dutch, you would run `steamtinkerlaunch lang=lang/dutch.txt`.
     - SteamTinkerLaunch's languages are mostly community-maintained and may be incomplete. If you want to update existing translations or translate SteamTinkerLaunch into your language, PRs are welcome!
