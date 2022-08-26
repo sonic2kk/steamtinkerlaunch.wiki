@@ -101,13 +101,16 @@ Below are the steps to install SteamTinkerLaunch locally:
 2. Set the language for SteamTinkerLaunch by running `steamtinkerlaunch lang=lang/langfile.txt`, replacing `langfile.txt` with the name of a language file from the `lang` folder.
     - For example, if you wanted to set your language to Dutch, you would run `steamtinkerlaunch lang=lang/dutch.txt`.
     - SteamTinkerLaunch's languages are mostly community-maintained and may be incomplete. If you want to update existing translations or translate SteamTinkerLaunch into your language, PRs are welcome!
-3. Run `steamtinkerlaunch compat add` to add SteamTinkerLaunch as a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
-4. Add the path to the `steamtinkerlaunch` script to your `PATH` variable so that you can use the SteamTinkerLaunch launch option for native Linux games and run SteamTinkerLaunch commands from anywhere. Refer to your distribution/shell documentation for specific steps on how to do this, but some general steps are listed below.
+3. Now that SteamTinkerLaunch has been initially ran, you should copy your desired language file to the `lang` folder in the SteamTinkerLaunch config directory
+    - This folder is usually `~/.config/steamtinkerlaunch`
+    - Using the example of Dutch again, you would copy the `dutch.txt` file to `~/.config/steamtinkerlaunch/lang`.
+4. Run `steamtinkerlaunch compat add` to add SteamTinkerLaunch as a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool).
+5. Add the path to the `steamtinkerlaunch` script to your `PATH` variable so that you can use the SteamTinkerLaunch launch option for native Linux games and run SteamTinkerLaunch commands from anywhere. Refer to your distribution/shell documentation for specific steps on how to do this, but some general steps are listed below.
     - The specific steps to do this vary between shells/distributions, but the `PATH` variable is usually defined in your shell profile (such as `~/.zshrc` or `~/.bash_profile`).
     - If you downloaded SteamTinkerLaunch to your Downloads folder, on a regular distribution your path might be something like `/home/gaben/Downloads/steamtinkerlaunch/steamtinkerlaunch`.
     - You'll want to add a line that resembles `export PATH=`, and add the path to the `steamtinkerlaunch` script to the end of it, with a colon separating it from the rest of the path.
     - The path variable should end up looking something like `export PATH=/usr/bin/:/usr/local/bin:/home/gaben/Downloads/steamtinkerlaunch/steamtinkerlaunch`. **This is not an exact path** and shouldn't be copied, but should give you a general idea of how to add SteamTinkerLaunch to your `PATH`.
-5. Restart Steam so that SteamTinkerLaunch shows up as an available compatibility tool.
+6. Restart Steam so that SteamTinkerLaunch shows up as an available compatibility tool.
 
 Please keep in mind that there may or may not be some missing or broken functionality when running SteamTinkerLaunch locally. It has gone mostly untested.
 
