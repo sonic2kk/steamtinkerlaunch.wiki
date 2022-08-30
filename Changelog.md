@@ -5,6 +5,9 @@
 - readme overhaul by @sonic2kk
 - update Vortex game names for 'Halo: The Master Chief Collection' and 'Dragon's Dogma: Dark Arisen' by @sonic2kk
 - rename 'Tags' to 'Collections' in Add Non-Steam Game Menu by @sonic2kk 
+- fix Non-Steam Proton Games not launching by @sonic2kk
+- change from `obs-vkcapture` to `obs-gamecapture` to allow capturing OpenGL and Vulkan titles by @zany130
+- show Non-Steam Game Categories as a list in the Categories Dropdown by @sonic2kk
 
 ## Changes in "11.0 - (And I feel fine)"
 - french translation update by @tl-pierre
