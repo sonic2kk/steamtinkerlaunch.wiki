@@ -8,6 +8,7 @@
 - fix Non-Steam Proton Games not launching by @sonic2kk
 - change from `obs-vkcapture` to `obs-gamecapture` to allow capturing OpenGL and Vulkan titles by @zany130
 - show Non-Steam Game Categories as a list in the Categories Dropdown by @sonic2kk
+- added automatic download/install of cabextract for the [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) (for example required by [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks))
 
 ## Changes in "11.0 - (And I feel fine)"
 - french translation update by @tl-pierre
