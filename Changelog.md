@@ -9,6 +9,12 @@
 - change from `obs-vkcapture` to `obs-gamecapture` to allow capturing OpenGL and Vulkan titles by @zany130
 - show Non-Steam Game Categories as a list in the Categories Dropdown by @sonic2kk
 - added automatic download/install of cabextract for the [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) (for example required by [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks))
+- fix mangoapp - escaping backslash to preserve double-quote my @gu1ll0me
+- improved initial language loading
+- fixed partially broken wait for game exit
+- automatically update the custom protonlist if newly added proton versions are possibly missing
+- improved launch of additional commands coming from steam, accept and log verb runs generally
+- several minor fixes and improvements
 
 ## Changes in "11.0 - (And I feel fine)"
 - french translation update by @tl-pierre
