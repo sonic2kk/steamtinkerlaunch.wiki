@@ -51,7 +51,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [innoextract](https://github.com/dscharrer/innoextract) | Extracts setup executables.<br />Currently only required for SteamTinkerLaunch to install [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine). | N/A |
 | [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
 | [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications.<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
-| [MangoHud](https://github.com/flightlessmango/MangoHud) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
+| [MangoHud](https://github.com/flightlessmango/MangoHud) (including MangoApp) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
 | [net-tools](https://net-tools.sourceforge.io/) | Allows for game network activity monitoring. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring). |
 | [Nyrna](https://github.com/Merrit/nyrna) | Utility for putting games and applications to sleep to free up resources. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna). |
 | [p7zip](http://p7zip.sourceforge.net/) | Command line port of 7-Zip to Unix-like systems.<br />Required for extracting [SpecialK](https://wiki.special-k.info/) archives. | N/A |
