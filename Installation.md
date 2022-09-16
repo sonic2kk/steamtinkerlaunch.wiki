@@ -14,6 +14,8 @@ It is possible to install SteamTinkerLaunch for **desktop and Steam Deck** via [
 
 On Steam Deck, SteamTinkerLaunch will automatically update to the latest Git, but you are free to enable this option and install SteamTinkerLaunch Git anyway.
 
+See the dedicated [ProtonUp-Qt wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt) for a list of features and how to use SteamTinkerLaunch as a launch option for native games when installed via ProtonUp-Qt.
+
 ### Dependencies
 **Please ensure before attempting to install that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) (listed below).** ProtonUp-Qt can warn you if you are running the AppImage or running a build from source, but **it cannot warn you if you are using the ProtonUp-Qt Flaptak**. The most common missing or outdated dependency is Yad, please ensure it is installed and that you are using **version 7.2** or higher. To check your Yad version you can run `yad --version` from the command line. If you get an error, Yad is most likely not installed. If you are a more advanced user and would like a way to use a custom Yad install, please see SteamTinkerLaunch's [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) further guidance.
 
