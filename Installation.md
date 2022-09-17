@@ -182,6 +182,8 @@ To install SteamTinkerLaunch for Flatpak Steam from the command line:
 Some Software Center GUI frontends that allow you to search Flathub, such as KDE Discover or GNOME Software, may allow you to find and install SteamTinkerLaunch for Flatpak Steam even though it is not yet listed on the Flathub website. You can install it from these frontends, but do keep in mind that regardless of how you install it, **Flatpak SteamTinkerLaunch is only for Flatpak Steam!**
 
 ## Distro-Specific
+**Note**: [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) installation should work on any distro. Only follow the guidance in this section if you want to use SteamTinkerLaunch from your package manager or have a specific reason for installing manually.
+
 ### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
 (Credit to [apacelus](https://github.com/apacelus) and /u/RandoMcGuvins for the original Ubuntu wiki page information)
 
@@ -197,7 +199,7 @@ $ pacstall -I steamtinkerlaunch-git
 This will install SteamTinkerLaunch with its dependencies, including an up-to-date version of Yad. This packages a Git release of SteamTinkerLaunch, meaning it should be a bleeding-edge release and may have some bugs. Please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues), noting that you are using Ubuntu and Pacstall.
 
 #### Manual
-SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps:
+SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps. Please make sure you have met all of SteamTinkerLaunch's [Hard Dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies):
 
 1. Install some missing core dependencies with `sudo apt install -y git make gawk xdotool`.
 2. Install Yad in **one** of the following ways:
@@ -210,9 +212,15 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 4. Open a Terminal and navigate to the folder where you downloaded SteamTinkerLaunch. For example, if you downloaded it to your home folder, you would type `cd steamtinkerlaunch`.
     - You can verity that you are in the correct folder by typing `pwd`. If the path you see ends with `steamtinkerlaunch`, then you are likely in the correct folder.
 5. Compile and install SteamTinkerLaunch by running `sudo make install`.
-6. Update GTK Icons with `gtk-update-icon-cache`.
-7. Run `steamtinkerlaunch compat add`.
-8. Restart Steam to refresh the list of Compatibility Tools.
+6. Run `mkdir ~/.config/steamtinkerlaunch ~/.config/steamtinkerlaunch/lang`
+7. From inside the `steamtinkerlaunch` directory in the command line, run `cd lang`
+8. From here, run `ls -l` to list all the files in this directory. This will list all the languages that SteamTinkerLaunch is available in.
+9. Look for the name of the language you want to use SteamTinkerLaunch in, or English if your language is not available.
+10. Run `cp your_lang_file.txt ~/.config/steamtinkerlaunch/lang`, replacing `your_lang_file.txt` with the name of the actual file.
+11. Run `./steamtinkerlaunch` to configure SteamTinkerLaunch for the first time. This will properly create all of the configuration files at `~/.config/steamtinkerlaunch`.
+12. Update GTK Icons with `gtk-update-icon-cache`.
+13. Run `steamtinkerlaunch compat add`.
+14. Restart Steam to refresh the list of Compatibility Tools.
 
 ### Fedora/Nobara
 There are packages for SteamTinkerLaunch hosted on [Fedora Copr](https://copr.fedorainfracloud.org/), a 3rd party hosting repository made for Fedora, which are not listed on the Repology widget. While there are several available, the most up-to-date SteamTinkerLaunch package is part of GloriousEggroll's [`game-utils`](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils) repository. This also hosts various other tools which SteamTinkerLaunch can hook into such as newer versions of [vkBasalt](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/vkBasalt/), [GameScope](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/gamescope/), and [MangoHud](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/mangohud/).
