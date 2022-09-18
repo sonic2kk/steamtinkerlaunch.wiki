@@ -8,7 +8,7 @@ It also
 - shows when and how long the game was last played
 - shows if and how many game-related config files were found
 - shows if editable *(possible)* game config files are found
-- and displays the overall [ProtonDB Rating]((https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating)
+- and displays the overall [ProtonDB Rating](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonDB-Rating)
 
 ![Wait Requester](https://github.com/frostworx/repo-assets/blob/master/pics/Wait-Requester.jpg)
 
