@@ -16,6 +16,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 * [MangoHud](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud)
 * [Network-Monitoring](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring): basic network monitoring
 * [Nyrna](https://github.com/frostworx/steamtinkerlaunch/wiki/Nyrna): start/stop Nyrna per game
+* [obs-vkcapture](https://github.com/frostworx/steamtinkerlaunch/wiki/obs-vkcapture): Enable easy capture of game window in OBS Studio
 * [PEV - PE32 file analysis](https://github.com/frostworx/steamtinkerlaunch/wiki/PEV-PE32-file-analysis): analyse PE32 files _(windows exe)_ automatically using multiple pev tools
 * [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery): start/stop ReplaySorcery per game
 * [Roberta](https://github.com/frostworx/steamtinkerlaunch/wiki/Roberta): support via `ScummVM` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
