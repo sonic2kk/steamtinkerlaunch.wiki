@@ -16,6 +16,7 @@
 - improved launch of additional commands coming from steam, accept and log verb runs generally
 - several minor fixes and improvements
 - fix logic for fetching MO2 and Vortex version by @sonic2kk
+- differentiate between running in Game Mode and Desktop Mode when running on [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
 
 ## Changes in "11.0 - (And I feel fine)"
 - french translation update by @tl-pierre
