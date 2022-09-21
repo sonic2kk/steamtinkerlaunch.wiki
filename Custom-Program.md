@@ -1,6 +1,6 @@
 # [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program)
 
-Launch custom programs before or instead of the game itself *(also windows exes)*
+Launch custom programs before, after or instead of the game itself. You can run Windows or Linux executables (including AppImages), even when running as a Steam launch option you can still launch native Linux executables which can allow you to use native game launchers for games on Steam that might only have a Windows build.
 
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 
