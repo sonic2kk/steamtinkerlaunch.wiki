@@ -3,12 +3,11 @@
 Steam offers a little text field aka 'Steam Launch Options' , where one can configure custom game launch options.
 Usually this field is used to add [Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments) to the game launch.
 
-Instead of using **Steam Tinker Launch** as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) *(recommended)*
-it is also possible to use it as Steam Launch Option
+Instead of using **Steam Tinker Launch** as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) *(recommended for Proton games)*, it is also possible to use it as Steam Launch Option for native Linux games.
 
-To do so, just add it to your Steam Game Launch Option command line like this:
+To do so, just add it to your Steam Game Launch Option command line like this: `steamtinkerlaunch %command%`
 
-`steamtinkerlaunch %command%`
+If you installed via **[ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt)**, you'll want to add the launch option like this: `$HOME/stl/prefix/steamtinkerlaunch %command%`.
 
 (Steam Deck users also read [the Steam Deck wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck))
 
