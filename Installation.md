@@ -2,6 +2,39 @@
 
 There are a number of ways to install SteamTinkerLaunch. Please remember to restart Steam after any of these installation methods, as Steam will not refresh the list of available Compatibility Tools until it has been restarted.
 
+## Table of Contents
+
+- [Package Manager](#package-manager)
+- [ProtonUp-Qt](#protonup-qt)
+  * [Dependencies](#dependencies)
+- [Manual Installation](#manual-installation)
+  * [Dependencies](#dependencies-1)
+    + [Hard Dependencies](#hard-dependencies)
+    + [Optional Dependencies](#optional-dependencies)
+  * [Download](#download)
+    + [Latest Stable](#latest-stable)
+    + [Development Release](#development-release)
+  * [Build and Install](#build-and-install)
+    + [System-Wide](#system-wide)
+    + [Local (Non-Root)](#local--non-root-)
+      - [Uninstalling](#uninstalling)
+- [Steam Deck](#steam-deck)
+  * [Download](#download-1)
+  * [Install](#install)
+  * [Usage](#usage)
+- [Steam Flatpak](#steam-flatpak)
+  * [Command Line](#command-line)
+  * [Software Center Frontends](#software-center-frontends)
+- [Distro-Specific](#distro-specific)
+  * [Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)](#ubuntu-and-ubuntu-based-distributions--pop--os--linux-mint--etc-)
+    + [Pacstall](#pacstall)
+    + [Manual](#manual)
+  * [Fedora/Nobara](#fedora-nobara)
+
+(<small><i>Table of Contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>Markdown-TOC</a></i></small>)
+
+<hr>
+
 ## Package Manager
 The preferred method is to use the package provided by your package manager, though they may not always be available or up-to-date. Some distributions offer either official or community maintained SteamTinkerLaunch packages. Several are listed below, but you might find other community packages in the wild as well.
 
@@ -137,16 +170,12 @@ Below is a general guide on how to remove a **local installation** of SteamTinke
 ## Steam Deck
 Please note that SteamTinkerLaunch can also be installed via ProtonUp-Qt on Steam Deck. The instructions below do pretty much exactly what ProtonUp-Qt does when installing SteamTinkerLaunch, so choose whichever method you prefer.
 
-SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
+As of v10.0, SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
 
 ### Download
-#### Latest Stable
-To install the latest stable release of SteamTinkerLaunch on Steam Deck, download the latest release from the [GitHub Releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
+Download the latest release from the [GitHub Releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
 
-#### Development Release
-To install the absolute latest, bleeding-edge release of SteamTinkerLaunch, press the green "Code" button on the [main repository page](https://github.com/frostworx/steamtinkerlaunch) and select "Download ZIP."
-
-As this is the latest development release of SteamTinkerLaunch, you'll get the latest fixes and features but may encounter some bugs and regressions not present in the stable release. Once again, report any issues you encounter to the issue tracker.
+Each time SteamTinkerLaunch is ran on Steam Deck, it will fetch the latest bleeding-edge Git release to ensure it has the latest bug fixes. So as long as you download v10.0 or newer, SteamTinkerLaunch will always update to the absolute latest version available on your Steam Deck.
 
 ### Install
 Installing SteamTinkerLaunch on Steam Deck is different than on a regular Linux desktop, as you *do not need to install it system wide*.
@@ -155,7 +184,7 @@ Installing SteamTinkerLaunch on Steam Deck is different than on a regular Linux 
 3. Go to the "Permissions" tab and check the "Is Executable" checkbox, then press "Ok"
 4. On an empty part of the folder, right click and select "Open Terminal" (Shift+F4 if you have a keyboard attached).
 5. From here, you can run `./steamtinkerlaunch`. You can simply type `./steamt` and press "Tab" to autocomplete (either with a physical keyboard or your on-screen keyboard)
-6. Wait for the script to finish, and then run `steamtinkerlaunch compat add` to ensure SteamTinkerLaunch is added as a compatibility tool in Steam. 
+6. Wait for the script to finish, and then run `steamtinkerlaunch compat add` to ensure SteamTinkerLaunch is added as a compatibility tool in Steam.  
 
 Once again, remember to restart Steam and/or your Steam Deck after installing SteamTinkerLaunch to ensure the list of Compatibility Tools in Steam is updated.
 
