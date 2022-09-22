@@ -1,145 +1,151 @@
 # [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 
-- [Project Page](https://github.com/ModOrganizer2/modorganizer)
-- [Nexusmods Page](https://www.nexusmods.com/skyrimspecialedition/mods/6194)
+_([GitHub Project Page](https://github.com/ModOrganizer2/modorganizer))_
+_([Nexus Mods Page](https://www.nexusmods.com/skyrimspecialedition/mods/6194))_
 
-Mod Organizer 2 _(MO2)_ is a mod manager for multiple games _(mostly for mods from [nexusmods](https://wiki.nexusmods.com))_.
+Mod Organizer 2 _(MO2)_ is a graphical mod manager application that allows for modding a [wide variety of games](https://github.com/ModOrganizer2/modorganizer/wiki/Game-Support), commonly with mods found on [Nexus Mods](https://wiki.nexusmods.com). It is the predecessor to [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex), though MO2 is still actively developed by the open source community and is still a popular choice among the modding community.
 
-It is the predecessor of the [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-and is still actively developed by the open source community.
+SteamTinkerLaunch offers automated installation and configuration of ModOrganizer 2, it does the installation and configuration for you. Please note however that **ModOrganizer 2 only supports modding Windows releases of games**. Even though some supported games may have a native Linux port and some mods may support the native port, you will not be able to mod them with ModOrganizer 2.
 
-![Mod-Organizer 2](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2-gui.jpg)
+SteamTinkerLaunch also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) if you would like to use that. You can install and use both mod managers to mod different games, though you may run into issues if you try to mod the same game at the same time with two different mod managers.
 
-**site-note**: **steamtinkerlaunch** also has built-in support for [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+Refer to the [ModOrganizer 2 documentation](https://www.modorganizer.org/) for general guidance on how to get started.
 
 ## Features
+ModOrganizer 2 is only officially available for Windows (though the developers do try to improve compatibility with Linux), but SteamTinkerLaunch tries to close this gap through seamless integration with [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) and automating a lot of the configuration required to get ModOrganizer 2 running on Linux. All processes are **fully automated** and should not require user intervention!
 
-MO2 is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
-by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
+Below is an overview of some of the features SteamTinkerLaunch offers when installing ModOrganizer 2:
+- Automatically downloads and installs the [latest release](https://github.com/ModOrganizer2/modorganizer/releases) of ModOrganizer 2 from GitHub. 
+- Installs ModOrganizer 2 into a separate, isolated [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory, keeping its files separate from your game installation.
+- Commands to list all *supported* ModOrganizer 2 games and all *currently installed games that support* ModOrganizer 2. 
+- Once your initial instance is configured, MO2 can identify all other supported games currently installed from Steam. All you have to do is switch your instance each time your want to use it. 
+  - SteamTinkerLaunch automatically generates its own `libraryfolders.vdf` pointing to all real Steam Library Paths for all currently installed games supported by ModOrganizer 2.
+  - SteamTInkerLaunch also creates relevant registry entries pointing to game folders if requires (most Bethesda games require this).
+- Creation and automatic updating of game configuration symlinks pointing to all supported installed games within the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory.
+- Support for handling NXM links to download mods from Nexus Mods with the "Mod Manager" button, if your Nexus account has been linked with ModOrganizer 2. You will need to have launched your game from Gmae Mode to do this (see below).
+- Support for launching ModOrganizer 2 from the Main Menu or from the command line, called "Standalone Mode", or when you press the "Play" button, called "Game Mode" (See [Usage](#Usage) section).
 
-**All processes are zero-config and fully automated:**
-
-- download of the latest version
-- installation into an own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata),
-  using an automatically picked/downloaded [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) version
-- the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured in [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
-- find all supported installed games from Steam
-  - by autogenerating an own `libraryfolders.vdf` pointing to all real Steam Library Paths
-  - by creating registry entries pointing to to game dirs _(if required - most Bethesda games)_
-- create and update symlinks for all found game config directories of all found games in the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory
-- create initial MO2 instances for every found game
-- create and update the nxm-protocol mime type for directly opening nxm with MO2 _(renaming that from [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) when found)_
-- every supported game can start MO2 with its own instance directly from steam before starting the game
-  - either by starting the MO2 gui
-  - _(NOT READY: or by silently load the game with MO2 mods enabled)_**
-
+There may be some hiccups from time to time, so if anything does not work correctly feel free to [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues).
 
 ## Installation
+ModOrganizer 2 can be installed either from the command line or from the SteamTinkerLaunch Main Menu.
 
-MO2 can be installed via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) by using
-- `steamtinkerlaunch mo2 install` or `steamtinkerlaunch mo2 i` _(to only install it)_
+### Command Line
+To install from the command line, you can install SteamTinkerLaunch with `steamtinkerlaunch mo2 start`. This will download, install and start ModOrganizer 2.
 
-When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`steamtinkerlaunch mo2 start` or `steamtinkerlaunch mo2 s`)_,
-[Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon),
-althout it is not installed yet, it is automatically installed and all above automations are applied before it is started._
+If you only want to download the ModOrganizer 2 executable, you can run `steamtinkerlaunch mo2 download`. If you want to download and install ModOrganizer 2 but you don't want it to run, you can run `steamtinkerlaunch mo2 install`.
 
-## Starting
+### Main Menu
+You can install ModOrganizer 2 from the Main Menu by pressing the "ModOrganizer 2" button. This will download, install and start ModOrganizer 2.
 
-MO2 can be started either in regular [Game Mode](#Game-Mode) or in [Standalone Mode](#Standalone-Mode)
+## Usage
+You can start ModOrganizer 2 either in [Standalone Mode](#Standalone-Mode) or [Game Mode](#Game-Mode).
 
-# Quick Start
-- [Game Mode](#Game-Mode): Drag a supported game into a _(self created)_ "MO2" [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) & start the game _(using **steamtinkerlaunch** of course)_ 
-- [Standalone Mode](#Standalone-Mode): `steamtinkerlaunch mo2 start` or `steamtinkerlaunch mo2 s`
+Standalone Mode is good for generic mod configuration and setup, as it can be used without closing SteamTinkerLaunch, whereas Game Mode is good for launching your game from ModOrganizer 2.
 
-# Game Mode
-When MO2 is started through a regular game launch via Steam, it is started in "Game Mode", means
-- if using the `gui` [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), the game can be started from inside the MO2 gui,
-- _(NOT READY: if using the `silent` [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), the game is started automatically with the enabled mods applied silently using MO2)_
+### Game Mode
+In Game Mode, ModOrganizer 2 is started inside the game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) using the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) that your game uses. To use Game Mode, ModOrganizer 2 is started by launching your game with SteamTinkerLaunch. You will be prompted after starting your game to use ModOrganizer to in [`MO2 GUI` mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes).
 
-The game mode can be enabled by setting the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) to ~~either~~ `gui` ~~or `silent`~~
-per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
+You can start ModOrganizer 2 through Game Mode by either enabling ModOrganizer 2 in the Game Menu, or using a Steam Collection. Note that ModOrganizer 2 options will not be available unless you have installed it.
 
-or by simply dragging a supported game into a `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) _(see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes))_
-_(which will set the [MO2 Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes) automatically to `gui`)_
+To use ModOrganizer 2 with [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections), create a "`MO2`" Collection and add the games you want to use ModOrganizer 2 with to that Collection. This will automatically enable MO2 in GUI mode for all games in that category.
 
-In "Game Mode" MO2 is started inside the game [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-using the same [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) like the game 
-[DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) is **not** automatically installed into that pfx by **steamtinkerlaunch**, so MO2 likely is started with built-in Mono.
+It should be fine to install and configure mods from Game Mode, but **only** for the game you are trying to launch. It is not adviseable to switch instances and mod other games when running ModOrganizer 2 from Game Mode.
+
+_(Note: There is also a currently not implemented [`MO2 SKIP` Silent  Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), which aims to eventually start your game with your mods via MO2 without showing the MO2 GUI.)_
 
 
-# Standalone Mode
+### Standalone Mode
+In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions). I can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game Mode).
 
-When starting MO2 via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) _(`steamtinkerlaunch mo2 s` )_,
-[Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) or [Tray-Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon),
-MO2 is started in standalone mode in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-with its own [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions).
-[DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) is automatically installed into this pfx when MO2 is installed
-using automatically picked/downloaded [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) version.
-In standalone mode MO2 is started as `gui` automatically, and starting any game from inside MO2 instance is not possible.
-This mode is only meant to configure mods for one or multiple games - not to start one!
-It is not recommendable to press the `Start` button in this mode, because the start attempt will use the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) **!!**
+To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) with `steamtinkerlaunch mo2 start`. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon).
 
-No matter which mode is used, all MO2 data _(configs, downloads...)_ are stored in the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-and just symlinked into the game [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) when using the "Game Mode".
+No matter which mode is used, all ModOrganizer 2 data _(configs, downloads and so on)_ are stored in the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and are just symlinked into the Steam game's [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) when using [Game Mode](#Game Mode).
 
-## Options
+### Command line options
+There are several more [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options for ModOrganizer 2 besides those mentioned above. Run `steamtinkerlaunch help` and look under the `MO2` section for a list of available commands.
+
+## Configuration
+### Overview
 
 ![Mod-Organizer 2 Options](https://github.com/frostworx/repo-assets/blob/master/pics/Mod-Organizer-2.jpg)
 
-Although being zero-config, **steamtinkerlaunch** has several configuration options for MO2
-_(with own MO2 [Category Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus))_
+Although SteamTinkerLaunch automatically configures much of ModOrganizer 2 for you, there are several configuration options available in the [Cateogry Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)) to give you extra flexibility. Some of the configuration options include:
+- Changing the default Standalone Mode [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path (the default is typically `~/.config/steamtinkerlaunch/mo2/compatdata/`).
+- The [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured (the default is typically the same version Game Mode uses).
+  - ModOrganizer 2 is mostly compatible with Wine's Mono implementation, but some versions of Proton use custom Wine themes that may cause graphical glitches. To fix this, you can use [Winecfg](https://github.com/frostworx/steamtinkerlaunch/wiki/Winecfg) to disable custom themes, or change the theme that ModOrganizer 2 uses (several very cool ones are built-in at the time of writing).
+- You can enable/disable ModOrganizer per-game, allowing you to disable it with games you no longer wish to use it with. You can set MO2 to either "`disabled`" or "`gui`". This can also be useful for troubleshooting games to ensure they work without ModOrganizer 2.
+- The timeout (in seconds) of the requester dialog asking how to start ModOrganizer (see [MO2 Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester)).
 
-- the default standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured _(default is regularly `~/.config/steamtinkerlaunch/mo2/compatdata/`)_
-- the [Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) for the standalone mode can be configured _(default is a [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton.
-  Please read the link before changing the Proton version, as it might break dotnet compatibility!)_
-- the start mod of MO2 can be enabled per game - see [MO2 Modes](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes)
-- the timeout `WAITMO2` of the requester asking if and how MO2 shall be started before the game start can be configured per game - see [MO2 Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester)
+### MO2 Requester
 
-# MO2 Modes
-**steamtinkerlaunch** offers several modes to use MO2 which can be set per game in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)/[Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#game-config)
-the mode _(`MO2MODE`)_ can be either
-- `disabled` _(default - MO2 is not used)_
-- `gui` _(MO2 is started as a gui)_
-- ~~`silent` _(the game starts directly with MO2 applying enabled mods silently - if no mod is enabled `gui` mode is forced)_~~
+![image](https://user-images.githubusercontent.com/7917345/191867304-7903fbe1-c00d-4226-80a3-bfe55106992b.png)
 
-_(when using the `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections), the Mode is set to `gui`)_
+The timeout value (`WAITMO2`) for the ModOrganizer 2 wait requester dialog is `2`. If the configured value is greather than `0`  and `MO2MODE` is not `disabled`, a requester dialog will open when you start your game. The default action is to start ModOrganizer 2 in `gui` mode, which you can select by either pressing spacebar or letting the requester time out.
 
-# MO2 Requester
-If the timeout value `WAITMO2` is greater 0 _(default is 2)_ and `MO2MODE` is not `disabled`, a requester will open when starting the game with following options:
-- `MO2 GUI` _(set the `MO2MODE` mode to `gui` for this run - so start the MO2 gui before launching the game)_
-- ~~`MO2 SILENT` _(set the `MO2MODE` mode to `silent` for this run - so start the game with silently applying enabled mods using MO2)_~~
-- `CANCEL` _(set the `MO2MODE` to `disabled` for this run)_
+(Note: There is a not-yet-implemented `MO2 SILENT` option, which when added aims to allow you to start your game with mods enabled without showing ModOrganizer 2). 
 
-~~**!** If the requester timeouts, the mode is automatically set to `MO2 SILENT` for the following reasons:~~
-~~- if starting a game via [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR), the user can seamlessly start the game without having to interact with the gui.~~
-~~- if using the `MO2` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections), it is still possible to apply mods silently, by letting the requester timeout~~
+### Files
+As there is no _(?)_ official way to list all games supported by ModOrganizer 2 with each name and [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) SteamTinkerLaunch ships and utilizes an own _hardcoded_ list of supported games in an attempt to improve further automation. SteamTinkerLaunch can list the **name**, **[SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)** and the **Nexus Mods `gamename`** (used to categorize the Nexus Mods downloads) for each supported game.
 
-## Command line options
-There are several more `MO2` [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options besides those mentioned above.
+The hardcoded list of supported games can be found in the global `misc` directory of your SteamTinkerLaunch installation. Common locations include:
+- Package Manager: `/usr/share/steamtinkerlaunch/misc/mo2games.txt`.
+- Steam Deck/ProtonUp-Qt: `~/stl/prefix/misc/mo2games.txt`.
+- Flatpak: `~/.var/lib/steamtinkerlaunch/misc/mo2games.txt`.
 
-## Files
-As there is no _(?)_ official way to list all games supported by MO2 with its name and [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)
-**steamtinkerlaunch** ships and utilizes an own _hardcoded_ list with supported games to make above automations even possible, which includes
-two variants of the game name, the [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) and the Nexusmods gamename _(used to categorize the nxm downloads)_
-The file can be found in the global misc dir of the **steamtinkerlaunch** installation _(regularly in `/usr/share/steamtinkerlaunch/misc/mo2games.txt`)_
-and needs to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is missing in the list _(some games have different ids in different countries)_
+This list will need to be updated when MO2 adds support for new games, or when a [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) is missing in the list. Some games have different ids in different countries.
 
+Feel free to either [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues) about a missing/incorrect game, or submit a pull request to fix it yourself. Contributions are always welcome!
 
-##### Troubleshooting
-MO2 doesn't start? _(maybe dotnet related -see #Notes)_
+## Troubleshooting
+You may encounter some issues when using ModOrganizer 2. Below are some common issues and steps to resolve them. If you issue is not listed, feel free to request its addition in an [issue](https://github.com/frostworx/steamtinkerlaunch/issues).
 
+If you encounter an issue with modding a specific game or using a specific mod, check the [Modding wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding) to see if there is a documented fix or workaround. If not, and you are able to fix the game yourself, please [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues) describing the fix in as much detail as possible, so that we can add it to the wiki and help other users!
+
+### MO2 Won't Start
 For troubleshooting/reporting a bug you might want to do the following clean test:
+1.  Move/Rename your SteamTinkerLaunch configuration directory (typically `~/.config/steamtinkerlaunch`). Doing this "hides" all your SteamTinkerLaunch configuration files from SteamTinkerLaunch, so it will set itself up again like a fresh install. Doing this is better than deleting the folder because it means you can recover all your configuration information later!
+2. Delete `/dev/shm/steamtinkerlaunch` to remove any lingering files from previous launches
+3. Reinstall ModOrganizer 2 with the following command: `steamtinkerlaunch mo2 start`
+4. Many things happen under the hood, so be patient and wait for installation to finish up. The more modable games that you have installed, the longer it can take. Watch the status windows for updates. You might also want to read the SteamTinkerLaunch wiki or ModOrganizer 2 documentation in the meantime.
+5. ModOrganizer 2 should eventually start.
 
-1) rename `~/.config/steamtinkerlaunch` # to make sure no changed configuration conflict
-2) delete `/dev/shm/steamtinkerlaunch` recursively # to make sure temp files do not conflict
-3) `steamtinkerlaunch mo2 start`
-4) wait, many things happen under the hood, so be patient. The more modable games are installed, the longer it takes. Watch the status windows. You might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
-5) either see mo2 start or check/upload at least the just created `steamtinkerlaunch.log` in `/dev/shm/steamtinkerlaunch/` _(`installDotNet.log` might be interesting as well)_
+If ModOrganizer 2 still does not launch after this, feel free to [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues) and make sure to include your `steamtinkerlaunch.log` file. The relevant log for the last launch can be found in `/dev/shm/steamtinkerlaunch`. Make sure to try and launch ModOrganizer 2 before attaching the log, so we can see the log from your attempted launch.
 
+### "Mod Manager" button on Nexus Mods isn't working
+The most prominant issue you might run into is that using the "Mod Manager" button on Nexus Mods may not work. This seems to only happen if you are running ModOrganizer 2 in Standalone Mode. Try running in Game Mode and then try again.
+
+If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-steamtinkerlaunch-dl.desktop`. If you don't have this file, copy the template below and replace `<stl_config_dir_path>` with the path to your SteamTinkerLaunch configuration folder (typically this is `~/.config/steamtinkerlaunch` but may be different on Flatpak).
+
+```
+[Desktop Entry]
+Type=Application
+Categories=Game;
+Name=ModOrganizer (SteamTinkerLaunch - steamtinkerlaunch)
+MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
+Terminal=false
+X-KeepTerminal=false
+Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
+Exec=/usr/bin/steamtinkerlaunch mo2 u %u
+NoDisplay=true
+```
+
+Once you have filled out the path, save the file to `~/.local/share/applications/` and name it `ModOrganizer-steamtinkerlaunch-dl.desktop`. After this, close SteamTinkerLaunch and remove the `/dev/shm/steamtinkerlaunch/` folder.
+
+If this still does not resolve the problem, feel free to [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues).
+
+### MO2 Won't Let Me Select Native Games
+Unfortunately, ModOrganizer 2 does not support modding native Linux games. When selecting the path to the game for your instance it will tell you that it can't find the game executable, or something to this effect. Even if your game has a native Linux port you will unfortunately have to use the Proton version of this game.
 
 ## Notes
-MO2 regularly uses dotnet _(4.8)_
-Apart from several _(minor/cosmetical?)_ warnings, it seems to work fine though with preinstalled mono.
-When MO2 is installed into its own standalone [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata),
-**steamtinkerlaunch** automatically/by default uses an own [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible Proton version for the pfx and also installs [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) automatically.
+### Disclaimer
+As noted earlier, ModOrganizer 2 is not officially supported on Linux. You may encounter issues, but SteamTinkerLaunch does its best to bridge the gap. You may not get very much support when asking about issues from the ModOrganizer team, as they will likely focus their efforts on Windows. Having said that, the team have previously helped fix critical compatibility issues to help Linux users.
 
+SteamTinkerLaunch offers ModOrganizer 2 support to help make it easier to install and mod games, but it does not guarantee full mod compatibility with Wine. It it probably quite rare as many users have been modding games on Linux for a long time, but you might run into cases where some mods may be incompatible with running games through Wine. You can research your mods on your own and **politely** ask mod creators to investigate/improve support with Wine, but you may not get the answer you are hoping for.
+
+If you do encounter an issue with a mod and you are able to fix it, please tell us about it in [an issue](https://github.com/frostworx/steamtinkerlaunch/issues) so we can document it on the [Modding wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding).
+
+As with other programs, you are using ModOrganizer 2 to mod your games at your own risk. You may get banned from multiplayer games for using some mods, please mod responsibly!
+
+### DotNet and Mono
+Previously, SteamTinkerLaunch would've attempted to install [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) 4.8 for use with ModOrganizer 2. It was found that Wine's own implementation of DotNet (called "Mono") should allow ModOrganizer 2 to function correctly, apart from some minor cosmetical issues. There may be a lot of warnings in the ModOrganizer 2 logging box at the bottom of the screen but these can typically be safely ignored. If you experience any functionality issues that you know are fixed by using DotNet 4.8, please open an issue and describe this in detail.
