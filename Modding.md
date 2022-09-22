@@ -57,3 +57,14 @@ The cause is that either MO2 expects there to be a folder in `C:\users\username`
 - `~/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/steamuser/Temp` if running MO2 in [Standalone Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#standalone-mode) (using MO2 through the option on the Main Menu)
 
 SteamTinkerLaunch attempts to mitigate this issue by having an option to delete this folder when SteamTinkerLaunch is closed, and also creates the `Temp` folder within the Game Mode path when MO2 is launched if it doesn't already exist. These should mitigate the problem of corrupted or `Temp` folders, but it is not perfect as sometimes the `Temp` folder goes missing while installing mods such as mod-manager-specific mod files. If this happens, you can manually create the `Temp` folder (or delete and re-create if applicable) at one or both of the listed paths above. **You will need to restart MO2 after this if it is running** for your changes to take effect. After that you should be able to use MO2 normally again.
+
+
+### Missing `options.ini` file in "The Binding of Isaac: Rebirth"
+You may get errors when trying to use "The Binding of Isaac: Rebirth" with mods/mod managers, complaining about a missing `options.ini` file. To fix this:
+
+1. Use SteamTinkerLaunch's Game Files menu to open the Wine prefix (or go there yourself if you know where it is)
+2. Go to `drive_c/users/steamuser/My Documents/My Games`
+3. Open the relevant folder for your installation of The Binding of Isaac. It might have a different name depending on which DLC you do/don't have, but ignore the the one that ends with "Mods" (if it is present)
+4. Inside that folder, create an empty `options.ini` file.
+
+Now when you try to mod The Binding of Isaac again, it should work. This seems to be a general problem with modding this game that is not exclusive to Linux.
