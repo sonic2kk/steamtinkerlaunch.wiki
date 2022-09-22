@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in latest master
+## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
 - readme overhaul by @sonic2kk
 - update Vortex game names for 'Halo: The Master Chief Collection' and 'Dragon's Dogma: Dark Arisen' by @sonic2kk
