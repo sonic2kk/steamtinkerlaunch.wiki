@@ -50,3 +50,15 @@ If a per-game config file is found at the correct path, Steam Tinker Launch also
 Steam Tinker Launch generates a Per-Game MangoHud Log based on the game's AppId, for example `~/.config/steamtinkerlaunch/logs/mangohud/id/638970.log`. When a template file is generated for MangoHud, it is stored at `~/.config/steamtinkerlaunch/logs/mangohud/id/XXX`. Like with the MangoHud Per-Game configuration file, a symlink for the MangoHud Per-Game log file is created based on the game name at the path `~/.config/steamtinkerlaunch/logs/mangohud/title/Yakuza 0.log`.
 
 Both enabling `USEMANGOHUD` and `USEMANGOHUDSTLCFG` is also possible by simply dragging the game into the corresponding [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
+
+### MangoApp
+MangoApp is an extra tool that has to be explicitly built with MangoHud. It may not be included by default in your distribution's MangoHud package. It is possible to build MangoHud from source and specify these flags, but this can be a technical process and is not recommended unless you know what you are doing.
+
+To enable MangoApp when building MangoHud from source, you will need to specify the `-Dmangoapp=true` and `-Dmangoapp_layer=true` flags to Meson. See the [AUR PKGBUILD](https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=mangohud) file for reference on how the package is built on Arch Linux. There is also a [lib32-mangoapp](https://aur.archlinux.org/packages/lib32-mangoapp) package on the AUR which you may want to refer to if you need 32bit support.
+
+MangoApp is intended for use with [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). If you are trying to run a game with MangoApp without enabling GameScope as well, you may experience issues. Also note that MangoApp is designed for use with X11/XWayland and does not support native Wayland applications. See [this comment](https://aur.archlinux.org/packages/mangoapp#comment-881981) on the AUR package.
+
+Useful links:
+- MangoApp AUR Package: https://aur.archlinux.org/packages/mangoapp
+- 32bit MangoApp AUR Package: https://aur.archlinux.org/packages/lib32-mangoapp
+- [FlightlessMango/MangoHud#817](https://github.com/flightlessmango/MangoHud/issues/817) (open issue to document MangoApp build instructions)
