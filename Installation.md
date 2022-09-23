@@ -251,11 +251,5 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 13. Run `steamtinkerlaunch compat add`.
 14. Restart Steam to refresh the list of Compatibility Tools.
 
-### Fedora/Nobara
-There are packages for SteamTinkerLaunch hosted on [Fedora Copr](https://copr.fedorainfracloud.org/), a 3rd party hosting repository made for Fedora, which are not listed on the Repology widget. While there are several available, the most up-to-date SteamTinkerLaunch package is part of GloriousEggroll's [`game-utils`](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils) repository. This also hosts various other tools which SteamTinkerLaunch can hook into such as newer versions of [vkBasalt](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/vkBasalt/), [GameScope](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/gamescope/), and [MangoHud](https://copr.fedorainfracloud.org/coprs/gloriouseggroll/game-utils/package/mangohud/).
-
-While this repository is made with [Nobara](https://nobaraproject.org/) users in mind, it can be enabled on Fedora as well by running `dnf copr enable gloriouseggroll/game-utils`. Once enabled, SteamTinkerLaunch can be installed on Fedora/Nobara with:
-
-```sh
-$ sudo dnf install steamtinkerlaunch
-```
+### Nobara
+SteamTinkerLaunch comes preinstalled on Nobara. If you wish to use a more up-to-date version, you may want to uninstall SteamTinkerLaunch and install with something like [ProtonUp-Qt](#ProtonUp-Qt).
