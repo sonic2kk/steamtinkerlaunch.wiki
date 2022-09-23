@@ -216,7 +216,7 @@ Some Software Center GUI frontends that allow you to search Flathub, such as KDE
 ### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
 (Credit to [apacelus](https://github.com/apacelus) and /u/RandoMcGuvins for the original Ubuntu wiki page information)
 
-**Note: SteamTinkerLaunch requires Ubuntu 21.04 or later. If you a using an Ubuntu-based distribution please ensure it is using Ubuntu 21.04 or later. See the [Ubuntu wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu-&-Derivitives).
+**Note: SteamTinkerLaunch requires Ubuntu 21.04 or later. If you a using an Ubuntu-based distribution please ensure it is using Ubuntu 21.04 or later. See the [Ubuntu wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Ubuntu-&-Derivitives).***
 
 SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distros either via the [Pacstall](https://github.com/pacstall/pacstall) package manager, or it can be installed manually. You may still need to run `steamtinkerlaunch compat add` after installing with either of these methods.
 
