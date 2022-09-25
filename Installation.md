@@ -59,7 +59,7 @@ See the dedicated [ProtonUp-Qt wiki page](https://github.com/frostworx/steamtink
 **Please ensure before attempting to install that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) (listed below).** ProtonUp-Qt can warn you if you are running the AppImage or running a build from source, but **it cannot warn you if you are using the ProtonUp-Qt Flaptak**. The most common missing or outdated dependency is Yad, please ensure it is installed and that you are using **version 7.2** or higher. To check your Yad version you can run `yad --version` from the command line. If you get an error, Yad is most likely not installed. If you are a more advanced user and would like a way to use a custom Yad install, please see SteamTinkerLaunch's [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) further guidance.
 
 ## Manual Installation
-If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. Please note that a manual installation has no easy uninstallation unlike other methods such as using a package manager. Therefore it is not a preferred way of installing, see [#483](https://github.com/frostworx/steamtinkerlaunch/issues/483).
+If SteamTinkerLaunch is not available via your package manager yet, you can install it manually.
 
 There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for SteamTinkerLaunch to build and install.
 
