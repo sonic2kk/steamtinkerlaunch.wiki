@@ -3,35 +3,41 @@
 There are a number of ways to install SteamTinkerLaunch. Please remember to restart Steam after any of these installation methods, as Steam will not refresh the list of available Compatibility Tools until it has been restarted.
 
 ## Table of Contents
-
 - [Package Manager](#package-manager)
 - [ProtonUp-Qt](#protonup-qt)
-  * [Dependencies](#dependencies)
+  - [Dependencies](#dependencies)
 - [Manual Installation](#manual-installation)
-  * [Dependencies](#dependencies-1)
-    + [Hard Dependencies](#hard-dependencies)
-    + [Optional Dependencies](#optional-dependencies)
-  * [Download](#download)
-    + [Latest Stable](#latest-stable)
-    + [Development Release](#development-release)
-  * [Build and Install](#build-and-install)
-    + [System-Wide](#system-wide)
-    + [Local (Non-Root)](#local--non-root-)
-      - [Uninstalling](#uninstalling)
+  - [Dependencies](#dependencies-1)
+    - [Hard Dependencies](#hard-dependencies)
+    - [Optional Dependencies](#optional-dependencies)
+  - [Download](#download)
+    - [Latest Stable](#latest-stable)
+    - [Development Release](#development-release)
+  - [Build and Install](#build-and-install)
+    - [System-Wide](#system-wide)
+    - [Local (Non-Root)](#local-non-root)
 - [Steam Deck](#steam-deck)
-  * [Download](#download-1)
-  * [Install](#install)
-  * [Usage](#usage)
+  - [Download](#download-1)
+  - [Install](#install)
+  - [Usage](#usage)
 - [Steam Flatpak](#steam-flatpak)
-  * [Command Line](#command-line)
-  * [Software Center Frontends](#software-center-frontends)
+  - [Command Line](#command-line)
+  - [Software Center Frontends](#software-center-frontends)
 - [Distro-Specific](#distro-specific)
-  * [Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)](#ubuntu-and-ubuntu-based-distributions--pop--os--linux-mint--etc-)
-    + [Pacstall](#pacstall)
-    + [Manual](#manual)
-  * [Nobara](#Nobara)
-
-(<small><i>Table of Contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>Markdown-TOC</a></i></small>)
+  - [Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)](#ubuntu-and-ubuntu-based-distributions-pop_os-linux-mint-etc)
+    - [Pacstall](#pacstall)
+    - [Manual](#manual)
+  - [Nobara](#nobara)
+- [Uninstall](#uninstall)
+  - [Package Manager](#package-manager-1)
+  - [ProtonUp-Qt](#protonup-qt-1)
+  - [Manual Installation](#manual-installation-1)
+    - [System-Wide](#system-wide-1)
+    - [Local](#local)
+  - [Steam Deck](#steam-deck-1)
+  - [Flatpak](#flatpak)
+    - [Software Center](#software-center)
+    - [Command Line](#command-line-1)
 
 <hr>
 
@@ -159,14 +165,6 @@ To use SteamTinkerLaunch as a command for native Linux games, you have to enter 
 
 Please report any issues you have using SteamTinkerLaunch locally, including in your report that you followed the manual non-root installation method documented here.
 
-##### Uninstalling
-Below is a general guide on how to remove a **local installation** of SteamTinkerLaunch:
-
-1. Remove SteamTinkerLaunch as a Compatibility Tool with `steamtinkerlaunch compat del`.
-2. Remove the SteamTinkerLaunch configuration folder (usually `~/.config/steamtinkerlaunch`).
-3. Remove the `/dev/shm/steamtinkerlaunch` folder to remove any cached files, if it exists.
-4. Remove the downloaded SteamTinkerLaunch folder.
-
 ## Steam Deck
 Please note that SteamTinkerLaunch can also be installed via ProtonUp-Qt on Steam Deck. The instructions below do pretty much exactly what ProtonUp-Qt does when installing SteamTinkerLaunch, so choose whichever method you prefer.
 
@@ -255,3 +253,43 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 
 ### Nobara
 SteamTinkerLaunch comes preinstalled on Nobara. If you wish to use a more up-to-date version, you may want to uninstall SteamTinkerLaunch and install with something like [ProtonUp-Qt](#ProtonUp-Qt).
+
+## Uninstall
+SteamTinkerLaunch is very straightforward to uninstall. The first step is to run `steamtinkerlaunch compat del`, which will remove SteamTinkerLaunch as a compatability tool from Steam.
+
+Next, remove the `/dev/shm/steamtinkerlaunch` folder. This stores some temporary files which are fairly small but removing it will give you a clean uninstall. If there are other similarly named folders in `/dev/shm`, feel free to remove them too.
+
+If you don't think you'll ever use SteamTinkerLaunch again in future, you'll want to remove SteamTinkerLaunch's configuration folder. Please note that this folder may contain third party executable tools such as CheatEngine or ModOrganizer 2 (**including** ModOrganizer 2 mods by default), and community Proton flavours downloaded via SteamTinkerLaunch such as GE-Proton. You may want to remove this folder as it can be quite large and if you won't need it anymore, it can save on disk space to remove it. On most installations this folder is `~/.config/steamtinkerlaunch`. For Flatpak, refer to the Flatpak steps.
+
+Please remember to remove SteamTinkerLaunch as a launch option for native Linux games, if you have this set for any of your games.
+
+Finally, you will need to follow the relevant steps below to remove SteamTinkerLaunch itself depending on how you did your installation.
+
+### Package Manager
+Refer to your package manager's documentation for how to remove a package.
+
+### ProtonUp-Qt
+Select SteamTinkerLaunch from the list compatibility tools and click "Remove selected". If any games are currently using SteamTinkerLaunch as a compatibility tool, it will prompt you.
+
+ProtonUp-Qt also lets you remove the SteamTinkerLaunch configuration folder. If you would like to do this, enable the checkbox when prompted for uninstallation.
+
+### Manual Installation
+#### System-Wide
+If you're using an up-to-date release of SteamTinkerLaunch, you can uninstall with `sudo make uninstall`. This will remove SteamTinkerLaunch entirely from your system files.
+
+#### Local
+For local installations you only have to remove the folder you are running SteamTinkerLaunch from. If you manually added SteamTinkerLaunch to your shell path, remember to remove it as well.
+
+### Steam Deck
+Simply delete the `~/stl` folder to remove SteamTinkerLaunch from your Steam Deck.
+
+### Flatpak
+#### Software Center
+You can uninstall SteamTinkerLaunch from any Software Center that has support for managing Flatpaks, such as [KDE Discover](https://apps.kde.org/en-gb/discover/), even if you did not install it through this frontend.
+
+Newer releases of some Software Centers will give you the option to remove any lingering configuration files for your Flatpaks. You can use this option to remove the remaining SteamTinkerLaunch Flatpak files automatically.
+
+#### Command Line
+You can uninstall Flatpak SteamTinkerLaunch with `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
+
+You can then remove the folder `~/.var/app/com.valvesoftware.Steam.Utility.steamtinkerlaunch` if it still exists. This will remove any lingering SteamTinkerLaunch configuration files. 
