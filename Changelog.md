@@ -9,6 +9,7 @@
 - Minor Readme updates
 - Add uninstall to Makefile by @sonic2kk
 - Fix getIDFromTitle by @sonic2kk 
+- Write out GAMEID to meta file for native Linux games by @sonic2kk
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
