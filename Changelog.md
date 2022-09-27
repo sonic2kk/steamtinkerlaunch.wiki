@@ -1,5 +1,15 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in latest master
+- partial github download rewrite, vortex fixes, other fixes (#597, #555)
+- Update issue templates by @sonic2kk
+- Add 'Valheim' to MO2 games list by @sonic2kk
+- Fix getExeFromID when GAMEEXE is not available in meta file by @sonic2kk
+- Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
+- Minor Readme updates
+- Add uninstall to Makefile by @sonic2kk
+- Fix getIDFromTitle by @sonic2kk 
+
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
 - readme overhaul by @sonic2kk
