@@ -137,7 +137,7 @@ To install SteamTinkerLaunch system-wide, simply run the following command:
 $ sudo make install
 ```
 
-This will usually install SteamTinkerLaunch to `/usr/bin/steamtinkerlaunch`. To find out where it is on your system, you can run `which steamtinkerlaunch` to find the exact path. Please keep in mind that manual system-wide installation offers no simple uninstallation method.
+This will usually install SteamTinkerLaunch to `/usr/bin/steamtinkerlaunch`. To find out where it is on your system, you can run `which steamtinkerlaunch` to find the exact path.
 
 After installation, make sure to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) by running `steamtinkerlaunch compat add`, then restart steam.
 
@@ -292,4 +292,4 @@ Newer releases of some Software Centers will give you the option to remove any l
 #### Command Line
 You can uninstall Flatpak SteamTinkerLaunch with `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
 
-You can then remove the folder `~/.var/app/com.valvesoftware.Steam.Utility.steamtinkerlaunch` if it still exists. This will remove any lingering SteamTinkerLaunch configuration files. 
+You can then remove the folder `~/.var/app/com.valvesoftware.Steam/.config/steamtinkerlaunch/` if it still exists. This will remove any lingering SteamTinkerLaunch configuration files. 
