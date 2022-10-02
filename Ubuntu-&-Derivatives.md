@@ -11,6 +11,7 @@ Please make sure you are using an up-to-date version of Ubuntu or an Ubuntu-base
 
 <hr>
 
+## Installation
 There are numerous ways to install SteamTinkerLaunch on Ubuntu and its derivatives (Pop!_OS, Linux Mint, etc). As of v2.7.3, [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt) has support for installing SteamTinkerLaunch. See our [ProtonUp-Qt wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt) for details. Keep in mind that you will still have to meet [SteamTinkerLaunch's Hard Dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies)!
 
 For Pacstall and manual installation steps, see the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#ubuntu-and-ubuntu-based-distributions-pop_os-linux-mint-etc). Keep in mind that manual installation should be treated as a **last resort** and is quite a bit more involved than the other installation methods.
