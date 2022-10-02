@@ -59,7 +59,7 @@ See the dedicated [ProtonUp-Qt wiki page](https://github.com/frostworx/steamtink
 **Please ensure before attempting to install that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) (listed below).** ProtonUp-Qt can warn you if you are running the AppImage or running a build from source, but **it cannot warn you if you are using the ProtonUp-Qt Flaptak**. The most common missing or outdated dependency is Yad, please ensure it is installed and that you are using **version 7.2** or higher. To check your Yad version you can run `yad --version` from the command line. If you get an error, Yad is most likely not installed. If you are a more advanced user and would like a way to use a custom Yad install, please see SteamTinkerLaunch's [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) further guidance.
 
 ## Manual Installation
-If SteamTinkerLaunch is not available via your package manager yet, you can install it manually.
+If SteamTinkerLaunch is not available via your package manager yet, you can install it manually. However, please check if there are any documented installation steps [specific to your distribution](#distro-specific) before going ahead and installing manually. There may be an easier method to get SteamTinkerLaunch installed on your distribution or more steps than mentioned here.
 
 There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for SteamTinkerLaunch to build and install.
 
@@ -209,7 +209,7 @@ To install SteamTinkerLaunch for Flatpak Steam from the command line:
 Some Software Center GUI frontends that allow you to search Flathub, such as KDE Discover or GNOME Software, may allow you to find and install SteamTinkerLaunch for Flatpak Steam even though it is not yet listed on the Flathub website. You can install it from these frontends, but do keep in mind that regardless of how you install it, **Flatpak SteamTinkerLaunch is only for Flatpak Steam!**
 
 ## Distro-Specific
-**Note**: [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) installation should work on any distro. Only follow the guidance in this section if you want to use SteamTinkerLaunch from your package manager or have a specific reason for installing manually.
+**Note**: [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) installation should work on any distro as long as you meet the SteamTinkerLaunch [Hard Dependencies](#hard-dependencies). Only follow the guidance in this section if you have a specific reason to avoid using ProtonUp-Qt.
 
 ### Ubuntu and Ubuntu-based Distributions (Pop!_OS, Linux Mint, etc)
 (Credit to [apacelus](https://github.com/apacelus) and /u/RandoMcGuvins for the original Ubuntu wiki page information)
@@ -228,7 +228,7 @@ $ pacstall -I steamtinkerlaunch-git
 This will install SteamTinkerLaunch with its dependencies, including an up-to-date version of Yad. This packages a Git release of SteamTinkerLaunch, meaning it should be a bleeding-edge release and may have some bugs. Please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues), noting that you are using Ubuntu and Pacstall.
 
 #### Manual
-SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps. Please make sure you have met all of SteamTinkerLaunch's [Hard Dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies):
+SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manually with the following steps. Please make sure you have met all of SteamTinkerLaunch's [Hard Dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies).
 
 1. Install some missing core dependencies with `sudo apt install -y git make gawk xdotool`.
 2. Install Yad in **one** of the following ways:
