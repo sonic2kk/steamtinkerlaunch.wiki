@@ -2,7 +2,7 @@
 - *(Project Page: [Boxtron](https://github.com/dreamer/boxtron))*
 - *(See Also: [Boxtron Wiki](https://github.com/dreamer/boxtron/wiki/), [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda))*
 
-[Boxtron](https://github.com/dreamer/boxtron) is a Steam compatibility tool to run DOS games available on Steam through the native Linux release of DOSBox.
+[Boxtron](https://github.com/dreamer/boxtron) is a Steam compatibility tool to run DOS games available on Steam through the native Linux release of [DOSBox-Staging](https://github.com/dosbox-staging/dosbox-staging).
 
 ## Enable Boxtron
 ### SteamTinkerLaunch UI
