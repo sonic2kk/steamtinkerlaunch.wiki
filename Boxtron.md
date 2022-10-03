@@ -18,7 +18,7 @@ You can modify the values for these options in the [Global Config](https://githu
 - To set custom arguments to pass to Boxtron, you can edit the value of `BOXTRONARGS`. It's a good idea always have `--wait-before-run` somewhere in your custom argument to Boxtron.
 
 ## Using Boxtron
-To start a game with Boxtron, enable the "Boxtron" option in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu)). This will run your game with Boxtron.
+To start a game with Boxtron, enable the "Boxtron" option in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu). This will run your game with Boxtron.
 
 If there are several games you want Boxtron to be enabled for by default, you can create a [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) with the name `DOSBox` and add your desired games to this collection. Any game in this collection started with SteamTinkerLaunch will have Boxtron enabled by default.
 
