@@ -1,6 +1,6 @@
 # [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block-Internet)
 ## Usage
-You can block Internet access for specific games by enabling "Block internet" in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
+You can block Internet access for specific games by enabling "Block internet" in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu). This can be useful for testing, or preventing certain types of data collection in games. 
 
 If you have several games you want to block Internet access for by default, you can create a [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections) called "BlockInternet" and add your desired games to this collection. When you launch these games through SteamTinkerLaunch, the Block Internet option will be enabled by default.
 
