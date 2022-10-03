@@ -1,21 +1,21 @@
 # [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)
 
-Steam offers a little text field aka 'Steam Launch Options' , where one can configure custom game launch options.
-Usually this field is used to add [Game-Command-Line-Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments) to the game launch.
+Steam gives users the option of entering some custom options to prepend or append to a game's launch. This can be set under the game properties in the "Launch Options" section. Usually this field is used to add [Game Command Line Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments) to a game's launch, and these vary between games, game engines and so on. 
 
-Instead of using **Steam Tinker Launch** as [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) *(recommended for Proton games)*, it is also possible to use it as Steam Launch Option for native Linux games.
+## Usage
+SteamTinkerLaunch can be set as a launch option, meaning you do not have to force SteamTinkerLaunch as a compatibility tool or add it as a compatibility tool. Using SteamTinkerLaunch as a launch option is intended for use **only with native Linux games**. Though it may work with Proton games, this is not advised or supported. SteamTinkerLaunch offers the launch option for native Linux games because forcing SteamTinkerLaunch as a compatibility tool will download the Windows release of a game, and so offering a launch option means you can leverage SteamTinkerLaunch with native Linux games
 
-To do so, just add it to your Steam Game Launch Option command line like this: `steamtinkerlaunch %command%`
-
-If you installed via **[ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt)**, you'll want to add the launch option like this: `$HOME/stl/prefix/steamtinkerlaunch %command%`.
-
-(Steam Deck users also read [the Steam Deck wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck))
+To use SteamTinkerLaunch as a launch option, simply add `steamtinkerlaunch %command%` to your native Linux game's launch options.
 
 ![Steam-Launch-Option](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Launch-Option.gif)
 
-**For every game using any Compatibility Tool, Steam downloads the Windows version, so if you want to use steamtinkerlaunch with a linux game, use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)!**
+If you are using multiple launch options, you can instead set these within SteamTinkerLaunch by setting [Game Command Line Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments) from the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
 
-When using the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option),
-- the proton version used is always the one configured in Steam directly, so steamtinkerlaunch interal proton versions are ignored
-- the [Steam Linux Runtime](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Linux-Runtime) can be en/disabled *(better than before)*
-- the [Steam Reaper](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Reaper) command can be en/disabled
+If you installed via **[ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt)**, you may have to add the launch option with the path to its installation. The following should work: `$HOME/stl/prefix/steamtinkerlaunch %command%`.
+
+On [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) in Game Mode there may be issues using SteamTinkerLaunch as a launch option. It should work fine in Desktop Mode however.
+
+## Why Only Native Linux Games?
+The way newer versions of the Steam client appends its internal launch options to games (specifically Steam Linux Runtime options) means you are very likely to run into issues using the launch option for Proton games. You *may* be able to get around this by disabling the Steam Linux Runtime from the SteamTinkerLaunch Game Menu, but this is not guaranteed and you should use the compatibility tool option for Proton games.
+
+The functionality between the Steam Launch Option and Compatibility Tool should be identical, so use the one that best fits your game.
