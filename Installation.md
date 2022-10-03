@@ -254,6 +254,9 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 ### Nobara
 SteamTinkerLaunch comes preinstalled on Nobara. If you wish to use a more up-to-date version, you may want to uninstall SteamTinkerLaunch and install with something like [ProtonUp-Qt](#ProtonUp-Qt).
 
+### SparkyLinux
+SteamTinkerLaunch is available in the repositories for [SparkyLinux](https://sparkylinux.org/steamtinkerlaunch/). You should be able to install it system-wide with `sudo apt install steamtinkerlaunch`. It is also available under the Game section in APTus.
+
 ## Uninstall
 SteamTinkerLaunch is very straightforward to uninstall. The first step is to run `steamtinkerlaunch compat del`, which will remove SteamTinkerLaunch as a compatability tool from Steam.
 
