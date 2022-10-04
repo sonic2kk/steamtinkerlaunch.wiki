@@ -253,6 +253,8 @@ SteamTinkerLaunch can be installed on Ubuntu and Ubuntu-based distributions manu
 14. Restart Steam to refresh the list of Compatibility Tools.
 
 ### Nobara
+**NOTE:** SteamTinkerLaunch has been temporarily removed from the Nobara repos, pending the removal of CheatEngine and GameConqueror ([#618](https://github.com/frostworx/steamtinkerlaunch/issues/618)).
+
 The latest stable release of SteamTinkerLaunch comes preinstalled on Nobara.
 
 If you wish to use a more up-to-date version, you may want to uninstall SteamTinkerLaunch and install with something like [ProtonUp-Qt](#ProtonUp-Qt).
