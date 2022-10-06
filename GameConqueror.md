@@ -2,6 +2,13 @@
 
 *(Project Page: [GameConqueror](https://github.com/scanmem/scanmem))*
 
+<hr>
+
+# NOTE: GameConqueror is subject to removal in future releases of SteamTinkerLaunch. See [#618](https://github.com/frostworx/steamtinkerlaunch/issues/618)
+
+<hr>
+
+
 *(in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 
 Set `RUN_GAMCON` to 1 to automatically start GameConqueror when the game starts.
