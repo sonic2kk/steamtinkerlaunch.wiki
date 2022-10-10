@@ -1,3 +1,4 @@
+**Quick Links**
 - [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 - [Installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation)
   - [Dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#dependencies-1)
