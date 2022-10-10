@@ -11,6 +11,7 @@
   - [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)
 - [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 - [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
+- [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
 - [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
   - [ModOrganizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
   - [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
