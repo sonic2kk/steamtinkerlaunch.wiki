@@ -197,17 +197,34 @@ Also, by default, using SteamTinkerLaunch as a Steam Launch Option is not enable
 
 SteamTinkerLaunch can be installed as a Flatpak **only for Steam Flatpak**. See the [Steam Flatpak wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak) for more information.
 
-Although the SteamTinkerLaunch Flatpak is hosted on Flathub, currently Flathub doesn't list addons/extensions of runtimes on their website. Therefore you will either have to install the SteamTinkerLaunch Flatpak through the command line, or through a software center such as [KDE Discover](https://apps.kde.org/discover/). 
+Although the SteamTinkerLaunch Flatpak is hosted on Flathub, currently Flathub doesn't list addons/extensions of runtimes on their website. Therefore you will either have to install the SteamTinkerLaunch Flatpak through the command line, or through a software center such as [KDE Discover](https://apps.kde.org/discover/).
+
+SteamTinkerLaunch Flatpak is currently available as Stable, which is based on the latest stable release of SteamTinkerLaunch, and as Beta, which may contain Flatpak-specific fixes not yet available in Stable (note that this is **not** a git release). For more information on the SteamTinkerLaunch Flatpak Beta, see [this comment](https://github.com/frostworx/steamtinkerlaunch/issues/27#issuecomment-1272974680) by the Flatpak maintainer.
 
 ### Command Line
-To install SteamTinkerLaunch for Flatpak Steam from the command line:
+To install the latest stable SteamTinkerLaunch for Flatpak Steam from the command line:
 1. Set up Flatpak on your system as directed in the [Flathub setup guide](https://flatpak.org/setup/).
 2. Install [Flatpak Steam](https://flathub.org/apps/details/com.valvesoftware.Steam) if it isn't already installed.
-3. Install SteamTinkerLaunch Flatpak as a Compatibility Tool for Flatpak Steam with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
+3. Install SteamTinkerLaunch Flatpak with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
 4. Launch Steam and select "Steam Tinker Launch" as a Compatibility Tool from the dropdown list.
+
+There is also a SteamTinkerLaunch Flatpak Beta available which is intended to proviee **Flatpak-specific fixes** not yet available in a stable SteamTinkerLaunch release. Using this may give you some Flatpak fixes faster at the cost of potentially decreased stability in other areas. To install:
+1. Add the Flathub Beta repository if it is not already available with ` flatpak --user remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo`
+2. Update your Flatpak listings to include the new repository with `flatpak update --appstream`
+3. Install SteamTinkerLaunch Flatpak Beta with `flatpak --user install flathub-beta com.valvesoftware.Steam.Utility.steamtinkerlaunch`
+
+You can verify that the installation succeeded by verifying that SteamTinkerLaunch's version has a date in the version number, such as `v11.12.20221005`. You can check the version number on the SteamTinkerLaunch [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu).
+
+Remember to report any issues following the guidiance on the [Steam Flatpak wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak#reporting-issues). 
+
+You can switch back from using the SteamTinkerLaunch Beta at any time by reinstalling the Stable release with the above steps.
 
 ### Software Center Frontends
 Some Software Center GUI frontends that allow you to search Flathub, such as KDE Discover or GNOME Software, may allow you to find and install SteamTinkerLaunch for Flatpak Steam even though it is not yet listed on the Flathub website. You can install it from these frontends, but do keep in mind that regardless of how you install it, **Flatpak SteamTinkerLaunch is only for Flatpak Steam!**
+
+Some software center frontends, like KDE Discover, may also give you the option to install Flatpaks from the Flathub Beta repository, provided you have added the Flathub Beta repository to your system.
+
+If you want to switch back to Stable, you can uninstall the Flatpak and reinstall, selecting the source as "Flathub Stable" if applicable.  
 
 ## Distro-Specific
 **Note**: [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) installation should work on any distro as long as you meet the SteamTinkerLaunch [Hard Dependencies](#hard-dependencies). Only follow the guidance in this section if you have a specific reason to avoid using ProtonUp-Qt.
@@ -298,6 +315,6 @@ You can uninstall SteamTinkerLaunch from any Software Center that has support fo
 Newer releases of some Software Centers will give you the option to remove any lingering configuration files for your Flatpaks. You can use this option to remove the remaining SteamTinkerLaunch Flatpak files automatically.
 
 #### Command Line
-You can uninstall Flatpak SteamTinkerLaunch with `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
+You can uninstall SteamTinkerLaunch Flatpak with `flatpak uninstall com.valvesoftware.Steam.Utility.steamtinkerlaunch`. This should work regardless of whether you're using the Stable or Beta.
 
 You can then remove the folder `~/.var/app/com.valvesoftware.Steam/.config/steamtinkerlaunch/` if it still exists. This will remove any lingering SteamTinkerLaunch configuration files. 
