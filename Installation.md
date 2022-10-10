@@ -208,7 +208,7 @@ To install the latest stable SteamTinkerLaunch for Flatpak Steam from the comman
 3. Install SteamTinkerLaunch Flatpak with `flatpak install com.valvesoftware.Steam.Utility.steamtinkerlaunch`.
 4. Launch Steam and select "Steam Tinker Launch" as a Compatibility Tool from the dropdown list.
 
-There is also a SteamTinkerLaunch Flatpak Beta available which is intended to proviee **Flatpak-specific fixes** not yet available in a stable SteamTinkerLaunch release. Using this may give you some Flatpak fixes faster at the cost of potentially decreased stability in other areas. To install:
+There is also a SteamTinkerLaunch Flatpak Beta available which is intended to provide **Flatpak-specific fixes** not yet available in a stable SteamTinkerLaunch release. Using this may give you some Flatpak fixes faster at the cost of potentially decreased stability in other areas. To install:
 1. Add the Flathub Beta repository if it is not already available with ` flatpak --user remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo`
 2. Update your Flatpak listings to include the new repository with `flatpak update --appstream`
 3. Install SteamTinkerLaunch Flatpak Beta with `flatpak --user install flathub-beta com.valvesoftware.Steam.Utility.steamtinkerlaunch`
