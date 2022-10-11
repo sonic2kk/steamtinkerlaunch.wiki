@@ -4,6 +4,8 @@ SteamTinkerLaunch support for Steam Deck is still in early stages. User testing 
 ## Installation
 See the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-deck) for detailed installation instructions. You can also install SteamTinkerLaunch via [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) v2.7.3 or higher.
 
+**Note**: You may see SteamTinkerLaunch Flatpak available for download on KDE Discover. This release is **only for [Steam Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak)**, which the Steam Deck does **not** use. Do not report issues with using SteamTinkerLaunch Flatpak on Steam Deck unless you are for some reason explicitly using Steam Flatpak on Steam Deck.
+
 ## Usage
 SteamTinkerLaunch will automatically add itself as a [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) after installation. Make sure to restart Steam for SteamTinkerLaunch to show up.
 
