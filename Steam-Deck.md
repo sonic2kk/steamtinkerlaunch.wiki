@@ -1,6 +1,23 @@
 # [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
 SteamTinkerLaunch support for Steam Deck is still in early stages. User testing and feedback is therefore vital for improvements. Feel free to report issues and suggest ideas in the [Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272).
 
+## Table of Contents
+- [Installation](#installation)
+- [Usage](#usage)
+- [Technical Notes](#technical-notes)
+  - [Setup](#setup)
+  - [Dependencies](#dependencies)
+  - [Game Mode vs. Desktop Mode](#game-mode-vs-desktop-mode)
+- [Usability](#usability)
+  - [Controller Mappings](#controller-mappings)
+    - [Command-Line Usage](#command-line-usage)
+  - [Button Mappings](#button-mappings)
+- [Caveats](#caveats)
+  - [Modding](#modding)
+  - [Known Issues](#known-issues)
+  - [Missing Functionality](#missing-functionality)
+  - [Contributing](#contributing)
+
 ## Installation
 See the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-deck) for detailed installation instructions. You can also install SteamTinkerLaunch via [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) v2.7.3 or higher.
 
@@ -62,7 +79,7 @@ Steam stores user-created controller mappings are stored under `/home/deck/.loca
 
 SteamTinkerLaunch's controller mapping will be automatically updated if with SteamTinkerLaunch if it changes.
 
-#### Command-Line usage
+#### Command-Line Usage
 Below are a list of commands for using SteamTinkerLaunch's controller mappings on Steam Deck. If you are not comfortable with the command line you may want to skip these instructions.
 - To enable the controller mapping for your game, from the command line, run `steam steam://forceinputappid/$SteamAppId`, replacing `$SteamAppId` with your game's AppID. You can get your game's AppID by searching for it with `$HOME/stl/prefix/steamtinkerlaunch gi $GameName`, where `$GameName` is the name of your game.
 - To reset the loaded configuration back to the default value, from the command line, run `steam steamtinkerlaunch://forceinputappid/0`.
@@ -87,19 +104,19 @@ Controls for `steamtinkerlaunch` are currently _(currently)_ like this:
 
 This initial controller mapping is still in early stages, so feedback and suggestons on how best to implement a controller mapping that best takes advantage of the Steam Deck's controls are more than welcome. Feel free to offer suggestions over on the [Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272) or [open a pull request](https://github.com/frostworx/steamtinkerlaunch/pulls).
 
-### Caveats
+## Caveats
 As SteamTinkerLaunch is a large program that was initially created with standard Linux desktops in mind, there may be some features currently not working fully or correctly on Steam Deck - Primarily those relating to third-party programs that are expected to be installed in the root filesystem. If these programs cannot be found with `which <ProgramName>`, SteamTinkerLaunch may be unable to automatically detect it. If you're using an AppImage for a program, chances are you can configure SteamTinkerLaunch to run the AppImage by changing the path to the program in the menus. This will vary from program to program, so feel free to [search the wiki](https://github.com/frostworx/steamtinkerlaunch/wiki) to learn how to configure these the various tools that SteamTinkerLaunch supports.
 
 There is a chance that some tools may not be working fully or correctly because of a missing dependency. Feel free to discuss any problems you are facing regarding missing functionality on the [Steam Deck issue]((https://github.com/frostworx/steamtinkerlaunch/issues/272)).
 
 Some actions on Steam Deck, such as setting up ReShade repositories and installing some Winetricks, can take quite a while. Please keep this in mind and exercise patience when waiting for actions to complete on Steam Deck.
 
-#### Modding
+### Modding
 Modding games through ModOrganizer 2 or Vortex Mod Manager should be possible on Steam Deck. However, due to how Steam Deck Game Mode handles application windows, **it is strongly recommended to do your modding from Desktop Mode**. It may also be a good idea to connect a keyboard and mouse to aid in working with the filesystem, as well as connecting to an external monitor. This is just good general advice for modding games on a handheld.
 
 If you run into any issues modding your game on Steam Deck, report it on the [Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272).
 
-#### Known Issues
+### Known Issues
 Given its previously mention early development stages, there are a handful of known issues with SteamTinkerLaunch on Steam Deck. Aside from the possibility of some missing functionality, some known issues include:
 - In **Game Mode**, a rare jittering can occur with multiple windows open. This may be fixed on Valve's side in a future update to GameScope/KDE. 
 - In **Game Mode**, it may be difficult to switch between multiple application windows with SteamTinkerLaunch, for example when using ModOrganizer 2. To work around this, try to avoid using extensively using tools like ModOrganizer 2 in Game Mode.
@@ -111,7 +128,7 @@ Most of the Known Issues relate to running SteamTinkerLaunch in **Game Mode**. T
 
 Once you have configured your game in **Desktop Mode**, you can launch your game with SteamTinkerLaunch in Game Mode and let the [Wait Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Wait-Requester) time out. Afterwards, your game will automatically start.
 
-#### Missing Functionality
+### Missing Functionality
 Most of SteamTinkerLaunch's core functionality should work on Steam Deck. However, by default, a number of external programs may not work. As mentioned, you may be able to use AppImages for some of these missing programs. You also have the option of disabling the read-only filesystem and manually installing these programs, but keep in mind that **you will lose any modifications to the read-only filesystem on the next SteamOS system update.**
 
 Below is a summary of SteamTinkerLaunch functionality which may be missing out-of-the-box on Steam Deck:
