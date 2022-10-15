@@ -10,6 +10,13 @@
 - Add uninstall to Makefile by @sonic2kk
 - Fix getIDFromTitle by @sonic2kk 
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
+- Several Steam Deck Desktop Mode improvements:
+  - Enable GameScope options in Steam Deck Desktop Mode by @sonic2kk
+  - Enable GameMode options in Steam Deck Desktop Mode by @sonic2kk
+  - Enable Tray Icon in Steam Deck Desktop Mode by @sonic2kk
+  - Enable Notifier in Steam Deck Desktop Mode by @sonic2kk - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
+- Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
+- Clean up dependency files after Steam Deck install by @sonic2kk 
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
