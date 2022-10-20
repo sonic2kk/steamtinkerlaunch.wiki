@@ -1,6 +1,10 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in latest master
+**Note**: On October 20th 2022, SteamTinkerLaunch's creator @frostworx stepped down as maintainer, and @sonic2kk has taken over as project lead.
+
+As this happened between releases, changelog items will remain credited to @sonic2kk, and those without credits belong to Frostworx.
+
 - partial github download rewrite, vortex fixes, other fixes (#597, #555)
 - Update issue templates by @sonic2kk
 - Add 'Valheim' to MO2 games list by @sonic2kk
@@ -17,6 +21,26 @@
   - Enable Notifier in Steam Deck Desktop Mode by @sonic2kk - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Clean up dependency files after Steam Deck install by @sonic2kk 
+- Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
+  - **Visual Feedback**
+    - Add notifiers during Steam Deck installation process
+    - Add echo statements to further clarify installation progress from the command line
+    - Add more logging during Steam Deck installation
+  - **Offline Installation**
+    - Warn when attempting to install SteamTinkerLaunch offline, but attempt to do it anyway
+    - When offline, install from local files if there is no existing install
+    - When offline, overwrite older installation files if the local files are newer
+    - Skip downloading dependencies if an exact filename match exists in the SteamTinkerLaunch dependencies directory (usually `/home/deck/stl/deps`)
+    - Try to match downloaded dependency archives with a fuzzy name search if an exact filename is not found (e.g., for offline intallation). This should allow `innoextract.tar.gz` to be found if you manually add your own dependencies for offline installation
+    - Warn if downloaded dependency versions do not match what SteamTinkerLaunch expects 
+    - Try to find Yad offline instead of failing right away if the AppImage cannot be downloaded. There is currently **no** version checking for the Yad AppImage, and you are still free to provide your own Yad AppImage, such as one with built-in WebKit support
+  - **Quality of life**
+    - Improve language file loading process. The language file argument is prioritized early in the SteamTinkerLaunch execution
+    - Search the current script directory for a language file if one is not found anywhere else
+    - Add a `-q` option for a "Quiet" mode, which will disable the notifier on that run  
+  - Code was improved and cleaned up in various places relating to the Steam Deck installation process
+- **Removed CheatEngine and GameConqueror support** by @sonic2kk.
+  - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
