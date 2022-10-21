@@ -7,7 +7,7 @@ SteamTinkerLaunch can be set as a launch option, meaning you do not have to forc
 
 To use SteamTinkerLaunch as a launch option, simply add `steamtinkerlaunch %command%` to your native Linux game's launch options.
 
-![Steam-Launch-Option](https://github.com/frostworx/repo-assets/blob/master/gifs/Steam-Launch-Option.gif)
+![SteamTinkerLaunch launch option](https://user-images.githubusercontent.com/7917345/197295796-0d62b5d3-b1ec-4891-8a57-6c9a379910f3.png)
 
 If you are using multiple launch options, you can instead set these within SteamTinkerLaunch by setting [Game Command Line Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments) from the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
 
