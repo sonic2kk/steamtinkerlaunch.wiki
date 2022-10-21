@@ -41,6 +41,8 @@ As this happened between releases, changelog items will remain credited to @soni
   - Code was improved and cleaned up in various places relating to the Steam Deck installation process
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
   - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
+- Make some user interface elements bold by @sonic2kk
+- Use prettier game name in Main Menu by @sonic2kk
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
