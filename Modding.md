@@ -25,6 +25,8 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 8. In the Game Menu, uncheck "Use custom command" and "Only custom command"
 9. Under "Wine Options" towards the bottom of the Game Menu, under Wine DLL overrides, either enter `dinput8=n,b` manually or select it if available from the list of dropdowns.
 10. Press "Save and Play", and you should be using the Resident Evil 4 HD mod!
+    - It should automatically prompt you to run the 4GB patcher. This should work fine in Game Mode but it might be a good idea to do an initial launch in Desktop Mode to ensure there are no issues with windowing
+    - The re4tweaks mod that comes with RE4HD should work as well. In testing the few options tested seemed to work fine.
 
 And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
 
