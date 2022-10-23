@@ -50,7 +50,7 @@ The preferred method is to use the package provided by your package manager, tho
 Don't forget to add SteamTinkerLaunch as a [Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool), as this is the preferred way of using SteamTinkerLaunch with Proton.
 
 ## ProtonUp-Qt
-It is possible to install SteamTinkerLaunch for **desktop and Steam Deck** via [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt), a frontend for installing and managing Steam compatibility tools. You can install the latest stable release of SteamTinkerLaunch out of the box, but for the latest Git release you will need click the "About" button and enable the "Advanced Mode" option.
+It is possible to install SteamTinkerLaunch for **desktop and Steam Deck** via [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt), a frontend for installing and managing Steam compatibility tools. You can install the latest stable release of SteamTinkerLaunch out of the box, but for the latest Git release you will need click the "About" button and enable the "Advanced Mode" option. ProtonUp-Qt will manage adding SteamTinkerLaunch to your PATH for you as well.
 
 On Steam Deck, SteamTinkerLaunch will automatically update to the latest Git, but you are free to enable this option and install SteamTinkerLaunch Git anyway.
 
@@ -167,7 +167,7 @@ To use SteamTinkerLaunch as a command for native Linux games, you have to enter 
 Please report any issues you have using SteamTinkerLaunch locally, including in your report that you followed the manual non-root installation method documented here.
 
 ## Steam Deck
-Please note that SteamTinkerLaunch can also be installed via ProtonUp-Qt on Steam Deck. The instructions below do pretty much exactly what ProtonUp-Qt does when installing SteamTinkerLaunch, so choose whichever method you prefer.
+Please note that SteamTinkerLaunch can also be installed via ProtonUp-Qt on Steam Deck. The instructions below do pretty much exactly what ProtonUp-Qt does when installing SteamTinkerLaunch, so choose whichever method you prefer. Installing via ProtonUp-Qt also has the added benefit of automatically adding SteamTinkerLaunch to your PATH.
 
 As of v10.0, SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
 
