@@ -9,6 +9,25 @@ This wiki page is meant to become a little collection of tutorials on how to get
 So if you have any hints which might be helpful for others feel free to share them.
 
 ## General
+### Resident Evil 4 HD
+Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLaunch. The following steps should get you up and running on Linux desktop and Steam Deck, and you shouldn't need to worry about the specific steps on the website for the most part. On Steam Deck, it is **highly recommended** to do this from Desktop Mode.
+1. Download and run Resident Evil 4 from Steam at least once, with or without SteamTinkerLaunch.
+2. Download and extract the Resident Evil 4 HD mod from [the official website](https://www.re4hd.com/?page_id=9303) to a sensible location, noting the password for the archive.
+3. Run Resident Evil 4 from Steam with SteamTinkerLaunch selected as a compatibility tool and go to the Main Menu
+4. Go to the Game Files menu and select the "Gamedir" checkbox, then click "Select" to open it in Dolphin.
+5. Right click on the path and select "Copy", then paste this into a text editor such as KWrite. Add `Z:` to the start of your path, keeping the beginning forward slash. Don't worry about the forward slashes. **Keep this text editor open**.
+  - Your path should now look something like `Z:/home/gaben/gamefolder/steamapps/common/Resident Evil 4/`
+  - On Steam Deck, if your game is on **the SD card**, you might need to instead add `E:`.
+4. Check the "Use custom command" and "Only custom command" checkboxes.
+5. Click the "Custom command" box, and navigate to and select the Resident Evil 4 setup executable (`re4HDProject-setup.exe`) as your custom command, then press "Save and Play".
+6. Run through the installer and when you are prompted for the installation path, use the path from Step 5.
+7. Once installation completes, close the game from Steam if it does not automatically close, re-run the game with SteamTinkerLaunch and go to the Game Menu again.
+8. In the Game Menu, uncheck "Use custom command" and "Only custom command"
+9. Under "Wine Options" towards the bottom of the Game Menu, under Wine DLL overrides, either enter `dinput8=n,b` manually or select it if available from the list of dropdowns.
+10. Press "Save and Play", and you should be using the Resident Evil 4 HD mod!
+
+And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
+
 ### FNIS
 _(Modding tool for Skyrim SE)_
 
