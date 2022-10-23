@@ -44,6 +44,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - Make some user interface elements bold by @sonic2kk
 - Use prettier game name in Main Menu by @sonic2kk
 - Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
+- On Steam Deck, don't attempt to update SteamTinkerLaunch on Steam run by @sonic2kk. This should fix potential lag and won't spam the notifier.
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
