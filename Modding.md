@@ -11,6 +11,7 @@ So if you have any hints which might be helpful for others feel free to share th
 ## General
 ### Resident Evil 4 HD
 Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLaunch. The following steps should get you up and running on Linux desktop and Steam Deck, and you shouldn't need to worry about the specific steps on the website for the most part. On Steam Deck, it is **highly recommended** to do this from Desktop Mode.
+
 1. Download and run Resident Evil 4 from Steam at least once, with or without SteamTinkerLaunch.
 2. Download and extract the Resident Evil 4 HD mod from [the official website](https://www.re4hd.com/?page_id=9303) to a sensible location, noting the password for the archive.
 3. Run Resident Evil 4 from Steam with SteamTinkerLaunch selected as a compatibility tool and go to the Main Menu
@@ -18,13 +19,12 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 5. Right click on the path and select "Copy", then paste this into a text editor such as KWrite. Add `Z:` to the start of your path, keeping the beginning forward slash. Don't worry about the forward slashes. **Keep this text editor open**.
     - Your path should now look something like `Z:/home/gaben/gamefolder/steamapps/common/Resident Evil 4/`
     - On Steam Deck, if your game is on **the SD card**, you might need to instead add `E:`.
-4. Check the "Use custom command" and "Only custom command" checkboxes.
-5. Click the "Custom command" box, and navigate to and select the Resident Evil 4 setup executable (`re4HDProject-setup.exe`) as your custom command, then press "Save and Play".
-6. Run through the installer and when you are prompted for the installation path, use the path from Step 5.
-7. Once installation completes, close the game from Steam if it does not automatically close, re-run the game with SteamTinkerLaunch and go to the Game Menu again.
-8. In the Game Menu, uncheck "Use custom command" and "Only custom command"
-9. Under "Wine Options" towards the bottom of the Game Menu, under Wine DLL overrides, either enter `dinput8=n,b` manually or select it if available from the list of dropdowns.
-10. Press "Save and Play", and you should be using the Resident Evil 4 HD mod!
+6. Go back to the Main Menu, select the "One Time Run" button
+7. Click the "One time command" box and navigate to the Resident Evil 4 HD setup executable (e.g., `re4HDProject-setup.exe`), and click "Run". This will run the executable while keeping SteamTinkerLaunch open.
+8. Run through the installer and when you are prompted for the installation path, use the path from Step 5.
+9. Once installation completes, close the setup program and from SteamTinkerLaunch, navigate to the Game Menu.
+10. Under "Wine Options" towards the bottom of the Game Menu, under Wine DLL overrides, either enter `dinput8=n,b` manually or select it if available from the list of dropdowns.
+11. Press "Save and Play", and you should be using the Resident Evil 4 HD mod!
     - It should automatically prompt you to run the 4GB patcher. This should work fine in Game Mode but it might be a good idea to do an initial launch in Desktop Mode to ensure there are no issues with windowing
     - The re4tweaks mod that comes with RE4HD should work as well. In testing the few options tested seemed to work fine.
 
