@@ -46,6 +46,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
 - On Steam Deck, don't attempt to update SteamTinkerLaunch on Steam run by @sonic2kk. This should fix potential lag and won't spam the notifier.
 - On Steam Deck, make scrollbar slightly thinner by @sonic2kk
+- Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
