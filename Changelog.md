@@ -48,6 +48,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - On Steam Deck, make scrollbar slightly thinner by @sonic2kk
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - Show last played time in hours, minutes and seconds by @sonic2kk
+- On Steam Deck, if we can't pull updates, attempt to fix broken git repository by re-cloning the repository by @sonic2kk - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
