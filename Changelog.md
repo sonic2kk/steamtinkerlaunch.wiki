@@ -42,7 +42,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
   - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
 - Various UI improvements by @sonic2kk
-  - Make some user interface elements bold
+  - Make various user interface elements bold
   - Use prettier game name in Main Menu
   - Show last played time in hours, minutes and seconds
   - On Steam Deck, make scrollbar slightly thinner
@@ -51,6 +51,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - On Steam Deck, don't attempt to update SteamTinkerLaunch on Steam run by @sonic2kk. This should fix potential lag and won't spam the notifier.
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - On Steam Deck, if we can't pull updates, attempt to fix broken git repository by re-cloning the repository by @sonic2kk - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
+- Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded 
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
