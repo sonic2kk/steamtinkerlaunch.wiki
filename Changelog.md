@@ -51,7 +51,9 @@ As this happened between releases, changelog items will remain credited to @soni
 - On Steam Deck, don't attempt to update SteamTinkerLaunch on Steam run by @sonic2kk. This should fix potential lag and won't spam the notifier.
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - On Steam Deck, if we can't pull updates, attempt to fix broken git repository by re-cloning the repository by @sonic2kk - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
-- Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded 
+- Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
+- Add Steam Deck Compatibility rating to Main Menu and Wait Requester by @sonic2kk
+- Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
