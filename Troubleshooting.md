@@ -2,9 +2,44 @@
 
 This section is intended to document some common problems that users face when using SteamTinkerLaunch and shed some light on their cause, and any potential solutions.
 
+## SteamTinkerLaunch does not start
+Ensure that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Installation#hard-dependencies). before installing. If you installed with a package manager, the packager should have taken care of installing all the relevant hard dependencies for you.
+
+The most common missing our outdated dependency is Yad, particularly on Ubuntu-based distributions. Take care to ensure you have met all of SteamTinkerLaunch's relevant hard dependencies. If issues still persist, please [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose).
+
 ## SteamTinkerLaunch starts my game does not show the Wait Requester
 The primary cause of this is a misconfigured locale. When SteamTinkerLaunch tries to show a game's name, if it has unicode characters in its name (such as "NieR:Automata™") it may be unable to on systems with a misconfigured locale. One of the most common instances of this locale issue is on Arch Linux with KDE Plasma. You can see if this is your problem by running `steamtinkerlaunch` from the command line and seeing if it gives you any warnings about your "locale being unsupported by the C library".
 
 To fix your locale, run `env | grep LC_` and examine the output. If any of these come back with an unusual or unfamiliar locale such as `en_150` in their name, you'll want to overwrite this. Commonly, this is `LC_MEASUREMENT`, but it may be different on your system. You can overwrite your misconfigured locale variables by taking note of the offending variable name(s), opening your shell profile and exporting them to your `$LANG` variable. For example, if your `LC_MEASUREMENT` variable is not set correctly, you can set it in your shell profile with `export LC_MEASUREMENT="$LANG"`. You could also set this to a specific locale, with`export LC_MEASUREMENT="en_US.UTF-8"`, assuming you have this locale set up on your system!
 
 This could be because you've pressed the "Cancel" button several times to skip the wait requester. From the command line and with your game open, you can run `steamtinkerlaunch wr e` to re-enable the Wait Requester for your game. 
+
+## SteamTinkerLaunch gives warnings about "Locale Not Supported By C Library"
+Same issue as above.
+
+## My Game Doesn't Start With SteamTinkerLaunch
+This is commonly caused by an unresolved Proton version mismatch. Go to the Main Menu and re-select your Proton version. For example, there may be an unresolved GE-Proton or Proton Experimental version mismatch.
+
+This can also be caused by trying to run Proton games using SteamTinkerLaunch as a Launch Option, which is incorrect. To resolve this, you should use SteamTinkerLaunch as a [Compatibility Tool](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) for Proton games.
+
+## Flatpak SteamTinkerLaunch / SteamTinkerLaunch from Discover is not working
+Many users, particularly those on Steam Deck, will incorrectly attempt to install SteamTinkerLaunch Flatpak (i.e. installing through Discover). As noted on the [Steam Deck wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Deck#installation) Flatpak SteamTinkerLaunch is only for use with Flatpak Steam. If you are not using Flatpak Steam, you should not use Flatpak SteamTinkerLaunch and should install it following one of the steps on the [Installation wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Installation).
+
+If you *are* using Flatpak Steam, and Flatpak SteamTinkerLaunch is still not working for you, please [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose). 
+
+## [Insert Program Here] isn't working
+Make sure you have the program installed and that it is available on your PATH. You can check if a tool is on your path from terminal by running `which <progam_name>`. If you installed a tool as an AppImage or Flatpak, SteamTinkerLaunch may be unable to find it. SteamTinkerLaunch does not download tools for you, it only integrates with existing tools on your system.
+
+If issues still persist, please [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose).
+
+## My Mods Aren't Working
+There is a chance that the modding issues you're facing have already been documented on the [Modding wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding). Take a look at that page and see if you can resolve the issue.
+
+SteamTinkerLaunch offers the ability to install and use [ModOrganizer 2](https://github.com/sonic2kk/steamtinkerlaunch/Mod-Organizer-2) and [Vortex Mod Manager](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Vortex). However, it does **not** guarantee mod compatibility on Linux. It doesn't do any extra magic to get mods working, so if they don't work on Linux normally *without* SteamTinkerLaunch, it is very unlikely that they will work *with* SteamTinkerLaunch.
+
+If you have a mod that does work on Linux with your mod tool and *only* does not work when you use SteamTinkerLaunch, feel free to [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose). If you have resolved it, please document how and we can add it to the [Modding wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding).
+
+## NXM Link Handlers are not working
+This is a known problem, particularly on Steam Deck. For ModOrganizer 2, follow the guidance on our [ModOrganizer 2 wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) and ensure you are running in ModOrganizer 2 GameMode. Otherwise you may be out of luck and you will have to install your mods manually.
+
+*(See also [#637](https://github.com/sonic2kk/steamtinkerlaunch/issues/637))*
