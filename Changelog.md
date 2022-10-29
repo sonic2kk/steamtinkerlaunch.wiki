@@ -14,11 +14,13 @@ As this happened between releases, changelog items will remain credited to @soni
 - Add uninstall to Makefile by @sonic2kk
 - Fix getIDFromTitle by @sonic2kk 
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
-- Several Steam Deck Desktop Mode improvements:
+- Several Steam Deck improvements by @sonic2kk:
   - Enable GameScope options in Steam Deck Desktop Mode by @sonic2kk
   - Enable GameMode options in Steam Deck Desktop Mode by @sonic2kk
   - Enable Tray Icon in Steam Deck Desktop Mode by @sonic2kk
-  - Enable Notifier in Steam Deck Desktop Mode by @sonic2kk - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
+  - Enable Notifier in Steam Deck Desktop Mode by @sonic2kk - **For existing installs, you will have to manually enable the notifier checkbox in the Global Menu**
+  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
+  - Don't attempt to update SteamTinkerLaunch on Steam run - This should fix potential lag and won't spam the notifier.
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Clean up dependency files after Steam Deck install by @sonic2kk 
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
@@ -47,14 +49,13 @@ As this happened between releases, changelog items will remain credited to @soni
   - Show last played time in hours, minutes and seconds
   - On Steam Deck, make scrollbar slightly thinner
   - On Steam Deck, fix some UI elements being covered by the scrollbar
+  - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
+  - Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded
 - Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
-- On Steam Deck, don't attempt to update SteamTinkerLaunch on Steam run by @sonic2kk. This should fix potential lag and won't spam the notifier.
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
-- On Steam Deck, if we can't pull updates, attempt to fix broken git repository by re-cloning the repository by @sonic2kk - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
-- Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
-- Add Steam Deck Compatibility rating to Main Menu and Wait Requester by @sonic2kk
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
+- Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
