@@ -5,24 +5,21 @@
 
 As this happened between releases, changelog items will remain credited to @sonic2kk, and those without credits belong to Frostworx.
 
-- partial github download rewrite, vortex fixes, other fixes (#597, #555)
+One of the focuses of this release was on improving Steam Deck support and offline usage support to go along with that. Given the size of SteamTinkerLaunch there are probably various areas where this could still be improved or further implemented, but this release adds improved support for using SteamTinkerLaunch offline.
+
+### Features
 - Update issue templates by @sonic2kk
 - Add 'Valheim' to MO2 games list by @sonic2kk
-- Fix getExeFromID when GAMEEXE is not available in meta file by @sonic2kk
 - Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
-- Minor Readme updates
 - Add uninstall to Makefile by @sonic2kk
-- Fix getIDFromTitle by @sonic2kk 
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
 - Several Steam Deck improvements by @sonic2kk:
-  - Enable GameScope options in Steam Deck Desktop Mode by @sonic2kk
-  - Enable GameMode options in Steam Deck Desktop Mode by @sonic2kk
-  - Enable Tray Icon in Steam Deck Desktop Mode by @sonic2kk
-  - Enable Notifier in Steam Deck Desktop Mode by @sonic2kk - **For existing installs, you will have to manually enable the notifier checkbox in the Global Menu**
-  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
-  - Don't attempt to update SteamTinkerLaunch on Steam run - This should fix potential lag and won't spam the notifier.
+  - Enable GameScope options in Steam Deck Desktop Mode
+  - Enable GameMode options in Steam Deck Desktop Mode
+  - Enable Tray Icon in Steam Deck Desktop Mode
+  - Enable Notifier in Steam Deck Desktop Mode - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
+  - Clean up dependency files after successful Steam Deck install
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
-- Clean up dependency files after Steam Deck install by @sonic2kk 
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
     - Add notifiers during Steam Deck installation process
@@ -41,21 +38,33 @@ As this happened between releases, changelog items will remain credited to @soni
     - Search the current script directory for a language file if one is not found anywhere else
     - Add a `-q` option for a "Quiet" mode, which will disable the notifier on that run  
   - Code was improved and cleaned up in various places relating to the Steam Deck installation process
-- **Removed CheatEngine and GameConqueror support** by @sonic2kk.
-  - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
 - Various UI improvements by @sonic2kk
   - Make various user interface elements bold
   - Use prettier game name in Main Menu
   - Show last played time in hours, minutes and seconds
   - On Steam Deck, make scrollbar slightly thinner
-  - On Steam Deck, fix some UI elements being covered by the scrollbar
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
-  - Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded
-- Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
+- Minor Readme updates
+
+### Fixes
+- partial github download rewrite, vortex fixes, other fixes (#597, #555)
+- Fix getExeFromID when GAMEEXE is not available in meta file by @sonic2kk
+- Fix getIDFromTitle by @sonic2kk 
+- Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
+- Various Steam Deck fixes by @sonic2kk:
+  - Don't attempt to update SteamTinkerLaunch on Steam run - If you were using SteamTinkerLaunch-git, this should fix potential lag and won't spam the notifier.
+  - Various fixes to improve and reduce notifier spam and process spam
+  - On Steam Deck, fix some UI elements being covered by the scrollbar
+  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
+- Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
+
+### Removed
+- **Removed CheatEngine and GameConqueror support** by @sonic2kk.
+  - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
