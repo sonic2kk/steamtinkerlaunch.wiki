@@ -49,6 +49,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Minor Readme updates
+- Various minor changes and additions to logging
 
 ### Fixes
 - partial github download rewrite, vortex fixes, other fixes (#597, #555)
