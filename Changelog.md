@@ -54,6 +54,7 @@ As this happened between releases, changelog items will remain credited to @soni
 - Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
 - Add Steam Deck Compatibility rating to Main Menu and Wait Requester by @sonic2kk
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
+  - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
