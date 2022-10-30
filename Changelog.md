@@ -64,6 +64,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
 - Handle Proton Experimental version mismatch by @sonic2kk
   - If there is a Proton Experimental mismatch, SteamTinkerLaunch will update to the latest available on your system. If we cannot find any Proton Experimental version, fall back to the first Proton version listed in `ProtonCSV.txt`
+- Various minor path fixes for local installs on Linux Desktop by @sonic2kk 
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
