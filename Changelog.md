@@ -48,6 +48,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
+- Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
 - Minor Readme updates
 - Various minor changes and additions to logging
 
