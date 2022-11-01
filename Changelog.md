@@ -66,6 +66,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Handle Proton Experimental version mismatch by @sonic2kk
   - If there is a Proton Experimental mismatch, SteamTinkerLaunch will update to the latest available on your system. If we cannot find any Proton Experimental version, fall back to the first Proton version listed in `ProtonCSV.txt`
 - Various minor path fixes for local installs on Linux Desktop by @sonic2kk 
+- Fix Steam Collection matcher only matching first word in collection name by @sonic2kk
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
