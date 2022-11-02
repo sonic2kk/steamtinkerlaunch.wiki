@@ -40,8 +40,11 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Code was improved and cleaned up in various places relating to the Steam Deck installation process
 - Various UI improvements by @sonic2kk
   - Make various user interface elements bold
+  - Remove quotes from some Main Menu text elements
   - Use prettier game name in Main Menu
+  - Upcase first letter of ProtonDB Rating Trend
   - Show last played time in hours, minutes and seconds
+  - Only show last played text on the Main Menu if the game was played with SteamTinkerLaunch before
   - On Steam Deck, make scrollbar slightly thinner
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
