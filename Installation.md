@@ -93,12 +93,10 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | Package/Program | Description | SteamTinkerLaunch Wiki Page |
 | --------------  | ----------- | --------------------------- |
 | [Boxtron](https://github.com/dreamer/boxtron) | Steam Compatibility Tool for running DOSBox games natively. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron). |
-| [GameConqueror/scanmem](https://github.com/scanmem/scanmem) | Cheat/Debugging Utility (scanmem) with optional frontend (GameConqueror). | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror). |
 | [GameMode](https://github.com/FeralInteractive/gamemode) | Configurable game optimization tool from Feral Interactive. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode). |
 | [GameScope](https://github.com/Plagman/gamescope) | Tool from Valve for running games in an isolated Xwayland instance. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). |
 | [GDB](https://www.gnu.org/software/gdb/) | Debugging utility for programs from GNU. | N/A |
-| [ImageMagick](https://imagemagick.org/) | Command line image editing suite.<br />Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A|
-| [innoextract](https://github.com/dscharrer/innoextract) | Extracts setup executables.<br />Currently only required for SteamTinkerLaunch to install [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine). | N/A |
+| [ImageMagick](https://imagemagick.org/) | Command line image editing suite.<br />Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A |
 | [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
 | [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications.<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
 | [MangoHud](https://github.com/flightlessmango/MangoHud) (including MangoApp) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
@@ -284,7 +282,7 @@ SteamTinkerLaunch is very straightforward to uninstall. The first step is to run
 
 Next, remove the `/dev/shm/steamtinkerlaunch` folder. This stores some temporary files which are fairly small but removing it will give you a clean uninstall. If there are other similarly named folders in `/dev/shm`, feel free to remove them too.
 
-If you don't think you'll ever use SteamTinkerLaunch again in future, you'll want to remove SteamTinkerLaunch's configuration folder. Please note that this folder may contain third party executable tools such as CheatEngine or ModOrganizer 2 (**including** ModOrganizer 2 mods by default), and community Proton flavours downloaded via SteamTinkerLaunch such as GE-Proton. You may want to remove this folder as it can be quite large and if you won't need it anymore, it can save on disk space to remove it. On most installations this folder is `~/.config/steamtinkerlaunch`. For Flatpak, refer to the Flatpak steps.
+If you don't think you'll ever use SteamTinkerLaunch again in future, you'll want to remove SteamTinkerLaunch's configuration folder. Please note that this folder may contain third party executable tools such as ModOrganizer 2 (**including** ModOrganizer 2 mods by default), and community Proton flavours downloaded via SteamTinkerLaunch such as GE-Proton. You may want to remove this folder as it can be quite large and if you won't need it anymore, it can save on disk space to remove it. On most installations this folder is `~/.config/steamtinkerlaunch`. For Flatpak, refer to the Flatpak steps.
 
 Please remember to remove SteamTinkerLaunch as a launch option for native Linux games, if you have this set for any of your games.
 
