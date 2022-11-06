@@ -52,10 +52,11 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
-- Added the following games to `vortexgames.txt` in an attempt to improve autodetection when selecting these games for managing by @sonic2kk: Dragon Quest XI S: Echoes of an Elusive Age, Dying Light 2 Stay Human, Elegos, Elden Ring, Encased: A Sci-Fi Post-Apocalyptic RPG, ELEX II, Farming Simulator 22, FINAL FANTASY VII REMAKE INTERGRADE, Ghostrunner, God of War, Groundbranch, Grounded, Half-Life 2: Episode Two, Hardspace: Shipbreaker, Hollow Knight, Horizon Zero Dawn, Into the Radius VR, JoJo's Bizarre Adventure: All-Star Battle R, Jurassic World Evolution 2, Judgement, Lost Judgement, Marvel's Spider-Man Remastered, MechWarrior 5: Mercenaries, MechWarrior Online, Mon Bazou, My Summer Car, NARUTO SHIPPUDEN: Ultimate Ninja STORM 4, Ready or Not, SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated, Star Traders: Frontiers, The Dark Pictures Anthology: House of Ashes, The Dark Pictures Anthology: Little Hope, The Dark Pictures Anthology: Man of Medan, The Elder Scrolls: Arena, V Rising, Wildermyth, Yakuza 0, Yakuza 3 Remastered, Yakuza 4 Remastered, Yakuza 5 Remastered, Yakuza 6: The Song of Life, Yakuza: Like a Dragon
-  - This list does **not** guarantee Linux mod support for all of these games, but Vortex *should* be able to autodetect these games now, allowing you to select them for managing. Some of them may still require you to install an extension to work (e.g., the Yakuza games may require RyuModManager to be downloaded and ran at least once).
-- Make output of `vortex list-owned` prettier by @sonic2kk - Games are now output in the format `Game Name (AppID)`
-- Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
+- Various minor improvements to Vortex Mod Manager support:
+  - Added the following games to `vortexgames.txt` in an attempt to improve autodetection when selecting these games for managing by @sonic2kk: Dragon Quest XI S: Echoes of an Elusive Age, Dying Light 2 Stay Human, Elegos, Elden Ring, Encased: A Sci-Fi Post-Apocalyptic RPG, ELEX II, Farming Simulator 22, FINAL FANTASY VII REMAKE INTERGRADE, Ghostrunner, God of War, Groundbranch, Grounded, Half-Life 2: Episode Two, Hardspace: Shipbreaker, Hollow Knight, Horizon Zero Dawn, Into the Radius VR, JoJo's Bizarre Adventure: All-Star Battle R, Jurassic World Evolution 2, Judgement, Lost Judgement, Marvel's Spider-Man Remastered, MechWarrior 5: Mercenaries, MechWarrior Online, Mon Bazou, My Summer Car, NARUTO SHIPPUDEN: Ultimate Ninja STORM 4, Ready or Not, SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated, Star Traders: Frontiers, The Dark Pictures Anthology: House of Ashes, The Dark Pictures Anthology: Little Hope, The Dark Pictures Anthology: Man of Medan, The Elder Scrolls: Arena, V Rising, Wildermyth, Yakuza 0, Yakuza 3 Remastered, Yakuza 4 Remastered, Yakuza 5 Remastered, Yakuza 6: The Song of Life, Yakuza: Like a Dragon
+    - This list does **not** guarantee Linux mod support for all of these games, but Vortex *should* be able to autodetect these games now, allowing you to select them for managing. Some of them may still require you to install an extension to work (e.g., the Yakuza games may require RyuModManager to be downloaded and ran at least once).
+  - Make output of `vortex list-owned` prettier by @sonic2kk - Games are now output in the format `Game Name (AppID)`
+  - Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
 - Minor Readme updates
 - Various minor changes and additions to logging
 
@@ -64,18 +65,20 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Fix getExeFromID when GAMEEXE is not available in meta file by @sonic2kk
 - Fix getIDFromTitle by @sonic2kk 
 - Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
+- Fix Steam Collection matcher only matching first word in collection name by @sonic2kk
+- Fix invalid identifier logging error for some native Linux games by @sonic2kk
 - Various Steam Deck fixes by @sonic2kk:
   - Don't attempt to update SteamTinkerLaunch on Steam run - If you were using SteamTinkerLaunch-git, this should fix potential lag and won't spam the notifier.
   - Various fixes to improve and reduce notifier spam and process spam
   - On Steam Deck, fix some UI elements being covered by the scrollbar
-  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Deck
-- Attempt to redownload game header if the existing one is zero bytes (fixes missing headers when game is ran offline on Steam Deck) by @sonic2kk
+  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Steam Deck
+- Attempt to redownload game header if the existing one is zero bytes by @sonic2kk - Fixes missing headers when game is ran offline on Steam Deck
 - Handle Proton Experimental version mismatch by @sonic2kk
   - If there is a Proton Experimental mismatch, SteamTinkerLaunch will update to the latest available on your system. If we cannot find any Proton Experimental version, fall back to the first Proton version listed in `ProtonCSV.txt`
 - Various path fixes for local installs on Linux Desktop by @sonic2kk - This should particularly help Desktop ProtonUp-Qt users that see warnings or incorrectly configured global paths pointing at `/usr/share/`
-- Fix Steam Collection matcher only matching first word in collection name by @sonic2kk
-- Fix invalid identifier logging error for some native Linux games by @sonic2kk
-- Fix `vortex list-installed` command not returning game names for games that had never been launched with SteamTinkerLaunch before by @sonic2kk
+- Various minor Vortex Mod Manager fixes by @sonic2kk: 
+  - Fix `vortex list-installed` command not returning game names for games that had never been launched with SteamTinkerLaunch before by @sonic2kk
+  - Fix Vortex sometimes failing to download dotnet6 if `site` folder was missing by @sonic2kk 
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
