@@ -78,7 +78,8 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Various path fixes for local installs on Linux Desktop by @sonic2kk - This should particularly help Desktop ProtonUp-Qt users that see warnings or incorrectly configured global paths pointing at `/usr/share/`
 - Various minor Vortex Mod Manager fixes by @sonic2kk: 
   - Fix `vortex list-installed` command not returning game names for games that had never been launched with SteamTinkerLaunch before by @sonic2kk
-  - Fix Vortex sometimes failing to download dotnet6 if `site` folder was missing by @sonic2kk 
+  - Fix Vortex games dialog listing some installed games as 'none' if they were never launched with SteamTinkerLaunch by @sonic2kk
+  - Fix Vortex sometimes failing to download dotnet6 if `site` folder was missing by @sonic2kk
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
