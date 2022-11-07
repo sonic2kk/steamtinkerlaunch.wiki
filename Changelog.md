@@ -59,6 +59,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
   - Make output of `vortex list-online` prettier by @sonic2kk - Output format matches `list-owned`
 - Minor Readme updates
+- Updated the localization files
 - Various minor changes and additions to logging
 
 ### Fixes
