@@ -57,6 +57,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
     - This list does **not** guarantee Linux mod support for all of these games, but Vortex *should* be able to autodetect these games now, allowing you to select them for managing. Some of them may still require you to install an extension to work (e.g., the Yakuza games may require RyuModManager to be downloaded and ran at least once).
   - Make output of `vortex list-owned` prettier by @sonic2kk - Games are now output in the format `Game Name (AppID)`
   - Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
+  - Make output of `vortex list-online` prettier by @sonic2kk - Output format matches `list-owned`
 - Minor Readme updates
 - Various minor changes and additions to logging
 
