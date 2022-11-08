@@ -40,12 +40,11 @@ SteamTinkerLaunch knows when it is running on Steam Deck by testng `[ -f "/etc/o
 Fortunately, many of the [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) already come pre-installed on SteamOS, and SteamTinkerLaunch will download any missing dependencies to its local install folder at `/home/deck/stl/deps`. This means SteamTinkerLaunch and its dependencies will remain installed after any software updates.
 
 Currently, the extra dependencies downloaded by SteamTinkerLaunch are:
-- `wget`
-- `yad`
-- `cabextract`
-- `innoextract`
+- `yad` v10.90 ([link](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage))
+- `cabextract` v1.9.1-2 (Arch archives)
+- `innoextract` v1.9-5 (Arch archives)
 
-SteamTinkerLaunch uses `LD_PRELOAD="/usr/lib/libcurl.so.4"` to download dependencies to work around the broken `curl` version packaged in the Steam Runtime.
+You can also manually download these dependencies and place them in `/home/deck/stl/deps`, and SteamTinkerLaunch will use them instead of fetching the dependencies online.
 
 Yad, the toolkit that SteamTinkerLaunch's UI is written with, uses the latest Yad AppImage, but at the time of writing this does **not** include support for rendering webpages. This means you will not be able to access the Steam Deck wiki with the [F1 hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey) like you might be used to on desktop.
 
