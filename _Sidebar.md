@@ -9,6 +9,7 @@
 - Usage
   - [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool)
   - [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option)
+  - [FAQ](https://github.com/sonic2kk/steamtinkerlaunch/wiki/FAQ)
 - [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 - [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
 - [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon)
@@ -34,4 +35,3 @@
   - [Configuration Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files)
   - [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
   - [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
-- [FAQ](https://github.com/sonic2kk/steamtinkerlaunch/wiki/FAQ)
