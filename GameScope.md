@@ -1,6 +1,6 @@
 # [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope)
 ____
-**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as cheat engine. See this [issue](https://github.com/frostworx/steamtinkerlaunch/issues/490#) for details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue.**
+**NOTE: There are reported issues with enabling GameScope alongside any third-party tools that need to open in their own window such as ModOrganizer 2. See [this issue](https://github.com/frostworx/steamtinkerlaunch/issues/490#) for details. If you have anything to add to the issue feel free to also post there. The issue was closed as we believe it to be an upstream issue.**
 ______ 
 *(Project Page: [GameScope](https://github.com/Plagman/gamescope))*
 
@@ -14,7 +14,7 @@ SteamTinkerLaunch exposes various GameScope features, including those that may n
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, either per game or globally. The command-line arguments used *(`GAMESCOPE_ARGS`)* can be configured both per game and globally as well. Some GameScope features exposed in SteamTinkerLaunch are very new and may require a version of GameScope built from the latest Git release.
 
-GameScope can be easily configured *(and enabled)* with the built-in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu). **Please note that GameScope options are disabled on Steam Deck.**
+GameScope can be easily configured *(and enabled)* with the built-in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu). **Please note that GameScope options are disabled on Steam Deck Game Mode** as it unnecessary with Game Mode's bundled GameScope. However, GameScope **is** available in Steam Deck Desktop Mode.
 
 ![GameScopeGui](https://github.com/frostworx/repo-assets/blob/master/pics/GameScopeGui.jpg)
 
@@ -22,7 +22,7 @@ GameScope can be easily configured *(and enabled)* with the built-in GameScope G
 GameScope has various useful features:
 - Spoofing game resolutions to force running at higher/lower/exotic resolutions (such as Ultrawide)
 - Focused and Unfocused Framerate Limits
-- Upscaling using AMD FidelityFX SuperResolution 1.0 (FSR) or NVIDIA Image Scaling v1.0.2 (NIS) for Wine/Proton **and** native Linux games
+- Upscaling using AMD FidelityFX SuperResolution 1.0 (FSR) or NVIDIA Image Scaling v1.0.3 (NIS) for Wine/Proton **and** native Linux games
 
 There are other, more technical options that can be passed to GameScope manually. In the Game Menu, the GameScope arguments can be manually adjusted. Refer to the GameScope help screen by running `gamescope --help` from a Terminal for specifics on these options.
 
@@ -60,7 +60,7 @@ A basic, low-overhead method of upscaling. It is good for most games that don't 
 #### **AMD FidelityFX SuperResolution 1.0 (FSR)**
 An [open-source](https://github.com/GPUOpen-Effects/FidelityFX-FSR) upscaling technique developed by AMD for better upscaling quality. While keeping relatively low-performance overhead, depending on hardware, the sharpness value, and base resolution (for GameScope, the internal game resolution), there may be a noticeable performance hit. Running a game with maximum sharpness, an internal resolution of 720p, and upscaling to 1440p can incur some performance costs and latency. FSR can be toggled on and off in-game with `Super+U`. Note that enabling it will overwrite NIS.
 
-#### **NVIDIA Image Scaling v1.0.2 (NIS)**
+#### **NVIDIA Image Scaling v1.0.3 (NIS)**
 An [open source](https://github.com/NVIDIAGameWorks/NVIDIAImageScaling) upscaling technique developed by Nvidia as a cross-vendor, low-overhead alternative to their proprietary DLSS solution, meaning it works on AMD and Intel GPUs as well as Nvidia GPUs. NIS serves a similar purpose to FSR 1.0. It takes the same sharpness values as FSR and may have similar performance impacts when scaling up from much lower resolutions too much higher resolutions. NIS can be toggled on and off in-game with `Super+Y`. Note that enabling it will overwrite FSR.
 
 #### Steam Integration
@@ -94,7 +94,7 @@ There are open issues for GameScope performance problems and artifacting on AMD,
 There are some instances where bugs may not be resolved though, and there are a few troubleshooting steps below. If these do not solve your problem, you may want to search the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues) for an open bug report, or open a new bug report if your issue is not listed.
 
 #### Don't use GameScope's Meta+F fullscreen shortcut
-GameScope has a shortcut for fullscreening applications, but this has been known to cause some performance penalties and artifacting ([Plagman/gamescope504](https://github.com/Plagman/gamescope/issues/504)). To work around this, you should launch your game in fullscreen with SteamTinkerLaunch's GameScope Fullscreen option (this adds the `-f` flag to the GameScope command).
+GameScope has a shortcut for fullscreening applications, but this has been known to cause some performance penalties and artifacting ([Plagman/gamescope504](https://github.com/Plagman/gamescope/issues/504)). To work around this, you should launch your game in fullscreen with SteamTinkerLaunch's GameScope Fullscreen option (this adds the `-f` flag to the GameScope command). This issue may be resolved for KDE Plasma users in Plasma 5.26 and above.
 
 If you need to switch between windowed and fullscreen, you should manage this with your window manager. For example, KDE Plasma's KWin allows for setting a keyboard shortcut to fullscreen applications, and has an option for manually toggling whether a window is fullscreen or not from a window menu.
 
