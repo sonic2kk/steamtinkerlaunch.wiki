@@ -34,3 +34,4 @@
   - [Configuration Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files)
   - [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
   - [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
+- [FAQ](https://github.com/sonic2kk/steamtinkerlaunch/wiki/FAQ)
