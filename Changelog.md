@@ -19,7 +19,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Enable Tray Icon in Steam Deck Desktop Mode
   - Enable Notifier in Steam Deck Desktop Mode - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
   - Clean up dependency files after successful Steam Deck install
-  - Attempt to warn users that try to install Flatpak SteamTinkerLaunch on Steam Deck (i.e., from KDE Discover) that this is incorrect usage and point them to the documentation for correct installation by @sonic2kk
+  - Attempt to warn users that try to install Flatpak SteamTinkerLaunch on Steam Deck (i.e., from KDE Discover) that this is incorrect usage and point them to the documentation for correct installation
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
