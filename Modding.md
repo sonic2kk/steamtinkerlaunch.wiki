@@ -1,13 +1,11 @@
-# [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
+# [Modding](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding)
 
-**steamtinkerlaunch** currently has support for the following modding tools:
+SteamTinkerLaunch currently has support for the following modding tools:
+- [Hedge Mod Manager](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
+- [Mod-Organizer 2](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Mod-Organizer-2)
+- [Vortex Mod Manager](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Vortex)
 
-- [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
-- [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
-- [Hedge Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
-
-This wiki page is meant to become a little collection of tutorials on how to get certain moddings tools/components working.
-So if you have any hints which might be helpful for others feel free to share them.
+This wiki page is meant to become a little collection of tutorials on how to get certain modding tools and components working under Wine/Proton. If you have any hints or useful tips which you feel might be helpful for others, feel free to share them on the [issue tracker](https://github.com/sonic2kk/steamtinkerlaunch/issues) and we can add them here!
 
 ## General
 ### Resident Evil 4 HD
