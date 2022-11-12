@@ -54,7 +54,7 @@ There are a few very minor caveats that you may want to be aware of when using H
 - On some systems, the font may not look as smooth as it does on Windows or other Linux installs. No known workarounds yet and it seems to happen inconsistently.
 - There can be minor UI flickering and black spots - This is an issue with running the application under Wine and will need to be fixed either with Wine/Proton improving support for `dotnet48`, or implementing the required components of `dotnet48` into its native `wine-mono` implementation of .NET.
 - Due to the way SteamTinkerLaunch works, automatic configuration of non-Steam releases of Sonic games are **not** supported. You should still be able to configure these games manually with the same Hedge Mod Manager installation and SteamTinkerLaunch by manually adding it as a Non-Steam Game and by installing any needed Winetricks with SteamTinkerLaunch, and by manually setting up the path to let Hedge Mod Manager find your game.
-  - Please note that you will get very little support with Non-Steam releases of supported Hedge Mod Manager games as they are up to the user to configure themselves.
+  - Please note that you will get very little support **Steam**TinkerLaunch with Non-Steam releases of supported Hedge Mod Manager games as they are up to the user to configure themselves.
   - SteamTinkerLaunch and upstream Hedge Mod Manager will **only support legal copies of games**.
 
 ## Special Thanks
