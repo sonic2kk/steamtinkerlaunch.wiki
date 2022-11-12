@@ -49,7 +49,7 @@ On Steam Deck, you can **launch your game normally from Game Mode with or withou
 
 ## Caveats
 There are a few very minor caveats that you may want to be aware of when using Hedge Mod Manager with SteamTinkerLaunch.
-- On KDE Plasma 5.23.5 (including SteamOS), Hedge Mod Manager will crash if opened on or dragged onto a display that is not the Primary display. To work around this, don't move Hedge Mod Manager onto a non-primary display
+- On KDE Plasma (including SteamOS), Hedge Mod Manager will crash if opened on or dragged onto a display that is not the Primary display. To work around this, don't move Hedge Mod Manager onto a non-primary display. **Logging out and back in again** should reset the window to open on your primary display, fixing the crashes, if it doesn't automatically start on the display your cursor is on (for Wayland, usually Wine applications will remember their last display and will not open on the window your cursor is on)
   - This is likely a KDE Plasma or Wine bug, and not something SteamTinkerLaunch can fix. If you know of a way to force Wine applications to run on a specific display, please open an issue with details so we can add this to the wiki!
   - As a workaround for multi-monitor desktop setups, you can try turning off the monitor that Hedge Mod Manager opens and crashes on, and then opening Hedge Mod Manager again.
 - When starting a 64bit Hedge Mod Manager game after running Hedge Mod Manager, a "run32dll" dialog box may appear claiming "the application could not be started because of an error." This message is safe to ignore and you can press the "No" or the "X" button, and your game will start as normal.
