@@ -16,6 +16,7 @@
 - [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
   - [ModOrganizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
   - [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+  - [Hedge Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
 - Platform-Specific Documentation
   - [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt)
   - [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
