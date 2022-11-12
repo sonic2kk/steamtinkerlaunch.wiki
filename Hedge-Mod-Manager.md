@@ -47,7 +47,18 @@ On Steam Deck, you can **launch your game normally from Game Mode with or withou
 
 **When you have enabled your mods and codes for a given title, you do not need to launch it through SteamTinkerLaunch** ***or*** **Hedge Mod Manager**. Your mods will work regardless of how you launch the game, because HedgeModManager uses code injection via the `d3d9.dll` / `d3d11.dll`, and this will be loaded regardless of how you launch the game.
 
-## Caveats
+## Games Tested
+The following is a list of games personally tested:
+- Sonic Generations
+  - BetterFx Pipeline
+  - Double Jump
+  - Direct3D 11 Mod
+- Sonic Origins
+  - Origins Blur Fix - The other filters in mod's HMM config menu also work
+- Sonic Frontiers 
+  - 06 Sonic Mod
+
+## Known Issues
 There are a few very minor caveats that you may want to be aware of when using Hedge Mod Manager with SteamTinkerLaunch.
 - On KDE Plasma (including SteamOS), Hedge Mod Manager will crash if opened on or dragged onto a display that is not the Primary display. To work around this, don't move Hedge Mod Manager onto a non-primary display. **Logging out and back in again** should reset the window to open on your primary display, fixing the crashes, if it doesn't automatically start on the display your cursor is on (for Wayland, usually Wine applications will remember their last display and will not open on the window your cursor is on)
   - This is likely a KDE Plasma or Wine bug, and not something SteamTinkerLaunch can fix. If you know of a way to force Wine applications to run on a specific display, please open an issue with details so we can add this to the wiki!
