@@ -19,14 +19,30 @@ To help mitigate this and make a seamless installation process, SteamTinkerLaunc
 If there are other mods for Hedge Mod Manager games that require specific Winetricks to work, please open an issue with some details and it may be added if it does not conflict with any other mods!
 
 ## Installation
-To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games.
+To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
 
 The installation process should be fully automatic or close to it. Some users may encounter a situation where they get a run32dll dialog box saying something along the lines of "The program could not be started. Would you like to view more information?" - This warning can be safely ignored by pressing "No" or pressing the close button on the window. However, if you encounter these dialogs, they **will** pause installation until they are closed, so be mindful of that. In testing, this does not happen on Steam Deck, but may happen on other systems.
+
+**Please note that installation of Hedge Mod Manager can take several minutes**, as it can take a long time to install the `dotnet48` Winetricks in particular for all of the required games. It may take an excess of 20 minutes for your installation to be fully configured with all supported 64bit Hedge Mod Manager titles. Please be patient, and if you would like to know more about the technical details of what is going on, you can check out the logs in `/dev/shm/steamtinkerlaunch` to see how installation is progressing.
 
 If you want to use a nightly release of Hedge Mod Manager, open the SteamTinkerLaunch Global menu and select the nightly release channel from the dropdown under the Hedge Mod Manager options.
 
 ## Usage
-When you want to use Hedge Mod Manager, you can simply run `steamtinkerlaunch hmm start`. This will 
+**NOTE:** You do **not** have to use SteamTinkerLaunch as a compatibility tool to use Hedge Mod Manager. It will work entirely standalone from the command line, and you do not need to launch your games with SteamTinkerLaunch to enable mod support. Once mods are enabled, they will work whether or not you use Steam, SteamTinkerLaunch or Hedge Mod Manager to launch your game. 
+
+When you want to use Hedge Mod Manager, you can simply run `steamtinkerlaunch hmm start`. This will automatically install the latest stable Hedge Mod Manager version. If you want to download and use the latest nightly, you can run `steamtinkerlaunch hmm start "nightly"` - However the next time you run the command it will default back to stable. You can change the default version of Hedge Mod Manager to download in the Global Menu by selecting the releant the Release Channel option under Hedge Mod Manager options.
+
+Each time you run `steamtinkerlaunch hmm start`, SteamTinkerLaunch will check for the latest available version of Hedge Mod Manager from the selected release channel and automatically download the required executable. Hedge Mod Manager is only installed once when the initial prefix is generated, so updating is only a case of fetching the updated executable from the relevant release channel. It will not take as long as the initial setup (unless more games have been installed that need set up, of course). You can switch back and forth between the stable and nightly release channels, and SteamTinkerLaunch will know which release channel to poll for updates based on your selection.
+
+As well as checking for updates, SteamTinkerLaunch will check for any newly installed 64bit Hedge Mod Manager titles and install `dotnet48` for them automatically if it is not already installed. It will also check for any installed games that require any additional Winetricks for better mod support.
+
+Once Hedge Mod Manager opens up, you can install mods and enable cheat codes like normal. It is safe to update cheat codes and mod loaders. Once you have modded your games, you can use the "Save & Play" button in the Hedge Mod Manager window to launch your game. This will launch your game normally through Steam, as Hedge Mod Manager has a dedicated check for this to work on Linux systems - Pretty cool!
+
+If you have SteamTinkerLaunch enabled as a compatibility tool for a modded game, it will also launch fine. You can even keep the SteamTinkerLaunch instance running Hedge Mod Manager open if you want! Though it may duplicate the tray icon, you may be safer running Hedge Mod Manager from the command line if you intend to launch your games through Hedge Mod Manager.
+
+On Steam Deck, you can **launch your game normally from Game Mode with or without SteamTinkerLaunch** and your mods will be loaded.
+
+**When you have enabled your mods and codes for a given title, you do not need to launch it through SteamTinkerLaunch** ***or*** **Hedge Mod Manager**. Your mods will work regardless of how you launch the game, because HedgeModManager uses code injection via the `d3d9.dll` / `d3d11.dll`, and this will be loaded regardless of how you launch the game.
 
 ## Caveats
 There are a few very minor caveats that you may want to be aware of when using Hedge Mod Manager with SteamTinkerLaunch.
@@ -36,6 +52,7 @@ There are a few very minor caveats that you may want to be aware of when using H
   - If there is a way to fix this, please either open an issue or submit a pull request!
 - On Steam Deck, sometimes the mod loader has to be uninstalled and reinstalled. Hedge Mod Manager has a built-in button for this is under the Settings tab.
 - On some systems, the font may not look as smooth as it does on Windows or other Linux installs. No known workarounds yet and it seems to happen inconsistently.
+- There can be minor UI flickering and black spots - This is an issue with running the application under Wine and will need to be fixed either with Wine/Proton improving support for `dotnet48`, or implementing the required components of `dotnet48` into its native `wine-mono` implementation of .NET.
 - Due to the way SteamTinkerLaunch works, automatic configuration of non-Steam releases of Sonic games are **not** supported. You should still be able to configure these games manually with the same Hedge Mod Manager installation and SteamTinkerLaunch by manually adding it as a Non-Steam Game and by installing any needed Winetricks with SteamTinkerLaunch, and by manually setting up the path to let Hedge Mod Manager find your game.
   - Please note that you will get very little support with Non-Steam releases of supported Hedge Mod Manager games as they are up to the user to configure themselves.
   - SteamTinkerLaunch and upstream Hedge Mod Manager will **only support legal copies of games**.
