@@ -18,6 +18,9 @@ To help mitigate this and make a seamless installation process, SteamTinkerLaunc
 
 If there are other mods for Hedge Mod Manager games that require specific Winetricks to work, please open an issue with some details and it may be added if it does not conflict with any other mods!
 
+## Supported Games
+A list of supported games can be found in the [`hmmgames.txt`](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/misc/hmmgames.txt) file on the repository. It lists the support game's name, it's Steam AppID and its architecture (32/64bit).
+
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
 
