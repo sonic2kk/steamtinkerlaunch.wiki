@@ -29,23 +29,6 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 
 And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
 
-### FNIS
-_(Modding tool for Skyrim SE)_
-
-contributed by niiyoooom [via reddit](https://www.reddit.com/r/SteamTinkerLaunch/comments/qaf5dj/comment/hh5tr42/?utm_source=reddit&utm_medium=web2x&context=3):
-
-"I found out how to get FNIS working... create a symlink from the Skyrim Data folder to the FNIS tools folder. Example;"
-
-```
-cd '/home/user/.steam/steam/steamapps/common/Skyrim Special Edition/Data/'
-ln -s '/home/user/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools
-```
-
-"And if anyone can't seem to install FNIS because of an error or if FNIS refuses to launch (I forget the error code;;)
-try deleting all of the files in the GenerateFNIS_for_Users/Languages folder,
-except for the English file (some computers might not be able to understand some of the languages).
-If you can't install it, unzip the mod, delete those files, then rezip it and install with MO2"
-
 ## MO2
 ### Mod-Manager-Specific files
 Several mods for various older Bethesda games such as *Oblivion* or *Fallout: New Vegas* may have mod-manager-specific installer files (such as **FOMOD** or **OMOD**) or archives (such as **`.7z`** files) designed to be used with a specific mod manager (such as **OBMM**, **Wyre Bash** or **FOMM**). While these mod managers can be launched and used from MO2 on Windows and Linux, MO2 can install them too, but on Linux there is an extra step required that is not normally required on Windows.
@@ -78,6 +61,22 @@ The cause is that either MO2 expects there to be a folder in `C:\users\username`
 
 SteamTinkerLaunch attempts to mitigate this issue by having an option to delete this folder when SteamTinkerLaunch is closed, and also creates the `Temp` folder within the Game Mode path when MO2 is launched if it doesn't already exist. These should mitigate the problem of corrupted or `Temp` folders, but it is not perfect as sometimes the `Temp` folder goes missing while installing mods such as mod-manager-specific mod files. If this happens, you can manually create the `Temp` folder (or delete and re-create if applicable) at one or both of the listed paths above. **You will need to restart MO2 after this if it is running** for your changes to take effect. After that you should be able to use MO2 normally again.
 
+### FNIS Data Folder Issues
+_(Modding tool for Skyrim SE)_
+
+contributed by niiyoooom [via reddit](https://www.reddit.com/r/SteamTinkerLaunch/comments/qaf5dj/comment/hh5tr42/?utm_source=reddit&utm_medium=web2x&context=3):
+
+"I found out how to get FNIS working... create a symlink from the Skyrim Data folder to the FNIS tools folder. Example;"
+
+```
+cd '/home/user/.steam/steam/steamapps/common/Skyrim Special Edition/Data/'
+ln -s '/home/user/.config/steamtinkerlaunch/mo2/compatdata/pfx/drive_c/users/steamuser/AppData/Local/ModOrganizer/Skyrim Special Edition/mods/Fores New Idles in Skyrim SE - FNIS SE/tools' tools
+```
+
+"And if anyone can't seem to install FNIS because of an error or if FNIS refuses to launch (I forget the error code;;)
+try deleting all of the files in the GenerateFNIS_for_Users/Languages folder,
+except for the English file (some computers might not be able to understand some of the languages).
+If you can't install it, unzip the mod, delete those files, then rezip it and install with MO2"
 
 ### Missing `options.ini` file in "The Binding of Isaac: Rebirth"
 You may get errors when trying to use "The Binding of Isaac: Rebirth" with mods/mod managers, complaining about a missing `options.ini` file. To fix this:
