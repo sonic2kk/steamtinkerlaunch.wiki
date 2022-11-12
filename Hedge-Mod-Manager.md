@@ -16,6 +16,8 @@ To help mitigate this and make a seamless installation process, SteamTinkerLaunc
     - `d3dcompiler_47` to support the [Direct3D 11 mod](https://gamebanana.com/mods/407367)
 - Option to choose the Wine prefix and Proton version to run Hedge Mod Manager with, should you want to use a different version
 
+If there are other mods for Hedge Mod Manager games that require specific Winetricks to work, please open an issue with some details and it may be added if it does not conflict with any other mods!
+
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games.
 
