@@ -4,6 +4,7 @@
 
 - [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 - [Vortex Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex)
+- [Hedge Mod Manager](https://github.com/frostworx/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
 
 This wiki page is meant to become a little collection of tutorials on how to get certain moddings tools/components working.
 So if you have any hints which might be helpful for others feel free to share them.
