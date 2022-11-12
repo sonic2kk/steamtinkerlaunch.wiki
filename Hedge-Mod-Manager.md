@@ -36,7 +36,7 @@ There are a few very minor caveats that you may want to be aware of when using H
   - If there is a way to fix this, please either open an issue or submit a pull request!
 - On Steam Deck, sometimes the mod loader has to be uninstalled and reinstalled. Hedge Mod Manager has a built-in button for this is under the Settings tab.
 - On some systems, the font may not look as smooth as it does on Windows or other Linux installs. No known workarounds yet and it seems to happen inconsistently.
-- Due to the way SteamTinkerLaunch works, automatic configuration of non-Steam releases of Sonic games are **not** supported. You should still be able to configure these games manually with the same Hedge Mod Manager installation and SteamTinkerLaunch by manually installing any needed Winetricks with SteamTinkerLaunch, and by manually setting up the path to let Hedge Mod Manager find your game.
+- Due to the way SteamTinkerLaunch works, automatic configuration of non-Steam releases of Sonic games are **not** supported. You should still be able to configure these games manually with the same Hedge Mod Manager installation and SteamTinkerLaunch by manually adding it as a Non-Steam Game and by installing any needed Winetricks with SteamTinkerLaunch, and by manually setting up the path to let Hedge Mod Manager find your game.
   - Please note that you will get very little support with Non-Steam releases of supported Hedge Mod Manager games as they are up to the user to configure themselves.
   - SteamTinkerLaunch and upstream Hedge Mod Manager will **only support legal copies of games**.
 
