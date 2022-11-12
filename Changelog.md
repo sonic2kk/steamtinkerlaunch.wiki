@@ -59,7 +59,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Make output of `vortex list-owned` prettier by @sonic2kk - Games are now output in the format `Game Name (AppID)`
   - Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
   - Make output of `vortex list-online` prettier by @sonic2kk - Output format matches `list-owned`
-- @sonic2kk **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager - **Huge** thanks to the HedgeModManager team for their permission and collaboration!
+- @sonic2kk **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager - **Huge** thanks to the HedgeModManager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
   - Installation automatically handles installing all the necessary Winetricks for HedgeModManager to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
   - Support for installing the latest stable or latest nightly - Can be configured from the Global Menu
   - Automatically updates to the latest version available for the stable **and** nightly builds
