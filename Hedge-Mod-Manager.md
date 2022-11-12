@@ -8,7 +8,7 @@ Hedge Mod Manager is an open-source Modern Sonic mod manager. While it only offi
 To help mitigate this and make a seamless installation process, SteamTinkerLaunch has **comprehensive built-in support for Hedge Mod Manager** with the following features:
 - Automatic downloading and installation of Hedge Mod Manager into a dedicated Wine prefix, including all the needed Winetricks for it to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
 - Automatic installation of `dotnet48` for each detected 64bit game that Hedge Mod Manager supports
-- Automatic removal of registry keys that can prevent Hedge Mod Manager from finding games
+- Automatic removal of Steam registry keys that can prevent Hedge Mod Manager from finding games
 - Option to choose the latest stable or nightly release of Hedge Mod Manager in the Global Menu
 - Automatic updates for both the latest stable and nightly builds of Hedge Mod Manager
 - Automatic installation of any Winetricks needed to improve game compatibility, currently:
