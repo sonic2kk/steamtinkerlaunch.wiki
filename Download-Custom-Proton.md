@@ -1,9 +1,11 @@
 # [Download Custom Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Proton)
 
-Custom Proton packages can be [downloaded](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads) and added by
+Custom Proton packages can be [downloaded](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads) and added in one of the following ways:
 - using the `Download Custom Proton` [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) from the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu)
 - via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line): `steamtinkerlaunch dlcustomproton|dcp <url|{latest,l|latestge,lge|latesttkg,ltgk}>`
   *(accepting direct download URL or 'latest|l' as optional argument)*
+
+**Please note that `jq` is required for this functionality to work.**
 
 **The command line `steamtinkerlaunch dcp l` (or `steamtinkerlaunch dcp lge`) will download and extract the lastest available Proton-GE and integrate it into the list of available proton version in Steam Tinker Launch**
 **`steamtinkerlaunch dcp ltkg` does the same for the latest Proton TKG**
