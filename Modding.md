@@ -17,7 +17,6 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 4. Go to the Game Files menu and select the "Gamedir" checkbox, then click "Select" to open it in Dolphin.
 5. Right click on the path and select "Copy", then paste this into a text editor such as KWrite. Add `Z:` to the start of your path, keeping the beginning forward slash. Don't worry about the forward slashes. **Keep this text editor open**.
     - Your path should now look something like `Z:/home/gaben/gamefolder/steamapps/common/Resident Evil 4/`
-    - On Steam Deck, if your game is on **the SD card**, you might need to instead add `E:`.
 6. Go back to the Main Menu, select the "One Time Run" button
 7. Click the "One time command" box and navigate to the Resident Evil 4 HD setup executable (e.g., `re4HDProject-setup.exe`), and click "Run". This will run the executable while keeping SteamTinkerLaunch open.
 8. Run through the installer and when you are prompted for the installation path, use the path from Step 5.
