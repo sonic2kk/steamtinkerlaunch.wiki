@@ -52,12 +52,15 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
-- Various minor improvements to Vortex Mod Manager support:
+- Various MO2 improvements by @sonic2kk and @frostworx
+  - Make output of `mo2 list-installed` prettier
+  - Make output of `mo2 list-supported` prettier
+- Various minor improvements to Vortex Mod Manager support by @sonic2kk
   - Added the following games to `vortexgames.txt` in an attempt to improve autodetection when selecting these games for managing by @sonic2kk: Dragon Quest XI S: Echoes of an Elusive Age, Dying Light 2 Stay Human, Elegos, Elden Ring, Encased: A Sci-Fi Post-Apocalyptic RPG, ELEX II, Farming Simulator 22, FINAL FANTASY VII REMAKE INTERGRADE, Ghostrunner, God of War, Groundbranch, Grounded, Half-Life 2: Episode Two, Hardspace: Shipbreaker, Hollow Knight, Horizon Zero Dawn, Into the Radius VR, JoJo's Bizarre Adventure: All-Star Battle R, Jurassic World Evolution 2, Judgement, Lost Judgement, Marvel's Spider-Man Remastered, MechWarrior 5: Mercenaries, MechWarrior Online, Mon Bazou, My Summer Car, NARUTO SHIPPUDEN: Ultimate Ninja STORM 4, Ready or Not, Resident Evil 3, SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated, Star Traders: Frontiers, The Dark Pictures Anthology: House of Ashes, The Dark Pictures Anthology: Little Hope, The Dark Pictures Anthology: Man of Medan, The Elder Scrolls: Arena, V Rising, Wildermyth, Yakuza 0, Yakuza 3 Remastered, Yakuza 4 Remastered, Yakuza 5 Remastered, Yakuza 6: The Song of Life, Yakuza: Like a Dragon
     - This list does **not** guarantee Linux mod support for all of these games, but Vortex *should* be able to autodetect these games now, allowing you to select them for managing. Some of them may still require you to install an extension to work (e.g., the Yakuza games may require RyuModManager to be downloaded and ran at least once).
-  - Make output of `vortex list-owned` prettier by @sonic2kk - Games are now output in the format `Game Name (AppID)`
-  - Make output of `vortex list-installed` prettier by @sonic2kk - Output format matches `list-owned`
-  - Make output of `vortex list-online` prettier by @sonic2kk - Output format matches `list-owned`
+  - Make output of `vortex list-owned` prettier - Games are now output in the format `Game Name (AppID)`
+  - Make output of `vortex list-installed` prettier - Output format matches `list-owned`
+  - Make output of `vortex list-online` prettier - Output format matches `list-owned`
 - @sonic2kk **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager - **Huge** thanks to the HedgeModManager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
   - Installation automatically handles installing all the necessary Winetricks for HedgeModManager to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
   - Support for installing the latest stable or latest nightly - Can be configured from the Global Menu
