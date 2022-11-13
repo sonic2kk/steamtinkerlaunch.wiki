@@ -19,6 +19,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Enable Tray Icon in Steam Deck Desktop Mode
   - Enable Notifier in Steam Deck Desktop Mode - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
   - Clean up dependency files after successful Steam Deck install
+  - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
