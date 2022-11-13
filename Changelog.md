@@ -90,6 +90,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Fix `vortex list-installed` command not returning game names for games that had never been launched with SteamTinkerLaunch before by @sonic2kk
   - Fix Vortex games dialog listing some installed games as 'none' if they were never launched with SteamTinkerLaunch by @sonic2kk
   - Fix Vortex sometimes failing to download dotnet6 if `site` folder was missing by @sonic2kk
+  - Fixes and improvements to Vortex `list-supported` command 
 - Clean up empty appinfo bin files by @sonic2kk
 
 ### Removed
