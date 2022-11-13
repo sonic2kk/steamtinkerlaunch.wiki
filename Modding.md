@@ -86,3 +86,6 @@ You may get errors when trying to use "The Binding of Isaac: Rebirth" with mods/
 4. Inside that folder, create an empty `options.ini` file.
 
 Now when you try to mod The Binding of Isaac again, it should work. This seems to be a general problem with modding this game that is not exclusive to Linux.
+
+## Vortex
+Nothing here yet, but there have been reported Vortex workarounds. Awaiting users to step up and document what they did to fix their issues and either add it themselves here, or request its inclusion here :-)
