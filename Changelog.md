@@ -81,7 +81,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - On Steam Deck, fix some UI elements being covered by the scrollbar
   - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Steam Deck
   - Fix Yad path not being set in `global.conf` if the SteamTinkerLaunch config folder was cleared but SteamTinkerLaunch was not uninstalled
-- Attempt to redownload game header if the existing one is zero bytes by @sonic2kk - Fixes missing headers when game is ran offline on Steam Deck
+- Attempt to redownload game header if the existing one is zero bytes by @sonic2kk - Fixes missing headers when game is ran offline (most noticeable on Steam Deck)
 - Handle Proton Experimental version mismatch by @sonic2kk
   - If there is a Proton Experimental mismatch, SteamTinkerLaunch will update to the latest available on your system. If we cannot find any Proton Experimental version, fall back to the first Proton version listed in `ProtonCSV.txt`
 - Various path fixes for local installs on Linux Desktop by @sonic2kk - This should particularly help Desktop ProtonUp-Qt users that see warnings or incorrectly configured global paths pointing at `/usr/share/`
