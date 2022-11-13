@@ -95,6 +95,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
 - Various minor Vortex Mod Manager fixes by @sonic2kk: 
   - Fix Vortex sometimes failing to download dotnet6 if `site` folder was missing
   - Fix Vortex games dialog listing some installed games as 'none' if they were never launched with SteamTinkerLaunch
+  - Fix rare case of Vortex games dialog incorrectly listing duplicate game names 
   - Fix `vortex list-installed` command not returning game names for games that had never been launched with SteamTinkerLaunch before
   - Fix `vortex list-online` command returning duplicate entries
   - Fixes and improvements to `vortex list-supported` command
