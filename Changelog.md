@@ -24,6 +24,7 @@ One of the focuses of this release was on improving Steam Deck support and offli
   - Clean up dependency files after successful Steam Deck install
   - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
+- Make output of `getgamedir` command prettier and more flexible by using the AppManifest by @sonic2kk - Now outputs in the format `Game (AppId) -> /path/to/game`
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
     - Add notifiers during Steam Deck installation process
