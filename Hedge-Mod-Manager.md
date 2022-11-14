@@ -21,6 +21,15 @@ If there are other mods for Hedge Mod Manager games that require specific Winetr
 ## Supported Games
 A list of supported games can be found in the [`hmmgames.txt`](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/misc/hmmgames.txt) file on the repository. It lists the support game's name, it's Steam AppID and its architecture (32/64bit).
 
+## Dependencies
+### Linux Desktop
+**Ensure that you have Winetricks installed on your system and that you are using `20220411-next` or later**, otherwise the installation of `dotnet48` may fail. On most systems, with Winetricks installed via package manager, you should be able to update Winetricks with `sudo winetricks --self-update`.
+
+If Winetricks does not come with it, ensure that you have `cabextract` installed on your system as well, as this is required by Winetricks to install `dotnet48`.
+
+### Steam Deck
+On Steam Deck, HMM should work out-of-the-box with no extra configuration needed. SteamTinkerLaunch will automatically installs a local up-to-date Winetricks release. SteamTinkerLaunch also downloads Cabextract on installation as well.
+
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
 
