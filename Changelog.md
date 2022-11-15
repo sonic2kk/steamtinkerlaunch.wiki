@@ -7,6 +7,13 @@ As this happened between releases, changelog items will remain credited to @soni
 
 One of the focuses of this release was on improving Steam Deck support and offline usage support to go along with that. Given the size of SteamTinkerLaunch there are probably various areas where this could still be improved or further implemented, but this release adds improved support for using SteamTinkerLaunch offline.
 
+### ProtonUp-Qt Support
+Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Qt. These issues should be fixed in **ProtonUp-Qt v2.7.5** and above ([#125](https://github.com/DavidoTek/ProtonUp-Qt/pull/125)), thanks to a collaborative effort between @sonic2kk and ProtonUp-Qt maintainer @DavidoTek. Here is a brief overview of the changes:
+- Fixed some Flatpak installation bugs
+- Ability to replace (and also remove) existing SteamTinkerLaunch installations external to ProtonUp-Qt 
+- Ability to disable adding SteamTinkerLaunch to your PATH if you want (advanced mode only)
+- Fix incorrect game count in SteamTinkerLaunch remove dialog
+
 ### Features
 - Update issue templates by @sonic2kk
 - Add 'Valheim' to MO2 games list by @sonic2kk
