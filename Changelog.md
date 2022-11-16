@@ -20,9 +20,10 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 - Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
 - Add uninstall to Makefile by @sonic2kk
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
-- Added Per-Game ReShade Override versions by @zany130 - You can now set a custom version of ReShade to use with a specific game
-- Added option to automatically bump the global version of ReShade by @zany130
-  - Note: On occasion, new releases of ReShade can break Linux compatibility
+- Improvements to ReShade support all by @zany130
+  - Added Per-Game ReShade Override versions - You can now set a custom version of ReShade to use with a specific game
+  - Added option to automatically bump the global version of ReShade by @zany130
+    - Note: On occasion, new releases of ReShade can break Linux compatibility
 - Several Steam Deck improvements by @sonic2kk:
   - Enable GameScope options in Steam Deck Desktop Mode
   - Enable GameMode options in Steam Deck Desktop Mode
