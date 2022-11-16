@@ -4,6 +4,8 @@
 
 Hedge Mod Manager is an open-source Modern Sonic mod manager. While it only officially supports Windows, it does have partial support and fixes in place for Linux users, and upstream is friendly to Linux users. There are some hurdles that a user would normally have to jump through to get it running on Linux however. Not only does it normally require several Winetricks, but the 64bit games it supports require `dotnet48` to run correctly with mods.
 
+Check out Linux Gaming Central's writeup on using Hedge Mod Manager with SteamTinkerLaunch: https://linuxgamingcentral.com/posts/sonic-frontiers-modding-guide/
+
 ## Features
 To help mitigate this and make a seamless installation process, SteamTinkerLaunch has **comprehensive built-in support for Hedge Mod Manager** with the following features:
 - Automatic downloading and installation of Hedge Mod Manager into a dedicated Wine prefix, including all the needed Winetricks for it to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
