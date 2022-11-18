@@ -97,7 +97,7 @@ As SteamTinkerLaunch offers a lot of third-party functionality, there are a numb
 | [GameScope](https://github.com/Plagman/gamescope) | Tool from Valve for running games in an isolated Xwayland instance. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope). |
 | [GDB](https://www.gnu.org/software/gdb/) | Debugging utility for programs from GNU. | N/A |
 | [ImageMagick](https://imagemagick.org/) | Command line image editing suite.<br />Used for [Game Icons](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Icons) for [Game Desktop Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Desktop-Files). | N/A |
-| [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to extract game names from the Steam API. | N/A |
+| [jq](https://stedolan.github.io/jq/) | JSON Parser utility.<br />Used to get Steam Deck Compatibility Rating and for Hedge Mod Manager support. | N/A |
 | [libnotify](https://gitlab.gnome.org/GNOME/libnotify) | Used to send desktop notifications.<br />A custom notifier may be defined. See [Notifier](https://github.com/frostworx/steamtinkerlaunch/wiki/Notifier) wiki page. | N/A |
 | [MangoHud](https://github.com/flightlessmango/MangoHud) (including MangoApp) | Vulkan and OpenGL overlay for monitoring performance metrics such as FPS, temperatures, CPU/GPU load and more. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/MangoHud). |
 | [net-tools](https://net-tools.sourceforge.io/) | Allows for game network activity monitoring. | [Available](https://github.com/frostworx/steamtinkerlaunch/wiki/Network-Monitoring). |
