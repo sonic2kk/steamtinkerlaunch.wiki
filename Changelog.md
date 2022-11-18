@@ -81,6 +81,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Automatically installs the needed `dotnet48` for each 64bit game to properly load mods - Including for games installed after initial installation
   - Automatic installation of any necessary Winetricks to improve compatibility with certain mods (i.e., `d3dcompiler_47` for the Sonic Generations Direct3D 11 mod)
   - Automatic link handling for GameBanana's 1-Click Mod Install button for all supported Hedge Mod Manager titles
+    - **NOTE**: This may not work fully on Steam Deck, but manually copying the URL from GameBanana 1-click button and pasting it into the command `xdg-open <your url goes here>` should allow for one-click installation
   - Automatic `.desktop` file creation for launching Hedge Mod Manager from your Desktop Environment's Application Menu 
 - Minor Readme updates
 - Updated the localization files
