@@ -70,16 +70,14 @@ The following is a list of games personally tested:
   - 06 Sonic Mod
 
 ## Known Issues
+- The GameBanana 1-click button may not work on all systems - As a workaround, you can copy the GameBanana 1-click link and paste it into `steamtinkerlaunch hmm u pasted-url`
+  - Please note that some mod archive formats such as RARs may not be able to be extracted properly 
 There are a few very minor caveats that you may want to be aware of when using Hedge Mod Manager with SteamTinkerLaunch.
-- On KDE Plasma (including SteamOS), Hedge Mod Manager will crash if opened on or dragged onto a display that is not the Primary display. To work around this, don't move Hedge Mod Manager onto a non-primary display. **Logging out and back in again** should reset the window to open on your primary display, fixing the crashes, if it doesn't automatically start on the display your cursor is on (for Wayland, usually Wine applications will remember their last display and will not open on the window your cursor is on)
-  - This is likely a KDE Plasma or Wine bug, and not something SteamTinkerLaunch can fix. If you know of a way to force Wine applications to run on a specific display, please open an issue with details so we can add this to the wiki!
-  - As a workaround for multi-monitor desktop setups, you can try turning off the monitor that Hedge Mod Manager opens and crashes on, and then opening Hedge Mod Manager again.
+- On KDE Plasma (including SteamOS), Hedge Mod Manager will crash if opened on or dragged onto a display that is not the Primary display. If Hedge Mod Manager always crashes in this way, try turning off the problematic monitor. Logging out and logging back in should also fix the issue. 
 - When starting a 64bit Hedge Mod Manager game after running Hedge Mod Manager, a "run32dll" dialog box may appear claiming "the application could not be started because of an error." This message is safe to ignore and you can press the "No" or the "X" button, and your game will start as normal.
   - This may not affect all users on all systems, but it's harmless if you do encounter it.
   - If there is a way to fix this, please either open an issue or submit a pull request!
 - On Steam Deck, sometimes the mod loader has to be uninstalled and reinstalled. Hedge Mod Manager has a built-in button for this is under the Settings tab.
-- On some systems, the font may not look as smooth as it does on Windows or other Linux installs. No known workarounds yet and it seems to happen inconsistently.
-- There can be minor UI flickering and black spots - This is an issue with running the application under Wine and will need to be fixed either with Wine/Proton improving support for `dotnet48`, or implementing the required components of `dotnet48` into its native `wine-mono` implementation of .NET.
 - Due to the way SteamTinkerLaunch works, automatic configuration of non-Steam releases of Sonic games are **not** supported. You should still be able to configure these games manually with the same Hedge Mod Manager installation and SteamTinkerLaunch by manually adding it as a Non-Steam Game and by installing any needed Winetricks with SteamTinkerLaunch, and by manually setting up the path to let Hedge Mod Manager find your game.
   - Please note that you will get very little support **Steam**TinkerLaunch with Non-Steam releases of supported Hedge Mod Manager games as they are up to the user to configure themselves.
   - SteamTinkerLaunch and upstream Hedge Mod Manager will **only support legal copies of games**.
