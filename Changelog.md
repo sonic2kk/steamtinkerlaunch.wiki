@@ -84,7 +84,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
     - **NOTE**: This may not work fully on Steam Deck, but manually copying the URL from GameBanana 1-click button and pasting it into the command `xdg-open <your url goes here>` should allow for one-click installation
   - Automatic `.desktop` file creation for launching Hedge Mod Manager from your Desktop Environment's Application Menu 
 - Minor Readme updates
-- Updated the localization files
+- Updated Chinese translation by @ling0412
 - Various minor changes and additions to logging
 
 ### Fixes
