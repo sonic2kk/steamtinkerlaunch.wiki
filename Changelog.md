@@ -24,6 +24,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Added Per-Game ReShade Override versions - You can now set a custom version of ReShade to use with a specific game
   - Added option to automatically bump the global version of ReShade by @zany130
     - Note: On occasion, new releases of ReShade can break Linux compatibility
+  - Updated [ReShade wiki](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) to reflect these changes 
 - Several Steam Deck improvements by @sonic2kk:
   - Enable GameScope options in Steam Deck Desktop Mode
   - Enable GameMode options in Steam Deck Desktop Mode
@@ -112,6 +113,8 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Fix `vortex list-online` command returning duplicate entries
   - Fixes and improvements to `vortex list-supported` command
 - Clean up empty appinfo bin files by @sonic2kk
+- Fix ReShade installing to custom commands by default by @sonic2kk - Now installing to custom commands is an explicit toggle
+  - **Note**: If you have "Only custom command" enabled, ReShade will install for the custom command by default
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
