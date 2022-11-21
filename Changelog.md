@@ -28,6 +28,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 - Several Steam Deck improvements by @sonic2kk:
   - Enable GameScope options in Steam Deck Desktop Mode
   - Enable GameMode options in Steam Deck Desktop Mode
+  - Enable MangoApp options in Steam Deck Desktop Mode
   - Enable Tray Icon in Steam Deck Desktop Mode
   - Enable Notifier in Steam Deck Desktop Mode - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
   - Clean up dependency files after successful Steam Deck install
