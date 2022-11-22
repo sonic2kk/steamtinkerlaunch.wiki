@@ -32,6 +32,12 @@ If Winetricks does not come with it, ensure that you have `cabextract` installed
 ### Steam Deck
 On Steam Deck, HMM should work out-of-the-box with no extra configuration needed. SteamTinkerLaunch will automatically installs a local up-to-date Winetricks release. SteamTinkerLaunch also downloads Cabextract on installation as well.
 
+<hr>
+
+**NOTE**: There are reports of 64bit games not launching with the modloader enabled. To work around this, manually getting a 64bit `mscoree.dll` file and placing it in the same directory as your game's executable file should resolve the issue and get your games to boot.
+
+If you run into this issue, you can grab a **64bit `mscoree.dll`** file from here:  https://www.dll-files.com/mscoree.dll.html
+
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
 
