@@ -16,7 +16,6 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 
 ### Features
 - Update issue templates by @sonic2kk
-- Add 'Valheim' to MO2 games list by @sonic2kk
 - Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
 - Add uninstall to Makefile by @sonic2kk
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
@@ -34,8 +33,6 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Clean up dependency files after successful Steam Deck install
   - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
-- Make output of `getgamedir` command prettier and more flexible by using the AppManifest by @sonic2kk - Now outputs in the format `Game (AppId) -> /path/to/game`
-- Make output of `getcompatdata` command prettier by @sonic2kk - Now outputs in the format `Game (AppID) -> /path/to/prefix`
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
     - Add notifiers during Steam Deck installation process
@@ -66,9 +63,12 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
+- Make output of `getgamedir` command prettier and more flexible by using the AppManifest by @sonic2kk - Now outputs in the format `Game (AppId) -> /path/to/game`
+- Make output of `getcompatdata` command prettier by @sonic2kk - Now outputs in the format `Game (AppID) -> /path/to/prefix`
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
 - Various MO2 improvements by @sonic2kk and @frostworx
+  - Add 'Valheim' to MO2 games list
   - Make output of `mo2 list-installed` prettier
   - Make output of `mo2 list-supported` prettier
 - Various minor improvements to Vortex Mod Manager support by @sonic2kk
