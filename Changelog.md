@@ -114,8 +114,6 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Fix `vortex list-online` command returning duplicate entries
   - Fixes and improvements to `vortex list-supported` command
 - Clean up empty appinfo bin files by @sonic2kk
-- Fix ReShade installing to custom commands by default by @sonic2kk - Now installing to custom commands is an explicit toggle
-  - **Note**: If you have "Only custom command" enabled, ReShade will install for the custom command by default
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
