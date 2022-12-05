@@ -38,6 +38,8 @@ On Steam Deck, HMM should work out-of-the-box with no extra configuration needed
 
 If you run into this issue, you can grab a **64bit `mscoree.dll`** file from here:  https://www.dll-files.com/mscoree.dll.html
 
+This file has to be manually added as the license for this DLL may not allow for automatic fetching and downloading. To be on the safe side, users have to manually grab the DLL.  
+
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
 
