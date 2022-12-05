@@ -60,6 +60,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Only show last played text on the Main Menu if the game was played with SteamTinkerLaunch before
   - On Steam Deck, make scrollbar slightly thinner
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
+  - Rename "Cancel" button to "Skip" on Wait Requester
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
