@@ -80,7 +80,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Make output of `vortex list-owned` prettier - Games are now output in the format `Game Name (AppID)`
   - Make output of `vortex list-installed` prettier - Output format matches `list-owned`
   - Make output of `vortex list-online` prettier - Output format matches `list-owned`
-- **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager by @sonic2kk - **Huge** thanks to the Hedge Mod Manager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
+- **Added comprehensive support for [Hedge Mod Manager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager, support added by @sonic2kk - **Huge** thanks to the Hedge Mod Manager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
   - Installation automatically handles installing all the necessary Winetricks for HedgeModManager to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
   - Support for installing the latest stable or latest nightly - Can be configured from the Global Menu
   - Automatically updates to the latest version available for the stable **and** nightly builds
