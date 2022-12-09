@@ -32,6 +32,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Enable Notifier in Steam Deck Desktop Mode - For existing installs, you will have to manually enable the notifier checkbox in the Global Menu
   - Clean up dependency files after successful Steam Deck install
   - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
+  - Bump `innoextract` version to `1.9-7` for SteamOS 3.4 support
 - Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
@@ -61,7 +62,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - On Steam Deck, make scrollbar slightly thinner
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
   - Rename "Cancel" button to "Skip" on Wait Requester
-- Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk (this is commonly used for mods) 
+- Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk - This is commonly used for mods
 - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
   - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
 - Make output of `getgamedir` command prettier and more flexible by using the AppManifest by @sonic2kk - Now outputs in the format `Game (AppId) -> /path/to/game`
@@ -69,6 +70,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
 - Various MO2 improvements by @sonic2kk and @frostworx
+  - Major overhaul of ModOrganizer 2 implementation by @frostworx
   - Add 'Valheim' to MO2 games list
   - Make output of `mo2 list-installed` prettier
   - Make output of `mo2 list-supported` prettier
@@ -78,7 +80,7 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Make output of `vortex list-owned` prettier - Games are now output in the format `Game Name (AppID)`
   - Make output of `vortex list-installed` prettier - Output format matches `list-owned`
   - Make output of `vortex list-online` prettier - Output format matches `list-owned`
-- @sonic2kk **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager - **Huge** thanks to the HedgeModManager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
+- **Added comprehensive support for [HedgeModManager](https://github.com/thesupersonic16/HedgeModManager)**, an open-source Modern Sonic game mod manager by @sonic2kk - **Huge** thanks to the Hedge Mod Manager team for their permission and collaboration! For more details, see the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager)
   - Installation automatically handles installing all the necessary Winetricks for HedgeModManager to run (`dotnet48 d3dx9 vcrun2019 d3dcompiler_47`)
   - Support for installing the latest stable or latest nightly - Can be configured from the Global Menu
   - Automatically updates to the latest version available for the stable **and** nightly builds
@@ -86,23 +88,24 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
   - Automatic installation of any necessary Winetricks to improve compatibility with certain mods (i.e., `d3dcompiler_47` for the Sonic Generations Direct3D 11 mod)
   - Automatic link handling for GameBanana's 1-Click Mod Install button for all supported Hedge Mod Manager titles
     - **NOTE**: This may not work fully on Steam Deck, but manually copying the URL from GameBanana 1-click button and pasting it into the command `xdg-open <your url goes here>` should allow for one-click installation
-  - Automatic `.desktop` file creation for launching Hedge Mod Manager from your Desktop Environment's Application Menu 
+  - Automatic `.desktop` file creation for launching Hedge Mod Manager from your Desktop Environment's Application Menu
+- Add option to keep SteamTinkerLaunch open once a game is closed 
 - Minor Readme updates
 - Updated Chinese translation by @ling0412
 - Various minor changes and additions to logging
 
 ### Fixes
 - partial github download rewrite, vortex fixes, other fixes (#597, #555)
+- Fixed list of available Wine packages not working
 - Fix getExeFromID when GAMEEXE is not available in meta file by @sonic2kk
 - Fix getIDFromTitle by @sonic2kk 
 - Fix systems list duplicating in Help URL button's tooltip each time the Main Menu gets reloaded by @sonic2kk
 - Fix Steam Collection matcher only matching first word in collection name by @sonic2kk
 - Fix invalid identifier logging error for some native Linux games by @sonic2kk
 - Various Steam Deck fixes by @sonic2kk:
-  - Don't attempt to update SteamTinkerLaunch on Steam run - If you were using SteamTinkerLaunch-git, this should fix potential lag and won't spam the notifier.
+  - Don't attempt to update SteamTinkerLaunch on Steam run
   - Various fixes to improve and reduce notifier spam and process spam
   - On Steam Deck, fix some UI elements being covered by the scrollbar
-  - Attempt to fix broken git repository by re-cloning the repository - This should fix some issues with automatic SteamTinkerLaunch updates on Steam Deck
   - Fix Yad path not being set in `global.conf` if the SteamTinkerLaunch config folder was cleared but SteamTinkerLaunch was not uninstalled
 - Attempt to redownload game header if the existing one is zero bytes by @sonic2kk - Fixes missing headers when game is ran offline (most noticeable on Steam Deck)
 - Handle Proton Experimental version mismatch by @sonic2kk
