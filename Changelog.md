@@ -14,6 +14,8 @@ Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Q
 - Ability to disable adding SteamTinkerLaunch to your PATH if you want (advanced mode only)
 - Fix incorrect game count in SteamTinkerLaunch remove dialog
 
+Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatically update. This is because the installation process does not fetch the `.git` folder needed to auto-update. In future, when Steam Deck support is more mature and auto-updating is a toggle, this will be revised and SteamTinkerLaunch will automatically update. For now, though, it will not unless you install from source on Steam Deck. 
+
 ### Features
 - Update issue templates by @sonic2kk
 - Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
