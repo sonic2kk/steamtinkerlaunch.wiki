@@ -52,7 +52,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - **Quality of life**
     - Improve language file loading process. The language file argument is prioritized early in the SteamTinkerLaunch execution
     - Search the current script directory for a language file if one is not found anywhere else
-    - Add a `-q` option for a "Quiet" mode, which will disable the notifier on that run  
+    - Add a `-q` option for a "Quiet" mode, which will disable the notifier during SteamTinkerLaunch installation.
   - Code was improved and cleaned up in various places relating to the Steam Deck installation process
 - Various UI improvements by @sonic2kk
   - Make various user interface elements bold
