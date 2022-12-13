@@ -32,7 +32,9 @@ SteamTinkerLaunch should work fine in both Game Mode and Desktop Mode.
 
 ## Technical Notes
 ### Setup
-The installation process of SteamTinkerLaunch on Steam Deck is a little different from a regular Linux desktop. The Steam Deck's root filesystem is read-only, which means any extra programs installed here will be wiped. This means it is not recommended to install SteamTinkerLaunch and its dependencies into the root filesystem. On Steam Deck, SteamTinkerLaunch will install itself and any extra dependencies missing from SteamOS locally to your home folder at `/home/deck/stl`. As Steam Deck support is currently in early stages, each time SteamTinkerLaunch is run on Steam Deck it will automatically update to the latest git release of Steam Deck, meaning you will automatically get any fixes to your Steam Deck - Provided you have an Internet connection!
+The installation process of SteamTinkerLaunch on Steam Deck is a little different from a regular Linux desktop. The Steam Deck's root filesystem is read-only, which means any extra programs installed here will be wiped. This means it is not recommended to install SteamTinkerLaunch and its dependencies into the root filesystem. On Steam Deck, SteamTinkerLaunch will install itself and any extra dependencies missing from SteamOS locally to your home folder at `/home/deck/stl`.
+
+If you have installed SteamTinkerLaunch **manually**, as Steam Deck support is currently in early stages, each time SteamTinkerLaunch is run on Steam Deck it will automatically update to the latest git release of Steam Deck, meaning you will automatically get any fixes to your Steam Deck - Provided you have an Internet connection! If you installed via ProtonUp-Qt, SteamTinkerLaunch **will not** automatically update on Steam Deck. 
 
 SteamTinkerLaunch knows when it is running on Steam Deck by testng `[ -f "/etc/os-release" ] && grep -q "steamdeck" "/etc/os-release"`, and will log that it is running on Steam Deck in its `steamtinkerlaunch.log` file. It also knows when it is running in Game Mode, by checking whether GameScope is running when launched, and making some Game Mode-specific tweaks.  
 
