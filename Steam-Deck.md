@@ -44,7 +44,7 @@ Fortunately, many of the [hard dependencies](https://github.com/frostworx/steamt
 Currently, the extra dependencies downloaded by SteamTinkerLaunch are:
 - `yad` v10.90 ([link](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage))
 - `cabextract` v1.9.1-2 (Arch archives)
-- `innoextract` v1.9-5 (Arch archives)
+- `innoextract` v1.9-7 (Arch archives)
 
 You can also manually download these dependencies and place them in `/home/deck/stl/deps`, and SteamTinkerLaunch will use them instead of fetching the dependencies online.
 
