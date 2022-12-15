@@ -20,6 +20,8 @@ To help mitigate this and make a seamless installation process, SteamTinkerLaunc
 
 If there are other mods for Hedge Mod Manager games that require specific Winetricks to work, please open an issue with some details and it may be added if it does not conflict with any other mods!
 
+Please note that before you can mod your games, you will have to **ensure that you game has been launched at least once** after installing or moving it. If you move a game to a new drive or have freshly installed it onto a new drive/device, you will need to ensure you have launched it at least once before you can start modding. This ensures that Steam generates the Wine prefix correctly.
+
 ## Supported Games
 A list of supported games can be found in the [`hmmgames.txt`](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/misc/hmmgames.txt) file on the repository. It lists the support game's name, it's Steam AppID and its architecture (32/64bit).
 
