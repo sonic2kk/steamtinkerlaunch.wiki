@@ -64,6 +64,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - On Steam Deck, make scrollbar slightly thinner
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
   - Rename "Cancel" button to "Skip" on Wait Requester
+  - Add program version to Wait Requester heading
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk - This is commonly used for mods
 - Various command line usage improvements by @sonic2kk
   - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
