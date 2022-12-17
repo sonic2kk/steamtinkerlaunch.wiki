@@ -17,6 +17,8 @@ This can be configured via two different ways, by selecting either [single-proto
 When enabling either of the options **steamtinkerlaunch** doesn't migrate any game configuration _(yet?)_ from the current [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) to the new one,
 so the user has to take care for migrating any configs.
 
+**Note**: If a symlink exists for the prefix already that was not created by STL (for example on Steam Deck), there may be Unforeseen Consequences!
+
 # single-proton
 When using this option the custom [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) directory is stored in the `compatdata/steamtinkerlaunch` subdirectory
 as  as [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)-[Proton Version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions) *(f.e. 31337-proton-6.3-4)*
