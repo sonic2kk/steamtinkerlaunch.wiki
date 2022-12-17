@@ -125,6 +125,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Fix `vortex list-online` command returning duplicate entries
   - Fixes and improvements to `vortex list-supported` command
 - Clean up empty appinfo bin files by @sonic2kk
+- Fix removing user-created prefix symlinks by @sonic2kk
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
