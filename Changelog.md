@@ -100,6 +100,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Automatic link handling for GameBanana's 1-Click Mod Install button for all supported Hedge Mod Manager titles
     - **NOTE**: This may not work fully on Steam Deck, but manually copying the URL from GameBanana 1-click button and pasting it into the command `xdg-open <your url goes here>` should allow for one-click installation
   - Automatic `.desktop` file creation for launching Hedge Mod Manager from your Desktop Environment's Application Menu
+  - Various command-line options added as well, see them all with `steamtinkerlaunch help`
 - Add option to keep SteamTinkerLaunch open once a game is closed 
 - Minor Readme updates
 - Updated Chinese translation by @ling0412
