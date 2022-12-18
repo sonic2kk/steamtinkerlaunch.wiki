@@ -81,7 +81,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Add option to use the custom executable's directory as the working directory - This allows tools like [Committee of Zero's STEINS;GATE Steam Patch](https://github.com/CommitteeOfZero/sghd-patch) to run
   - Add option to use a custom working directory to run an executable  
 - Various MO2 improvements by @sonic2kk and @frostworx
-  - Major overhaul of ModOrganizer 2 implementation by @frostworx
+  - Major overhaul of ModOrganizer 2 implementation by @frostworx ([#674](https://github.com/sonic2kk/steamtinkerlaunch/pull/674))
   - Add 'Valheim' to MO2 games list
   - Make output of `mo2 list-installed` prettier
   - Make output of `mo2 list-supported` prettier
