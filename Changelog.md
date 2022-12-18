@@ -75,7 +75,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Make output of `getcompatdata` command prettier by @sonic2kk - Now outputs in the format `Game (AppID) -> /path/to/prefix`
   - Using `-h` flag now shows the help screen
   - Using `--version` or `-v` now shows the SteamTinkerLaunch version 
-- Various One-Time Run Improvements by @sonic2kk
+- Various One-Time Run Improvements by @sonic2kk - Note that on Flatpak, permissions may have to be granted for STL Flatpak to access some directories
   - Add button for one-time run of Winecfg
   - Add button for one-time run of Winetricks
   - Add option to use the custom executable's directory as the working directory - This allows tools like [Committee of Zero's STEINS;GATE Steam Patch](https://github.com/CommitteeOfZero/sghd-patch) to run
