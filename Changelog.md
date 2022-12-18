@@ -74,7 +74,11 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Using `-h` flag now shows the help screen
   - Using `--version` or `-v` now shows the SteamTinkerLaunch version 
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
-- Add buttons for one-time run of Winecfg and Winetricks to One Time Run menu by @sonic2kk
+- Various One-Time Run Improvements by @sonic2kk
+  - Add button for one-time run of Winecfg
+  - Add button for one-time run of Winetricks
+  - Add option to use the custom executable's directory as the working directory - This allows tools like [Committee of Zero's STEINS;GATE Steam Patch](https://github.com/CommitteeOfZero/sghd-patch) to run
+  - Add option to use a custom working directory to run an executable  
 - Various MO2 improvements by @sonic2kk and @frostworx
   - Major overhaul of ModOrganizer 2 implementation by @frostworx
   - Add 'Valheim' to MO2 games list
