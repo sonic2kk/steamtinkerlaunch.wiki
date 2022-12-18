@@ -21,6 +21,8 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
 - Search on NAME as well as GAMENAME for getTitleFromId by @sonic2kk
 - Add uninstall to Makefile by @sonic2kk
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
+- Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
+- Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk - This is commonly used for mods
 - Improvements to ReShade support all by @zany130
   - Added Per-Game ReShade Override versions - You can now set a custom version of ReShade to use with a specific game
   - Added option to automatically bump the global version of ReShade by @zany130
@@ -35,7 +37,6 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Clean up dependency files after successful Steam Deck install
   - Use `xdg-open` for Wiki Page F1 shortcut and Wiki button
   - Bump `innoextract` version to `1.9-7` for SteamOS 3.4 support
-- Add "Open Issue" option to Tray Icon menu and as a command line option by @sonic2kk
 - Major overhaul to Steam Deck installation experience ([#629](https://github.com/sonic2kk/steamtinkerlaunch/pull/629)) by @sonic2kk:
   - **Visual Feedback**
     - Add notifiers during Steam Deck installation process
@@ -65,15 +66,15 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Add Steam Deck Compatibility rating to Main Menu and Wait Requester
   - Rename "Cancel" button to "Skip" on Wait Requester
   - Add program version to Wait Requester heading
-- Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk - This is commonly used for mods
+  - Add "Open Issue" option to Tray Icon menu
 - Various command line usage improvements by @sonic2kk
   - Add command line function `steamtinkerlaunch steamdeckcompat <appid>` to get a game's Steam Deck compatibility rating by @sonic2kk - This will also work offline if it's been fetched before  
     - If you've launched a game with SteamTinkerLaunch before, can search for its AppID by name with `steamtinkerlaunch getid "<gamename>"`
+  - Add command line function `openissue` to compliment the Tray Icon option
   - Make output of `getgamedir` command prettier and more flexible by using the AppManifest by @sonic2kk - Now outputs in the format `Game (AppId) -> /path/to/game`
   - Make output of `getcompatdata` command prettier by @sonic2kk - Now outputs in the format `Game (AppID) -> /path/to/prefix`
   - Using `-h` flag now shows the help screen
   - Using `--version` or `-v` now shows the SteamTinkerLaunch version 
-- Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Various One-Time Run Improvements by @sonic2kk
   - Add button for one-time run of Winecfg
   - Add button for one-time run of Winetricks
