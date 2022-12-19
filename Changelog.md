@@ -23,6 +23,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
 - Write out GAMEID to meta file for native Linux games by @sonic2kk
 - Update the user-installed language file for the selected language to keep them up-to-date by @sonic2kk
 - Add `dinput8=n,b` to the list of preset DLL override options by @sonic2kk - This is commonly used for mods
+- Add `xaudio2_7=n,b` to the list of preset DLL override options by @sonic2kk
 - Improvements to ReShade support all by @zany130
   - Added Per-Game ReShade Override versions - You can now set a custom version of ReShade to use with a specific game
   - Added option to automatically bump the global version of ReShade by @zany130
