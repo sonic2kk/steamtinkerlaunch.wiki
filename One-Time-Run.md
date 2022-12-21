@@ -1,6 +1,6 @@
-# [One Time Run](https://github.com/frostworx/steamtinkerlaunch/wiki/One-Time-Run)
+# [One Time Run](https://github.com/sonic2kk/steamtinkerlaunch/wiki/One-Time-Run)
 ## Overview
-Using the One-Time-Run [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) it is possible to select and run a custom executable inside the current game's [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix) with a selected version of Proton. There may be a few advantage to running a custom command specifically in the current game's prefix but usually this is not strictly necessary, One-Time Run just provides an easy interface to run an executable once with a pre-defined prefix and Proton version.
+Using the One-Time-Run [Extra Button](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Main-Menu) it is possible to select and run a custom executable inside the current game's [Wineprefix](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Wineprefix) with a selected version of Proton. There may be a few advantage to running a custom command specifically in the current game's prefix but usually this is not strictly necessary, One-Time Run just provides an easy interface to run an executable once with a pre-defined prefix and Proton version.
 
 A good use-case for One-Time Run would be game patch installers such as [Resident Evil 4 HD](https://www.re4hd.com/) or the [Committee of Zero STEINS;GATE patch](https://github.com/CommitteeOfZero/sghd-patch).
 
@@ -8,7 +8,7 @@ At present, One-Time Run only supports running executables through Proton/Wine. 
 
 ![One-Time Run Example](https://user-images.githubusercontent.com/7917345/209016906-a89c7ba5-4b67-454a-a7e6-7e9a69dc10d2.png)
 
-Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program) option and the [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
+Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) option and the [Custom User Start/Stop scripts](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
 
 ## Features
 ### Menu Options
