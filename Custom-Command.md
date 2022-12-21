@@ -1,4 +1,4 @@
-# [Custom Program](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Command)
+# [Custom Command](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Command)
 *(in [Game Menu](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 
 ## Overview
