@@ -29,6 +29,13 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
 
 ## MO2
+### Glitchy UI
+If MO2 has some UI glitches and dark spots when you interact with certain parts of the UI, this is more than likely a result of using a custom Wine theme. Most Wine flavours except Proton will use a custom Wine theme such as "Flat" or "Light", and some .NET tools have issues with these themes.
+
+The solution to this problem is to **disable the Wine theme** for that Proton version using Winecfg, which you can do from SteamTinkerLaunch or do manually using Winecfg for that Wineprefix and Wine version. You can also select a custom theme for ModOrganizer 2 in the its settings and this will also fix the glitching.
+
+At the time of writing, vanilla Proton builds from Valve do not have any custom Wine theme and thus do not have the glitching issue.  
+
 ### Mod-Manager-Specific files
 Several mods for various older Bethesda games such as *Oblivion* or *Fallout: New Vegas* may have mod-manager-specific installer files (such as **FOMOD** or **OMOD**) or archives (such as **`.7z`** files) designed to be used with a specific mod manager (such as **OBMM**, **Wyre Bash** or **FOMM**). While these mod managers can be launched and used from MO2 on Windows and Linux, MO2 can install them too, but on Linux there is an extra step required that is not normally required on Windows.
 
