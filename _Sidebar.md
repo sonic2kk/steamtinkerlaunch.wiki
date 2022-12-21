@@ -22,7 +22,7 @@
   - [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
   - [Steam Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak)
 - Tweaks
-  - [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program)
+  - [Custom Command](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program)
   - [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
   - [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade)
   - [Command Line Arguments](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Command-Line-Arguments)
