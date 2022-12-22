@@ -104,6 +104,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Various command-line options added as well, see them all with `steamtinkerlaunch help`
 - Add option to keep SteamTinkerLaunch open once a game is closed 
 - Minor Readme updates
+- General wiki improvements
 - Updated Chinese translation by @ling0412
 - Various minor changes and additions to logging
 
@@ -133,6 +134,7 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
   - Fixes and improvements to `vortex list-supported` command
 - Clean up empty appinfo bin files by @sonic2kk
 - Fix removing user-created prefix symlinks by @sonic2kk
+- Fix ReShade installing into custom command by default by @sonic2kk - Now ReShade will only install into a custom command if a specific option for it is enabled, or if ReShade is enabled and "Only custom command" is enabled
 
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
