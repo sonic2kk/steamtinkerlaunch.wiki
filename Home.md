@@ -60,7 +60,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 ### [Misc](https://github.com/frostworx/steamtinkerlaunch/wiki/Misc)
   *(all configuration options which can't be put into a generic category usually can be found here)*
 
-* [Custom Program](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Program): launch custom programs before or instead of the game itself *(also windows exes)*
+* [Custom Command](https://github.com/frostworx/steamtinkerlaunch/wiki/Custom-Command): launch custom programs before or instead of the game itself *(also windows exes)*
 * [Custom User Start/Stop scripts](https://github.com/frostworx/steamtinkerlaunch/wiki/Start-Stop-Scripts): optional start custom scripts when game starts/ends
 * [Game Screen Resolution](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Screen-Resolution)
 * [CrashGuess](https://github.com/frostworx/steamtinkerlaunch/wiki/Crash-Guess): configure crash guess seconds
