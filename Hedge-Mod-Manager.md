@@ -40,7 +40,11 @@ On Steam Deck, HMM should work out-of-the-box with no extra configuration needed
 
 If you run into this issue, you can grab a **64bit `mscoree.dll`** file from here:  https://www.dll-files.com/mscoree.dll.html
 
-This file has to be manually added as the license for this DLL may not allow for automatic fetching and downloading. To be on the safe side, users have to manually grab the DLL.  
+This file has to be manually added as the license for this DLL may not allow for automatic fetching and downloading. To be on the safe side, users have to manually grab the DLL.
+
+If 64bit games continue to fail to boot with the modloader, you may need to start with a clean prefix for that game and install dotnet48 using Proton 5.0. You can do this by downloading Proton 5.0 from Steam (from Desktop Mode on Steam Deck) and then selecting Proton 5.0 as your Hedge Mod Manager Proton version from SteamTinkerLaunch. Then you can run Hedge Mod Manager.
+
+Alternatively, there is a guide on how to do this using [Protontricks](https://github.com/thesupersonic16/HedgeModManager/issues/219#issuecomment-1363093591) on Steam Deck.
 
 ## Installation
 To install Hedge Mod Manager with SteamTinkerLaunch, ensure you are using SteamTinkerLaunch `v11.12.20221112-5` or later. Then from the command line, run `steamtinkerlaunch hmm start`. This will automatically download, install and configure the latest stable Hedge Mod Manager and any currently installed games that require Winetricks. Once installed, Hedge Mod Manager will open up and you will be ready to mod your games. However, it is still completely fine to have SteamTinkerLaunch enabled as a compatibility tool for your modded Hedge Mod Manager games. 
