@@ -1,20 +1,9 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in latest master
-**Note**: On October 20th 2022, SteamTinkerLaunch's creator @frostworx stepped down as maintainer, and @sonic2kk has taken over as project lead.
+## Changes in "12.0 - Still Alive"
+A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
 
-As this happened between releases, changelog items will remain credited to @sonic2kk, and those without credits belong to Frostworx.
-
-One of the focuses of this release was on improving Steam Deck support and offline usage support to go along with that. Given the size of SteamTinkerLaunch there are probably various areas where this could still be improved or further implemented, but this release adds improved support for using SteamTinkerLaunch offline.
-
-### ProtonUp-Qt Support
-Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Qt. These issues should be fixed in **ProtonUp-Qt v2.7.5** and above ([#125](https://github.com/DavidoTek/ProtonUp-Qt/pull/125)), thanks to a collaborative effort between @sonic2kk and ProtonUp-Qt maintainer @DavidoTek. Here is a brief overview of the changes:
-- Fixed some Flatpak installation bugs
-- Ability to replace (and also remove) existing SteamTinkerLaunch installations external to ProtonUp-Qt 
-- Ability to disable adding SteamTinkerLaunch to your PATH if you want (advanced mode only)
-- Fix incorrect game count in SteamTinkerLaunch remove dialog
-
-Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatically update. This is because the installation process does not fetch the `.git` folder needed to auto-update. In future, when Steam Deck support is more mature and auto-updating is a toggle, this will be revised and SteamTinkerLaunch will automatically update. For now, though, it will not unless you install from source on Steam Deck. 
+**Note for Steam Deck users**: This release updates the Steam Deck `innoextract` dependency version to `1.9-7`. This dependency is used to install ModOrganizer 2, and this version is **only** supported on SteamOS 3.4 and above. You'll want to update SteamTinkerLaunch before installing ModOrganizer 2 on SteamOS 3.4. If you already have ModOrganizer 2 installed, you shouldn't be impacted by this change.
 
 ### Features
 - Update issue templates by @sonic2kk
@@ -139,6 +128,16 @@ Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatical
 ### Removed
 - **Removed CheatEngine and GameConqueror support** by @sonic2kk.
   - Having these tools has the possibility of flagging SteamTinkerLaunch as a cheating program by various anti-cheat programs, which could result in players getting banned. No such case has been reported as of yet. See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) for explanation and discussion around the feature removal. If you really want these programs back, you can add them as [custom programs](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) on a per-game basis.
+
+## Upstream Improvements
+### ProtonUp-Qt Support
+Several users reported issues with installing SteamTinkerLaunch using ProtonUp-Qt. These issues should be fixed in **ProtonUp-Qt v2.7.5** and above ([#125](https://github.com/DavidoTek/ProtonUp-Qt/pull/125)), thanks to a collaborative effort between @sonic2kk and ProtonUp-Qt maintainer @DavidoTek. Here is a brief overview of the changes:
+- Fixed some Flatpak installation bugs
+- Ability to replace (and also remove) existing SteamTinkerLaunch installations external to ProtonUp-Qt 
+- Ability to disable adding SteamTinkerLaunch to your PATH if you want (advanced mode only)
+- Fix incorrect game count in SteamTinkerLaunch remove dialog
+
+Note that when installed via ProtonUp-Qt, SteamTinkerLaunch will not automatically update including on Steam Deck. You can install SteamTinkerLaunch from source if you want automatic updates.
 
 ## Changes in "11.11 - !Elfeins"
 - polish translation update by @Faalagorn
