@@ -28,6 +28,9 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 
 And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
 
+### xEdit (including FO4Edit, TES5Edit, etc)
+This program should work out of the box when added and launched via Vortex Mod Manager or ModOrganizer 2. See [#700](https://github.com/sonic2kk/steamtinkerlaunch/issues/700) for discussion.
+
 ## MO2
 ### Glitchy UI
 If MO2 has some UI glitches and dark spots when you interact with certain parts of the UI, this is more than likely a result of using a custom Wine theme. Most Wine flavours except Proton will use a custom Wine theme such as "Flat" or "Light", and some .NET tools have issues with these themes.
