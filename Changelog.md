@@ -1,5 +1,10 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in latest master
+
+- HedgeModManager: (Experimental) Add 7zip dependency installation
+- Minor Readme updates
+
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
 
