@@ -97,5 +97,10 @@ You may get errors when trying to use "The Binding of Isaac: Rebirth" with mods/
 
 Now when you try to mod The Binding of Isaac again, it should work. This seems to be a general problem with modding this game that is not exclusive to Linux.
 
+### Portable MO2 Instances on Steam Deck microSD Card
+If you want to use MO2 instances between Steam Decks by using a microSD card, a user has helpfully [outlined the steps](https://github.com/sonic2kk/steamtinkerlaunch/issues/692#issuecomment-1356509825) they took to achieve this. Refer to the linked issue for background and information on this.
+
+Note that this is particularly advanced usage and may not be something that appeals to all users, however it is documented for users that may wish to do this. 
+
 ## Vortex
 Nothing here yet, but there have been reported Vortex workarounds. Awaiting users to step up and document what they did to fix their issues and either add it themselves here, or request its inclusion here :-)
