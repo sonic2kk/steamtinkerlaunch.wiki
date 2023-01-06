@@ -21,6 +21,8 @@ SteamTinkerLaunch support for Steam Deck is still in early stages. User testing 
 ## Installation
 See the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-deck) for detailed installation instructions. You can also install SteamTinkerLaunch via [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) v2.7.3 or higher.
 
+In some rare instances, some networks may prevent SteamTinkerLaunch from correctly downloading Yad (see [#707](https://github.com/sonic2kk/steamtinkerlaunch/issues/707)). In such an instance, you may need to manually download the Yad AppImage from [the SteamTinkerLaunch-Tweaks releases page](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage), and save it to `~/stl/deps/usr/bin` (you are also free to provide your own AppImage if you'd like). Once downloaded, you'll want to create a symlink in that folder to the Yad AppImage file and name that symlink `yad`. You can do this from the command line **or** from the Dolphin file manager by dragging the downloaded AppImage to an empty part of the same folder it is downloaded in and choosing the "Link Here" option.
+
 **Note**: You may see SteamTinkerLaunch Flatpak available for download on KDE Discover. This release is **only for [Steam Flatpak](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Flatpak)**, which the Steam Deck does **not** use. Do not report issues with using SteamTinkerLaunch Flatpak on Steam Deck unless you are for some reason explicitly using Steam Flatpak on Steam Deck.
 
 ## Usage
