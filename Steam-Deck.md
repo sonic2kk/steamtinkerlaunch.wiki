@@ -30,7 +30,7 @@ SteamTinkerLaunch will automatically add itself as a [Steam Compatibility Tool](
 
 [General SteamTinkerLaunch usage](https://github.com/frostworx/steamtinkerlaunch#general-usage) still applies on Steam Deck, meaning you should still use the [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) for Proton games, and use the [Steam Launch Option](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Launch-Option) **only** for Native Linux games. Note that for the launch option, you may have to specify the full path to SteamTinkerLaunch as `/home/deck/stl/prefix/steamtinkerlaunch`.
 
-SteamTinkerLaunch should work fine in both Game Mode and Desktop Mode.
+SteamTinkerLaunch should work fine in both Game Mode and Desktop Mode, with the exception of native games in Game Mode. There is a known issue with SteamTinkerLaunch and native Linux games in Steam Deck Game Mode with no known workarounds or fixes yet, but it is being tracked at [#630](https://github.com/sonic2kk/steamtinkerlaunch/issues/630).
 
 ## Technical Notes
 ### Setup
