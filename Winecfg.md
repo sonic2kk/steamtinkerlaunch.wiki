@@ -8,4 +8,4 @@
 
 You can enable Winetricks to run before your game launches by checking the "Winecfg" checkbox under Wine settings in the [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu).
 
-You can also edit the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))* and set `RUN_WINECFG` to `1`.
+You can also edit the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config) and set `RUN_WINECFG` to `1`.
