@@ -37,3 +37,15 @@ See also the [ModOrganizer 2](https://github.com/sonic2kk/steamtinkerlaunch/wiki
 Previously SteamTinkerLaunch had support for these two tools, but they were removed due to fear that they could cause invasive client-side anti-cheat software like EasyAntiCheat to ban users. This could also potentially lead to SteamTinkerLaunch as a whole being flagged as a cheating program, and having SteamTinkerLaunch installed could risk a ban. As a result, integration with these tools were removed.
 
 Concerns were also raised with the [Cheat Engine license](https://github.com/sonic2kk/steamtinkerlaunch/issues/618#issuecomment-1268821161) not allowing the automatic download and installation, as well as the [practices of Cheat Engine](https://github.com/sonic2kk/steamtinkerlaunch/issues/618#issuecomment-1267459930). See [#618](https://github.com/sonic2kk/steamtinkerlaunch/issues/618) more information on the discussion and ultimately final decision to remove these tools.
+
+## Hedge Mod Manager won't start / 64bit Mod Loaders crash my games!
+Hedge Mod Manager and the 64bit game modloaders depend on .NET 4.8, which is installed using Winetricks. On some systems and in particular on Steam Deck, this installation may fail due to a Wine incompatibility. The failure is inconsistent and does not affect very many users, but it has been reported many, many times over.
+
+The main steps to fix this issue are:
+1. Ensure Winetricks is up-to-date, running version `20220411-next` or newer.
+2. Select Proton 5.0 from the SteamTinkerLaunch Global Menu to install HedgeModManager, then switch back to a newer version of Proton once installation has completed.
+3. If you install a new game with Hedge Mod Manager support, use Proton 5.0 to launch HMM so that Winetricks will install `dotnet48` using this version of Proton for the new game.
+
+More details can be found on the SteamTinkerLaunch [Hedge Mod Manager wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager). As this issue has been reported many times it is encouraged to do some research and testing beforehand to ensure the issue you are experiencing is not related to this .NET issue.
+
+This problem is unfortunate and can only be properly resolved by a fix upstream in Wine. Once the `dotnet48` winetrick can be more reliably installed with Proton, this should become a non-issue.
