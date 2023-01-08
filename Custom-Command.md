@@ -10,6 +10,7 @@ When enabled you can start custom programs easily with the following per-game co
 - `CUSTOMCMD_ARGS`: start `CUSTOMCMD` command with those args
 - `ONLY_CUSTOMCMD`: set to 1 to only start `CUSTOMCMD` and not the game command itself
 - `FORK_CUSTOMCMD`: set to 1 to fork the custom `CUSTOMCMD` into the background and continue with starting `%command%`
+- `CUSTOMCMDFORCEWIN`: set to 1 to force the program to run with Wine/Proton and ignore SteamTinkerLaunch's platform detection
 - `INJECT_CUSTOMCMD`: set to 1 start the custom `CUSTOMCMD` after the game exe has started *(optionally starting another `INJECTWAIT` seconds)*
 
 `INJECT_CUSTOMCMD` overrides both `ONLY_CUSTOMCMD` and `FORK_CUSTOMCMD`.
