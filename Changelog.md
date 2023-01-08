@@ -7,6 +7,7 @@
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
 - Various Steam Deck support tweaks
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
+- Add option to force Proton with custom commands even if SteamTinkerLaunch does not it as a compatible Windows executable
 - Minor Readme updates
 
 ## Changes in "12.0 - Still Alive"
