@@ -19,7 +19,6 @@ where some collection files are already preconfigured *(list might not always be
 
 - **Backup** the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) files are automatically stored in the [Backup](https://github.com/frostworx/steamtinkerlaunch/wiki/Backup-Support)
 - **BlockInternet** game is started with access to the internet blocked [Block Internet](https://github.com/frostworx/steamtinkerlaunch/wiki/Block Internet)
-- **CheatEngine** [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine) is automatically started with the game.
 - **Conty** [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty) container is used to start a 32bit game
 - **DLSS** [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS) enable all required options required for DLSS
 - **DelCompat** [delete compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata-Delete) before game launch
@@ -28,7 +27,6 @@ where some collection files are already preconfigured *(list might not always be
 - **FSR** the game is started with enabled FidelityFX SuperResolution ([FSR]([Wine FSR](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-FSR))) support
 - **FWS** the game is started automatically with [FlawlessWidescreen](https://github.com/frostworx/steamtinkerlaunch/wiki/FlawlessWidescreen) support
 - **GDB** game is started automatically with the debugger [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support)
-- **GameConqueror** [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror) is automatically started with the game.
 - **Geo11** the game is automatically started using [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11) 
 - **Geo11-VR** the game is automatically started in [Side by Side VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Side-by-Side-VR) using [Geo11](https://github.com/frostworx/steamtinkerlaunch/wiki/Geo11) 
 - **Luxtorpeda** game is started automatically with linux native binary provided by [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda)
