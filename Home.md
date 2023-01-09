@@ -142,10 +142,8 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
   *(all external 3rd party programs which can be enabled for game launch can be found here, including their corresponding options)*
 
 * [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron): support via `DOSBox` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
-* [Cheat Engine](https://github.com/frostworx/steamtinkerlaunch/wiki/Cheat-Engine): automatic CheatEngine download, install, autostart per game and autostop on game exit *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [Conty](https://github.com/frostworx/steamtinkerlaunch/wiki/Conty): automatically start 32bit Games using the container Conty *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [Discord IPC Bridge (WDIB)](https://github.com/frostworx/steamtinkerlaunch/wiki/Discord-IPC-Bridge-(WDIB)): enables a game to send its own Rich Presence data to a Linux Discord client.
-* [GameConqueror](https://github.com/frostworx/steamtinkerlaunch/wiki/GameConqueror): automatically open gameconqueror (scanmem gui) with the game exe on game launch *(also via [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections))*
 * [GameMode](https://github.com/frostworx/steamtinkerlaunch/wiki/GameMode): start/stop gamemode per game
 * [GameScope](https://github.com/frostworx/steamtinkerlaunch/wiki/GameScope): start/stop gamescope per game
 * [Gdb](https://github.com/frostworx/steamtinkerlaunch/wiki/Gdb-Support): start a game directly with the gdb debugger
