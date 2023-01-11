@@ -102,6 +102,19 @@ You may encounter some issues when using ModOrganizer 2. Below are some common i
 
 If you encounter an issue with modding a specific game or using a specific mod, check the [Modding wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding) to see if there is a documented fix or workaround. If not, and you are able to fix the game yourself, please [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues) describing the fix in as much detail as possible, so that we can add it to the wiki and help other users!
 
+### Re-Creating Prefix and Preserving Mods
+There can be instances where the ModOrganizer 2 prefix gets borked, and by default mods are stored to this prefix. A tell-tale sign of a borked prefix is the error `wine: could not load kernel32.dll, status c0000135`. Fortunately, the solution is very straightforward.
+1. Change your ModOrganizer 2 version in the Global Menu to a version that you know will work - A commonly reported broken version is **`GE-Proton7-43`**, so a version newer or older than this may be best
+2. Go to `~/.config/steamtinkerlaunch/mo2`, this is where the ModOrganizer 2 prefix is created - Note that this path may be different on Flatpak
+3. Rename the existing prefix so that a new prefix can be generated
+4. From the command line, run `steamtinkerlaunch mo2 start`. Alternatively, using the Extra Button on the Main Menu should work as well.
+5. ModOrganizer 2 should open, follow the steps and select an empty instance and then close MO2
+6. At `~/.config/steamtinkerlaunch/mo2` you should now have a fresh `compatdata` folder.
+7. Open two file explorer windows at `~/.config/steamtinkerlaunch/mo2`, and in each of your `compatdata` folders (the fresh one and the one that was renamed), navigate to `pfx/drive_c/users/steamuser/AppData/Local`
+8. In the fresh prefix, remove the `ModOrganizer` folder - This is the folder that holds MO2 instance data including mods.
+9. From the old prefix, copy/move the `ModOrganizer` folder - This will import your mods and your previous profiles
+10. (Optional) Import configuration from your previous MO2 install by copying the configuration files from the old prefix to the new prefix. The MO2 installation in the prefix is located at `pfx/drive_c/Modding/MO2`. Refer to the MO2 documentation for which files you need to copy over and where to find them.
+
 ### MO2 Won't Start
 For troubleshooting/reporting a bug you might want to do the following clean test:
 1.  Move/Rename your SteamTinkerLaunch configuration directory (typically `~/.config/steamtinkerlaunch`). Doing this "hides" all your SteamTinkerLaunch configuration files from SteamTinkerLaunch, so it will set itself up again like a fresh install. Doing this is better than deleting the folder because it means you can recover all your configuration information later!
