@@ -26,7 +26,25 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
     - It should automatically prompt you to run the 4GB patcher. This should work fine in Game Mode but it might be a good idea to do an initial launch in Desktop Mode to ensure there are no issues with windowing
     - The re4tweaks mod that comes with RE4HD should work as well. In testing the few options tested seemed to work fine.
 
-And that's basically it. If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
+And that's basically it, stranger! If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
+
+### Committee of Zero STEINS;GATE & STEINS;GATE 0 Steam Patches
+**NOTE**: You may need to have the games installed on the same drive as Steam for the games to boot, irrespective of whether or not you wish to mod them.
+
+It is possible to install the [Committee of Zero](http://sonome.dareno.me/) STEINS;GATE and STEINS;GATE 0 patches using SteamTinkerLaunch, which negates the any need for the command-line work or Winetricks that the official guides call for.
+
+1. Run STEINS;GATE or STEINS;GATE 0 from Steam at least once and then close it.
+2. Download the Committee of Zero patches for either [STEINS;GATE](http://sonome.dareno.me/projects/sghd.html) or [STEINS;GATE 0](http://sonome.dareno.me/projects/sg0-steam.html) (depending on which one you wish to play) and extract it to somewhere that is not the game folder
+3. Run STEINS;GATE or STEINS;GATE 0 with SteamTinkerLaunch and go to the Main Menu
+4. Open the One-Time Run menu and select the Committee of Zero patch's executable file from the folder you extracted (e.g., for STEINS;GATE 0 this is called `SG0Patch-Installer.exe`
+    - Tip: You can press Ctrl+L in the GTK file picker dialog to enter a path directly to the executable folder
+5. Enable the "Use Custom Executable Directory as Working Directory" checkbox
+6. Select "Run Command" and wait for the installer to open, then follow the prompts to install the patch regularly
+    - Usually the patcher will find your executable, but if it doesn't, you should be able to manually navigate to it from the patcher
+7. Once the patch is installed, close the installer and launch the game - You can do this **with or without** SteamTinkerLaunch.
+8. You'll know installation of the patch succeeded as a different launcher will be used for the game.
+
+That's all there is to it! For the original STEINS;GATE, you may also wish to install the [Uncompressed FMV Mod](https://nipkownix.github.io/SteinsGate-FMV-Project/), which is fully compatible with Linux. El Psy Kongroo.
 
 ### xEdit (including FO4Edit, TES5Edit, etc)
 This program should work out of the box when added and launched via Vortex Mod Manager or ModOrganizer 2. See [#700](https://github.com/sonic2kk/steamtinkerlaunch/issues/700) for discussion.
