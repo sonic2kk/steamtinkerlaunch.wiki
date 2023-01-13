@@ -40,7 +40,7 @@ It is possible to install the [Committee of Zero](http://sonome.dareno.me/) STEI
     - Tip: You can press Ctrl+L in the GTK file picker dialog to enter a path directly to the executable folder
 5. Enable the "Use Custom Executable Directory as Working Directory" checkbox
 6. Select "Run Command" and wait for the installer to open, then follow the prompts to install the patch regularly
-    - Usually the patcher will find your executable, but if it doesn't, you should be able to manually navigate to it from the patcher
+    - Usually the patcher will find your game files, but if it doesn't, you should be able to manually navigate to it from the patcher
 7. Once the patch is installed, close the installer and launch the game - You can do this **with or without** SteamTinkerLaunch.
 8. You'll know installation of the patch succeeded as a different launcher will be used for the game.
 
