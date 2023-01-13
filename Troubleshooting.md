@@ -14,7 +14,9 @@ To fix your locale, run `env | grep LC_` and examine the output. If any of these
 
 You can follow the steps to configure your locale on your distribution, but you may still want/need to overwrite your locales. You can overwrite your misconfigured locale variables by taking note of the offending variable name(s), opening your shell profile and exporting them to your `$LANG` variable. For example, if your `LC_MEASUREMENT` variable is not set correctly, you can set it in your shell profile with `export LC_MEASUREMENT="$LANG"`. You could also set this to a specific locale, with`export LC_MEASUREMENT="en_US.UTF-8"`, assuming you have this locale set up on your system!
 
-This could be because you've pressed the "Cancel" button several times to skip the wait requester. From the command line and with your game open, you can run `steamtinkerlaunch wr e` to re-enable the Wait Requester for your game. 
+<hr>
+
+This issue could also be caused because you've pressed the "Cancel" button several times to skip the wait requester. From the command line and with your game open, you can run `steamtinkerlaunch wr e` to re-enable the Wait Requester for your game.
 
 ## SteamTinkerLaunch gives warnings about "Locale Not Supported By C Library"
 Same issue as above.
