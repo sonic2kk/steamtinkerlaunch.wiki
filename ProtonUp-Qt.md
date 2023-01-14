@@ -8,7 +8,6 @@ Please report any issues you experience with SteamTinkerLaunch installed via Pro
 ProtonUp-Qt does a lot of the heavy-lifting for you when installing SteamTinkerLaunch, giving you almost all of the features you would get by installing SteamTinkerLaunch from a package manager. Below is an overview of the key installation points.
 
 - Install SteamTinkerLaunch from stable or from Git.
-    - On Steam Deck, the latest Git is always downloaded by SteamTinkerLaunch itself for the latest bug fixes. 
 - Easy updating on desktop by simply downloading the new release - no need to uninstall the old version, it is replaced automatically.
 - Automatically adds SteamTinkerLaunch to your shell path so you can run SteamTinkerLaunch commands right away.
     - Currently supported shells are **Bash**, **Zsh** (including OhMyZsh), **Ksh** and **Fish**.
