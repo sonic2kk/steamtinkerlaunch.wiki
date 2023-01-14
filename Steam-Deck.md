@@ -139,8 +139,7 @@ Most of SteamTinkerLaunch's core functionality should work on Steam Deck. Howeve
 Below is a summary of SteamTinkerLaunch functionality which may be missing out-of-the-box on Steam Deck:
 - [Boxtron](https://github.com/frostworx/steamtinkerlaunch/wiki/Boxtron) (May work if SteamTinkerLaunch is manually pointed to an executable/if added to path)
 - [DLSS](https://github.com/frostworx/steamtinkerlaunch/wiki/DLSS) (Steam Deck runs on AMD hardware which does not support DLSS)
-- [Discord IPC Bridge](https://github.com/frostworx/steamtinkerlaunch/wiki/Discord-IPC-Bridge-(WDIB))
-- [F1 Hotkey](https://github.com/frostworx/steamtinkerlaunch/wiki/F1-Hotkey) (Yad AppImage cannot render web pages)
+- [Discord IPC Bridge](https://github.com/frostworx/steamtinkerlaunch/wiki/Discord-IPC-Bridge-(WDIB)) (Untested with Discord Flatpak(s) on Steam Deck)
 - [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D) (Steam Deck does not support VR)
 - [Flat2VR](https://github.com/frostworx/steamtinkerlaunch/wiki/Flat2VR) (Steam Deck does not support VR)
 - [Luxtorpeda](https://github.com/frostworx/steamtinkerlaunch/wiki/Luxtorpeda) (May work if SteamTinkerLaunch is manually pointed to an executable/if added to path)
@@ -149,7 +148,7 @@ Below is a summary of SteamTinkerLaunch functionality which may be missing out-o
 - [ReplaySorcery](https://github.com/frostworx/steamtinkerlaunch/wiki/ReplaySorcery) (May work if SteamTinkerLaunch is manually pointed to an executable/if added to path)
 - [vkBasalt](https://github.com/frostworx/steamtinkerlaunch/wiki/vkBasalt) (May need testing to confirm)
 - [VR](https://github.com/frostworx/steamtinkerlaunch/wiki/VR) (Steam Deck does not support VR)
-- [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
+- [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine) (System-Wide Wine is not supported on Steam Deck out of the box)
 
 If you encounter issues with a feature on Steam Deck that is not listed here, please [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues). Feel free to [open a pull request](https://github.com/frostworx/steamtinkerlaunch/pulls) if you can add support for these features on Steam Deck.
 
