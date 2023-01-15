@@ -44,6 +44,8 @@ It is possible to install the [Committee of Zero](http://sonome.dareno.me/) STEI
 7. Once the patch is installed, close the installer and launch the game - You can do this **with or without** SteamTinkerLaunch.
 8. You'll know installation of the patch succeeded as a different launcher will be used for the game.
 
+PROTIP: If you have issues with the game crashing or the vanilla launcher warning about missing config files, go to the controller menu and then try launching the game. You may need to connect a controller in this case. This is a game bug that is made slightly more apparent on Linux when switching been PC and Steam Deck, because if the game is played with a controller once then it will expect to find that controller each time.
+
 That's all there is to it! For the original STEINS;GATE, you may also wish to install the [Uncompressed FMV Mod](https://nipkownix.github.io/SteinsGate-FMV-Project/), which is fully compatible with Linux. El Psy Kongroo.
 
 ### xEdit (including FO4Edit, TES5Edit, etc)
