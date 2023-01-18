@@ -2,13 +2,17 @@
 
 ## Changes in latest master
 
+### Features
 - Various tweaks to Hedge Mod Manager support
   - (Experimental) Add 7zip dependency installation
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
+- Add option to force Proton with custom commands even if SteamTinkerLaunch does not it as a compatible Windows executable
+- Add `vcrun2022` to list of Steam First Run packages by @frostworx
+- Minor Readme and documentation updates
+
+### Fixes
 - Various Steam Deck support tweaks
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
-- Add option to force Proton with custom commands even if SteamTinkerLaunch does not it as a compatible Windows executable
-- Minor Readme and documentation updates
 
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
