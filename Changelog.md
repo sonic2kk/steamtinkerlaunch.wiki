@@ -8,6 +8,14 @@
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
 - Add option to force Proton with custom commands even if SteamTinkerLaunch does not it as a compatible Windows executable
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
+- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722))
+  - Refactor GameScope Menu to group interface elements under subheadings
+  - Add several new options
+    - Add HDR options from GameScope git
+    - Add VR options from GameScope git
+    - Add Embedded Mode options
+    - Add Advanced options
+  - **NOTE**: Not all of these options will be available to all users yet, and GameScope may yet see further refinement to these options so we will have to keep up a bit. However this UI refactor will pave the way for an improved GameScope configuration experience in SteamTinkerLaunch. These menu options simply let you configure the flags passed to GameScope, it is up to users to ensure they have their systems set up correctly to use these flags (such as using a driver with HDR support)
 - Minor Readme and documentation updates
 
 ### Fixes
