@@ -16,7 +16,7 @@ Set `USEGAMESCOPE` to 1 to automatically start GameScope when the game starts, e
 
 GameScope can be easily configured *(and enabled)* with the built-in GameScope Gui, which can be found as  [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) in the [Main Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu). **Please note that GameScope options are disabled on Steam Deck Game Mode** as it unnecessary with Game Mode's bundled GameScope. However, GameScope **is** available in Steam Deck Desktop Mode.
 
-![GameScopeGui](https://github.com/frostworx/repo-assets/blob/master/pics/GameScopeGui.jpg)
+![GameScope GUI](https://user-images.githubusercontent.com/7917345/213272734-cab4c1dc-1ca2-47b3-abc3-2a74c015c6f9.png)
 
 ## Features
 GameScope has various useful features:
