@@ -176,6 +176,7 @@ Every category listed here also exists as the **steamtinkerlaunch** internal [Ca
 ### [Modding](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding)
 * [Vortex](https://github.com/frostworx/steamtinkerlaunch/wiki/Vortex) *(automatic download, install, tons of automations and configuration options for the Vortex Mod Manager)*
 * [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) *(automatic download, install, autoconfigure and seamlessly integrate Mod Organizer 2)*
+* [Hedge Mod Manager](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Hedge-Mod-Manager) *(install single global Hedge Mod Manager instance and `dotnet48` for 64bit game mod compatibility - May require Proton 5.0)*
   
 ### [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
    *(multiple wine related options)*
