@@ -6,7 +6,7 @@
 - Various tweaks to Hedge Mod Manager support
   - (Experimental) Add 7zip dependency installation
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
-- Add option to force Proton with custom commands even if SteamTinkerLaunch does not it as a compatible Windows executable
+- Add option to force Proton with custom commands even if SteamTinkerLaunch does not detect it as a compatible Windows executable
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
 - Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722))
   - Refactor GameScope Menu to group interface elements under subheadings
