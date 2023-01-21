@@ -16,7 +16,9 @@
     - Add Embedded Mode options
     - Add Advanced options
   - **NOTE**: Not all of these options will be available to all users yet, and GameScope may yet see further refinement to these options so we will have to keep up a bit. However this UI refactor will pave the way for an improved GameScope configuration experience in SteamTinkerLaunch. These menu options simply let you configure the flags passed to GameScope, it is up to users to ensure they have their systems set up correctly to use these flags (such as using a driver with HDR support)
-- Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
+Several command line usage improvements:
+  - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
+  - Search AppManifest for Game Name as fallback for getTitleFromID 
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox 
 - Minor Readme and documentation updates
 
