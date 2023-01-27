@@ -19,7 +19,8 @@
 - Several command line usage improvements:
   - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
   - Search AppManifest for Game Name as fallback for getTitleFromID 
-- Use File Picker for One-Time Run Custom Working Directory instead of a textbox 
+- Use File Picker for One-Time Run Custom Working Directory instead of a textbox
+- Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
 - Minor Readme and documentation updates
 
 ### Fixes
