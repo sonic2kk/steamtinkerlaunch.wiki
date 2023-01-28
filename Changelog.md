@@ -18,7 +18,9 @@
   - **NOTE**: Not all of these options will be available to all users yet, and GameScope may yet see further refinement to these options so we will have to keep up a bit. However this UI refactor will pave the way for an improved GameScope configuration experience in SteamTinkerLaunch. These menu options simply let you configure the flags passed to GameScope, it is up to users to ensure they have their systems set up correctly to use these flags (such as using a driver with HDR support)
 - Several command line usage improvements:
   - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
-  - Search AppManifest for Game Name as fallback for getTitleFromID 
+  - Search AppManifest for Game Name as fallback for getTitleFromID
+  - Refactor `list` command so that it can now return the name, ID, path, or all three for all owned or installed games - By default it now returns in the format `Game Name (AppID) -> /path/to/game` if no option is specified for which to return ([#728](https://github.com/sonic2kk/steamtinkerlaunch/pull/728))
+  - Add `only` option to `getgamedir` to only return the game path instead of `Game Name (AppID) -> /path/to/game`
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
 - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
 - Minor Readme and documentation updates
@@ -26,6 +28,7 @@
 ### Fixes
 - Various Steam Deck support tweaks
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
+- Fix `getgamedir` not finding installed soundtracks
 
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
