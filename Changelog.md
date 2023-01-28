@@ -28,7 +28,10 @@
 ### Fixes
 - Various Steam Deck support tweaks
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
-- Fix `getgamedir` not finding installed soundtracks
+- Various command line fixes
+  - Fix `getgamedir` not finding installed soundtracks
+  - Fix `getgamedir` sometimes returning path for wrong game
+  - Fix `xargs` error when getting game information from App Manifest if the game name had unmatched quotes
 
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
