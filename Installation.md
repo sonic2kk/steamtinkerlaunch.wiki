@@ -29,6 +29,7 @@ There are a number of ways to install SteamTinkerLaunch. Please remember to rest
     - [Manual](#manual)
   - [Nobara](#nobara)
   - [SparkyLinux](#sparkylinux)
+  - [OpenSUSE](#opensuse)
 - [Uninstall](#uninstall)
   - [Package Manager](#package-manager-1)
   - [ProtonUp-Qt](#protonup-qt-1)
@@ -274,6 +275,11 @@ If you wish to use a more up-to-date version, you may want to uninstall SteamTin
 
 ### SparkyLinux
 SteamTinkerLaunch is available in the repositories for [SparkyLinux](https://sparkylinux.org/steamtinkerlaunch/). You should be able to install it system-wide with `sudo apt install steamtinkerlaunch`. It is also available under the Game section in APTus.
+
+### OpenSUSE
+On OpenSUSE, SteamTinkerLaunch can be installed manually, however Yad will have to be manually built/obtained. All other hard dependencies should be satisfied on this distribution, however.
+
+SteamTinkerLaunch is also available in the form of [various community packages](https://software.opensuse.org/package/steamtinkerlaunch?locale=en) for OpenSUSE. If one of these packages is up-to-date, feel free to use it.
 
 ## Uninstall
 SteamTinkerLaunch is very straightforward to uninstall. The first step is to run `steamtinkerlaunch compat del`, which will remove SteamTinkerLaunch as a compatability tool from Steam.
