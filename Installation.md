@@ -277,9 +277,19 @@ If you wish to use a more up-to-date version, you may want to uninstall SteamTin
 SteamTinkerLaunch is available in the repositories for [SparkyLinux](https://sparkylinux.org/steamtinkerlaunch/). You should be able to install it system-wide with `sudo apt install steamtinkerlaunch`. It is also available under the Game section in APTus.
 
 ### OpenSUSE
-On OpenSUSE, SteamTinkerLaunch can be installed manually, however Yad will have to be manually built/obtained. All other hard dependencies should be satisfied on this distribution, however.
+Most of the hard dependencies should be available on OpenSUSE via the main repos, though they may need to be installed manually. Yad is the main dependency that is missing and requires manual compilation.
 
-SteamTinkerLaunch is also available in the form of [various community packages](https://software.opensuse.org/package/steamtinkerlaunch?locale=en) for OpenSUSE. If one of these packages is up-to-date, feel free to use it.
+User [SolarNyan](https://github.com/SolarNyan) has outlined the steps for installing SteamTinkerLaunch on OpenSUSE in [#726](https://github.com/sonic2kk/steamtinkerlaunch/issues/726#issuecomment-1414558049). The steps are as follows: 
+1. Open YaST
+2. Download all SteamTinkerLaunch hard dependencies except for Yad
+3. Yad has to be compiled from source following its [compilation steps](https://github.com/v1cont/yad#building-git-version):
+  - Before compiling Yad, install `autoconf`, `automake`, `intltool`, and `gtk3` with all of its dev versions (GTK4 might also work, optionally all GTK2/3/4 packages can be obtained)
+  - Once the dependencies are satisfied, open a terminal, navigate to the `yad` folder, and run `su` (this is required as a dependency of Yad will be inaccessible without `su` escalation)
+  - Following this, run `autoreconf -ivf && intltoolize`
+  - Finally, build Yad with `./configure && make && make install`
+4. You can now install SteamTinkerLaunch however you like, either manually or with ProtonUp-Qt.
+
+SteamTinkerLaunch is also available in the form of [various community packages](https://software.opensuse.org/package/steamtinkerlaunch?locale=en) for OpenSUSE. If one of these packages is up-to-date, feel free to use it as well.
 
 ## Uninstall
 SteamTinkerLaunch is very straightforward to uninstall. The first step is to run `steamtinkerlaunch compat del`, which will remove SteamTinkerLaunch as a compatability tool from Steam.
