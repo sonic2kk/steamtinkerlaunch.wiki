@@ -283,10 +283,10 @@ User [SolarNyan](https://github.com/SolarNyan) has outlined the steps for instal
 1. Open YaST
 2. Download all SteamTinkerLaunch hard dependencies except for Yad
 3. Yad has to be compiled from source following its [compilation steps](https://github.com/v1cont/yad#building-git-version):
-  - Before compiling Yad, install `autoconf`, `automake`, `intltool`, and `gtk3` with all of its dev versions (GTK4 might also work, optionally all GTK2/3/4 packages can be obtained)
-  - Once the dependencies are satisfied, open a terminal, navigate to the `yad` folder, and run `su` (this is required as a dependency of Yad will be inaccessible without `su` escalation)
-  - Following this, run `autoreconf -ivf && intltoolize`
-  - Finally, build Yad with `./configure && make && make install`
+    - Before compiling Yad, install `autoconf`, `automake`, `intltool`, and `gtk3` with all of its dev versions (GTK4 might also work, optionally all GTK2/3/4 packages can be obtained)
+    - Once the dependencies are satisfied, open a terminal, navigate to the `yad` folder, and run `su` (this is required as a dependency of Yad will be inaccessible without `su` escalation)
+    - Following this, run `autoreconf -ivf && intltoolize`
+    - Finally, build Yad with `./configure && make && make install`
 4. You can now install SteamTinkerLaunch however you like, either manually or with ProtonUp-Qt.
 
 SteamTinkerLaunch is also available in the form of [various community packages](https://software.opensuse.org/package/steamtinkerlaunch?locale=en) for OpenSUSE. If one of these packages is up-to-date, feel free to use it as well.
