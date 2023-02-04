@@ -28,23 +28,29 @@ Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLau
 
 And that's basically it, stranger! If you find any corrections that need to be made to these steps, leave a comment on [#457](https://github.com/sonic2kk/steamtinkerlaunch/issues/457), preferably with some background on what is incorrect, why it is incorrect, and what can be improved.
 
-### Committee of Zero STEINS;GATE & STEINS;GATE 0 Steam Patches
-**NOTE**: You may need to have the games installed on the same drive as Steam for the games to boot, irrespective of whether or not you wish to mod them.
+### Committee of Zero Patches (STEINS;GATE, CHAOS;HEAD NOAH, etc)
+It is possible to install the [Committee of Zero](http://sonome.dareno.me/) patches for various MAGES visual novel games using SteamTinkerLaunch. This can be done with the One-Time Run menu, using vanilla Proton build and the "Use Custom Executable Directory as Working Directory" checkbox.
 
-It is possible to install the [Committee of Zero](http://sonome.dareno.me/) STEINS;GATE and STEINS;GATE 0 patches using SteamTinkerLaunch, which negates the any need for the command-line work or Winetricks that the official guides call for.
+![image](https://user-images.githubusercontent.com/7917345/216783419-dcbd6493-3236-4283-ac2e-eaf5fc362dbb.png)
 
-1. Run STEINS;GATE or STEINS;GATE 0 from Steam at least once and then close it.
-2. Download the Committee of Zero patches for either [STEINS;GATE](http://sonome.dareno.me/projects/sghd.html) or [STEINS;GATE 0](http://sonome.dareno.me/projects/sg0-steam.html) (depending on which one you wish to play) and extract it to somewhere that is not the game folder
-3. Run STEINS;GATE or STEINS;GATE 0 with SteamTinkerLaunch and go to the Main Menu
-4. Open the One-Time Run menu and select the Committee of Zero patch's executable file from the folder you extracted (e.g., for STEINS;GATE 0 this is called `SG0Patch-Installer.exe`
+The following patches have been confirmed to work with SteamTinkerLaunch on Linux Desktop and Steam Deck (though the other Committee of Zero patches should work too):
+- STEINS;GATE
+- STEINS;GATE 0
+- CHAOS;HEAD NOAH (Steam, GOG release untested).
+
+Below is a step-by-step guide. This should apply to any Committee of Zero patch and should not be game-specific. 
+1. Download the Committee of Zero patch you want to install, and extract it to somewhere that is not the game folder.
+2. Run your chosen game with SteamTinkerLaunch and go to the Main Menu.
+3. Open the One-Time Run menu and select the Committee of Zero patch's executable file from the folder you extracted (e.g., for STEINS;GATE 0 this is called `SG0Patch-Installer.exe`)
     - Tip: You can press Ctrl+L in the GTK file picker dialog to enter a path directly to the executable folder
-5. Enable the "Use Custom Executable Directory as Working Directory" checkbox
-6. Select "Run Command" and wait for the installer to open, then follow the prompts to install the patch regularly
-    - Usually the patcher will find your game files, but if it doesn't, you should be able to manually navigate to it from the patcher
-7. Once the patch is installed, close the installer and launch the game - You can do this **with or without** SteamTinkerLaunch.
+4. Ensure you have selected a vanilla Proton build (such as Proton 7.0) and **not** a GE-Proton build.
+5. Enable the "Use Custom Executable Directory as Working Directory" checkbox.
+6. Select "Run Command" and wait for the installer to open, then follow the prompts to install the patch regularly.
+    - Usually the patcher will find your game files, but if it doesn't, you should be able to manually navigate to it from the patcher.
+7. Once the patch is installed, close the installer and launch the game - From here on, there is no requirement to use SteamTinkerLaunch with the game you want to play.
 8. You'll know installation of the patch succeeded as a different launcher will be used for the game.
 
-PROTIP: If you have issues with the game crashing or the vanilla launcher warning about missing config files, go to the controller menu and then try launching the game. You may need to connect a controller in this case. This is a game bug that is made slightly more apparent on Linux when switching been PC and Steam Deck, because if the game is played with a controller once then it will expect to find that controller each time.
+If you have issues with some MAGES games crashing, or the vanilla launcher warning about missing config files, go to the controller menu and then try launching the game. You may need to connect a controller in this case. This is an **engine bug** that is made slightly more apparent on Linux when switching been PC and Steam Deck, because if a given game is played with a controller once then it will expect to find that controller each time. This issue is **entirely unrelated** to Committee of Zero's patch work.
 
 That's all there is to it! For the original STEINS;GATE, you may also wish to install the [Uncompressed FMV Mod](https://nipkownix.github.io/SteinsGate-FMV-Project/), which is fully compatible with Linux. El Psy Kongroo.
 
