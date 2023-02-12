@@ -56,7 +56,7 @@ _(Note: There is also a currently not implemented [`MO2 SKIP` Silent  Mode](http
 
 
 ### Standalone Mode
-In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions). I can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game Mode).
+In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions). I can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game-Mode).
 
 To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) with `steamtinkerlaunch mo2 start`. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon).
 
