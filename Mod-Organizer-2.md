@@ -128,7 +128,7 @@ If ModOrganizer 2 still does not launch after this, feel free to [open an issue]
 ### "Mod Manager" button on Nexus Mods isn't working
 The most prominant issue you might run into is that using the "Mod Manager" button on Nexus Mods may not work. This seems to only happen if you are running ModOrganizer 2 in Standalone Mode. Try running in Game Mode and then try again.
 
-If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-steamtinkerlaunch-dl.desktop`. If you don't have this file, copy the template below and replace `<stl_config_dir_path>` with the path to your SteamTinkerLaunch configuration folder (typically this is `~/.config/steamtinkerlaunch` but may be different on Flatpak).
+If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-steamtinkerlaunch-dl.desktop`. If you don't have this file, copy the template below and replace `<stl_config_dir_path>` with the path to your SteamTinkerLaunch configuration folder.
 
 ```
 [Desktop Entry]
@@ -141,6 +141,19 @@ X-KeepTerminal=false
 Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
 Exec=/usr/bin/steamtinkerlaunch mo2 u %u
 NoDisplay=true
+```
+
+If you're using Flatpak, the following should work (big thanks to user har-nick in [#734](https://github.com/sonic2kk/steamtinkerlaunch/issues/734#issuecomment-1427151635) for creating this):
+```
+[Desktop Entry]
+Type=Application
+Categories=Game;
+Name=ModOrganizer (SteamTinkerLaunch - steamtinkerlaunch)
+MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
+Terminal=false
+X-KeepTerminal=false
+Exec=flatpak run --command=steamtinkerlaunch com.valvesoftware.Steam mo2 u %u
+NoDisplay=false
 ```
 
 Once you have filled out the path, save the file to `~/.local/share/applications/` and name it `ModOrganizer-steamtinkerlaunch-dl.desktop`. After this, close SteamTinkerLaunch and remove the `/dev/shm/steamtinkerlaunch/` folder.
