@@ -60,7 +60,7 @@ In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://g
 
 To use Standalone Mode, you can launch ModOrganizer 2 via the [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) with `steamtinkerlaunch mo2 start`. You can also use the "ModOrganizer 2" [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) on the Main Menu, or use the [Tray Icon](https://github.com/frostworx/steamtinkerlaunch/wiki/Tray-Icon).
 
-No matter which mode is used, all ModOrganizer 2 data _(configs, downloads and so on)_ are stored in the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and are just symlinked into the Steam game's [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) when using [Game Mode](#Game Mode).
+No matter which mode is used, all ModOrganizer 2 data _(configs, downloads and so on)_ are stored in the MO2 [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) and are just symlinked into the Steam game's [Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) when using [Game Mode](#Game-Mode).
 
 ### Command line options
 There are several more [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line) options for ModOrganizer 2 besides those mentioned above. Run `steamtinkerlaunch help` and look under the `MO2` section for a list of available commands.
