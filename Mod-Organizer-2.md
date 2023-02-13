@@ -128,8 +128,10 @@ If ModOrganizer 2 still does not launch after this, feel free to [open an issue]
 ### "Mod Manager" button on Nexus Mods isn't working
 The most prominant issue you might run into is that using the "Mod Manager" button on Nexus Mods may not work. This seems to only happen if you are running ModOrganizer 2 in Standalone Mode. Try running in Game Mode and then try again.
 
-If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-steamtinkerlaunch-dl.desktop`. If you don't have this file, copy the template below and replace `<stl_config_dir_path>` with the path to your SteamTinkerLaunch configuration folder.
+If you still run into issues, check `~/.local/share/applications` and see if you have a file called `ModOrganizer-steamtinkerlaunch-dl.desktop`. If you don't have this file, copy one of the templates below and replace `<stl_config_dir_path>` with the path to your SteamTinkerLaunch configuration folder.
 
+### Package Manager / Manual Root Install
+The following is only if you have SteamTinkerLaunch installed in a system directory, such as `/usr/bin/steamtinkerlaunch`. Double check the path to SteamTinkerLaunch before using this, `which steamtinkerlaunch` should show you what to use.
 ```
 [Desktop Entry]
 Type=Application
@@ -143,6 +145,38 @@ Exec=/usr/bin/steamtinkerlaunch mo2 u %u
 NoDisplay=true
 ```
 
+### ProtonUp-Qt / Steam Deck
+SteamTinkerLaunch should always be installed to the same path when using ProtonUp-Qt and/or installing on Steam Deck. Just replace `user` with your username.
+```
+[Desktop Entry]
+Type=Application
+Categories=Game;
+Name=ModOrganizer (SteamTinkerLaunch - steamtinkerlaunch)
+MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
+Terminal=false
+X-KeepTerminal=false
+Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
+Exec=/home/user/stl/prefix/steamtinkerlaunch mo2 u %u
+NoDisplay=true
+```
+
+### Manual Non-Root Install
+If you are using SteamTinkerLaunch on the Linux Desktop without installing via ProtonUp-Qt, you will need to locate your SteamTinkerLaunch folder and replace `/path/to/stl-folder ` with its path - Remember, the path is to the SteamTinkerLaunch **script** and **not** the folder.
+```
+[Desktop Entry]
+Type=Application
+Categories=Game;
+Name=ModOrganizer (SteamTinkerLaunch - steamtinkerlaunch)
+MimeType=x-scheme-handler/nxm;x-scheme-handler/nxm-protocol
+Terminal=false
+X-KeepTerminal=false
+Path=<stl_config_dir_path>/mo2/compatdata/pfx/drive_c/Modding/MO2
+Exec=/path/to/stl-folder/steamtinkerlaunch mo2 u %u
+NoDisplay=true
+```
+
+
+### Flatpak
 If you're using Flatpak, the following should work (big thanks to user har-nick in [#734](https://github.com/sonic2kk/steamtinkerlaunch/issues/734#issuecomment-1427151635) for creating this):
 ```
 [Desktop Entry]
