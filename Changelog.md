@@ -26,6 +26,7 @@
 - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
 - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
 - Show notifier when launching custom commands
+- Add some redundancy for Steam Deck Internet connection check ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
 - Minor Readme and documentation updates
 
 ### Fixes
