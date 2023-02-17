@@ -69,19 +69,20 @@ There are several [Hard Dependencies](#Hard-Dependencies) which are required to 
 #### Hard Dependencies
 The following packages are required to build and install SteamTinkerLaunch:
 
-| Package    | Notes                                            |
-| ---------- | ------------------------------------------------ |
-| `awk`      | `gawk` fully tested, `mawk` should work as well. |
-| `bash`     | Only shell tested.                               |
-| `git`      |                                                  |
-| `pgrep`    |                                                  |
-| `unzip`    |                                                  |
-| `wget`     |                                                  |
-| `xdotool`  |                                                  |
-| `xprop`    |                                                  |
-| `xrandr`   |                                                  |
-| `xxd`      | Part of `vim`.                                   |
-| `xwininfo` |                                                  |
+| Package    | Notes                                             |
+| ---------- | ------------------------------------------------- |
+| `awk`      | `gawk` fully tested, `mawk` should work as well.  |
+| `bash`     | Only shell tested.                                |
+| `git`      |                                                   |
+| `make`     | Required for manual root installation with `make` only. |
+| `pgrep`    |                                                   |
+| `unzip`    |                                                   |
+| `wget`     |                                                   |
+| `xdotool`  |                                                   |
+| `xprop`    |                                                   |
+| `xrandr`   |                                                   |
+| `xxd`      | Part of `vim`.                                    |
+| `xwininfo` |                                                   |
 | `yad`      | GUI toolkit. Version 7.2 or higher required (see [#98](https://github.com/frostworx/steamtinkerlaunch/issues/98)). <br /> As well as system-wide installs, SteamTinkerLaunch also supports [Custom Yad installs](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#custom-yad) and the [Yad AppImage](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad#appimage). |
 
 Most distributions should have the required hard dependencies, however not all distributions package an up-to-date Yad version. Check the [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) for information on resolving this.
