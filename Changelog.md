@@ -36,6 +36,7 @@
   - Fix `getgamedir` not finding installed soundtracks
   - Fix `getgamedir` sometimes returning path for wrong game
   - Fix `xargs` error when getting game information from App Manifest if the game name had unmatched quotes
+- Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/sonic2kk/steamtinkerlaunch/pull/737))
 
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
