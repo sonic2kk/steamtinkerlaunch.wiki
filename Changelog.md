@@ -9,14 +9,15 @@
   - Add "Sonic Colors: Ultimate" to `hmmgames.txt` (**Steam only**)
 - Add option to force Proton with custom commands even if SteamTinkerLaunch does not detect it as a compatible Windows executable
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
-- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722))
+- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744))
+  - Major code refactor of GameScope logic and argument passing
   - Refactor GameScope Menu to group interface elements under subheadings
   - Add several new options
     - Add HDR options from GameScope git
     - Add VR options from GameScope git
     - Add Embedded Mode options
     - Add Advanced options
-  - **NOTE**: Not all of these options will be available to all users yet, and GameScope may yet see further refinement to these options so we will have to keep up a bit. However this UI refactor will pave the way for an improved GameScope configuration experience in SteamTinkerLaunch. These menu options simply let you configure the flags passed to GameScope, it is up to users to ensure they have their systems set up correctly to use these flags (such as using a driver with HDR support)
+  - **NOTE**: Some of these options will only be available in GameScope-git. Ensure the GameScope features you are trying to use are available in your version of GameScope with `gamescope --help` (i.e. HDR support). Also make sure the features work with your game without SteamTinkerLaunch before reporting issues.
 - Several command line usage improvements:
   - Add command line option to run Winecfg for ModOrganizer 2 and Vortex ([#725](https://github.com/sonic2kk/steamtinkerlaunch/pull/725))
   - Search AppManifest for Game Name as fallback for getTitleFromID
