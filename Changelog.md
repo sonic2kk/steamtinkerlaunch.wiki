@@ -28,6 +28,7 @@
 - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
 - Show notifier when launching custom commands
 - Add some redundancy for Steam Deck Internet connection check ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
+- Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
 - Minor Readme and documentation updates
 
 ### Fixes
