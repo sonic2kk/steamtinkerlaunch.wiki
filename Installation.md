@@ -183,9 +183,11 @@ Installing SteamTinkerLaunch on Steam Deck is different than on a regular Linux 
 3. Go to the "Permissions" tab and check the "Is Executable" checkbox, then press "Ok"
 4. On an empty part of the folder, right click and select "Open Terminal" (Shift+F4 if you have a keyboard attached).
 5. From here, you can run `./steamtinkerlaunch`. You can simply type `./steamt` and press "Tab" to autocomplete (either with a physical keyboard or your on-screen keyboard)
-6. Wait for the script to finish, and then run `steamtinkerlaunch compat add` to ensure SteamTinkerLaunch is added as a compatibility tool in Steam.  
+6. Wait for the script to finish, and then run `./steamtinkerlaunch compat add` to ensure SteamTinkerLaunch is added as a compatibility tool in Steam.  
 
 Once again, remember to restart Steam and/or your Steam Deck after installing SteamTinkerLaunch to ensure the list of Compatibility Tools in Steam is updated.
+
+Follow the instructions in Step 5 of manual non-root install for guidance on how to add SteamTinkerLaunch to your path on Steam Deck, ensuring you add it to the correct Shell profile(s) that you want to use. 
 
 ### Usage
 SteamTinkerLaunch supports being launched from with games from Steam in Desktop Mode and in Game Mode. SteamTinkerLaunch may behave differently if launched from the command line.
