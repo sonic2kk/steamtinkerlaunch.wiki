@@ -129,4 +129,15 @@ If you want to use MO2 instances between Steam Decks by using a microSD card, a 
 Note that this is particularly advanced usage and may not be something that appeals to all users, however it is documented for users that may wish to do this. 
 
 ## Vortex
-Nothing here yet, but there have been reported Vortex workarounds. Awaiting users to step up and document what they did to fix their issues and either add it themselves here, or request its inclusion here :-)
+### .NET Installation Warnings/Errors
+Vortex frequently has breakages on Linux regarding detection of the .NET frameworks. These largely seem related to upstream Vortex rather than breakages in Wine. It is recommended to try uninstalling Vortex and re-installing using a breakage with a different version of Proton e.g. GE-Proton (seems to have good compatibility)
+
+Here is a general set of steps on how to uninstall and re-install Vortex.
+1. Uninstall Vortex by removing its configuration folder (e.g. at `~/.config/steamtinkerlaunch/vortex`, path is likely different for Flatpak STL).
+2. In the SteamTinkerLaunch Global Menu, scroll to Vortex settings and change the Proton version.
+    - If you want to use a newer release of Proton, make sure you download it first. If you're using a community flavour of Proton you can install it with ProtonUp-Qt (installs globally for Steam) or with SteamTinkerLaunch's "Download Custom Proton" option on the Main Menu (installs only for SteamTinkerLaunch).
+3. Re-install Vortex either from the "Start" button on the Vortex menu, or with `steamtinkerlaunch vortex start`.
+
+If a newer release of GE-Proton caused the breakage, try re-installing with an older version. If a newer version of GE-Proton is available, try re-installing with that. **DO NOT** report issues with Vortex to upstream GE-Proton as not only is there no support from GE here, but also likely no one will be able to help you as the regression likely originated from upstream Vortex breaking things, or possibly the bleeding-edge build of Wine that various Proton builds are based on.
+
+Reporting .NET breakages in a SteamTinkerLaunch issue will likely also not yield very much as there is not very much support to be given when the issue rests with an upstream/Wine regression. If there is some major upstream Vortex change that SteamTinkerLaunch needs to account for, you are better off opening an issue regarding this and noting that this change is what broke compatibility. Please also feel free to submit PRs to fix and better help maintain SteamTinkerLaunch's Vortex integration!
