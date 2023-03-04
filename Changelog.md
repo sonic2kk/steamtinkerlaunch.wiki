@@ -29,6 +29,7 @@
 - Show notifier when launching custom commands
 - Add some redundancy for Steam Deck Internet connection check ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
 - Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
+- Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria) 
 - Updated the localization files
 - Minor Readme and documentation updates
 
