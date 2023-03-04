@@ -23,6 +23,7 @@
   - Search AppManifest for Game Name as fallback for getTitleFromID
   - Refactor `list` command so that it can now return the name, ID, path, total, or all four for all owned or installed games - By default it now returns in the format `Game Name (AppID) -> /path/to/game` if no option is specified for which to return ([#728](https://github.com/sonic2kk/steamtinkerlaunch/pull/728))
   - Add `only` option to `getgamedir` to only return the game path instead of `Game Name (AppID) -> /path/to/game`
+  - Add `configdir` command to open the SteamTinkerLaunch config directory using `xdg-open`
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
 - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
 - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
