@@ -24,13 +24,15 @@
   - Refactor `list` command so that it can now return the name, ID, path, total, or all four for all owned or installed games - By default it now returns in the format `Game Name (AppID) -> /path/to/game` if no option is specified for which to return ([#728](https://github.com/sonic2kk/steamtinkerlaunch/pull/728))
   - Add `only` option to `getgamedir` to only return the game path instead of `Game Name (AppID) -> /path/to/game`
   - Add `configdir` command to open the SteamTinkerLaunch config directory using `xdg-open`
+  - Add `opengridfolder` command to open the internal Steam grid folder using `xdg-open`
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
 - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
 - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
 - Show notifier when launching custom commands
 - Add some redundancy for Steam Deck Internet connection check ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
 - Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
-- Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria) 
+- Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria)
+- Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/sonic2kk/steamtinkerlaunch/pull/757)) - See the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Game-Artwork) and `steamtinkerlaunch help` for usage
 - Updated the localization files
 - Minor Readme and documentation updates
 
