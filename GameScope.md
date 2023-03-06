@@ -73,23 +73,18 @@ With versions of Proton older than 7.0 or with Native Linux games, the bug shoul
 ## Limitations/Bugs
 There are some limitations with using GameScope currently. These are not specific to SteamTinkerLaunch but are still worth watching out for.
 
-### Nested Session Only
-Currently, SteamTinkerLaunch only supports configuring GameScope as a **nested** session, where GameScope runs on top of your current desktop environment as another window. As a result, there _may_ be a performance overhead when using GameScope with some desktop environments, distros, and/or compositors.
-
-If you want to run GameScope in an embedded session (such as from a TTY) you will have to configure this manually without SteamTinkerLaunch.
-
 ### No Window Switching
 There is currently no way to allow for setting/switching the active window with GameScope nested sessions (see [#490](https://github.com/frostworx/steamtinkerlaunch/issues/490)). Some GameScope sessions such as the one used by the Steam Deck's Game Mode may allow for this though.
 
 ### Wayland-native Applications
-Currently, GameScope nested sessions do not support Wayland-Native applications on a Wayland desktop session (such as Plasma Wayland or GNOME), and as noted above SteamTinkerLaunch only supports nested GameScope sessions. Wayland-Native applications will not run inside a Wayland session. In cases where a game launcher may be Wayland but the game itself runs on Xwayland, the launcher will not use GameScope but the Xwayland game _will_.
+Newer releases of GameScope are beginning to implement support for Wayland clients, gated behind a flag. SteamTinkerLaunch exposes this setting using an "Expose Wayland" checkbox. Not all Wayland applications will work with GameScope (Firefox, `glxgears` have issues) and several tested games do not work correctly (Factorio, Terraria).
 
-This also holds true for embedded sessions if you are logged into a desktop session. For example, using an embedded Steam + GameScope session from a TTY while logged into a Plasma Wayland session and then attempting to using a Wayland-native application with GameScope, will put your Wayland application window on the Plasma Wayland session. If an Xwayland window is opened from this application (e.g., a launcher which is Wayland-native and a game which is Xwayland) then the Xwayland window will run through GameScope on the embedded GameScope session.
+In future, if/when Wayland support in GameScope matures and Wayland applications work correctly, this option can be used in conjunction with the SDL Wayland option on the Game Menu, to run applications within GameScope natively on Wayland.
 
-There is an open GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
+There is also a GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
 
 ### Performance issues/graphical artifacts 
-There are open issues for GameScope performance problems and artifacting on AMD, Intel and Nvidia GPUs alike. Usually the best course of action is to use the most up-to-date graphics drivers and the most bleeding-edge release of GameScope you can get your hands on (e.g., Nvidia beta drivers and Mesa-git for AMD/Intel).
+There are open issues for GameScope performance problems and artifacting on AMD, Intel and Nvidia GPUs alike. Usually the best course of action is to use the most up-to-date graphics drivers and the most bleeding-edge release of GameScope you can get your hands on (e.g., Nvidia beta drivers and Mesa-git for AMD/Intel). GameScope nested sessions always will incur a performance overhead as it is running a compositor within a compositor, but this may not be noticeable on all setups. These performance issues cannot really be resolved unless you run GameScope in an embedded session, equivalent to what the Steam Deck does in Game Mode.
 
 There are some instances where bugs may not be resolved though, and there are a few troubleshooting steps below. If these do not solve your problem, you may want to search the [GameScope issue tracker](https://github.com/Plagman/gamescope/issues) for an open bug report, or open a new bug report if your issue is not listed.
 
