@@ -1,6 +1,6 @@
 # [Custom Game Artwork](https://github.com/sonic2kk/steamtinkerlaunch/wiki/_new)
 
-SteamTinkerLaunch v12.12.20230307-1 and above allow you to set custom locally-stored artwork for games from a GUI and from the command line. It allows you to set custom artwork for a game by specifying absolute file paths, and SteamTinkerLaunch will manage moving these into the Steam Grid directory with the appropriate name. You can specify if you want SteamTinkerLaunch to copy, symlink or move these files.
+SteamTinkerLaunch `v12.12.20230307-1` and above allow you to set custom locally-stored artwork for games from a GUI and from the command line. It allows you to set custom artwork for a game by specifying absolute file paths, and SteamTinkerLaunch will manage moving these into the Steam Grid directory with the appropriate name. You can specify if you want SteamTinkerLaunch to copy, symlink or move these files.
 
 ![image](https://user-images.githubusercontent.com/7917345/223214728-abc21cca-368c-447e-bbab-c8472d1c5368.png)
 
@@ -40,6 +40,9 @@ There are various ways to find out the AppID for a game:
 
 ### Restart Steam
 You will have to restart Steam for artwork changes to take effect, as Steam will usually not refresh grids while it is open. However you can still set artwork while Steam is open, it just won't show up until a restart in the vast majority of instances.
+
+### File Types
+Steam supports most standard image formats, including PNG, JPG and in some cases some animated image formats. Some games offer custom animated grids in their local files (e.g., Yakuza 0). You can of course set these file types using this SteamTinkerLaunch feature, as all this functionality does is copy files and give them an appropriate name while preserving their original extension.
 
 ### Online Grids
 It is possible to select online grids for a game automatically from SteamGridDB, but it is separate from this feature which is specific to adding locally-saved artwork. See the [SteamTinkerLaunch SteamGridDB wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB) for usage details.
