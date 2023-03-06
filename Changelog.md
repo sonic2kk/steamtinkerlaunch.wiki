@@ -44,7 +44,8 @@
   - Fix `getgamedir` sometimes returning path for wrong game
   - Fix `xargs` error when getting game information from App Manifest if the game name had unmatched quotes
 - Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/sonic2kk/steamtinkerlaunch/pull/737))
-- Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version 
+- Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version
+- Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/sonic2kk/steamtinkerlaunch/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
 - Replace `xdg-open` with call to `$XDGO`
 
 ## Changes in "12.0 - Still Alive"
