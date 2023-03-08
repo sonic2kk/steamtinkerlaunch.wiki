@@ -34,6 +34,7 @@
 - Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
 - Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria)
 - Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/sonic2kk/steamtinkerlaunch/pull/757)) - See the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Game-Artwork) and `steamtinkerlaunch help` for usage
+- Remove unused wget dependency check on Steam Deck ([#758](https://github.com/sonic2kk/steamtinkerlaunch/pull/758)) 
 - Updated the localization files
 - Minor Readme and documentation updates
 
