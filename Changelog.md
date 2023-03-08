@@ -37,7 +37,7 @@
 - Remove unused wget dependency check on Steam Deck ([#758](https://github.com/sonic2kk/steamtinkerlaunch/pull/758))
 - Add the Steam Grid directory as a possible location to find SteamTinkerLaunch banner artwork
 - Updated the localization files
-- Minor Readme and documentation updates
+- Readme and documentation updates
 
 ### Fixes
 - Various Steam Deck support tweaks
@@ -49,7 +49,9 @@
 - Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/sonic2kk/steamtinkerlaunch/pull/737))
 - Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version
 - Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/sonic2kk/steamtinkerlaunch/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
-- Replace `xdg-open` with call to `$XDGO`
+- Minor background maintenance fixes 
+  - Replace `xdg-open` with call to `$XDGO`
+  - Replace 'jq' with call to '$JQ'
 
 ## Changes in "12.0 - Still Alive"
 A special mention this release goes to @frostworx, the creator and previous maintainer of SteamTinkerLaunch. Frostworx has stepped down as maintainer of the project and @sonic2kk (that's me!) has taken over as project lead after several months of active contributions. Many thanks to Frostworx for the countless hours dedicated to creating and maintaining SteamTinkerLaunch, and here's to the future of the project!
