@@ -7,6 +7,7 @@
   - (Experimental) Add 7zip dependency installation
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
   - Add "Sonic Colors: Ultimate" to `hmmgames.txt` (**Steam only**)
+  - Write HMM Wine execution output to `/dev/shm/startHMM.log`
 - Add option to force Proton with custom commands even if SteamTinkerLaunch does not detect it as a compatible Windows executable
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
 - Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744))
