@@ -49,6 +49,7 @@
 - Fix games not using the Steam Linux Runtime even when the option was enabled ([#737](https://github.com/sonic2kk/steamtinkerlaunch/pull/737))
 - Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version
 - Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/sonic2kk/steamtinkerlaunch/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
+- Remove no longer needed `d3dcompiler_47` winetrick installation for Sonic Generations D3D11 mod
 - Minor background maintenance fixes 
   - Replace `xdg-open` with call to `$XDGO`
   - Replace `jq` with call to `$JQ`
