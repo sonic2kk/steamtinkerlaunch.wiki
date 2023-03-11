@@ -3,14 +3,13 @@
 ## Changes in latest master
 
 ### Features
-- Various tweaks to Hedge Mod Manager support
+- Various tweaks to Hedge Mod Manager support:
   - (Experimental) Add 7zip dependency installation
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
   - Add "Sonic Colors: Ultimate" to `hmmgames.txt` (**Steam only**)
   - Write HMM Wine execution output to `/dev/shm/startHMM.log`
-- Add option to force Proton with custom commands even if SteamTinkerLaunch does not detect it as a compatible Windows executable
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
-- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744))
+- Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744)):
   - Major code refactor of GameScope logic and argument passing
   - Refactor GameScope Menu to group interface elements under subheadings
   - Add several new options
@@ -26,9 +25,10 @@
   - Add `only` option to `getgamedir` to only return the game path instead of `Game Name (AppID) -> /path/to/game`
   - Add `configdir` command to open the SteamTinkerLaunch config directory using `xdg-open`
   - Add `opengridfolder` command to open the internal Steam grid folder using `xdg-open`
-- Added several Game Menu configuration options
+- Added several Game Menu configuration options:
   - Add checkbox for `DXVK_HDR` environment variable available in [DXVK v2.1](https://github.com/doitsujin/dxvk/releases/tag/v2.1) - Requires compatible hardware, drivers and DXVK version ([#727](https://github.com/sonic2kk/steamtinkerlaunch/pull/727))
   - Add checkbox to pass external programs like GameScope/GameMode/MangoHUD to custom commands ([#732](https://github.com/sonic2kk/steamtinkerlaunch/pull/732))
+  - Add option to force Proton with custom commands even if SteamTinkerLaunch does not detect it as a compatible Windows executable
   - Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria)
   - Add combobox-entry field for the `RADV_PERFTEST` environment variable for the RADV Vulkan driver, see [Mesa documentation](https://docs.mesa3d.org/envvars.html#envvar-RADV_PERFTEST) for a list of available values ([#759](https://github.com/sonic2kk/steamtinkerlaunch/pull/759))
 - Show notifier when launching custom commands
@@ -41,10 +41,10 @@
 - Readme and documentation updates
 
 ### Fixes
-- Various Steam Deck support tweaks
+- Various Steam Deck support tweaks:
   - Attempt to download Yad even if the `ping` check fails - Should fix the Yad AppImage failing for a small group of users with ISP issues
   - Remove unused wget dependency check on Steam Deck ([#758](https://github.com/sonic2kk/steamtinkerlaunch/pull/758))
-- Various command line fixes
+- Various command line fixes:
   - Fix `getgamedir` not finding installed soundtracks
   - Fix `getgamedir` sometimes returning path for wrong game
   - Fix `xargs` error when getting game information from App Manifest if the game name had unmatched quotes
@@ -52,7 +52,7 @@
 - Fix instance where games with incorrect Proton version 'none' could not be resolved to have a real Proton version
 - Attempt to improve reliability of NXM link handler for ModOrganizer 2 and Vortex Mod Manager ([#756](https://github.com/sonic2kk/steamtinkerlaunch/pull/756)) - Special thanks to @BrandonKingM, @cplr, and @har-nick for discussion and testing
 - Remove no longer needed `d3dcompiler_47` winetrick installation for Sonic Generations D3D11 mod
-- Minor background maintenance fixes 
+- Minor background maintenance fixes:
   - Replace `xdg-open` with call to `$XDGO`
   - Replace `jq` with call to `$JQ`
   - Remove empty header files from SteamTinkerLaunch config directory
