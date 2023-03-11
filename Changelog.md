@@ -8,7 +8,6 @@
   - Add debug option to use `--force` when installing either `stable` or `nightly` (likely not of much use to regular users)
   - Add "Sonic Colors: Ultimate" to `hmmgames.txt` (**Steam only**)
   - Write HMM Wine execution output to `/dev/shm/startHMM.log`
-- Add `vcrun2022` to list of Steam First Run packages by @frostworx
 - Major GameScope Refactor and Additions ([#722](https://github.com/sonic2kk/steamtinkerlaunch/pull/722), [#744](https://github.com/sonic2kk/steamtinkerlaunch/pull/744)):
   - Major code refactor of GameScope logic and argument passing
   - Refactor GameScope Menu to group interface elements under subheadings
@@ -38,6 +37,7 @@
 - Add the Steam Grid directory as a possible location to find SteamTinkerLaunch banner artwork
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
 - Updated the localization files
+- Add `vcrun2022` to list of Steam First Run packages by @frostworx
 - Readme and documentation updates
 
 ### Fixes
