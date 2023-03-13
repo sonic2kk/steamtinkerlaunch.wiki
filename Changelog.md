@@ -36,8 +36,8 @@
 - Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/sonic2kk/steamtinkerlaunch/pull/757)) - See the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Game-Artwork) and `steamtinkerlaunch help` for usage
 - Add the Steam Grid directory as a possible location to find SteamTinkerLaunch banner artwork
 - Use File Picker for One-Time Run Custom Working Directory instead of a textbox
-- Updated the localization files
 - Add `vcrun2022` to list of Steam First Run packages by @frostworx
+- Updated the localization files
 - Readme and documentation updates
 
 ### Fixes
