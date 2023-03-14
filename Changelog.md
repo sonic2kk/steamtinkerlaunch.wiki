@@ -1,6 +1,6 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
-## Changes in latest master
+## Changes in "12.12 - Gate of Steiner"
 
 ### Features
 - Various tweaks to Hedge Mod Manager support:
