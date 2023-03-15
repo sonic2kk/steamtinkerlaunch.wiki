@@ -2,7 +2,7 @@
 
 *(Project Page: [ReShade](https://reshade.me))*
 
-*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
+*(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 Set `INSTALL_RESHADE` to 1 to automatically install ReShade into the selected game dir.
 Set `USERESHADE` to 1 to start the game with ReShade enabled
 
