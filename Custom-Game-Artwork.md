@@ -1,6 +1,6 @@
 # [Custom Game Artwork](https://github.com/sonic2kk/steamtinkerlaunch/wiki/_new)
 
-SteamTinkerLaunch `v12.12.20230307-1` and above allow you to set custom locally-stored artwork for games from a GUI and from the command line. It allows you to set custom artwork for a game by specifying absolute file paths, and SteamTinkerLaunch will manage moving these into the Steam Grid directory with the appropriate name. You can specify if you want SteamTinkerLaunch to copy, symlink or move these files.
+SteamTinkerLaunch `v12.12` and above allow you to set custom locally-stored artwork for games from a GUI and from the command line. It allows you to set custom artwork for a game by specifying absolute file paths, and SteamTinkerLaunch will manage moving these into the Steam Grid directory with the appropriate name. You can specify if you want SteamTinkerLaunch to copy, symlink or move these files.
 
 ![image](https://user-images.githubusercontent.com/7917345/223214728-abc21cca-368c-447e-bbab-c8472d1c5368.png)
 
