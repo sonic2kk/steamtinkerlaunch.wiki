@@ -3,7 +3,9 @@
 ## Changes in latest master
 
 ### Fixes
-- Vortex: Don't attempt to parse Vortex data if no compatible games are found/installed 
+- Various Vortex fixes:
+    - Don't attempt to parse Vortex data if no compatible games are found/installed
+    - Add "Octopath Traveler II" and "Derail Valley" to `vortexgames.txt`
 
 ## Changes in "12.12 - Gate of Steiner"
 
