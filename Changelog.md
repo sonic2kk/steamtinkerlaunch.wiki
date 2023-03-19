@@ -36,7 +36,7 @@
   - Add checkbox for setting `SDL_VIDEODRIVER=wayland` environment variable for SDL games to run natively with Wayland (e.g., Factorio, Terraria)
   - Add combobox-entry field for the `RADV_PERFTEST` environment variable for the RADV Vulkan driver, see [Mesa documentation](https://docs.mesa3d.org/envvars.html#envvar-RADV_PERFTEST) for a list of available values ([#759](https://github.com/sonic2kk/steamtinkerlaunch/pull/759))
 - Show notifier when launching custom commands
-- Add some redundancy for Steam Deck Internet connection check ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
+- Add some redundancy for Steam Deck Internet connection check by @trentondyck ([#743](https://github.com/sonic2kk/steamtinkerlaunch/pull/743))
 - Update `vortexgames.txt` to include: "Card Survival: Tropical Island", "Chained Echoes", "Hogwarts Legacy", "ONE PIECE ODYSSEY"
 - Implement GUI and Command Line option to set custom game grids from local files ([#757](https://github.com/sonic2kk/steamtinkerlaunch/pull/757)) - See the [wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Game-Artwork) and `steamtinkerlaunch help` for usage
 - Add the Steam Grid directory as a possible location to find SteamTinkerLaunch banner artwork
