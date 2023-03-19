@@ -1,5 +1,10 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
+## Changes in latest master
+
+### Fixes
+- Vortex: Don't attempt to parse Vortex data if no compatible games are found/installed 
+
 ## Changes in "12.12 - Gate of Steiner"
 
 ### Features
