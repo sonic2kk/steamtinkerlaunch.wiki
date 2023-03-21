@@ -5,6 +5,8 @@ It is enabled by default on the Linux Desktop, but can be disabled with Tray Ico
 
 Right-clicking the icon in the system tray will open the menu, and middle-clicking will remove the tray icon for that session.
 
+On Steam Deck, the Tray Icon is disabled in Game Mode and is only available in Desktop Mode. 
+
 ## Tray Icon Options
 - **Kill Proton Game** - Kills the currently running Proton game by killing its `wineserver` process via [Proton Kill-Switch](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-KillSwitch)
 - **Pause/Unpause active window** - Waits 5 seconds and un-/pauses the process of the window which is currently active
@@ -23,8 +25,6 @@ The Tray Icon may not function correctly on Wayland, particularly on the Plasma 
 
 ### Availability
 The SteamTinkerLaunch Tray Icon availability may vary based on your desktop environment, as with all application tray icons. If there is no tray/panel for the icon to appear in then you will not have access to the Tray Icon. If you do not see the tray icon for other applications (e.g. Steam), then you won't see the tray icon for SteamTinkerLaunch either.
-
-On Steam Deck, the Tray Icon is disabled in Game Mode and is only available in Desktop Mode. 
 
 ### GNOME Tray Icons Reloaded Extension
 As of 21/03/2023 there appears to be an issue with the GNOME Tray Icons Reloaded extension that means the SteamTinkerLaunch tray icon conflict with other tray icons. This was reported specifically with Steam's tray icon from [this comment on #765](https://github.com/sonic2kk/steamtinkerlaunch/issues/765#issuecomment-1477090186).
