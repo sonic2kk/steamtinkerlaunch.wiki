@@ -42,7 +42,8 @@ The following patches have been confirmed to work with SteamTinkerLaunch on Linu
 Below is a step-by-step guide. This should apply to any Committee of Zero patch and should not be game-specific. 
 1. Download the Committee of Zero patch you want to install, and extract it to somewhere that is not the game folder.
 2. Run your chosen game with SteamTinkerLaunch and go to the Main Menu.
-3. Open the One-Time Run menu and select the Committee of Zero patch's executable file from the folder you extracted (e.g., for STEINS;GATE 0 this is called `SG0Patch-Installer.exe`)
+3. Open the One-Time Run menu and select the Committee of Zero patch's executable file from the folder you extracted (e.g., for STEINS;GATE 0 this is called `SG0Patch-Installer.exe`).
+    - You can browse to the executable or **drag and drop the executable** onto the filepicker widget itself.
     - Tip: You can press Ctrl+L in the GTK file picker dialog to enter a path directly to the executable folder
 4. Ensure you have selected a vanilla Proton build (such as Proton 7.0) and **not** a GE-Proton build.
 5. Enable the "Use Custom Executable Directory as Working Directory" checkbox.
