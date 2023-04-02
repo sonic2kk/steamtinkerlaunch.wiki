@@ -3,7 +3,10 @@
 ## Changes in latest master
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
-- Command line: `getcompatdata` now works for games never launched with SteamTinkerLaunch
+- Various command-line usage improvements:
+    - `getcompatdata` now works for games never launched with SteamTinkerLaunch
+    - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
+    - `getexe` can now search with game name as well as AppID
 
 ### Fixes
 - Various Vortex fixes:
