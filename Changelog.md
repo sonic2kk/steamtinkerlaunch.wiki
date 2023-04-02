@@ -3,12 +3,15 @@
 ## Changes in latest master
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
+- Command line: `getcompatdata` now works for games never launched with SteamTinkerLaunch
 
 ### Fixes
 - Various Vortex fixes:
     - Don't attempt to parse Vortex data if no compatible games are found/installed
     - Add "Octopath Traveler II" and "Derail Valley" to `vortexgames.txt`
 - Fix `setFullGameExePath` logging typo by @Welld1s
+- Various command-line usage fixes:
+    - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES`  
 
 ## Changes in "12.12 - Gate of Steiner"
 
