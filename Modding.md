@@ -34,10 +34,11 @@ It is possible to install the [Committee of Zero](http://sonome.dareno.me/) patc
 ![image](https://user-images.githubusercontent.com/7917345/216783419-dcbd6493-3236-4283-ac2e-eaf5fc362dbb.png)
 
 The following patches have been confirmed to work with SteamTinkerLaunch on Linux Desktop and Steam Deck (though the other Committee of Zero patches should work too):
+- CHAOS;HEAD NOAH (Steam, GOG release untested)
 - STEINS;GATE
 - STEINS;GATE 0
-- CHAOS;HEAD NOAH (Steam, GOG release untested)
 - CHAOS;CHILD
+- ROBOTICS;NOTES ELITE
 
 Below is a step-by-step guide. This should apply to any Committee of Zero patch and should not be game-specific. 
 1. Download the Committee of Zero patch you want to install, and extract it to somewhere that is not the game folder.
