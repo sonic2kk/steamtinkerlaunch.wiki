@@ -15,6 +15,8 @@
 - Fix `setFullGameExePath` logging typo by @Welld1s
 - Various command-line usage fixes:
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES`  
+- Fix no exename on Main Menu when launched from the command line
+- Formatting fix for ProtonDB Trend Rating on Main Menu
 
 ## Changes in "12.12 - Gate of Steiner"
 
