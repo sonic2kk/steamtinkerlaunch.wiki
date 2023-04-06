@@ -4,9 +4,17 @@ Paths is one of the available categories in the [Category Menus](https://github.
 which simply exists to make finding and changing **steamtinkerlaunch** system paths easily
 This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
 
-# Defaults
-### steamtinkerlaunch config folder
-`STLCFGDIR`=`~.config/steamtinkerlaunch`
+**NOTE**: Paths which contain some special characters may not work (spaces are fine) due to how they are saved to the config file. Some examples of special characters are:
+- `~/Games/Gaben's Games/Half-Life 3.exe` (apostrophe)
+- `~/"Games"/SmileyCentralStudio/scs.exe` (double quotes)
+
+A PR would be welcome to address these, otherwise try to avoid using these kinds of characters in your paths. See [#776](https://github.com/sonic2kk/steamtinkerlaunch/issues/776) for some discussion and background on the apparent first reported instance of the issue.
+
+## Defaults
+### Config folder
+- Regular installs: `STLCFGDIR`=`~.config/steamtinkerlaunch`
+- Flatpak: `STLCFGDIR`=`~/.var/app/com.valvesoftware.Steam.Utility.steamtinkerlaunch/config`
+
 ### The download directory for custom Proton archives
 `CUSTPROTDLDIR`=`STLCFGDIR/downloads/proton/custom`
 
