@@ -58,6 +58,9 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `LOGDIR` | `STLCFGDIR/logs` | General logging directory. |
 | `STRACEDIR` | `STLCFGDIR/logs` | strace log directory. |
 | `NETMONDIR` | `STLCFGDIR/logs` | Network Monitor log directory. |
+| `STLPROTONLOGDIR` | `STLCFGDIR/logs/proton` | Proton log directory. |
+| `STLDXVKLOGDIR` | `STLCFGDIR/logs/dxvk` | DXVK log directory. |
+| | | || | | |
 
 ### Tweaks paths
 | Config File Variable | Default Path | Description |
