@@ -10,6 +10,7 @@
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
         - Can optionally take `name` or `path` arguments as well to only print the name or path
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
+- Add toggle in Global Menu to skip fetching Steam Deck compatibility information.
 
 ### Fixes
 - Various Vortex fixes:
@@ -20,6 +21,7 @@
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES`  
 - Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
+- Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 
 ## Changes in "12.12 - Gate of Steiner"
 
