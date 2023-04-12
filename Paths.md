@@ -53,17 +53,23 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `VORTEXDOWNLOADPATH` | `STLCFGDIR/vortex/downloads` | Directory where Vortex installation components are downloaded. |
 
 ### Log paths
+| Config File Variable | Default Path | Description |
+| -------------------- | ------------ | ----------- |
 | `LOGDIR` | `STLCFGDIR/logs` | General logging directory. |
 | `STRACEDIR` | `STLCFGDIR/logs` | strace log directory. |
 | `NETMONDIR` | `STLCFGDIR/logs` | Network Monitor log directory. |
 
 ### Tweaks paths
+| Config File Variable | Default Path | Description |
+| -------------------- | ------------ | ----------- |
 | `GLOBALSBSTWEAKS` | `STLINSTALLDIR/sbstweaks` | Path where global Side-by-Side tweak files are stored. |
 | `GLOBALTWEAKS` | `STLINSTALLDIR/tweaks` | Path where global tweak files are stored. |
 | `RESHADESRCDIR` | `STLCFGDIR/downloads/reshade` | ReShade components directory. |
 
 ### Internal Config Paths
 **NOTE:** In most instances, the contents of these files do not need to be touched. Only modify these files if you know what you're doing!
+| Config File Variable | Default Path | Description |
+| -------------------- | ------------ | ----------- |
 | `GLOBALCOLLECTIONDIR` | `STLINSTALLDIR/collections` | Path where default collection categories are stored. |
 | `GLOBALMISCDIR` | `STLINSTALLDIR/misc` | Path where global misc files are stored, e.g. ModOrganizer 2 supported games list. |
 | `GLOBALEVALDIR` | `STLINSTALLDIR/eval` | Path where global evaluatorscripts are stored, e.g. for installing Steamworks files such as `vcrun`. |
@@ -71,6 +77,8 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `GLOBALSTLGUIDIR` | `STLINSTALLDIR/guicfgs` | Path where global resolution templates are stored. |
 
 ### Compatdata/Prefix Paths
+| Config File Variable | Default Path | Description |
+| -------------------- | ------------ | ----------- |
 | `VORTEXCOMPDATA` | `STLCFGDIR/vortex/compatdata` | Compatdata/prefix where Vortex Mod Manager is installed. |
 | `DPRSCOMPDATA` | `STLCFGDIR/depressurizer/compatdata` | The compatdata/prefix for Depressurizer. |
 | `MO2COMPDATA` | `STLCFGDIR/mo2/compatdata` | Compatdata/prefix for the Mod Organizer 2 installation. |
