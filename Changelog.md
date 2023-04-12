@@ -10,7 +10,7 @@
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
         - Can optionally take `name` or `path` arguments as well to only print the name or path
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
-- Add toggle in Global Menu to skip fetching Steam Deck compatibility information.
+- Add toggle in Global Menu for fetching Steam Deck compatibility information
 
 ### Fixes
 - Various Vortex fixes:
