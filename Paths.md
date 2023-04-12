@@ -51,8 +51,13 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `WINEDLDIR` | `STLCFGDIR/downloads/wine` | Download directory for Wine archives. |
 | `WINEEXTDIR` | `STLCFGDIR/wine` | Extract directory for downloaded Wine archives. | 
 | `VORTEXDOWNLOADPATH` | `STLCFGDIR/vortex/downloads` | Directory where Vortex installation components are downloaded. |
+| `HMMDLDIR` | `STLCFGIDR/downloads/hedgemodmanager` | Directory where Hedge Mod Manager executable and other components are stored. |
+| `RESHADESRCDIR` | `STLCFGDIR/downloads/reshade` | ReShade components directory. |
+| `STLSHADDIR` | `STLCFGDIR/downloads/shaders` | Directory where shaders are stored. |
 
 ### Log paths
+**NOTE:** Some logs (i.e. Proton logs) will not be generated unless this option is enabled.
+
 | Config File Variable | Default Path | Description |
 | -------------------- | ------------ | ----------- |
 | `LOGDIR` | `STLCFGDIR/logs` | General logging directory. |
@@ -60,14 +65,19 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `NETMONDIR` | `STLCFGDIR/logs` | Network Monitor log directory. |
 | `STLPROTONLOGDIR` | `STLCFGDIR/logs/proton` | Proton log directory. |
 | `STLDXVKLOGDIR` | `STLCFGDIR/logs/dxvk` | DXVK log directory. |
-| | | || | | |
+| `STLWINELOGDIR` | `STLCFGDIR/logs/wine` | Wine log directory. |
+| `STLVKD3DLOGDIR` | `STLCFGDIR/logs/vkd3d` | VKD3D/VKD3D-Proton log directory. |
+| `STLGLLOGDIR` | `STLCFGDIR/logs/gamelaunch` | Log directory for Steam game launches. |
+| `PLAYTIMELOGDIR` | `STLCFGDIR/logs/playtime` | Log directory to store game playtime for each session with SteamTinkerLaunch. |
+| `MAHULOGDIR` | `STLCFGDIR/logs/mangohud` | MangoHud log directory. |
 
 ### Tweaks paths
 | Config File Variable | Default Path | Description |
 | -------------------- | ------------ | ----------- |
 | `GLOBALSBSTWEAKS` | `STLINSTALLDIR/sbstweaks` | Path where global Side-by-Side tweak files are stored. |
 | `GLOBALTWEAKS` | `STLINSTALLDIR/tweaks` | Path where global tweak files are stored. |
-| `RESHADESRCDIR` | `STLCFGDIR/downloads/reshade` | ReShade components directory. |
+| `MAHUCFGDIR` | `STLCFGDIR/mangohud` | Path where custom per-game MangoHud config files are stored. |
+| `STLDXVKDIR` | `STLCFGDIR/dxvk` | Path where custom per-game DXVK config files are stored. |
 
 ### Internal Config Paths
 **NOTE:** In most instances, the contents of these files do not need to be touched. Only modify these files if you know what you're doing!
@@ -86,3 +96,4 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `DPRSCOMPDATA` | `STLCFGDIR/depressurizer/compatdata` | The compatdata/prefix for Depressurizer. |
 | `MO2COMPDATA` | `STLCFGDIR/mo2/compatdata` | Compatdata/prefix for the Mod Organizer 2 installation. |
 | `HMMCOMPDATA` | `STLCFGDIR/hedgemodmanager/compatdata` | Compatdata/prefix directory for HedgeModManager. |
+| `STLCOMPDAT` | `STLCFGDIR/compatdata` | Stores symlinks to Steam game compatdata directories. |
