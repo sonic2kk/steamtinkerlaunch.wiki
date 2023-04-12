@@ -43,13 +43,14 @@ Below is a table that aims to document all of the default paths that SteamTinker
   
 When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamTinkerLaunch config folder/install folder. 
 
-### Download paths
+### Downloads paths
 | Config File Variable | Default Path | Description |
 | -------------------- | ------------ | ----------- |
 | `CUSTPROTDLDIR` | `STLCFGDIR/downloads/proton/custom` | Download directory for custom Proton archives. |
 | `CUSTPROTEXTDIR` | `STLCFGDIR/proton/custom` | Extraction directory for downloaded custom Proton archives. |
 | `WINEDLDIR` | `STLCFGDIR/downloads/wine` | Download directory for Wine archives. |
 | `WINEEXTDIR` | `STLCFGDIR/wine` | Extract directory for downloaded Wine archives. | 
+| `VORTEXDOWNLOADPATH` | `STLCFGDIR/vortex/downloads` | Directory where Vortex installation components are downloaded. |
 
 ### Log paths
 | `LOGDIR` | `STLCFGDIR/logs` | General logging directory. |
@@ -59,39 +60,18 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 ### Tweaks paths
 | `GLOBALSBSTWEAKS` | `STLINSTALLDIR/sbstweaks` | Path where global Side-by-Side tweak files are stored. |
 | `GLOBALTWEAKS` | `STLINSTALLDIR/tweaks` | Path where global tweak files are stored. |
+| `RESHADESRCDIR` | `STLCFGDIR/downloads/reshade` | ReShade components directory. |
 
-### Path where global tweak files are stored
-`GLOBALTWEAKS`=`/usr/share/steamtinkerlaunch/tweaks`
+### Internal Config Paths
+**NOTE:** In most instances, the contents of these files do not need to be touched. Only modify these files if you know what you're doing!
+| `GLOBALCOLLECTIONDIR` | `STLINSTALLDIR/collections` | Path where default collection categories are stored. |
+| `GLOBALMISCDIR` | `STLINSTALLDIR/misc` | Path where global misc files are stored, e.g. ModOrganizer 2 supported games list. |
+| `GLOBALEVALDIR` | `STLINSTALLDIR/eval` | Path where global evaluatorscripts are stored, e.g. for installing Steamworks files such as `vcrun`. |
+| `GLOBALSTLLANGDIR` | `STLINSTALLDIR/lang` | Path where global language files are stored. |
+| `GLOBALSTLGUIDIR` | `STLINSTALLDIR/guicfgs` | Path where global resolution templates are stored. |
 
-### Path where global Steam collection tweak files are stored
-`GLOBALCOLLECTIONDIR`=`/usr/share/steamtinkerlaunch/collections`
-
-### Path where global misc files are stored
-`GLOBALMISCDIR`=`/usr/share/steamtinkerlaunch/misc`
-
-### Path where global evaluatorscripts are stored
-`GLOBALEVALDIR`=`/usr/share/steamtinkerlaunch/eval`
-
-### Path where global language files are stored
-`GLOBALSTLLANGDIR`=`/usr/share/steamtinkerlaunch/lang`
-
-### Path where global resolution templates are stored
-`GLOBALSTLGUIDIR`=`/usr/share/steamtinkerlaunch/guicfgs`
-
-### The directory where ReShade components are stored and loaded
-`RESHADESRCDIR`=`STLCFGDIR/downloads/reshade`
-
-### The compatdata directory for the Vortex installation
-`VORTEXCOMPDATA`=`STLCFGDIR/vortex/compatdata`
-
-### The path where the Vortex installer should be stored
-`VORTEXDOWNLOADPATH`=`STLCFGDIR/vortex/downloads`
-
-### The compatdata directory for Depressurizer
-`DPRSCOMPDATA`=`STLCFGDIR/depressurizer/compatdata`
-
-### The compatdata directory for the Mod Organizer 2 installation
-`MO2COMPDATA`=`STLCFGDIR/mo2/compatdata`
-
-### The compatdata directory for HedgeModManager to run inside of
-`HMMCOMPDATA`=`STLCFGDIR/hedgemodmanager/compatdata`
+### Compatdata/Prefix Paths
+| `VORTEXCOMPDATA` | `STLCFGDIR/vortex/compatdata` | Compatdata/prefix where Vortex Mod Manager is installed. |
+| `DPRSCOMPDATA` | `STLCFGDIR/depressurizer/compatdata` | The compatdata/prefix for Depressurizer. |
+| `MO2COMPDATA` | `STLCFGDIR/mo2/compatdata` | Compatdata/prefix for the Mod Organizer 2 installation. |
+| `HMMCOMPDATA` | `STLCFGDIR/hedgemodmanager/compatdata` | Compatdata/prefix directory for HedgeModManager. |
