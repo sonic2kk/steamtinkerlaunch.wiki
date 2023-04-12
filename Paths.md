@@ -12,7 +12,15 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 A PR would be welcome to address these, otherwise try to avoid using these kinds of characters in your paths. See [#776](https://github.com/sonic2kk/steamtinkerlaunch/issues/776) for some discussion and background on the apparent first reported instance of the issue.
 
 ## Common Paths
-### Base Folder
+### Install folder
+The path to the install folder will vary depending on your platform or how you installed SteamTinkerLaunch.
+- ProtonUp-Qt will always install SteamTinkerLaunch to `$HOME/stl/prefix`.
+- Manual Steam Deck installation will always install SteamTinkerLaunch to `$HOME/stl/prefix` as well.
+- For Non-Root installs, the installation folder is whichever folder you are running SteamTinkerLaunch from.
+- For root installs (`sudo make install` or package manager), the location can vary between distributions but usually it will be at `/usr/share/steamtinkerlaunch` or equivalent.
+    - Note for root installs that the SteamTinkerLaunch binary itself will usually be installed separately to `/usr/bin/steamtinkerlaunch` or equivalent
+
+### Config Folder
 The default path to internal config files is usually found at one of these two locations:
 - Regular installs: `STLCFGDIR`=`~/.config/steamtinkerlaunch`
 - Flatpak: `STLCFGDIR`=`~/.var/app/com.valvesoftware.Steam.Utility.steamtinkerlaunch/config`
@@ -33,34 +41,24 @@ SteamTinkerLaunch stores URLs in a separate configuration file. These URLs point
 ## All Paths
 Below is a table that aims to document all of the default paths that SteamTinkerLaunch uses. This list may be missing some entries or become outdated quickly, so feel free to open an issue to keep the paths up-to-date.
   
-When you see `STLCFGDIR`, replace it with the relevant SteamTinkerLaunch base folder. 
+When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamTinkerLaunch config folder/install folder. 
 
+### Download paths
 | Config File Variable | Default Path | Description |
 | -------------------- | ------------ | ----------- |
-| `CUSTPROTDLDIR` | `STLCFGDIR/downloads/proton/custom` | Download directory for custom Proton archives |
-| | |
-| | |
+| `CUSTPROTDLDIR` | `STLCFGDIR/downloads/proton/custom` | Download directory for custom Proton archives. |
+| `CUSTPROTEXTDIR` | `STLCFGDIR/proton/custom` | Extraction directory for downloaded custom Proton archives. |
+| `WINEDLDIR` | `STLCFGDIR/downloads/wine` | Download directory for Wine archives. |
+| `WINEEXTDIR` | `STLCFGDIR/wine` | Extract directory for downloaded Wine archives. | 
 
-### The extract directory for downloaded custom Proton archives
-`CUSTPROTEXTDIR`=`STLCFGDIR/proton/custom`
+### Log paths
+| `LOGDIR` | `STLCFGDIR/logs` | General logging directory. |
+| `STRACEDIR` | `STLCFGDIR/logs` | strace log directory. |
+| `NETMONDIR` | `STLCFGDIR/logs` | Network Monitor log directory. |
 
-### The download directory for Wine archives
-`WINEDLDIR`=`STLCFGDIR/downloads/wine`
-
-### The extract directory for downloaded Wine archives
-`WINEEXTDIR`=`STLCFGDIR/wine`
-
-### The path where strace logs are stored
-`STRACEDIR`=`STLCFGDIR/logs/steamtinkerlaunch`
-
-### The path where the SteamTinkerLaunch logs are stored
-`LOGDIR`=`STLCFGDIR/logs/steamtinkerlaunch`
-
-### The path where network monitor logs are stored
-`NETMONDIR`=`STLCFGDIR/logs/steamtinkerlaunch`
-
-### Path where global Side-by-Side tweak files are stored
-`GLOBALSBSTWEAKS`=`/usr/share/steamtinkerlaunch/sbstweaks`
+### Tweaks paths
+| `GLOBALSBSTWEAKS` | `STLINSTALLDIR/sbstweaks` | Path where global Side-by-Side tweak files are stored. |
+| `GLOBALTWEAKS` | `STLINSTALLDIR/tweaks` | Path where global tweak files are stored. |
 
 ### Path where global tweak files are stored
 `GLOBALTWEAKS`=`/usr/share/steamtinkerlaunch/tweaks`
