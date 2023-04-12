@@ -54,6 +54,8 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `HMMDLDIR` | `STLCFGIDR/downloads/hedgemodmanager` | Directory where Hedge Mod Manager executable and other components are stored. |
 | `RESHADESRCDIR` | `STLCFGDIR/downloads/reshade` | ReShade components directory. |
 | `STLSHADDIR` | `STLCFGDIR/downloads/shaders` | Directory where shaders are stored. |
+| `SPEKDLDIR` | `STLCFGDIR/downloads/specialk` | Directory where SpecialK versions are stored. |
+| `YADAIDLDIR` | `STLCFGDIR/downloads/yadappimage` | Directory where the Yad AppImage is downloaded. This is **only** for Steam Deck. |
 
 ### Log paths
 **NOTE:** Some logs (i.e. Proton logs) will not be generated unless this option is enabled.
@@ -88,6 +90,17 @@ When you see `STLCFGDIR` or `STLINSTALLDIR`, replace it with the relevant SteamT
 | `GLOBALEVALDIR` | `STLINSTALLDIR/eval` | Path where global evaluatorscripts are stored, e.g. for installing Steamworks files such as `vcrun`. |
 | `GLOBALSTLLANGDIR` | `STLINSTALLDIR/lang` | Path where global language files are stored. |
 | `GLOBALSTLGUIDIR` | `STLINSTALLDIR/guicfgs` | Path where global resolution templates are stored. |
+
+### Game Information Paths
+| Config File Variable | Default Path | Description |
+| -------------------- | ------------ | ----------- |
+| `PDBDLDIR` | `STLCFGDIR/downloads/proton/rating` | Per-Game ProtonDB rating files. |
+| `STLGDECKCOMPAT` | `STLCFGDIR/games/deckinfo` | Per-Game Steam Deck compatibility information files, fetched from Steam. |
+| `STLAPPINFOIDDIR` | `STLCFGDIR/games/appinfo` | Binary game information file. |
+| `STLGICONS` | `STLCFGDIR/games/icons` | Game icon files. |
+| `STLGHEADD` | `STLCFGDIR/games/header` | Game header/banner/hero artwork files, displayed on the SteamTinkerLaunch UI. |
+| `STLIDFD` | `STLCFGDIR/games/desktop` | Per-Game `.desktop` file entries. |
+| `METADIR` | `STLCFGDIR/meta` | Path where SteamTinkerLaunch stores per-game meta files. |
 
 ### Compatdata/Prefix Paths
 | Config File Variable | Default Path | Description |
