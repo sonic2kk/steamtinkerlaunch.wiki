@@ -38,9 +38,8 @@ When you see `STLCFGDIR`, replace it with the relevant SteamTinkerLaunch base fo
 | Config File Variable | Default Path | Description |
 | -------------------- | ------------ | ----------- |
 | `CUSTPROTDLDIR` | `STLCFGDIR/downloads/proton/custom` | Download directory for custom Proton archives |
-
-### The download directory for custom Proton archives
-`CUSTPROTDLDIR`=`STLCFGDIR/downloads/proton/custom`
+| | |
+| | |
 
 ### The extract directory for downloaded custom Proton archives
 `CUSTPROTEXTDIR`=`STLCFGDIR/proton/custom`
