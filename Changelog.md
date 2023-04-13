@@ -23,6 +23,7 @@
 - Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
+- Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters
 
 ## Changes in "12.12 - Gate of Steiner"
 
