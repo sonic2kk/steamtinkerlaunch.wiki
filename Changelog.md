@@ -10,8 +10,8 @@
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
         - Can optionally take `name` or `path` arguments as well to only print the name or path
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
-- Add toggle in Global Menu for fetching Steam Deck compatibility information
-- Add Lutris Wine and Wine-GE to Download Custom Wine
+- Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
+- Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 
 ### Fixes
 - Various Vortex fixes:
@@ -23,7 +23,7 @@
 - Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
-- Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters
+- Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
 
 ## Changes in "12.12 - Gate of Steiner"
 
