@@ -5,6 +5,8 @@
 **Steam Tinker Launch** is a Linux wrapper tool for use with the Steam client
 which allows customizing and start tools and options for games quickly on the fly *(see [Features](#Features) below)*
 
+SteamTinkerLaunch was originally created by [Frostworx](https://github.com/frostworx), and is currently maintained by [sonic2kk](https://github.com/sonic2kk).
+
 By using a versatile configuration structure it is both easy to set up and flexible.
 
 Please see the [Readme](https://github.com/frostworx/steamtinkerlaunch/blob/master/README.md) for general information, and basic usage,
