@@ -1,10 +1,20 @@
 # [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
 
-`Wine` is one of the available [Category Menus](https://github.com/frostworx/steamtinkerlaunch/wiki/Category-Menus)
-This category menu supports [Gui-Columns](https://github.com/frostworx/steamtinkerlaunch/wiki/Gui-Columns)!
+## Overview
+SteamTinkerLaunch allows for downloading and using Wine to run games. This can be useful for Non-Steam Games. Wine can be enabled from the Game Menu with a checkbox, and custom versions of Wine can be selected. Wine versions can be downloaded using the [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine) Extra Button on the Main Menu.
 
-see also:
+## Adding Custom Wine Builds
+### Manual
+It is also possible to manually add your own extracted Wine archive to SteamTinkerLaunch. Your archive should go into the `WINEEXTDIR` (see [Paths wiki](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths#downloads-paths)) and have a top-level folder with the name of the Wine build. Inside that folder should be the Wine folder structure, with `bin`, `lib`, etc. You can use an existing extracted Wine version from SteamTinkerLaunch as a reference if you need to.
 
+This option may be useful if you have existing Wine downloads (e.g. from Lutris) that you want to be made available within SteamTinkerLaunch. It is also useful if SteamTinkerLaunch cannot download/extract the Wine release archive you want to use, or if you're using a custom build. 
+
+If your Wine version cannot use the same directory structure for some reason, it may be possible to create symlinks that mimic the directory structure. Likewise, symlinking builds of Wine that you have already downloaded for something like Lutris may also work.
+
+### ProtonUp-Qt
+ProtonUp-Qt offers the ability to select custom directories for compatibility tools. You can set a custom Steam directory to the `WINEEXTDIR` (see [Paths wiki](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths#downloads-paths)) and then use ProtonUp-Qt to manage downloading and extracting the Wine versions for you.
+
+## See Also
 * [Wine Support](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine-Support): use custom Wine archives instead of Proton
 * [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine): download custom wine archives
 * [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks): start winetricks before game launch *(gui or silent)*
