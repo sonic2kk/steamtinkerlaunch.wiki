@@ -19,7 +19,7 @@
     - Add "Octopath Traveler II" and "Derail Valley" to `vortexgames.txt`
 - Fix `setFullGameExePath` logging typo by @Welld1s
 - Various command-line usage fixes:
-    - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES`  
+    - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`  
 - Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
