@@ -4,6 +4,13 @@
 SteamTinkerLaunch allows for downloading and using Wine to run games. This can be useful for Non-Steam Games. Wine can be enabled from the Game Menu with a checkbox, and custom versions of Wine can be selected. Wine versions can be downloaded using the [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine) Extra Button on the Main Menu.
 
 ## Adding Custom Wine Builds
+### Download Custom Wine
+As mentioned, you can use the [Download Custom Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Download-Custom-Wine) option to download and extract Wine builds. If your Wine version is missing you may be able to add the URL to the URL config file following the guidance on the wiki page. However as noted the type and structure of the archive will have to be verified first.
+
+If the archive type or structure are not compatible, feel free to open a PR to implement it. You could also open a detailed issue describing how to implement it.
+
+Otherwise, you can follow some of the steps below to add custom Wine archives.
+
 ### Manual
 It is also possible to manually add your own extracted Wine archive to SteamTinkerLaunch. Your archive should go into the `WINEEXTDIR` (see [Paths wiki](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths#downloads-paths)) and have a top-level folder with the name of the Wine build. Inside that folder should be the Wine folder structure, with `bin`, `lib`, etc. You can use an existing extracted Wine version from SteamTinkerLaunch as a reference if you need to.
 
