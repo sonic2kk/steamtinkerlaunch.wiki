@@ -8,12 +8,18 @@ It is the successor of the [Mod-Organizer 2](https://github.com/frostworx/steamt
 
 **site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
 
+## Note for Vortex 1.8.0
+
+Vortex 1.8.0 requires a build of Proton based on Wine 8.4 or higher, or a version of Wine with a patch that implements `DiscardVirtualMemory` (first appeared upstream in [Wine 8.4](https://www.winehq.org/announce/8.4)). At the time of writing, Valve Proton and GE-Proton are not new enough to run Vortex 1.8.0. You will need a build of Proton-tkg based on Wine Master. You can install this in two ways:
+
+- Manually, from the [Wine-TKG-git CI](https://github.com/Frogging-Family/wine-tkg-git/actions/workflows/proton-arch-nopackage.yml) (ensure you are on the `Proton nopackage Arch Linux CI` workflow)
+- With ProtonUp-Qt in Advanced Mode, by downloading a build of "Proton-tkg (Wine Master)" (the default selection should work).
+
+You can verify the version of Wine that your build is based on by running the Wine binary from the command line with `--version`. The path to this binary varies based on your flavour of Proton, but for Proton-tkg the path may be `~/.local/share/Steam/compatabilitytools.d/<tkg-folder-name>/files/bin/wine --version`. Replace `<tkg-folder-name>` with the actual folder name, which will vary depending on the build you download. The build should be based on Wine 8.4 or above.
+
+Once installed you can change the Vortex Proton version from the SteamTinkerLaunch Global Menu. If your new build is not showing up in the Global Menu, you can remove `/dev/shm/steamtinkerlaunch` and try again. This folder is also cleared on a reboot.
+
 ## Features
-
-**NOTE**: Vortex 1.8.0 may require a build of Proton based on Wine 8.4 or higher, or a version of Wine with a patch that implements `DiscardVirtualMemory` (first appeared upstream in [Wine 8.4](https://www.winehq.org/announce/8.4)). One option is to manually build a version of [Proton-tkg](https://github.com/Frogging-Family/wine-tkg-git/tree/master/proton-tkg) based on Wine-staging. Otherwise, you can build or fetch one manually and select it as the Vortex Proton version from the Global Menu.
-
-<hr>
-
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
 
