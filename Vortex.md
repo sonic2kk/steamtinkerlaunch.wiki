@@ -10,6 +10,10 @@ It is the successor of the [Mod-Organizer 2](https://github.com/frostworx/steamt
 
 ## Features
 
+**NOTE**: Vortex 1.8.0 may require a build of Proton based on Wine 8.4 or higher, or a version of Wine with a patch that implements `DiscardVirtualMemory` (first appeared upstream in [Wine 8.4](https://www.winehq.org/announce/8.4)). One option is to manually build a version of [Proton-tkg](https://github.com/Frogging-Family/wine-tkg-git/tree/master/proton-tkg) based on Wine-staging. Otherwise, you can build or fetch one manually and select it as the Vortex Proton version from the Global Menu.
+
+<hr>
+
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
 
