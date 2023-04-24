@@ -24,6 +24,7 @@
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
+- Fix regression which caused `IGCSInjector` not to download ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 
 ## Changes in "12.12 - Gate of Steiner"
 
