@@ -3,12 +3,12 @@
 - [github Project Page](https://github.com/Nexus-Mods/Vortex)
 - [Nexusmods Page](https://www.nexusmods.com/about/vortex)
 
-Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [nexusmods](https://wiki.nexusmods.com)
-It is the successor of the [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2).
+Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [Nexus Mods](https://wiki.nexusmods.com).
 
-**site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2)
+**site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), which does not have support for as many games but may work more reliably on Linux.
 
 ## Note for Vortex 1.8.0
+*(See [#792](https://github.com/sonic2kk/steamtinkerlaunch/issues/792) for initial report where this was discovered)*
 
 Vortex 1.8.0 requires a build of Proton based on Wine 8.4 or higher, or a version of Wine with a patch that implements `DiscardVirtualMemory` (first appeared upstream in [Wine 8.4](https://www.winehq.org/announce/8.4)). At the time of writing, Valve Proton and GE-Proton are not new enough to run Vortex 1.8.0. You will need a build of Proton-tkg based on Wine Master. You can install this in two ways:
 
