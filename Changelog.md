@@ -12,6 +12,7 @@
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
+- Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
 
 ### Fixes
 - Various Vortex fixes:
