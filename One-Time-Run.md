@@ -29,5 +29,16 @@ Winecfg and Winetricks will use the game's Proton version and **not** the versio
 
 Winetricks will run either the system-wide Winetricks if installed, or it will fetch Winetricks from source and run that if it is not already installed on your system. This will use "native" Winetricks and show an actual Winetricks menu as opposed to the SteamTinkerLaunch Winetricks menu. 
 
+### Command Line usage
+Newer versions of SteamTinkerLaunch offer the ability to use One-Time Run entirely from the commandline. You can use `steamtinkerlaunch otr <appid>` to launch the One-Time Run GUI menu for a given game, or pass the various menu parameters via the commandline to avoid the GUI entirely.
+- `--exe="<path>"` - Absolute Path to the game executable. If you use STL with your game, and it is a Proton game, this option is the only hard requirement as STL will use the same Proton version as the game does.
+- `--proton="<name>"` - Name of the Proton version, which you can find with `steamtinkerlaunch lp name`.
+- `--args="<args>"` - Arguments to append to the executable launch. 
+- `--workingdir="<path>"` - Absolute path for the executable working directory. By default, SteamTinkerLaunch will use the directory it was launched from as the working directory. Some executables require a custom working directory, such as a specific nested directory to access some files.
+- `--useexedir` - This is a simple switch that takes no parameters which uses **the passed `exe`cutable's directory as the working directory**. This is required for some executables, such as the Committee of Zero patches.
+- `--save` - Switch to tell SteamTinkerLaunch to save the passed options. This means the next time the One-Time Run GUI is opened, these options will be saved.
+
+Command-line One-Time Run usage may be useful for creating automatic tasks using SteamTinkerLaunch.
+
 ## Disclaimer
 Please note that as with all custom programs you can launch with SteamTinkerLaunch, you are doing so at your own risk. Also, SteamTinkerLaunch **does not guarantee compatibility** with your third-party tools. If a program needs some tweaking to work, SteamTinkerLaunch will not apply it automatically for you.
