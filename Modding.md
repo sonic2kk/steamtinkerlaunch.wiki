@@ -51,7 +51,7 @@ Below is a step-by-step guide. This should apply to any Committee of Zero patch 
 6. Select "Run Command" and wait for the installer to open, then follow the prompts to install the patch regularly.
     - Usually the patcher will find your game files, but if it doesn't, you should be able to manually navigate to it from the patcher.
 7. Once the patch is installed, close the installer and launch the game - From here on, there is no requirement to use SteamTinkerLaunch with the game you want to play.
-    - For STEINS;GATE, you may have to manually rename `Launcher.exe` and `LauncherC0.exe` manually, otherwise the regular game launcher will launch before the game -- You can also use SteamTinkerLaunch to set `LauncherC0.exe` a custom executable if you'd prefer.
+    - For STEINS;GATE, in the Game Files, you may have to manually rename `Launcher.exe` and `LauncherC0.exe` manually, otherwise the regular game launcher will launch before the game -- You can also use SteamTinkerLaunch to set `LauncherC0.exe` a custom executable if you'd prefer.
 8. You'll know installation of the patch succeeded as a different launcher will be used for the game.
 
 If you have issues with some MAGES games crashing, or the vanilla launcher warning about missing config files, go to the controller menu and then try launching the game. You may need to connect a controller in this case. This is an **engine bug** that is made slightly more apparent on Linux when switching been PC and Steam Deck, because if a given game is played with a controller once then it will expect to find that controller each time. This issue is **entirely unrelated** to Committee of Zero's patch work.
