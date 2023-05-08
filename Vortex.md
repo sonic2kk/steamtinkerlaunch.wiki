@@ -7,17 +7,7 @@ Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [Nexus Mods
 
 **site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), which does not have support for as many games but may work more reliably on Linux.
 
-## Note for Vortex 1.8.0
-*(See [#792](https://github.com/sonic2kk/steamtinkerlaunch/issues/792) for initial report where this was discovered)*
-
-Vortex 1.8.0 requires a build of Proton based on Wine 8.4 or higher, or a version of Wine with a patch that implements `DiscardVirtualMemory` (first appeared upstream in [Wine 8.4](https://www.winehq.org/announce/8.4)). At the time of writing, Valve Proton and GE-Proton are not new enough to run Vortex 1.8.0. You will need a build of Proton-tkg based on Wine Master. You can install this in two ways:
-
-- Manually, from the [Wine-TKG-git CI](https://github.com/Frogging-Family/wine-tkg-git/actions/workflows/proton-arch-nopackage.yml) (ensure you are on the `Proton nopackage Arch Linux CI` workflow)
-- With ProtonUp-Qt in Advanced Mode, by downloading a build of "Proton-tkg (Wine Master)" (the default selection should work).
-
-You can verify the version of Wine that your build is based on by running the Wine binary from the command line with `--version`. The path to this binary varies based on your flavour of Proton, but for Proton-tkg the path may be `~/.local/share/Steam/compatabilitytools.d/<tkg-folder-name>/files/bin/wine --version`. Replace `<tkg-folder-name>` with the actual folder name, which will vary depending on the build you download. The build should be based on Wine 8.4 or above.
-
-Once installed you can change the Vortex Proton version from the SteamTinkerLaunch Global Menu. If your new build is not showing up in the Global Menu, you can remove `/dev/shm/steamtinkerlaunch` and try again. This folder is also cleared on a reboot.
+The current minimum recommended Proton version for Vortex is GE-Proton8-2.
 
 ## Features
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
@@ -67,7 +57,7 @@ This category menu supports [Gui-Columns](https://github.com/frostworx/steamtink
 ![Vortex Options](https://github.com/frostworx/repo-assets/blob/master/pics/VortexOptions.jpg)
 
 ##### Starting Vortex
-Vortex can be used without any **steamtinkerlaunch** configuration and will work ootb without zero configuration.
+Vortex can be used without any **steamtinkerlaunch** configuration and will work ootb without zero configuration. Should you encounter issues, it is recommended to check for Wine compatibility issues and to use the most recent version of GE-Proton that you can.
 
 There are multiple different ways to start Vortex:
 
@@ -145,10 +135,8 @@ For troubleshooting/reporting a bug you might want to do the following clean tes
 4) wait, many things happen under the hood, so be patient. The more modable games are installed, the longer it takes. Watch the status windows. You might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
 5) either see vortex start or check/upload at least the just created `steamtinkerlaunch.log` in `/dev/shm/steamtinkerlaunch/` _(`installDotNet.log` might be interesting as well)_
 
-
-
 ##### Additional Vortex Notes
-
+- If you are having issues starting Vortex, it is likely an issue with Wine and not SteamTinkerLaunch. For example, Vortex 1.8.0 and above requires a build of Wine which includes `DiscardVirtualMemory`, such as a build of Proton-tkg (Vanilla Wine, not Valve Wine, which doesn't include this patch) based on Wine 8.4 and above. GE-Proton8-2 should also include this patch.
 - An initial Vortex installation from scratch can takes some time, without download a full installation and start from zero steamtinkerlaunch configuration to the vortex gui showing up should be below 2 minutes
 - steamtinkerlaunch *(atm?)* doesn't have a status requester, so be patient and take care of the notifier popping up!
 - I tested ~25 games and they worked ootb, feel free to open an issue for a not *(automatically)* working game if you think this is a **steamtinkerlaunch** bug. *(Nehrim doesn't seem to work (yet))*
