@@ -16,6 +16,8 @@ Courtesy note: Vortex 1.8.0 and above requires a build of Proton that has the `D
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
+- Various Vortex improvements:
+    - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
 
 ### Fixes
 - Various Vortex fixes:
