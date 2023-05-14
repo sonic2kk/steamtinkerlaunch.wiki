@@ -15,7 +15,11 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 
 **All processes are zero-config and fully automated:**
 
-- download of the latest version
+- download of the latest stable version - Can configure using latest Pre-Release (or "Beta") from the Global Menu
+- option on Global Menu to disable automatic updates by setting release channel to "No automatic updates"
+    - This checkbox is **not** enabled by default
+    - By default, Vortex will use either "Stable" or "Beta" depending on whether you installed the Stable or Beta version
+    - If this checkbox is enabled and then disabled, Vortex will be set to "Stable" by default or "Beta" if Vortex Pre-Release is enabled
 - installation into an own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
 - automatically install required .NET 6 - Requires an up-to-date Winetricks - Make sure you update Winetricks!
 - the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured in [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
