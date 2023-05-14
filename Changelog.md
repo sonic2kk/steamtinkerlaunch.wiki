@@ -1,7 +1,7 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in latest master
-Courtesy note: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
+Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
 
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
@@ -18,6 +18,7 @@ Courtesy note: Vortex 1.8.0 and above requires a build of Proton that has the `D
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Various Vortex improvements:
     - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
+    - Removed no longer required `dotnet48` installation, use Winetricks to install `dotnetdesktop6` ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
 
 ### Fixes
 - Various Vortex fixes:
