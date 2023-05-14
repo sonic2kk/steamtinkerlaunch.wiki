@@ -16,8 +16,8 @@ by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtink
 **All processes are zero-config and fully automated:**
 
 - download of the latest version
-- installation into an own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata),
-  using an automatically picked/downloaded [DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet) compatible [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) version
+- installation into an own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
+- automatically install required .NET 6 - Requires an up-to-date Winetricks - Make sure you update Winetricks!
 - the [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata) path can be configured in [Global Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Global-Menu)
 - find all supported installed games from Steam
   - by autogenerating an own `libraryfolders.vdf` pointing to all real Steam Library Paths
