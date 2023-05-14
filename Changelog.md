@@ -21,15 +21,14 @@ Courtesy note: Vortex 1.8.0 and above requires a build of Proton that has the `D
 - Various Vortex fixes:
     - Don't attempt to parse Vortex data if no compatible games are found/installed
     - Add "Octopath Traveler II" and "Derail Valley" to `vortexgames.txt`
+    - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
+    - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
 - Fix `setFullGameExePath` logging typo by @Welld1s
 - Various command-line usage fixes:
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`  
 - Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
-Various Vortex fixes:
-  - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
-  - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
 - Fix regression which caused `IGCSInjector` not to download ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 
 ## Changes in "12.12 - Gate of Steiner"
