@@ -17,6 +17,8 @@ Maybe! Feel free to [open an issue](https://github.com/sonic2kk/steamtinkerlaunc
 
 We may not be able to add everything but suggestions are always welcome! If you're really passionate about getting a feature added, feel free to [open a pull request](https://github.com/sonic2kk/steamtinkerlaunch/pulls), keeping in mind the [Contribution Guidelines](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/CONTRIBUTING.md). Opening a feature request beforehand might be a good idea though, to get feedback on implementation and gauge whether or not a feature is desired. You can mention in your feature request that you would like to work on this issue.
 
+SteamTinkerLaunch is primarily a hobby project, available free-of-charge as open-source software, so even if a feature is desirable, it may not be added until someone steps up to add it, or until I have time and motivation to work on it.
+
 ## Why does 'X' feature not work?
 The most common cause of specific features not working is that the tool you are trying to use is not installed. Particularly for native tools like [GameScope](https://github.com/sonic2kk/steamtinkerlaunch/wiki/GameScope) or [MangoHud](https://github.com/sonic2kk/steamtinkerlaunch/wiki/MangoHud). SteamTinkerLaunch does not download and install native tools for you, it is a wrapper menu to help you easily configure options within those tools.
 
