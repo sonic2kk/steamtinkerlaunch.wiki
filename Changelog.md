@@ -12,6 +12,7 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
         - Can optionally take `name` or `path` arguments as well to only print the name or path
     - Add `gid` as alias for `getid`
+Various One-Time Run improvements:
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
