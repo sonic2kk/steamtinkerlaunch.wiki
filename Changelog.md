@@ -12,6 +12,8 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
         - Can optionally take `name` or `path` arguments as well to only print the name or path
     - Add `gid` as alias for `getid`
+    - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+    - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
 - Various One-Time Run improvements:
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
@@ -37,6 +39,7 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 - Fix regression which caused `IGCSInjector` not to download ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
+- Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
 
 ## Changes in "12.12 - Gate of Steiner"
 
