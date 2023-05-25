@@ -22,6 +22,7 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
     - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
     - Removed no longer required `dotnet48` installation, use Winetricks to install `dotnetdesktop6` ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
     - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
+    - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/sonic2kk/steamtinkerlaunch/pull/810))
 
 ### Fixes
 - Various Vortex fixes:
