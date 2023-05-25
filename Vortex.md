@@ -7,7 +7,7 @@ Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [Nexus Mods
 
 **site-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), which does not have support for as many games but may work more reliably on Linux.
 
-The current minimum recommended Proton version for Vortex is GE-Proton8-2.
+The current minimum recommended Proton version for Vortex is GE-Proton8-2. It is also recommended to ensure you are using the latest Winetricks version. If you are using Winetricks provided by your system, be sure to run `sudo winetricks --self-update` to ensure you are using the most up-to-date version available. This will ensure compatibility with the given Proton version.
 
 ## Features
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
