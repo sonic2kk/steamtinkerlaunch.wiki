@@ -1,7 +1,9 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in latest master
-Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging. If you have Winetricks installed on your system, you should make sure you're up-to-date by running `sudo winetricks --self-update`.
+Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
+
+As usual, if you have Winetricks installed on your system, you should make sure you're up-to-date by running `sudo winetricks --self-update`.
 
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
