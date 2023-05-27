@@ -28,6 +28,7 @@ As usual, if you have Winetricks installed on your system, you should make sure 
     - Removed no longer required `dotnet48` installation, use Winetricks to install `dotnetdesktop6` ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
     - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
     - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/sonic2kk/steamtinkerlaunch/pull/810))
+    - Use Steam Linux Runtime with Vortex by default, which may improve Steam Deck compatibility ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807)) - This can be disabled from the Global Menu
 
 ### Fixes
 - Various Vortex fixes:
