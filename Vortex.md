@@ -13,7 +13,7 @@ The current minimum recommended Proton version for Vortex is GE-Proton8-2. It is
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
 
-**All processes are zero-config and fully automated:**
+Vortex 1.8.0 and above require .NET 6, however Vortex can install this itself. On first run, if missing, Vortex will prompt you to install .NET 6. This unfortunately cannot be automated by SteamTinkerLaunch currently, as there is not yet a way for SteamTinkerLaunch to run Winetricks inside of the Steam Linux Runtime. It is required to install various Winetricks while running inside of the Steam Linux Runtime at least on SteamOS (see [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806) for background)
 
 - download of the latest stable version - Can configure using latest Pre-Release (or "Beta") from the Global Menu
 - option on Global Menu to disable automatic updates by setting release channel to "No automatic updates"
@@ -158,7 +158,6 @@ For troubleshooting/reporting a bug you might want to do the following clean tes
 2) delete `/dev/shm/steamtinkerlaunch` recursively # to make sure temp files do not conflict
 3) `steamtinkerlaunch vortex start`
 4) wait, many things happen under the hood, so be patient. The more modable games are installed, the longer it takes. Watch the status windows. You might also want to read the steamtinkerlaunch wiki for vortex meanwhile _(again)_
-5) either see vortex start or check/upload at least the just created `steamtinkerlaunch.log` in `/dev/shm/steamtinkerlaunch/` _(`installDotNet.log` might be interesting as well)_
 
 ### Additional Vortex Notes
 - If you are having issues starting Vortex, it is likely an issue with Wine and not SteamTinkerLaunch. For example, Vortex 1.8.0 and above requires a build of Wine which includes `DiscardVirtualMemory`, such as a build of Proton-tkg (Vanilla Wine, not Valve Wine, which doesn't include this patch) based on Wine 8.4 and above. GE-Proton8-2 should also include this patch.
@@ -171,5 +170,5 @@ For troubleshooting/reporting a bug you might want to do the following clean tes
 - Older versions of Vortex depend on dotnet48 [see DotNet](https://github.com/frostworx/steamtinkerlaunch/wiki/DotNet).
   Unlike [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), Vortex does not work with Mono instead,
   so Vortex is always used inside its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata)
-- Vortex 1.8.0 and above use .NET6 (`dotnetdesktop6`), but this dependency may change at any time.
+- Vortex 1.8.0 and above use .NET6 (`dotnetdesktop6`), but this dependency may change at any time. SteamTinkerLaunch does not automatically install this, as this will cause installation to hang on SteamOS/other distros which rely on the Steam Linux Runtime. Vortex will prompt you when you open it to install .NET 6.
 - To simplify finding installed Vortex compatible, **steamtinkerlaunch** ships a gamelist _(`/usr/share/steamtinkerlaunch/misc/vortexgames.txt` on most systems)_. This list needs to be updated of course for all games added in the future. Feel free to open a PR to add new games.
