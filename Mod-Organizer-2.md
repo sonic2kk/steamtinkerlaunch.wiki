@@ -102,6 +102,11 @@ You may encounter some issues when using ModOrganizer 2. Below are some common i
 
 If you encounter an issue with modding a specific game or using a specific mod, check the [Modding wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Modding) to see if there is a documented fix or workaround. If not, and you are able to fix the game yourself, please [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues) describing the fix in as much detail as possible, so that we can add it to the wiki and help other users!
 
+### ModOrganizer 2 crashes/hangs when opening some dialogs.
+It was reported that in Game Mode, ModOrganizer 2 can sometimes have problems opening or displaying windows. Sometimes they cause a direct crash, or a process hang ([#813](https://github.com/sonic2kk/steamtinkerlaunch/issues/813), [#805](https://github.com/sonic2kk/steamtinkerlaunch/issues/805)). For Game Mode, you can try disabling the Steam Linux Runtime in the SteamTinkerLaunch "Proton options" on the Game Menu.
+
+If this issue is happening for you in Standalone Mode but **not** in Game Mode, feel free to open an issue, as SteamTinkerLaunch may need to introduce the option of running MO2 Standalone with the Steam Linux Runtime.
+
 ### Re-Creating Prefix and Preserving Mods
 There can be instances where the ModOrganizer 2 prefix gets borked, and by default mods are stored to this prefix. A tell-tale sign of a borked prefix is the error `wine: could not load kernel32.dll, status c0000135`. Fortunately, the solution is very straightforward.
 1. Change your ModOrganizer 2 version in the Global Menu to a version that you know will work - A commonly reported broken version is **`GE-Proton7-43`**, so a version newer or older than this may be best
