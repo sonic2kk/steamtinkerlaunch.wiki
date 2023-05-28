@@ -5,6 +5,8 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
 
 As usual, if you have Winetricks installed on your system, you should make sure you're up-to-date by running `sudo winetricks --self-update`.
 
+Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues, the Vortex improvements would not be possible without them ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)).
+
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Various command-line usage improvements:
