@@ -3,6 +3,8 @@
 *The way SteamTinkerLaunch handles the Reaper command is changing. When it was first noticed in [#269](https://github.com/sonic2kk/steamtinkerlaunch/issues/269), the Steam launch process was different. For further information on Reaper and how it works now, see [#814](https://github.com/sonic2kk/steamtinkerlaunch/issues/814).*
 
 ## Overview
+Reaper is a seemingly proprietary tool from Valve that comes as part of the Steam client, which is used to track and clean up child processes of games when they are quit.
+
 When a game is launched from Steam, the `reaper` process is started with or after the `%command%`. This `%command%` is the actual launch command that Steam runs when the "Play" button is pressed. In the case of SteamTinkerLaunch, this is the `commandline` option in the compatibility tool files. What this means is **reaper will always be started with any game launched from Steam, including tools like SteamTinkerLaunch**. Most likely, this change was made because Valve want to be more strict when cleaning up any child processes on Steam Deck/Big Picture that might be related to a game, so reaper is launched and it assumes that any process spawned from the launch process is a child process of the program.
 
 In 99% of cases this is correct, and allows Steam to easily clean up rogue processes started by applications when a user presses the "Stop" button from the Steam UI. Reaper will kill all of the processes it tracks as the child processes of the game. However, this breaks some use-cases for SteamTinkerLaunch such as forked custom commands, since processes forked into the background will be closed by Reaper.
