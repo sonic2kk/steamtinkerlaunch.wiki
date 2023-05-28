@@ -134,14 +134,8 @@ Note that this is particularly advanced usage and may not be something that appe
 
 ## Vortex
 ### .NET Installation Warnings/Errors
-Vortex frequently has breakages on Linux regarding detection of the .NET frameworks. These largely seem related to upstream Vortex rather than breakages in Wine. It is recommended to try uninstalling Vortex and re-installing using a breakage with a different version of Proton e.g. GE-Proton (seems to have good compatibility)
+Previous versions of Vortex, such as Vortex 1.7.0 and below, required .NET 4.8 to be installed. This is no longer the case, as Vortex has migrated entirely to using .NET 6. SteamTinkerLaunch no longer installs .NET for Vortex automatically. When you install newer versions of Vortex, it will tell you that it needs to install .NET 6. It should be safe to allow Vortex to install this, then you can restart Vortex and it should start up normally.
 
-Here is a general set of steps on how to uninstall and re-install Vortex.
-1. Uninstall Vortex by removing its configuration folder (e.g. at `~/.config/steamtinkerlaunch/vortex`, path is likely different for Flatpak STL).
-2. In the SteamTinkerLaunch Global Menu, scroll to Vortex settings and change the Proton version.
-    - If you want to use a newer release of Proton, make sure you download it first. If you're using a community flavour of Proton you can install it with ProtonUp-Qt (installs globally for Steam) or with SteamTinkerLaunch's "Download Custom Proton" option on the Main Menu (installs only for SteamTinkerLaunch).
-3. Re-install Vortex either from the "Start" button on the Vortex menu, or with `steamtinkerlaunch vortex start`.
+If Vortex is having issues installing .NET 6, it should be possible to manually install .NET 6, either with Wine or with Winetricks (the verb for Winetricks is `dotnetdesktop6`).
 
-If a newer release of GE-Proton caused the breakage, try re-installing with an older version. If a newer version of GE-Proton is available, try re-installing with that. **DO NOT** report issues with Vortex to upstream GE-Proton as not only is there no support from GE here, but also likely no one will be able to help you as the regression likely originated from upstream Vortex breaking things, or possibly the bleeding-edge build of Wine that various Proton builds are based on.
-
-Reporting .NET breakages in a SteamTinkerLaunch issue will likely also not yield very much as there is not very much support to be given when the issue rests with an upstream/Wine regression. If there is some major upstream Vortex change that SteamTinkerLaunch needs to account for, you are better off opening an issue regarding this and noting that this change is what broke compatibility. Please also feel free to submit PRs to fix and better help maintain SteamTinkerLaunch's Vortex integration!
+if you're using an older version of Vortex and require .NET 4.8, you can create a custom prefix, install .NET 4.8 into it (for example, with Winetricks using the `dotnet48` verb), and then point SteamTinkerLaunch to use that Vortex prefix.
