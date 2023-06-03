@@ -47,6 +47,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 - Fix regression which caused `IGCSInjector` not to download ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+- Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 
 ## Changes in "12.12 - Gate of Steiner"
 
