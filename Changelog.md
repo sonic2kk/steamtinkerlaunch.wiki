@@ -40,13 +40,13 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
     - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
 - Various command-line usage fixes:
-    - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`  
+    - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
+    - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+    - Fix no exename on Main Menu when launched from the command line
 - Fix `setFullGameExePath` logging typo by @Welld1s
-- Fix no exename on Main Menu when launched from the command line
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
-- Fix regression which caused `IGCSInjector` not to download ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
-- Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+- Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 
 ## Changes in "12.12 - Gate of Steiner"
