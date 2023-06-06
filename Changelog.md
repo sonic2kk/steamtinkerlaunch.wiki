@@ -9,6 +9,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Various command-line usage improvements:
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
+    - `getid` now works for games never launched with SteamTinkerLaunch
     - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
     - `getexe` can now search with game name as well as AppID
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
@@ -16,7 +17,6 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add `gid` as alias for `getid`
     - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
-    - Refactor `getid` to work with all installed games, not just games known to SteamTinkerLaunch
 - Various One-Time Run improvements:
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
