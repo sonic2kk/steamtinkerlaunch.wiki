@@ -11,7 +11,7 @@ The current minimum recommended Proton version for Vortex is GE-Proton8-2.
 
 Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `S` drive when choosing the staging folder path. See [#821 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/821#issuecomment-1581352783) for more details.
 
-**Aside**: The information on this wiki is probably mostly up-to-date, but is due for a complete rewrite and reformat :-)
+**Aside**: The information on this wiki page is probably mostly up-to-date, but is due for a complete rewrite and reformat :-)
 
 ## Features
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
