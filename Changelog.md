@@ -48,6 +48,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
+- Ensure language files in config folder always have write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
 
 ## Changes in "12.12 - Gate of Steiner"
 
