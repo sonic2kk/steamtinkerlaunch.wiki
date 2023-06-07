@@ -38,6 +38,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add "Octopath Traveler II" and "Derail Valley" to `vortexgames.txt`
     - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
     - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
+    - Fix staging folders not being set properly if the mount point name has a space 
 - Various command-line usage fixes:
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
