@@ -29,8 +29,9 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Remove dotnet48 and automated dotnet6 installation, Vortex will prompt on opening to download and install .NET 6 ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
     - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
     - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/sonic2kk/steamtinkerlaunch/pull/810))
-    - Use Steam Linux Runtime with Vortex by default (for installation and running), which may improve Steam Deck compatibility ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816)) - This can be disabled from the Global Menu
-        - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806).
+    - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
+        - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), and also in [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
+        - There is also an option to force the Steam Linux Runtime with Vortex, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
 
 ### Fixes
 - Various Vortex fixes:
