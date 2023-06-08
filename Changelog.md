@@ -3,7 +3,7 @@
 ## Changes in latest master
 Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
 
-Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues, the Vortex improvements would not be possible without them ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)).
+Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues, the Vortex improvements would not be possible without them ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex.
 
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
