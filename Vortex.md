@@ -7,7 +7,7 @@ Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [Nexus Mods
 
 **side-note**: **steamtinkerlaunch** also has built-in support for [Mod-Organizer 2](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2), which does not have support for as many games but may work more reliably on Linux.
 
-The current minimum recommended Proton version for Vortex is GE-Proton8-2.
+The current minimum recommended Proton version for Vortex is GE-Proton8-2. Make sure you follow Vortex's instructions to install .NET 6, and once installation completes, restart Vortex. **Do not** attempt to install Vortex from Steam Deck Game Mode, ever.
 
 Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `S` drive when choosing the staging folder path. See [#821 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/821#issuecomment-1581352783) for more details.
 
