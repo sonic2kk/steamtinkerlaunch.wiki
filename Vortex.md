@@ -13,6 +13,13 @@ Note for Flatpak users: If you're using Steam Flatpak, you may need to use the `
 
 **Aside**: The information on this wiki page is probably mostly up-to-date, but is due for a complete rewrite and reformat :-)
 
+## Support
+Support for Vortex is extremely limited to begin with (I do not use Vortex), and on Steam Deck support is essentially non-existent. If you need to mod, do it on your Linux PC and avoid modding with Vortex on Steam Deck. Use ModOrganizer 2 if possible, or manually mod (will probably work more reliably than Vortex).
+
+If you are technically-inclined, please feel free to step up and contribute some fixes for Vortex.
+
+Opening issues related to problems when using Vortex will likely only be supported in a limited capacity and may be closed very quickly, unless they are quite specific on what the issue is and how to work around it, then it may be implemented in SteamTinkerLaunch. In general, if you encounter an issue, it is recommended that you try to fix it yourself first, and then report how to implement that fix so that it can either be "automated" by SteamTinkerLaunch, or simply documented.
+
 ## Features
 Vortex is windows only, but **steamtinkerlaunch** tries to close this gap as good as possible
 by seamlessly integrating it using [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) without any configuration required.
