@@ -30,8 +30,8 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
     - Add option to specify custom Vortex version on Global Menu and Command Line ([#810](https://github.com/sonic2kk/steamtinkerlaunch/pull/810))
     - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
-        - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), and also in [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
-        - There is also an option to force the Steam Linux Runtime with Vortex, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
+        - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
+        - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
 
 ### Fixes
 - Various Vortex fixes:
