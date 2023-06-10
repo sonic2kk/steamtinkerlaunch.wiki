@@ -32,6 +32,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
         - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
+- Add more tooltips to Main Menu buttons
 
 ### Fixes
 - Various Vortex fixes:
