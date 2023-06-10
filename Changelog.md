@@ -20,6 +20,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
 - Various One-Time Run improvements:
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
+    - Add option to force an executable to run with Proton ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
     - Show notification when launching One-Time Run ([#812](https://github.com/sonic2kk/steamtinkerlaunch/pull/812))
     - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
