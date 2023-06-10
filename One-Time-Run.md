@@ -38,6 +38,9 @@ Newer versions of SteamTinkerLaunch offer the ability to use One-Time Run entire
 - `--args="<args>"` - Arguments to append to the executable launch. 
 - `--workingdir="<path>"` - Absolute path for the executable working directory. By default, SteamTinkerLaunch will use the directory it was launched from as the working directory. Some executables require a custom working directory, such as a specific nested directory to access some files.
 - `--useexedir` - This is a simple switch that takes no parameters which uses **the passed `exe`cutable's directory as the working directory**. This is required for some executables, such as the Committee of Zero patches.
+- `--forceproton` - Explicitly declare that an executable should be launched with Proton.
+- `--useslr` - Force the program to run inside of the Steam Linux Runtime (either native Steam Linux Runtime or the one specified by in a Proton version's `toolmanifest.vdf`), if available
+    - If not available, you can install the required runtime from Steam manually, or run one game once with the version of Proton you're trying to use so that Steam will download the required runtime before game launch.
 - `--save` - Switch to tell SteamTinkerLaunch to save the passed options. This means the next time the One-Time Run GUI is opened, these options will be saved.
 
 Command-line One-Time Run usage may be useful for creating automatic tasks using SteamTinkerLaunch.
