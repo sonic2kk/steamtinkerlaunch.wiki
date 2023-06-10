@@ -18,6 +18,8 @@ One-Time run allows you to define a few options for your custom executable:
 - **Arguments** - A list of arguments to *suffix* an executable with
 - **Working Directory** - The path for the current working directory for the script. Will be ignored if left blank **or** if Use Custom Executable Directory as Working Directory is checked
 - **Use Custom Executable Directory as Working Directory** - Some tools (e.g., Committee of Zero's STEINS;GATE patch) are required to be ran from the same directory as the executable to find various files. Will take priority over the script's Working Directory, and if a working directory is not set the script will be executed from the same folder as the `steamtinkerlaunch` script's execution location.
+- **Force Proton** - SteamTinkerLaunch tries to detect when a program/script is a Windows file or a Linux file, using the same logic in  place for Custom COmmands, but since this is not perfect you can force Proton for custom commands
+- **Use Steam Linux Runtime** - If executables are not working, sometimes this is because the Steam Linux Runtime is required, so this option will launch the program inside of the Steam Linux Runtime requested by the compatibility tool (or the native Linux SLR) **if** it is available
 - **Save** - Remember the configured options for later, useful if a tool or patch is required to be launched regularly
 
 If a custom working directory is selected with either option to modify it, the command will run in a subshell. This should not cause issues but if you know of problems that could be caused with some applications by doing this, feel free to open an issue.
