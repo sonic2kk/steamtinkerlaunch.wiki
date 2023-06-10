@@ -3,7 +3,7 @@
 ## Changes in latest master
 Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
 
-Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues (([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
+Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
 
 ### Features
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
@@ -35,6 +35,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
         - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
 - Add more tooltips to Main Menu buttons
+- Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 
 ### Fixes
 - Various Vortex fixes:
