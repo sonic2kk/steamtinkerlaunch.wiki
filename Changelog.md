@@ -21,6 +21,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
     - Show notification when launching One-Time Run ([#812](https://github.com/sonic2kk/steamtinkerlaunch/pull/812))
+    - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
