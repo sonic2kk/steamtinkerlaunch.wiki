@@ -23,6 +23,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Show notification when launching One-Time Run ([#812](https://github.com/sonic2kk/steamtinkerlaunch/pull/812))
     - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
     - Add option to reset stored One-Time Run variables to default ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
+    - Use notifier for One-Time Run failures such as invalid executable, missing Proton version, or invalid run directory ([#834](https://github.com/sonic2kk/steamtinkerlaunch/pull/834))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
