@@ -4,9 +4,9 @@ Using the One-Time-Run [Extra Button](https://github.com/sonic2kk/steamtinkerlau
 
 A good use-case for One-Time Run would be game patch installers such as [Resident Evil 4 HD](https://www.re4hd.com/) or the [Committee of Zero STEINS;GATE patch](https://github.com/CommitteeOfZero/sghd-patch).
 
-At present, One-Time Run only supports running executables through Proton/Wine. Support for native Linux executables, scripts, AppImages, etc is planned for a future release to match the functionality of the custom command option. It is also planned to allow prepending arguments to a custom command instead of only allowing them to be added to the end of a custom command. In the meantime, contributions would be welcome for this! 
+One-Time Run supports running Windows executables with Proton, which is the primary use-case as it allows running executables in a game's prefix, but you can also equally run Linux binaries/scripts here as well.
 
-![One-Time Run Example](https://user-images.githubusercontent.com/7917345/209016906-a89c7ba5-4b67-454a-a7e6-7e9a69dc10d2.png)
+![One-Time Run Example](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/60051ad0-7701-4aff-8112-99c7f2af5046)
 
 Note: If you would like to permanently set a custom command to run as opposed to a one-off command, please see the [Custom Command](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Program) option and the [Custom User Start/Stop scripts](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Start-Stop-Scripts) to start custom scripts when game starts/ends.
 
@@ -31,6 +31,9 @@ Winecfg and Winetricks will use the game's Proton version and **not** the versio
 
 Winetricks will run either the system-wide Winetricks if installed, or it will fetch Winetricks from source and run that if it is not already installed on your system. This will use "native" Winetricks and show an actual Winetricks menu as opposed to the SteamTinkerLaunch Winetricks menu. 
 
+### Default
+The "DEFAULT" button on the menu resets all the One-Time Run values for this game to their default states (i.e. sets all relevant One-Time Run variables in the game config file to blank). This can also be done from the command-line with `--default`.
+
 ### Command Line Usage
 Newer versions of SteamTinkerLaunch offer the ability to use One-Time Run entirely from the commandline. You can use `steamtinkerlaunch otr <appid>` to launch the One-Time Run GUI menu for a given game, or pass the various menu parameters via the commandline to avoid the GUI entirely.
 - `--exe="<path>"` - Absolute Path to the game executable. If you use STL with your game, and it is a Proton game, this option is the only hard requirement as STL will use the same Proton version as the game does.
@@ -42,6 +45,7 @@ Newer versions of SteamTinkerLaunch offer the ability to use One-Time Run entire
 - `--useslr` - Force the program to run inside of the Steam Linux Runtime (either native Steam Linux Runtime or the one specified by in a Proton version's `toolmanifest.vdf`), if available
     - If not available, you can install the required runtime from Steam manually, or run one game once with the version of Proton you're trying to use so that Steam will download the required runtime before game launch.
 - `--save` - Switch to tell SteamTinkerLaunch to save the passed options. This means the next time the One-Time Run GUI is opened, these options will be saved.
+- `--default` - Reset all stored One-Time Run options to their default values
 
 Command-line One-Time Run usage may be useful for creating automatic tasks using SteamTinkerLaunch.
 
