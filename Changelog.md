@@ -13,8 +13,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add `gid` as alias for `getid`
     - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
     - `getexe` can now search with game name as well as AppID
-    - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton`
-        - Can optionally take `name` or `path` arguments as well to only print the name or path
+    - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton - Can optionally take `name` or `path` arguments as well to only print the name or path
     - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
 - Various One-Time Run improvements:
