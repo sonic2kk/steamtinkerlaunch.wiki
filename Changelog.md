@@ -38,6 +38,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
 - Add more tooltips to Main Menu buttons
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
+- Various wiki updates
 
 ### Fixes
 - Various Vortex fixes:
