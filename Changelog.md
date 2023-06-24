@@ -16,6 +16,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton` - Can optionally take `name` or `path` arguments as well to only print the name or path
     - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
+    - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
 - Various One-Time Run improvements:
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
