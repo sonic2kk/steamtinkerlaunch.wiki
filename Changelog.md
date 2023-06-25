@@ -6,7 +6,6 @@ Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `
 Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
 
 ### Features
-- MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Various command-line usage improvements:
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
@@ -25,9 +24,6 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
     - Add option to reset stored One-Time Run variables to default ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
     - Use notifier for One-Time Run failures such as invalid executable, missing Proton version, or invalid run directory ([#834](https://github.com/sonic2kk/steamtinkerlaunch/pull/834))
-- Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
-- Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
-- Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Various Vortex improvements:
     - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
     - Remove dotnet48 and automated dotnet6 installation, Vortex will prompt on opening to download and install .NET 6 ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
@@ -40,6 +36,10 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
 - Add more tooltips to Main Menu buttons
+- MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
+- Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
+- Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
+- Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Various wiki updates
 
