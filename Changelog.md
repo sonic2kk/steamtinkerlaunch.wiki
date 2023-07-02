@@ -6,7 +6,7 @@ There are some significant changes that users should be aware of for this releas
 
 Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging. Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
 
-Previous GameScope versions controlled filtering/upscaling options with switches (`-n`, `-i`, `-U`, `-Y`) but now they use two flags instead (`-F`/`-S`) which take arguments. The UI for GameScope was overhaul to accomodate this by changing from checkboxes to enable switches ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845)), to using dropdowns. As a result, some existing GameScope configurations may break. If you experience issues, you can use the new "Default" button on the GameScope GUI to reset your GameScope configuration.
+Previous GameScope versions controlled filtering/upscaling options with switches (`-n`, `-i`, `-U`, `-Y`) but now they use two flags instead (`-F`/`-S`) which take arguments. The UI for GameScope was overhaul to accomodate this by changing from checkboxes to enable switches to using dropdowns ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845)). As a result, some existing GameScope configurations may break. If you experience issues, you can use the new "Default" button on the GameScope GUI to reset your GameScope configuration.
 
 <hr>
 
