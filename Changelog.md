@@ -1,9 +1,18 @@
 # [Changelog](https://github.com/frostworx/steamtinkerlaunch/wiki/Changelog)
 
 ## Changes in latest master
-Courtesy notes: Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
+### Courtesy notes
+There are some significant changes that users should be aware of for this release.
 
-Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
+- **Vortex**: 
+    - Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging.
+    - Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
+
+- **GameScope**:
+    - After a recent update, upstream GameScope has changed how the scaling and filtering flags are passed. Previously they were controlled with switches (`-n`, `-i`, `-U`, `-Y`) but now are controlled with two flags (`-F`/`-S`) which take arguments. The UI for GameScope was overhaul to accomodate this by changing from checkboxes to enable switches, to using dropdowns.
+    - This may mean existing GameScope configuratins will break. This may not apply to all users and all use-cases, but if you run into issues and your arguments are not being set properly, you can use the new "Default" button on the GameScope GUI to reset your options and start fresh. You can also take a backup of your GameScope command configuration by copying it from the textbox on the Game Menu, and then rebuilding the preferences on the GameScope GUI from that command. 
+
+<hr>
 
 ### Features
 - Various command-line usage improvements:
