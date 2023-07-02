@@ -35,6 +35,7 @@ Special thanks to @pikdum for their help investigating and troubleshooting vario
 - Various GameScope improvements:
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
+    - Add support for new Filtering & Scaling options ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845/))
 - Add more tooltips to Main Menu buttons
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
