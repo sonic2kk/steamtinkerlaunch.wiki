@@ -14,7 +14,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Various command-line usage improvements:
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
-    - Add `gid` as alias for `getid`
+    - `getid` now has a new alias: `gid`
     - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
     - `getexe` can now search with game name as well as AppID
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton` - Can optionally take `name` or `path` arguments as well to only print the name or path
