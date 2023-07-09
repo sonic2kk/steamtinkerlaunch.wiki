@@ -41,6 +41,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Various GameScope improvements:
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
+    - Add Force Grab Keyboard (`-g`) option ([#853](https://github.com/sonic2kk/steamtinkerlaunch/pull/853))
     - Add support for new Filtering & Scaling options ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845/))
     - Add support for new VR flags ([#847](https://github.com/sonic2kk/steamtinkerlaunch/pull/847))
 - Add more tooltips to Main Menu buttons
