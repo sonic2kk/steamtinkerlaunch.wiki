@@ -44,6 +44,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Add Force Grab Keyboard (`-g`) option ([#853](https://github.com/sonic2kk/steamtinkerlaunch/pull/853))
     - Add support for new Filtering & Scaling options ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845/))
     - Add support for new VR flags ([#847](https://github.com/sonic2kk/steamtinkerlaunch/pull/847))
+    - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/sonic2kk/steamtinkerlaunch/pull/855))
 - Add more tooltips to Main Menu buttons
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
