@@ -51,6 +51,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
+- Updated Chinese translation by @Juijote
 - Various wiki updates
 
 ### Fixes
