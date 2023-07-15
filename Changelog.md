@@ -11,7 +11,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 <hr>
 
 ### Features
-- Various command-line usage improvements:
+- **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
     - `getid` now has a new alias: `gid`
@@ -23,7 +23,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
     - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/sonic2kk/steamtinkerlaunch/pull/854))
-- Various One-Time Run improvements (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788)):
+- **Various One-Time Run improvements (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788)):**
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
     - Add option to force an executable to run with Proton ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
@@ -31,7 +31,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Add option to use Steam Linux Runtime ([#826](https://github.com/sonic2kk/steamtinkerlaunch/pull/826))
     - Add option to reset stored One-Time Run variables to default ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
     - Use notifier for One-Time Run failures such as invalid executable, missing Proton version, or invalid run directory ([#834](https://github.com/sonic2kk/steamtinkerlaunch/pull/834))
-- Various Vortex improvements:
+- **Various Vortex improvements:**
     - Install latest stable release by default, pre-releases are now toggled behind a checkbox on the Global Menu ([#802](https://github.com/sonic2kk/steamtinkerlaunch/pull/802))
     - Remove dotnet48 and automated dotnet6 installation, Vortex will prompt on opening to download and install .NET 6 ([#803](https://github.com/sonic2kk/steamtinkerlaunch/pull/803)) - This should speed up installation time and reduce installation footprint by about 1GB
     - Add checkbox to disable Vortex automatic updates ([#804](https://github.com/sonic2kk/steamtinkerlaunch/pull/804))
@@ -39,7 +39,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
         - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
-- Various GameScope improvements:
+- **Various GameScope improvements:**
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
     - Add Force Grab Keyboard (`-g`) option ([#853](https://github.com/sonic2kk/steamtinkerlaunch/pull/853))
@@ -56,13 +56,13 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Various wiki updates
 
 ### Fixes
-- Various Vortex fixes:
+- **Various Vortex fixes:**
     - Don't attempt to parse Vortex data if no compatible games are found/installed
     - Add "Derail Valley", "Octopath Traveler II", "Vampire Survivors" to `vortexgames.txt`
     - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
     - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
     - Fix staging folders not being set properly if the mount point name has a space 
-- Various command-line usage fixes:
+- **Various command-line usage fixes:**
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Fix no exename on Main Menu when launched from the command line
