@@ -7,6 +7,8 @@ SteamTinkerLaunch currently has support for the following modding tools:
 
 This wiki page is meant to become a little collection of tutorials on how to get certain modding tools and components working under Wine/Proton. If you have any hints or useful tips which you feel might be helpful for others, feel free to share them on the [issue tracker](https://github.com/sonic2kk/steamtinkerlaunch/issues) and we can add them here!
 
+On Steam Deck, should run `steamtinkerlaunch cleardeckdeps` after a SteamOS version bump (such as going from SteamOS 3.4 to 3.5).
+
 ## General
 ### Resident Evil 4 HD
 Getting Resident Evil 4 HD to install and run is very simple with SteamTinkerLaunch. The following steps should get you up and running on Linux desktop and Steam Deck, and you shouldn't need to worry about the specific steps on the website for the most part. On Steam Deck, it is **highly recommended** to do this from Desktop Mode.
