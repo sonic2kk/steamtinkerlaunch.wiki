@@ -55,6 +55,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Updated Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Add more tooltips to Main Menu buttons
+- Update CONTRIBUTING.md to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
 - Various wiki updates
 
 ### Fixes
