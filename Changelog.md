@@ -70,7 +70,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Fix no exename on Main Menu when launched from the command line
-- Fix `setFullGameExePath` logging typo by @Welld1s
+- Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
 - Formatting fix for ProtonDB Trend Rating on Main Menu
 - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
@@ -80,6 +80,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
 - Fix yad sometimes not being defined in the Global Config even if it is on PATH
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
 - Don't fetch Steam Deck Compatibility Information for Placeholder AppID
+- Update flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
 
 ## Changes in "12.12 - Gate of Steiner"
 
