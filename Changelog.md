@@ -49,6 +49,7 @@ Previous GameScope versions controlled filtering/upscaling options with switches
     - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/sonic2kk/steamtinkerlaunch/pull/855))
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
+- Folder Symlinking: Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
 - Bump ReShade version to 5.9.1
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Add toggle in Global Menu for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
