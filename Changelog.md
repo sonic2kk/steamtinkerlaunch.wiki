@@ -61,6 +61,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Bump default ReShade version to 5.9.1
+- Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime)
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
 - Folder Symlinking: Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
