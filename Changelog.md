@@ -73,7 +73,8 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Update CONTRIBUTING.md to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
-- Update language files to include new Steam Deck Compatibility language strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
+- Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
+- Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
 - Various wiki updates
 
 ### Fixes
