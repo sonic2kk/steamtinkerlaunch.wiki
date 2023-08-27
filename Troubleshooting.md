@@ -21,6 +21,11 @@ This issue could also be caused because you've pressed the "Cancel" button sever
 ## SteamTinkerLaunch gives warnings about "Locale Not Supported By C Library"
 Same issue as above.
 
+## Yad is Missing From My System
+Many distributions either do not have Yad installed or have a very outdated version. It is available via package manager for several distributions, but if you are still having difficulties it is possible to install Yad via an AppImage with `steamtinkerlaunch yad ai`. You can either provide the path to your own AppImage for Yad, or by default SteamTinkerLaunch will fetch one.
+
+For more information, see the [SteamTinkerLaunch Yad wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Yad) as well as the [SteamTinkerLaunch FAQ section on Yad](https://github.com/sonic2kk/steamtinkerlaunch/wiki/FAQ#how-can-i-install-yad-on-my-distribution).
+
 ## My Game Doesn't Start With SteamTinkerLaunch
 This is commonly caused by an unresolved Proton version mismatch. Go to the Main Menu and re-select your Proton version. For example, there may be an unresolved GE-Proton or Proton Experimental version mismatch.
 
