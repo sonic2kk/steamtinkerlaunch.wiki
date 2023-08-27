@@ -71,8 +71,9 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
-- Updated Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update CONTRIBUTING.md to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
+- Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
+- Update language files to include new Steam Deck Compatibility language strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Various wiki updates
 
 ### Fixes
