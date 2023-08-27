@@ -63,18 +63,18 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Bump default ReShade version to 5.9.1
 - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
 - Main Menu: Add more tooltips to buttons
-- MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
 - Folder Symlinking: Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
 - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
 - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/sonic2kk/steamtinkerlaunch/pull/869))
+- MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
-- Update CONTRIBUTING.md to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
+- Update [CONTRIBUTING.md](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/CONTRIBUTING.md) to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
 - Various wiki updates
 
 ### Fixes
