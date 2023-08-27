@@ -5,6 +5,13 @@ This page is a list of questions you might have about SteamTinkerLaunch, and an 
 ## Where are the tabs?
 SteamTinkerLaunch's UI is written using the [Yad](https://github.com/v1cont/yad), a GTK3 toolkit for making user interfaces for Bash scripts. At present, Yad on Wayland does not support tabs due to a limitation of Wayland. Since SteamTinkerLaunch attempts to support X11 *and* Wayland, we can't include tabs in the user interface.
 
+## How Can I Install Yad On My Distribution?
+Yad is a project entirely independent from SteamTinkerLaunch ([GitHub Link](https://github.com/v1cont/yad)). It is what SteamTinkerLaunch uses for its UI. Due to a combination of factors Yad is either unavailable or outdated on several distributions including popular ones such as Ubuntu and derivatives. It is possible to compile Yad yourself from source on any distribution, there is also some guidance available on their GitHub page, and this is the recommended way to get the most up-to-date Yad, should it be unavailable from your distribution/package manager.
+
+If you are not comfortable installing Yad from any of these methods, it should also be possible to install Yad using the SteamTinkerLaunch command line options, `steamtinkerlaunch yad ai`.
+
+For more information on SteamTinkerLaunch and Yad, see the [Yad wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Yad).
+
 ## SteamTinkerLaunch from Discover isn't working
 If you installed SteamTinkerLaunch from Discover (i.e., on Steam Deck) you are using the [Flatpak SteamTinkerLaunch](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Flatpak), which is for users of Flatpak Steam only. The Discover page also explicitly mentions that it is only for use with Flatpak Steam.
 
