@@ -81,7 +81,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 ### Fixes
 - **Various Vortex fixes:**
     - Don't attempt to parse Vortex data if no compatible games are found/installed
-    - Add "Derail Valley", "Octopath Traveler II", "Vampire Survivors" to `vortexgames.txt`
+    - Add "Derail Valley", "Octopath Traveler II", "Vampire Survivors", "Starfield" to `vortexgames.txt`
     - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
     - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
     - Fix staging folders not being set properly if the mount point name has a space 
