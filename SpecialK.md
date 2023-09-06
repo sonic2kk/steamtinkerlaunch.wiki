@@ -42,6 +42,8 @@ However, there is no fundamental reason why a game from the [Compatibility List]
 The list of versions available for the menu dropdown is only automatically downloaded if `USESPECIALK` is enabled.
 
 ## [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK)
+(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+
 SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash when running under Linux. The functionality is already implemented (apart from auto-adding ReShade to the SpecialK ini if enabled), but commented out because it crashes.
 
 It is possible to manually enable this functionally by editing the `steamtinkerlaunch` code and uncommenting various lines in `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade`, but this is for developers only!
