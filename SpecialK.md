@@ -1,5 +1,3 @@
-# [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
-
 *([Project Website](https://wiki.special-k.info/))* *([GitHub Repository](https://github.com/SpecialKO/SpecialK))* *([PCGamingWiki Article](https://www.pcgamingwiki.com/wiki/Special_K))*
 
 ## Overview
