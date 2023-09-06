@@ -1,13 +1,13 @@
 # [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
 
-*([Project Website](https://wiki.special-k.info/))* *([GitHub Repository](https://github.com/SpecialKO/SpecialK))* *[PCGamingWiki Article](https://www.pcgamingwiki.com/wiki/Special_K)*
+*([Project Website](https://wiki.special-k.info/))* *([GitHub Repository](https://github.com/SpecialKO/SpecialK))* *([PCGamingWiki Article](https://www.pcgamingwiki.com/wiki/Special_K))*
 
 ## Overview
 Special K is an extensive game modifying framework allowing for various forms of in-depth tweaking of a game.
 
 **WARNING**: Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!
 
-SpecialK can be enabled on the Game Menu by checking the `USESPECIALK` checkbox(as well as explicitly setting `USESPECIALK=1` directly in the [Game Config](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)). You can also add your game(s) to a `SpecialK` [Steam Collection](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Collections).
+SpecialK can be enabled on the Game Menu by checking the `USESPECIALK` checkbox (as well as explicitly setting `USESPECIALK=1` directly in the [Game Config](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)). You can also add your game(s) to a `SpecialK` [Steam Collection](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Collections).
 
 ## Features
 When SpecialK is enabled for a game, SteamTinkerLaunch will perform the following:
@@ -41,7 +41,7 @@ However, there is no fundamental reason why a game from the [Compatibility List]
 
 The list of versions available for the menu dropdown is only automatically downloaded if `USESPECIALK` is enabled.
 
-## [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
+## [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK)
 SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash when running under Linux. The functionality is already implemented (apart from auto-adding ReShade to the SpecialK ini if enabled), but commented out because it crashes.
 
 It is possible to manually enable this functionally by editing the `steamtinkerlaunch` code and uncommenting various lines in `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade`, but this is for developers only!
