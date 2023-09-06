@@ -90,19 +90,22 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Fix no exename on Main Menu when launched from the command line
-- Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
-- Formatting fix for ProtonDB Trend Rating on Main Menu
-- Fix showing Steam Deck compatibility information on Wait Requester if no information was available
+- Various menu fixes:
+    - Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
+    - Fix formatting for ProtonDB Trend Rating on Main Menu
+    - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
+    - Fix "=Auto Update Special K" typo on Game Menu
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
-- Ensure language files in config folder always have write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
-- Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
 - Fix yad sometimes not being defined in the Global Config even if it is on PATH
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
-- Don't fetch Steam Deck Compatibility Information for Placeholder AppID
+- Fix fetching Steam Deck Compatibility Information for Placeholder AppID
+- Ensure language files in config folder always have write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
+- Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
 - Update flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
 - ReShade: Fix version check when using ReShade Addon
-- SpecialK: Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
+- Various Special K fixes:
+    - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
 
 ## Changes in "12.12 - Gate of Steiner"
 
