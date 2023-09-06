@@ -11,9 +11,9 @@ You can find more information on the paths where SteamTinkerLaunch downloads and
 ## Usage
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu) or [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config))*
 ### Enabling ReShade
-Enable the "ReShade Install" checkbox on the Game Menu (or set `INSTALL_RESHADE=1` in the game config file) to automatically install ReShade into the game directory. This is either a folder you can select manually, or SteamTinkerLaunch's best guess as to where the game executable is. The directory chosen here should reflect where the game executable that will load the ReShade DLLs is located.
+SteamTinkerLaunch v14.0 and above now have only one option to enable and install ReShade into the game files. This is the Enable ReShade checkbox (or set `USERESHADE=1` in the game config file). This will download the global ReShade version (set in the global menu), or optionally the ReShade Override version if you have enabled a specific ReShade version for the game. 
 
-Once ReShade Install is enabled, you will need to tell SteamTinkerLaunch that you want to use it with the game, as by default the DLLs will be turned off. Enable the "ReShade" checkbox on the Game Menu (or set `USERESHADE=1` in the game config file) to start the game with ReShade enabled.
+When this option is disabled, all tracked ReShade files will be renamed so that they are not loaded by the game (ex: DLL files will be renamed to have `.dll_off`).
 
 All required ReShade files are [downloaded](https://github.com/frostworx/steamtinkerlaunch/wiki/Downloads) into `RESHADESRCDIR`, each in a subfolder matching the ReShade version (such as `5.9.1`).
 
