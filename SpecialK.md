@@ -1,52 +1,51 @@
 # [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
 
-_("Special K is an extensive game modifying framework allowing for various forms of in-depth tweaking of a game.")_
+*([Project Website](https://wiki.special-k.info/))* *([GitHub Repository](https://github.com/SpecialKO/SpecialK))* *[PCGamingWiki Article](https://www.pcgamingwiki.com/wiki/Special_K)*
 
-- [project page](https://wiki.special-k.info/)
-- [github project page](https://github.com/SpecialKO/SpecialK)
-- [pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
+## Overview
+Special K is an extensive game modifying framework allowing for various forms of in-depth tweaking of a game.
 
-**Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
+**WARNING**: Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!
 
-SpecialK can be enabled in **steamtinkerlaunch** by enabling `USESPECIALK` either in the  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
-or by adding the game to a `SpecialK` [Steam Collection](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections).
+SpecialK can be enabled on the Game Menu by checking the `USESPECIALK` checkbox(as well as explicitly setting `USESPECIALK=1` directly in the [Game Config](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)). You can also add your game(s) to a `SpecialK` [Steam Collection](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Steam-Collections).
 
-# Features
-When SpecialK is enabled for a game, **steamtinkerlaunch** will
-- download and extract _(requires 7zip)_ the corresponding version `SPEKVERS` if not available yet _(download also available via [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))_
-- determine the architecture of the game exe
-- download/update the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) if required
-- read the Render Api used by the game from above List
-- copy the matching _(32 or 64 bit)_ SpecialK dll under the correct name _(depending on the render api `dxgi.dll`, `d3d9.dll` or `opengl32.dll`)_ into the gamedir
-- install `dxsetup` _(and vcrun2019)_ from [Steamworks-Shared](https://github.com/frostworx/steamtinkerlaunch/wiki/Steamworks-Shared)
-- auto-enable the SpecialK `UsingWINE` configuration option.
-- option to automatically download and use the latest SpecialK version when version "default" or "latest" is used
+## Features
+When SpecialK is enabled for a game, SteamTinkerLaunch will perform the following:
+- Download and extract the corresponding Special K version (stored in `SPEKVERS` variable internally) if not downloaded before
+    - **NOTE**: This requires a package that provides 7zip to be installed on your system 
+    - You can also download Special K from the [SteamTinkerLaunch Command Line options](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))
+- Checkbox option to automatically download and use the latest SpecialK
+- Determine the architecture of the game executable to know what SpecialK DLL to use
+- Download/update the [SpecialK Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to know which rendering API to use
+- Copy the matching 32bit/64bit SpecialK DLL under the correct name into the same directory as the game executable (depending on the rendering API this could be `dxgi.dll`, `d3d9.dll` or `opengl32.dll`, similar to [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade))
+- Auto-enable the SpecialK `UsingWINE` configuration option, in case it is not picked up manually
 
-# Sucessfully tested so far _(with the `discord` version)_:
-- `Witcher 3`
-- `Alien: Isolation`
-- `Saints Row The Third Remastered`
-- `Bayonetta`
-- `Dishonored 2`
-- `Fallout 4`
-- `Thief`
-- `NieR:Automata`
-- `NieR:Replicant ver.1.22474487139...`
+## Tested Games
+Below is a list of tested games, with the approximate date they were tested on
+- `Witcher 3` (November 2021)
+- `Alien: Isolation` (November 2021)
+- `Saints Row The Third Remastered` (November 2021)
+- `Bayonetta` (November 2021)
+- `Dishonored 2` (November 2021)
+- `Fallout 4` (November 2021)
+- `Thief` (November 2021)
+- `NieR:Automata` (September 2023)
+- `NieR:Replicant ver.1.22474487139...` (September 2023)
 
-_(looks like all games from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) do work)_
+However, there is no fundamental reason why a game from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) should not work, as the install process is generic.
 
 # Versions
-**steamtinkerlaunch** distinguishes between four different SpecialK versions `SPEKVERS`:
-- `default` # the default version available from the [project page](https://wiki.special-k.info/)
-- `latest` # the latest version from the [github project page](https://github.com/SpecialKO/SpecialK/releases)
-- any version available on the [github project page](https://github.com/SpecialKO/SpecialK/releases)
+**steamtinkerlaunch** distinguishes between two different SpecialK versions (tracked in `SPEKVERS`):
+- `default` - The default version available from the [project page](https://wiki.special-k.info/)
+- `latest` - The latest version from the [github project page](https://github.com/SpecialKO/SpecialK/releases)
 
-_(the list of versions available for the menu dropdown is only automatically downloaded if `USESPECIALK` is enabled, else only "default" and "latest" are available)_
+The list of versions available for the menu dropdown is only automatically downloaded if `USESPECIALK` is enabled.
 
-# using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) together
-SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash _(currently)_.
-The functionality is already implemented _(apart from auto-adding ReShade to the SpecialK ini if enabled)_, but commented out because it crashes.
-Edit `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade` if you want to play with it.
+## [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK)
+SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash when running under Linux. The functionality is already implemented (apart from auto-adding ReShade to the SpecialK ini if enabled), but commented out because it crashes.
 
-# Issues
+It is possible to manually enable this functionally by editing the `steamtinkerlaunch` code and uncommenting various lines in `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade`, but this is for developers only!
+
+## Caveats
+### Older SpecialK Releases
 Older versions of SpecialK may require a Proton version which ships at least the `api-ms-win-crt-string-l1-1-0.dll`, which is typically older Proton 7.0 versions, or some games (i.e. XCOM 2) may ship this DLL in their game files. This used to be a requirement for using Special K on Linux but this has since changed.
