@@ -101,7 +101,8 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
 - Don't fetch Steam Deck Compatibility Information for Placeholder AppID
 - Update flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
-- Fix ReShade version check when using ReShade Addon
+- ReShade: Fix version check when using ReShade Addon
+- SpecialK: Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
 
 ## Changes in "12.12 - Gate of Steiner"
 
