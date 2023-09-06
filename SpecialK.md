@@ -6,11 +6,6 @@ _("Special K is an extensive game modifying framework allowing for various forms
 - [github project page](https://github.com/SpecialKO/SpecialK)
 - [pcgamingwiki article](https://www.pcgamingwiki.com/wiki/Special_K)
 
-**NOTE:**
-SpecialK currently requires a Proton version which ships at least the `api-ms-win-crt-string-l1-1-0.dll`,
-only tested with Proton GE, but latest Experimental, TKG, probably work as well.
-**steamtinkerlaunch** won't automatically change the Proton version, but warns _(log & notifier)_ that above dll wasn't found.
-
 **Using SpecialK can lead to a ban, so make sure to check this [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) before using!**
 
 SpecialK can be enabled in **steamtinkerlaunch** by enabling `USESPECIALK` either in the  [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Game-Menu), directly in the [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config)
@@ -35,6 +30,8 @@ When SpecialK is enabled for a game, **steamtinkerlaunch** will
 - `Dishonored 2`
 - `Fallout 4`
 - `Thief`
+- `NieR:Automata`
+- `NieR:Replicant ver.1.22474487139...`
 
 _(looks like all games from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) do work)_
 
@@ -51,6 +48,5 @@ SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a
 The functionality is already implemented _(apart from auto-adding ReShade to the SpecialK ini if enabled)_, but commented out because it crashes.
 Edit `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade` if you want to play with it.
 
-# issues?
-maybe user/configuration problem, but seems like toggling the OSD window freezes the gfx (no longer responsive, closed the game via KillSwitch)
-
+# Issues
+Older versions of SpecialK may require a Proton version which ships at least the `api-ms-win-crt-string-l1-1-0.dll`, which is typically older Proton 7.0 versions, or some games (i.e. XCOM 2) may ship this DLL in their game files. This used to be a requirement for using Special K on Linux but this has since changed.
