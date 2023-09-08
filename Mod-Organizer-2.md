@@ -27,6 +27,11 @@ Below is an overview of some of the features SteamTinkerLaunch offers when insta
 
 There may be some hiccups from time to time, so if anything does not work correctly feel free to [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues).
 
+### Updating
+ModOrganizer 2 itself should prompt you with a dialogue when it needs to update, and should do an in-place update. This process is independent of SteamTinkerLaunch and is built-in ModOrganizer 2 functionality. SteamTinkerLaunch will currently always download the latest stable, but you are free to opt into any available betas within the ModOrganizer 2 settings.
+
+In future, there may be options to choose whether to use a ModOrganizer 2 beta by default, as well as a ModOrganizer 2 version, and a custom ModOrganizer 2 installation executable. But this has not been implemented yet. Feel free to open a PR if you're interested in adding this functionality yourself! 
+
 ## Installation
 ModOrganizer 2 can be installed either from the command line or from the SteamTinkerLaunch Main Menu.
 
@@ -53,7 +58,6 @@ To use ModOrganizer 2 with [Steam Collections](https://github.com/frostworx/stea
 It should be fine to install and configure mods from Game Mode, but **only** for the game you are trying to launch. It is not adviseable to switch instances and mod other games when running ModOrganizer 2 from Game Mode.
 
 _(Note: There is also a currently not implemented [`MO2 SKIP` Silent  Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), which aims to eventually start your game with your mods via MO2 without showing the MO2 GUI.)_
-
 
 ### Standalone Mode
 In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions). I can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game-Mode).
