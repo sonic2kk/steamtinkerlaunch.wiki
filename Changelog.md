@@ -4,17 +4,17 @@
 ### Courtesy notes
 There are some significant changes that users should be aware of for this release.
 
-#### GameScope
+#### [GameScope](https://github.com/sonic2kk/steamtinkerlaunch/wiki/GameScope)
 Previous GameScope versions controlled filtering/upscaling options with switches (`-n`, `-i`, `-U`, `-Y`) but now they use two flags instead (`-F`/`-S`) which take arguments. The UI for GameScope was overhaul to accomodate this by changing from checkboxes to enable switches to using dropdowns ([#845](https://github.com/sonic2kk/steamtinkerlaunch/pull/845)). As a result, some existing GameScope configurations may break. If you experience issues, you can use the new "Default" button on the GameScope GUI to reset your GameScope configuration.
 
-#### ReShade
+#### [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade)
 In SteamTinkerLaunch v12.12 and below, ReShade was installed by copying either the `ReShade32.dll` or `ReShade64.dll` (for 32bit/64bit games) into the game folder, and naming these `d3d9.dll` and `dxgi.dll` in an attempt to maximuse compatibility across rendering APIs (covering Direct3D 9/10/11/12). However it was noted that this can cause issues with some games ([#873](https://github.com/sonic2kk/steamtinkerlaunch/issues/873)), so this behaviour was changed.
 
 SteamTinkerLaunch will now copy one DLL named `dxgi.dll` by default. You can choose a different name from a dropdown on the Game Menu, or enter a custom name, or even a list of comma-separated names (i.e. `d3d9.dl,dxgi.dll`) to return to legacy behaviour. **If you are using a Direct3D 9 game, you will need to choose the `d3d9.dll` name.**
 
 For more information, see the ReShade Wiki page, and also the PCGamingWiki page on ReShade compatibility.
 
-#### Vortex
+#### [Vortex](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Vortex)
 Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging. You will also need `jq` to be installed if it is not already provided by your distribution. Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
 
 <hr>
