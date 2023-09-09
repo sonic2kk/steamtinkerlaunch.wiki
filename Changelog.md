@@ -57,12 +57,15 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Add support for new VR flags ([#847](https://github.com/sonic2kk/steamtinkerlaunch/pull/847))
     - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/sonic2kk/steamtinkerlaunch/pull/855))
     - Add support for `ENABLE_GAMESCOPE_WSI` environment variable under the Advanced options ([#895](https://github.com/sonic2kk/steamtinkerlaunch/pull/895))
-- **Various ReShade support improvements**: (thanks to @zany130 for suggesting/testing)
+- **Various ReShade support improvements:** (thanks to @zany130 for suggesting/testing)
     - Add support for using ReShade with OpenGL games ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/sonic2kk/steamtinkerlaunch/pull/888))
     - Bump default ReShade version to 5.9.1
+- **Various Special K support improvements:** (thanks to @CartoonFan for investigation work and testing):
+    - Add support for using Special K and ReShade together (**requires ReShade 5.4.2 or older**) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
 - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
 - Main Menu: Add more tooltips to buttons
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
@@ -92,7 +95,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Fix no exename on Main Menu when launched from the command line
-- **Various Special K fixes:** (thanks to @CartoonFan for investigation work)
+- **Various Special K fixes:** (thanks to @CartoonFan for investigation work and testing)
     - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
     - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Remove unnecessary `d3dcompiler_47.dll` installation step ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
