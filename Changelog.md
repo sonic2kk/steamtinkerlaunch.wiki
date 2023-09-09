@@ -66,6 +66,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - **Various Special K support improvements:** (thanks to @CartoonFan for investigation work and testing):
     - Add support for using Special K and ReShade together (**requires ReShade 5.4.2 or older**) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
 - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
 - Main Menu: Add more tooltips to buttons
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
