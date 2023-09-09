@@ -97,6 +97,8 @@ You can manually create a ReShade version in the SteamTinkerLaunch ReShade downl
 
 To manually install the ReShade DLLs into a game folder yourself, such as without SteamTinkerLaunch, simply copy either a 32bit or 64bit ReShade DLL (depending on the architecture of your game) and then give it a name corresponding to the graphics API that your game is using (such as `d3d9.dll` for Direct3D 9 games). To find out the architecture of your game, you can run `file /path/to/game.exe` and take note of whether it is a `PE32` executable (32bit) or a different format (almost always 64bit, unless you have a very odd executable).
 
+When manually installing ReShade, take care to ensure the `ReShade.ini` file uses the correct line endings. If you experience crashes with your `ReShade.ini`, try converting the file to use Unix line endings with a command line `dos2unix /path/to/ReShade.ini`.
+
 ### Using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) together
 *(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
 
