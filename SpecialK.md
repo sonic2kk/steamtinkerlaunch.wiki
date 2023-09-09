@@ -44,7 +44,7 @@ The list of versions available for the menu dropdown is only automatically downl
 
 SteamTinkerLaunch `v14.0.20230909-1` and above support using ReShade and SpecialK together. In testing, ReShade v5.4.2 was found to be the latest compatible release, newer versions seemed to not work. You can force a ReShade Override version on the Game Menu to use ReShade `5.4.2` and work around this limitation, as the global ReShade version for SteamTinkerLaunch is likely higher and therefore incompatible with SpecialK.
 
-For more information, see the ReShade section on [Using ReShade and SpecialK together for more information](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together).
+For more information, see the SteamTinkerLaunch ReShade Wiki Page section on [Using ReShade and SpecialK together](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together)  for more information.
 
 ## Caveats
 ### Older SpecialK Releases
