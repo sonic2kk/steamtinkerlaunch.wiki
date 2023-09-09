@@ -98,11 +98,13 @@ You can manually create a ReShade version in the SteamTinkerLaunch ReShade downl
 To manually install the ReShade DLLs into a game folder yourself, such as without SteamTinkerLaunch, simply copy either a 32bit or 64bit ReShade DLL (depending on the architecture of your game) and then give it a name corresponding to the graphics API that your game is using (such as `d3d9.dll` for Direct3D 9 games). To find out the architecture of your game, you can run `file /path/to/game.exe` and take note of whether it is a `PE32` executable (32bit) or a different format (almost always 64bit, unless you have a very odd executable).
 
 ### Using [ReShade](https://github.com/frostworx/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/frostworx/steamtinkerlaunch/wiki/SpecialK) together
-**NOTE**: This section of the wiki is out-of-date and has not been re-tested in a long time. Further testing is welcome to confirm this, and/or a PR to fix any issues relating to this which can now be resolved!
+With SteamTinkerLaunch `v14.0.20230909-1` and newer, it is possible to enable ReShade and SpecialK together. However, in many cases, they will not play nicely together. This even appears to be the case on Windows with some games. The version of ReShade used and even the ReShade DLL name chosen can play a role.
 
-SpecialK supports loading ReShade as a plugin, but unfortunately, this leads to a crash _(currently)_.
-The functionality is already implemented _(apart from auto-adding ReShade to the SpecialK ini if enabled)_, but commented out because it crashes.
-Edit `function setShadDestDir`, `function useReshade`, and `function prepareSpecialKReshade` if you want to play with it.
+In testing, **the most compatible ReShade version was found to be `v5.4.2`**. This was tested against NieR:Automata and NieR:Replicant. As a result of this requirement, the default global ReShade version of SteamTinkerLaunch may not be compatible with SpecialK. To resolve this, you can set a ReShade Override on the Game Menu to `5.4.2`, and this will be picked up and used by SpecialK. If you installed a previously incompatible ReShade version, you can manually delete the ReShade DLL as well as the `ReShade.ini`, or you can enable the ReShade Update checkbox, where SteamTinkerLaunch will overwrite the existing ReShade DLL with the one from the specified ReShade Override version.
+
+SteamTinkerLaunch copies the ReShade DLL matching the game's architecture to the same folder as the game executable. You can also use the ReShade option to choose a different executable to fetch the architecture from, as well as choosing a different game executable folder. Both of these settings will apply to SpecialK and ReShade together.
+
+ReShade can be installed on top of an existing SpecialK installation, and while installing SpecialK on top of an existing ReShade installation should work as well, it will not remove any existing ReShade files, so be cautious in this regard. It may be best to remove any existing ReShade files in a game prefix before attempting to use ReShade and SpecialK together.
 
 ### Custom Commands
 By default, ReShade is not selected to work with custom commands. This can be toggle with the "Use ReShade with Custom Command" checkbox (or set `CUSTOMCMDRESHADE=1` in the Game Menu). Then any chosen custom command will have ReShade installed into its game files. 
