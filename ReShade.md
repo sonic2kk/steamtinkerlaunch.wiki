@@ -4,7 +4,7 @@
 
 *(See also [Depth3D](https://github.com/frostworx/steamtinkerlaunch/wiki/Depth3D) and [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management).)*
 
-**NOTE**: Vulkan games are NOT supported with ReShade on Linux. If a solution is known please open an issue describing the implementation, or open a PR to implement this. ReShade is also not supported by native Linux games, even those using OpenGL/DXVK Native/Zink. The current solution is to use [vkBasalt](https://github.com/sonic2kk/steamtinkerlaunch/wiki/vkBasalt) for Vulkan games, both running through Wine/Proton and running natively on Linux.
+**NOTE**: Vulkan games are NOT supported with ReShade on Linux. If a solution is known please open an issue describing the implementation, or open a PR to implement this. ReShade is also not supported by native Linux games, even those using OpenGL/DXVK Native/Zink. The current solution is to use [vkBasalt](https://github.com/sonic2kk/steamtinkerlaunch/wiki/vkBasalt) for Vulkan games, both running through Wine/Proton and running natively on Linux. For potentially better ReShade compatibility, check out [vkShade](https://github.com/ralgar/vkShade), which at time of writing is in early stages of development.
 
 You can find more information on the paths where SteamTinkerLaunch downloads and extracts ReShade versions to on the [Paths wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths).
 
