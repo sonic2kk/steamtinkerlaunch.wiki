@@ -42,9 +42,9 @@ The list of versions available for the menu dropdown is only automatically downl
 ## [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK)
 *(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
 
-SpecialK supports loading ReShade as a plugin, but unfortunately this leads to a crash when running under Linux. The functionality is already implemented (apart from auto-adding ReShade to the SpecialK ini if enabled), but commented out because it crashes.
+SteamTinkerLaunch `v14.0.20230909-1` and above support using ReShade and SpecialK together. In testing, ReShade v5.4.2 was found to be the latest compatible release, newer versions seemed to not work. You can force a ReShade Override version on the Game Menu to use ReShade `5.4.2` and work around this limitation, as the global ReShade version for SteamTinkerLaunch is likely higher and therefore incompatible with SpecialK.
 
-It is possible to manually enable this functionally by editing the `steamtinkerlaunch` code and uncommenting various lines in `function setShadDestDir`, `function useReshade` and `function prepareSpecialKReshade`, but this is for developers only!
+For more information, see the ReShade section on [Using ReShade and SpecialK together for more information](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together).
 
 ## Caveats
 ### Older SpecialK Releases
