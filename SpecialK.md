@@ -32,7 +32,7 @@ Below is a list of tested games, with the approximate date they were tested on
 
 However, there is no fundamental reason why a game from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) should not work, as the install process is generic.
 
-# Versions
+## Versions
 **steamtinkerlaunch** distinguishes between two different SpecialK versions (tracked in `SPEKVERS`):
 - `default` - The default version available from the [project page](https://wiki.special-k.info/)
 - `latest` - The latest version from the [github project page](https://github.com/SpecialKO/SpecialK/releases)
