@@ -110,5 +110,11 @@ SteamTinkerLaunch copies the ReShade DLL matching the game's architecture to the
 
 ReShade can be installed on top of an existing SpecialK installation, and while installing SpecialK on top of an existing ReShade installation should work as well, it will not remove any existing ReShade files, so be cautious in this regard. It may be best to remove any existing ReShade files in a game prefix before attempting to use ReShade and SpecialK together.
 
+Compatibility issues that you may encounter with ReShade and SpecialK include:
+- Immediate game crashes
+- ReShade bubble showing on game boot instead of SpecialK bubble showing, resulting in the SpecialK menu being activated but being invisible 
+- Games launching once but crashing on subsequent executions (sometimes caused by `ReShade.ini` needing to have Unix line endings with `dos2unix /path/to/ReShade.ini`, or a Proton version being unable to play the WAV files in `/path/to/steamapps/compatdata/<appid>/pfx/drive_c/users/steamuser/Documents/My Mods/SpecialK/Assets/Shared/Sound`)
+- Some Proton versions requiring `d3dcompiler_47.dll` to be set as an override (`WINEDLLOVERRIDES="d3dcompiler_47=n,b"` as a launch option, or selected from the Wine DLL Overrides dropdown with SteamTinkerLaunch under Wine options)
+
 ### Custom Commands
 By default, ReShade is not selected to work with custom commands. This can be toggle with the "Use ReShade with Custom Command" checkbox (or set `CUSTOMCMDRESHADE=1` in the Game Menu). Then any chosen custom command will have ReShade installed into its game files. 
