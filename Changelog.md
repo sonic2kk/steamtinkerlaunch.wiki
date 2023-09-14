@@ -109,6 +109,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 - Fix Yad sometimes not being defined in the Global Config even if it is on PATH
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
+- Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Ensure language files in config folder always have write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
