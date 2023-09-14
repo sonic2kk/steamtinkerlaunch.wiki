@@ -171,10 +171,14 @@ Please note that SteamTinkerLaunch can also be installed via ProtonUp-Qt on Stea
 
 As of v10.0, SteamTinkerLaunch is compatible with the Steam Deck, with a few caveats and missing external functionality due to how SteamOS is set up. See the [Steam Deck wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck) for more information, and please report any bugs you encounter on the [issue tracker](https://github.com/frostworx/steamtinkerlaunch/issues).
 
-### Download
-Download the latest release from the [GitHub Releases page](https://github.com/frostworx/steamtinkerlaunch/releases).
+Steam Deck support is heavily secondary for SteamTinkerLaunch, I am not interested in using SteamTinkerLaunch on SteamOS and don't have a use-case, therefore there is extremely little testing done on this platform. Community contributions are the primary way fixes and improvements are expected to happen. As a result of this, it is probably a good idea on Steam Deck to install `SteamTinkerLaunch-git` to get the latest bug fixes (using the default `master` branch version).
 
-Each time SteamTinkerLaunch is ran on Steam Deck, it will fetch the latest bleeding-edge Git release to ensure it has the latest bug fixes. So as long as you download v10.0 or newer, SteamTinkerLaunch will always update to the absolute latest version available on your Steam Deck.
+### Download
+#### Stable
+Download the latest release from the [GitHub Releases page](https://github.com/frostworx/steamtinkerlaunch/releases). However, this version may be very out-of-date, so only use this if you have a specific reason to!
+
+### Latest
+It's probably better in the majority of cases to use the latest release of SteamTinkerLaunch from git. You can do this by cloning the repository, or downloading the code archive and extracting that. You can then proceed to follow the installation instructions below.
 
 ### Install
 Installing SteamTinkerLaunch on Steam Deck is different than on a regular Linux desktop, as you *do not need to install it system wide*.
