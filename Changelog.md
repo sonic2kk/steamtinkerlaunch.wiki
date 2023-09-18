@@ -33,6 +33,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
     - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/sonic2kk/steamtinkerlaunch/pull/854))
     - Add `getslr` command to fetch the required Steam Linux Runtime for a given game's Proton version ([#861](https://github.com/sonic2kk/steamtinkerlaunch/pull/861))
+    - Add note that all paths on commandline should be absolute
 - **Various One-Time Run improvements (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788)):**
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
