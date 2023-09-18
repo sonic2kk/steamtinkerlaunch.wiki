@@ -68,7 +68,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
-- **Various Add Non-Steam Game improvements:** (thanks to @@trentondyck for review and testing):
+- **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing):
     - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
