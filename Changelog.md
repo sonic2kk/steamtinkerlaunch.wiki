@@ -68,6 +68,10 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
+- **Various Add Non-Steam Game improvements:** (thanks to @@trentondyck for review and testing):
+    - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
+    - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
+    - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
 - Main Menu: Add more tooltips to buttons
 - Compatdata Redirect: Add option to only redirect compatdata on major Proton version changes ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
@@ -78,7 +82,6 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - MangoHud: Add option to pass `--dlsym` ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Add Lutris Wine and Wine-GE to Download Custom Wine ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
-- Add Non-Steam Game: Add ability to select artwork for Non-Steam Games from the UI and commandline ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
