@@ -14,9 +14,6 @@ SteamTinkerLaunch will now copy one DLL named `dxgi.dll` by default. You can cho
 
 There were also some changes to allow ReShade and SpecialK to work together, though with the caveat of inconsistent game support and ReShade v5.4.2 being the only tested compatible version. For more information, see the ReShade Wiki Page section on [using ReShade and SpecialK together](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together).
 
-#### [Vortex](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Vortex)
-Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMemory` stub, such as GE-Proton8-2 or a build of Proton-tkg using Wine-staging. You will also need `jq` to be installed if it is not already provided by your distribution. Special thanks to @pikdum for their help investigating and troubleshooting various Vortex issues ([#792](https://github.com/sonic2kk/steamtinkerlaunch/pull/792), [#806](https://github.com/sonic2kk/steamtinkerlaunch/pull/806)), and also to @Kaylebor for investigation around issues with mod deployment from Vortex. The Vortex improvements would not be possible without their investigation work.
-
 <hr>
 
 ### Features
