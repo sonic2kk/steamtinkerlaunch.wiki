@@ -65,6 +65,8 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add support for using Special K and ReShade together (**requires ReShade 5.4.2 or older**) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
+    - Add option to select SpecialK DLL name ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
+    - Improve logic to detect and resolve SpecialK DLL conflicts ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
     - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
 - **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing):
