@@ -69,3 +69,5 @@ This file contains information about Non-Steam games (or "Steam Shortcuts"). One
 SteamTinkerLaunch takes advantage of this, and generates an AppID to use based on the entered game name and path. This means the AppID is predictable, so if you remove a shortcut and add it again, and the name and path are *EXACTLY the same*, the AppID should also be the same.
 
 This is how SteamTinkerLaunch is able to calculate the AppID before the shortcuts are written out, and how it is able to set the game artwork when adding a Non-Steam Game on-the-fly.
+
+To see the code for installing Non-Steam Games, check `addNonSteamGame` for the core logic, and `addNonSteamGameGui` for the UI portion of the code. There are also various helper utilities for parsing and writing out to VDF files which you can check out too if you'd like.
