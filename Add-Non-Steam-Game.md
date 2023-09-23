@@ -27,7 +27,7 @@ For [Command Line](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-L
 -	`-ao=|--allowoverlay=`			(Allow Overlay - *optional*, default disabled)
 -	`-vr=|--openvr=`				(OpenVR - *optional*, default disabled)
 -	`-t=|--tags=`					(Tags - comma-separated, default empty)
--       `-ct|--compatibilitytool=`              (Compatibility Tool name, default empty, use name 'default' to use Steam default tool)
+-	`-ct|--compatibilitytool=`              (Compatibility Tool name, default empty, use name 'default' to use Steam default tool)
 
 You can also pass various game artworks to this command with any (or none) of the following. A handy place to get game artwork is from [SteamGridDB](https://www.steamgriddb.com/). This functionality mirrors that of the [Set Game Artwork](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Custom-Game-Artwork) command.
 -	`-hr=|--hero=`			(Hero/Banner Artwork Path - Recommended resolution of 3840x1240)
