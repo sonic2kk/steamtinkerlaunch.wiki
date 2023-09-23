@@ -17,6 +17,17 @@ It's worth noting that text in the Steam Client, and any other application that 
 
 There is no option to configure this from SteamTinkerLaunch, but it is a useful tip nonetheless.
 
+## SDL2 Games
+*(NOTE: This only works for native Linux titles, and it will break the Steam Overlay as it does not support Wayland!)*
+
+Some newer SDL2 games have a Wayland backend, as SDL2 itself is integrating improved support for Wayland. This allows games to run natively on Wayland, which has benefits such as proper handling of fractional scaling.
+
+To enable this option, you can pass the `SDL_VIDEODRIVER=wayland` environment variable to your game. There is a SteamTinkerLaunch Game Menu option "SDL Wayland video driver", which will export the variable automatically. You can also configure this from the per-game config file using the `SDLUSEWAYLAND` variable.
+
+Support and functionality of this backend may vary greatly between games, so it is not a catch-all solution. Likewise, many SDL games may not support this. In the future, this may work well with GameScope's `--expose-wayland` flag, but currently this seems to cause scaling issues and crashes in tested games.
+
+I have tested this option with Factorio and Dwarf Fortress, where Factorio appears to work flawlessly, and Dwarf Fortress works with minor background image scaling issues.
+
 ## Wine DPI Scaling
 *(NOTE: The default value is `96`)*
 
