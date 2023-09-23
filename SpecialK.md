@@ -16,6 +16,8 @@ When SpecialK is enabled for a game, SteamTinkerLaunch will perform the followin
 - Determine the architecture of the game executable to know what SpecialK DLL to use
 - Download/update the [SpecialK Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to know which rendering API to use
 - Copy the matching 32bit/64bit SpecialK DLL under the correct name into the same directory as the game executable (depending on the rendering API this could be `dxgi.dll`, `d3d9.dll` or `opengl32.dll`, similar to [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade))
+    - The fallback DLL name is `d3d11.dll`, if the game is not in the PCGamingWiki list
+    - If the game is known but the rendering API is not, we will use `dxgi.dll` 
 - Auto-enable the SpecialK `UsingWINE` configuration option, in case it is not picked up manually
 
 ## Tested Games
