@@ -35,10 +35,12 @@ This option can be configured from Winecfg, under the "Graphics" tab, and in the
 ![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/9896641c-7b89-458d-b167-277a048df7e9)
 
 ### Registry
-Like with the vast majority of options in Winecfg, the DPI scaling factor is written out to the prefix's registry. It is written out to `HKEY_CURRENT_USER\\Control Panel\\Desktop\\LogPixels`, stored as hexadecimal. To update this value without the use of Winecfg, you can manually edit the registry. Be careful with which Proton/Wine version you use, as you could update the prefix if you use a version that does not match the last used version in the prefix!
+Like with the vast majority of options in Winecfg, the DPI scaling factor is written out to the prefix's registry. It is written out to `HKEY_CURRENT_USER\Control Panel\Desktop\LogPixels`, stored as hexadecimal. To update this value without the use of Winecfg, you can manually edit the registry. Be careful with which Proton/Wine version you use, as you could update the prefix if you use a version that does not match the last used version in the prefix!
+
+The below command will update the DPI scaling in the given prefix to `150`.
 
 ```
-WINEPREFIX="/path/to/prefix" "/path/to/wine/binary" ""
+WINEPREFIX="/path/to/prefix" "/path/to/wine/binary" "reg" "add" "HKEY_CURRENT_USER\\Control Panel\\Desktop" "/v" "LogPixels" "/t" "REG_DWORD" "/d" "150" "/f"
 ```
 
 ### SteamTinkerLaunch
