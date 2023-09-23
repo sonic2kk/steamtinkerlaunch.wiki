@@ -73,6 +73,13 @@ Generally, native Linux Electron applications can apply scaling automatically an
 To force a scale factor for Electron applications, you can pass `--force-device-scale-factor=<val>` to your executable before launching it under Wine. For example, with Cookie Clicker under Wine, I use `--force-device-scale-factor=1.5` on my scaled display.
 
 ## Forcing XWayland
+### SteamTinkerLaunch
+SteamTInkerLaunch mostly works fine under Wayland. There are some sizing issues that may come as a result of relying on some X11 sizing, but these issues are relatively inconsistent.
+
+If SteamTinkerLaunch is causing issues for you under Wayland, you can use the Global Menu option "Force XWayland" which will force `GDK_BACKEND=x11`. This can also be configured with the `YADFORCEXWAYLAND` variable in the global config file.
+
+For the SteamTinkerLaunch global menu, we enforce `GDK_BACKEND=x11` for compatibility and this cannot be changed.
+
 ### GTK
 If you want to force a native Wayland GTK application to use XWayland instead, you can do so with the `GDK_BACKEND=x11` environment variable.
 
