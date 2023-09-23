@@ -35,6 +35,7 @@
   - [Winetricks](https://github.com/frostworx/steamtinkerlaunch/wiki/Winetricks)
 - Advanced
   - [Configuration Files](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files)
+  - [HiDPI Scaling](https://github.com/sonic2kk/steamtinkerlaunch/wiki/HiDPI-Scaling)
   - [Paths](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths)
   - [Steam Collections](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Collections)
   - [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)
