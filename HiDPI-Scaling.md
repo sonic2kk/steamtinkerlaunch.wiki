@@ -15,6 +15,8 @@ To fix this, you can launch the Steam Client with the environment variable `STEA
 
 It's worth noting that text in the Steam Client, and any other application that has a similar workaround, may look slightly blurry or poorly aliased when on unscaled displays. This is a result of how these applications manage rendering, and is an annoyance that currently has no fix.
 
+While it *is* possible to modify/create a new Steam Desktop Entry to automatically add this environment variable to your existing Steam entry (if you have one), this can cause Steam to forget your previously selected library folders for some reason, and you'll have to re-add them. It's a real pain, so personally I just run the command from KRunner. Running from the commandline with `STEAM_FORCE_DESKTOPUI_SCALING=<val> nohup steam` also works.
+
 There is no option to configure this from SteamTinkerLaunch, but it is a useful tip nonetheless.
 
 ## SDL2 Games
