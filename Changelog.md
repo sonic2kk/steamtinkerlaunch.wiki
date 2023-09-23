@@ -82,7 +82,7 @@ Vortex 1.8.0 and above requires a build of Proton that has the `DiscardVirtualMe
 - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))
 - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
-- Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915))
+- Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915)) ([wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/HiDPI-Scaling))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
