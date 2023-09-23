@@ -55,11 +55,26 @@ WINEPREFIX="/path/to/prefix" "/path/to/wine/binary" "reg" "add" "HKEY_CURRENT_US
 ```
 
 ### SteamTinkerLaunch
-There are options on the SteamTinkerLaunch Global Menu and Game Menu to configure the Wine DPI scaling. By default these are both disabled, but can be toggled on and a value can be set. The Per-Game DPI *will override* the Global DPI.
+*(NOTE: If enabled, these settings are applied on game launch)*
 
-The Global value can be useful if you want all applications to use a specific scale factor by default. In cases where this may be problematic, such as with ModOrganizer 2, this value can overridden to a different value. Some applications may not work well with the DPI factor increased, or may need a larger DPI.
+There are options on the SteamTinkerLaunch Global Menu and Game Menu to configure the Wine DPI scaling. By default these are both disabled, but can be toggled on and a value can be set.
 
 This option should apply to custom commands and commands executed using One-Time Run, anything that uses the Game Prefix should have this scale factor, unless it has some strange application-specific behaviour.
+
+#### Global
+The Global value can be useful if you want all applications to use a specific scale factor by default. Some applications may not work well with the DPI factor increased, or may need a larger DPI.
+
+Global Scale factor will not apply to every game automatically, but will simply automatically apply to any game launched with SteamTinkerLaunch while this option is on. Therefore, your games that are not launched with SteamTinkerLaunch will be unaffected, but this means all previously launched games will have  this DPI scale value unless they are re-launched with the Global Scale having a different value.
+
+It is probably not feasible to track and unset the DPI value for every game, but feel free to open a PR if you want to implement functionality like this.
+
+#### Per-Game
+The Per-Game DPI *will override* the Global DPI. In cases where the Global Scale may be problematic, such as with ModOrganizer 2, this value can overridden to a different value in the Per-Game options.
+
+#### Disabling
+When these options is disabled, the DPI value will NOT be reset back to 96. This is because there is no way for SteamTinkerLaunch to know when the option was disabled by the user, or when the value was manually set by the user, and we don't want to overwrite any manual configuration where we can help it. Therefore, you will either need to manually set the DPI for your games back to their default of `96`, or you can use SteamTinkerLaunch to set the Global Scale factor.
+
+You can re-configure the DPI value using Winecfg, which can be activated from the One-Time Run menu, or before a game launch with the Winecfg checkbox. You can also automatically re-configure the DPI scaling using the commandline option to run the `reg` command with Wine. You can get the game prefix with `steamtinkerlaunch gc <appid>`, and you can check the Wine version used for the game in the game config, which you can find details on the location of on the [Paths wiki](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Paths#per-game-configs) (generally it is `~/.config/steamtinkerlaunch/gamecfgs/id/<appid>.conf`).
 
 ## Environment Variables and Parameters
 Various toolkits and applications offer the ability to set a scale factor to make them larger. As a reminder, you can set [global or per-game environment variables with SteamTinkerLaunch](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ENV-Variables) using a configuration file.
