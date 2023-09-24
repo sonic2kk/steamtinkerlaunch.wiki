@@ -25,6 +25,7 @@ GameScope has various useful features:
 - Spoofing game resolutions to force running at higher/lower/exotic resolutions (such as Ultrawide)
 - Focused and Unfocused Framerate Limits
 - Upscaling (or "Filtering" in newer versions of GameScope) using AMD FidelityFX SuperResolution 1.0 (FSR) or NVIDIA Image Scaling v1.0.3 (NIS) for Wine/Proton **and** native Linux games
+- Support for ReShade effects
 
 There are other, more technical options that can be passed to GameScope manually. In the Game Menu, the GameScope arguments can be manually adjusted. Refer to the GameScope help screen by running `gamescope --help` from a Terminal for specifics on these options.
 
@@ -81,6 +82,13 @@ When toggling filters, with the exception of NVIDIA Image Scaling (NIS), the act
 NVIDIA Image Scaling has different and seemingly undocumented behavior than listed above. It can be applied in addition to existing filters such as Integer Scaling or Nearest Neighbor so that they can be used together. Keep in mind that Integer Scaling and Nearest Neighbor will still overwrite each other, so you can only use one of these effects with NIS. However, NIS will *overwrite* FSR if it is in use. This means if you try to use NIS and FSR together, only the last one passed to GameScope will be used, and disabling it with a keyboard shortcut will *not* fall back to the other. In SteamTinkerLaunch's case, if you enable NIS and FSR, NIS will always be passed last. Disabling it using the `Super+Y` shortcut at runtime will **not** fall back to using FSR and will instead overwrite it. The order of other filters will be preserved however, so in the case of enabling Integer Scaling, Nearest Neighbor, and NIS, and then enabling FSR, disabling FSR will fall back on Nearest Neighbor, and disabling Nearest Neighbor will fall back on Integer Scaling.
 
 The default sharpness value for NIS and FSR is 2. This can be adjusted from the GameScope menu using the "Upscaler Sharpness" setting, accepting values between 0 (maximum sharpening) and 20 (minimum sharpening), [though this may be different for NIS](https://github.com/Plagman/gamescope/issues/515) (the behavior is still fairly undocumented). It can be increased with `Super+I` and decreased with `Super+O` when a game using Gamescope is running. If no upscaler method is checked, the Upscaler Sharpness value will default back to 2.
+
+### ReShade Effects
+Newer releases of GameScope have support for loading ReShade effect files. Not all effects are supported, and support is still in its early stages. You can find out more about the state of ReShade support on the [GameScope Readme](https://github.com/ValveSoftware/gamescope#readme).
+
+Joshua Ashton, a core contributor to many Linux gaming projects including GameScope, has a repository of various useful GameScope shaders over at [Joshua-Ashton/GamescopeShaders](https://github.com/Joshua-Ashton/GamescopeShaders). You may want to use these shaders when working with GameScope and ReShade effects.
+
+GameScope is looking for contributors to extend the ReShade functionality, so consider helping out or spreading the word!
 
 ## Limitations/Bugs
 There are some limitations with using GameScope currently. These are not specific to SteamTinkerLaunch but are still worth watching out for.
