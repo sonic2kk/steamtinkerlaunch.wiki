@@ -55,6 +55,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add support for new VR flags ([#847](https://github.com/sonic2kk/steamtinkerlaunch/pull/847))
     - Update `--hdr-sdr-content-nits` default value from 203 to 400, matching a recent GameScope update ([#855](https://github.com/sonic2kk/steamtinkerlaunch/pull/855))
     - Add support for `ENABLE_GAMESCOPE_WSI` environment variable under the Advanced options ([#895](https://github.com/sonic2kk/steamtinkerlaunch/pull/895))
+    - Add support for selecting ReShade Effects file for GameScope to load ([#918](https://github.com/sonic2kk/steamtinkerlaunch/pull/918))
 - **Various ReShade support improvements:** (thanks to @zany130 for suggesting/testing)
     - Add support for using ReShade with OpenGL games ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
