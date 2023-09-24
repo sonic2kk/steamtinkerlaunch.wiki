@@ -31,7 +31,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/sonic2kk/steamtinkerlaunch/pull/854))
     - Add `getslr` command to fetch the required Steam Linux Runtime for a given game's Proton version ([#861](https://github.com/sonic2kk/steamtinkerlaunch/pull/861))
     - Add note that all paths on commandline should be absolute
-- **Various One-Time Run improvements (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788)):**
+- **Various One-Time Run improvements:** (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788))
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
     - Add option to force an executable to run with Proton ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
@@ -61,7 +61,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/sonic2kk/steamtinkerlaunch/pull/888))
     - Bump default ReShade version to 5.9.1
-- **Various Special K support improvements:** (thanks to @CartoonFan for investigation work and testing):
+- **Various Special K support improvements:** (thanks to @CartoonFan for investigation work and testing)
     - Add support for using Special K and ReShade together (**requires ReShade 5.4.2 or older**) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
@@ -69,7 +69,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Improve logic to detect and resolve SpecialK DLL conflicts ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
     - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
-- **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing):
+- **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing)
     - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
@@ -107,10 +107,12 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Remove unnecessary `d3dcompiler_47.dll` installation step ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
 - **Various menu fixes:**
-    - Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
     - Fix formatting for ProtonDB Trend Rating on Main Menu
     - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
     - Fix "=Auto Update Special K" typo on Game Menu
+    - Fix infinite "Metacritic" score text duplication on Help URL button when navigating between menus
+- Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
+- Fix language files in config folder missing write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 - Fix Yad sometimes not being defined in the Global Config even if it is on PATH
@@ -119,9 +121,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
-- Fix infinite "Metacritic" score text duplication on Help URL button when navigating between menus
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
-- Ensure language files in config folder always have write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
 - Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
 - Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
 
