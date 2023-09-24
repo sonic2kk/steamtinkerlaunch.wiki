@@ -73,7 +73,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
-- **Various New Options:**
+- **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
     - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/sonic2kk/steamtinkerlaunch/pull/869))
     - Global Menu: Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915)) ([wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/HiDPI-Scaling))
