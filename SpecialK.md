@@ -20,6 +20,13 @@ When SpecialK is enabled for a game, SteamTinkerLaunch will perform the followin
     - If the game is known but the rendering API is not, we will use `dxgi.dll` 
 - Auto-enable the SpecialK `UsingWINE` configuration option, in case it is not picked up manually
 
+## DLL naming
+As noted, by default the SpecialK DLL name is determined automatically by SteamTinkerLaunch. However, you can set a custom DLL name in case SteamTinkerLaunch gets this wrong, and this works very similarly to the custom ReShade DLL name except that you are limited to only one DLL name. You can choose from a dropdown of preset DLL names, or set your own custom DLL name -- Though you will probably need to specify a manual DLL override so the executable will load the DLL, unless you know the executable will look for and load this automatically. You can add your DLL name as a DLL override from the SteamTinkerLaunch Game Menu under Wine options.
+
+If you encounter issues with SpecialK showing an invisible window when ReShade is enabled, or causing game crashes, or in general unexpected behaviour, one common workaround that I have found in testing is to rename the SpecialK DLL. For example, if it defaults to `dxgi.dll`, renaming to `d3d11.dll` ends to fix issues in games I tried (NieR:Automata, HoloCure). The vice-versa case may also work.
+
+If you change the name of a DLL, the previous one will NOT automatically be removed from the game files! You will need to manually remove these files, or disable SpecialK, launch your game, then re-enable Special from the SteamTinkerLaunch Game Menu.
+
 ## Tested Games
 Below is a list of tested games, with the approximate date they were tested on
 - `Witcher 3` (November 2021)
