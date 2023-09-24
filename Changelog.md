@@ -70,6 +70,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Improve logic to detect and resolve SpecialK DLL conflicts, avoiding overwriting existing ReShade installation with SpecialK, and renaming other conflicting DLLs to `.bak` ([#912](https://github.com/sonic2kk/steamtinkerlaunch/pull/912))
     - Show notifier when Special K is being installed ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
+    - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility (#917)
 - **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing)
     - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
