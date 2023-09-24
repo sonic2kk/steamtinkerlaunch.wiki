@@ -44,7 +44,9 @@ The list of versions available for the menu dropdown is only automatically downl
 ## [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK)
 *(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
 
-SteamTinkerLaunch `v14.0.20230909-1` and above support using ReShade and SpecialK together. In testing, ReShade v5.4.2 was found to be the latest compatible release, newer versions seemed to not work. You can force a ReShade Override version on the Game Menu to use ReShade `5.4.2` and work around this limitation, as the global ReShade version for SteamTinkerLaunch is likely higher and therefore incompatible with SpecialK.
+SteamTinkerLaunch `v14.0.20230909-1` and above support using ReShade and SpecialK together. In testing, ReShade v5.4.2 was found to be the latest compatible release, newer versions seemed to not work with most games. There is a Global SpecialK ReShade version which will be used by default when SpecialK+ReShade are enabled together, right now this defaults to `5.4.2`. You can change this value, or disable it entirely. When disabled, the ReShade version will fall back to the Global ReShade version, or the ReShade Override version if enabled and set on the Game Menu.
+
+If you have already installed ReShade and want to update it, you can remove the existing ReShade DLLs from the game files, or change the version and enable the "ReShade Update" option on the Game Menu. Existing ReShade DLLs will NOT be updated by default.
 
 For more information, see the SteamTinkerLaunch ReShade Wiki Page section on [Using ReShade and SpecialK together](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together)  for more information.
 
