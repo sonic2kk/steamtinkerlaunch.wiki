@@ -61,7 +61,6 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/sonic2kk/steamtinkerlaunch/pull/888))
-    - Add notifier when ReShade is being installed ([#919](https://github.com/sonic2kk/steamtinkerlaunch/pull/919))
     - Bump default ReShade version to 5.9.1
 - **Various Special K support improvements:** (see also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894), thanks to @CartoonFan for investigation work and testing)
     - Add support for using Special K and ReShade together (**defaults to ReShade 5.4.2**, can be adjusted with Global Menu option) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
