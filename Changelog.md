@@ -89,6 +89,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
+- Add "Starfield" to `mo2games.txt`
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
