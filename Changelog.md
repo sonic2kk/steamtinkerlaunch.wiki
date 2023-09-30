@@ -82,9 +82,9 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Global Menu: Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915)) ([wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/HiDPI-Scaling))
     - Game Menu: Add option to only create redirect compatdata folders for major Proton versions ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
     - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
-- Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
+    - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
+    - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))
 - Main Menu: Add more tooltips to buttons
-- Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
