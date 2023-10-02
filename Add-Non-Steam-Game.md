@@ -7,7 +7,7 @@ The GUI can either be started via commandline `steamtinkerlaunch addnonsteamgame
 
 There is also an option on the [Main Menu](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Main-Menu) as an [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) to launch the Add Non-Steam Game GUI.
 
-![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/735e999c-9144-4898-9112-43559f25202f)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/5e768980-3bd8-4b20-a9ea-1e83480aefed)
 
 When setting the game artwork, SteamTinkerLaunch will change the name so that it uses the correct format expected by Steam, including adding the AppID. Therefore, it doesn't really matter what name you give your source artwork files, as they will get renamed and moved into the Steam Grid artwork folder.
 
