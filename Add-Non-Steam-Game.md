@@ -37,6 +37,7 @@ You can also pass various game artworks to this command with any (or none) of th
 -	`--copy`			(Copy files to artwork folder - This is the default if no option is passed)
 -	`--link`			(Symlink files to artwork folder)
 -	`--move`			(Move files to artwork folder)
+-       `--auto-artwork`		(Search for artwork in game EXE directory, to take place of any selected artwork, or fall back to it)
 
 ### Example Usage
 A working example for a bare minimum command line is:
@@ -50,7 +51,7 @@ Here, the game will be added with the title "`start.sh`" to the Steam Library, a
 A more in-depth example would be the following:
 
 ```
-steamtinkerlaunch addnonsteamgame --appname="Cake Mania" --exepath="/home/gaben/games/Cake Mania/HorizonXI-Launcher.exe" --startdir="/home/gaben/games/Cake Mania" --iconpath="/home/gaben/games/Cake Mania/icon.png" --compatibilitytool="default" --hero="/home/gaben/games/Cake Mania/hero.png" --logo="/home/gaben/games/Cake Mania/logo.png" --boxart="/home/gaben/games/Cake Mania/boxart.png" --tenfoot="/home/gaben/games/Cake Mania/tenfoot.png" --copy
+steamtinkerlaunch addnonsteamgame --appname="Cake Mania" --exepath="/home/gaben/games/Cake Mania/HorizonXI-Launcher.exe" --startdir="/home/gaben/games/Cake Mania" --iconpath="/home/gaben/games/Cake Mania/icon.png" --compatibilitytool="default" --hero="/home/gaben/games/Cake Mania/hero.png" --logo="/home/gaben/games/Cake Mania/logo.png" --boxart="/home/gaben/games/Cake Mania/boxart.png" --tenfoot="/home/gaben/games/Cake Mania/tenfoot.png" --copy --auto-artwork
 ```
 
 ### Compatibility Tools
