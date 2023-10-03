@@ -59,6 +59,13 @@ If no compatibility tool is provided, then no compatibility tool will be selecte
 
 If you try to run a Windows program without setting the compatibility tool, it will attempt to launch it with whatever program your system would default to launching it with. In the case of Windows EXEs, it will try to use your system Wine. This may be desirable in some advanced circumstances!
 
+### EXE Directory Artwork
+If the checkbox is enabled on the GUI, or if `--auto-artwork` is passed to the command, SteamTinkerLaunch will look for and prioritise artwork found in the same folder as the game executable. The filenames it looks for are `icon`, `hero`, `logo`, `boxart`, and `tenfoot`, which match the names of the selection boxes on the GUI as well as the internal Steam names.
+
+This artwork, if found, will take priority over the selected/entered artwork. So if you were to select a logo file, but there is a `logo.png` in the game EXE directory already, the selected one will be ignored in favour of the one in the EXE directory. If the artwork is not found, the selected file will be used.
+
+SteamTinkerLaunch will try to ensure that these files are image files, but will not check whether Steam will accept them. If in doubt, make sure you use standard image formats like `png`, `jpg`, or `gif`.
+
 ## Making Games Available
 When a Non-Steam Game is added, you must restart Steam to make the newly added shortcut available.
 
