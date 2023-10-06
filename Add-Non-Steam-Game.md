@@ -7,7 +7,7 @@ The GUI can either be started via commandline `steamtinkerlaunch addnonsteamgame
 
 There is also an option on the [Main Menu](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Main-Menu) as an [Extra Button](https://github.com/frostworx/steamtinkerlaunch/wiki/Extra-Button) to launch the Add Non-Steam Game GUI.
 
-![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/5e768980-3bd8-4b20-a9ea-1e83480aefed)
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/a0aeed4d-e03e-487a-9e28-56dedfb75b03)
 
 When setting the game artwork, SteamTinkerLaunch will change the name so that it uses the correct format expected by Steam, including adding the AppID. Therefore, it doesn't really matter what name you give your source artwork files, as they will get renamed and moved into the Steam Grid artwork folder.
 
@@ -38,6 +38,7 @@ You can also pass various game artworks to this command with any (or none) of th
 -	`--link`			(Symlink files to artwork folder)
 -	`--move`			(Move files to artwork folder)
 -       `--auto-artwork`		(Search for artwork in game EXE directory, to take place of any selected artwork, or fall back to it)
+-       `-sgid=|--steamgriddb-game-id=`	(Search SteamGridDB for grid based on its Game ID, requires SteamGridDB API key)
 
 ### Example Usage
 A working example for a bare minimum command line is:
@@ -51,7 +52,7 @@ Here, the game will be added with the title "`start.sh`" to the Steam Library, a
 A more in-depth example would be the following:
 
 ```
-steamtinkerlaunch addnonsteamgame --appname="Cake Mania" --exepath="/home/gaben/games/Cake Mania/HorizonXI-Launcher.exe" --startdir="/home/gaben/games/Cake Mania" --iconpath="/home/gaben/games/Cake Mania/icon.png" --compatibilitytool="default" --hero="/home/gaben/games/Cake Mania/hero.png" --logo="/home/gaben/games/Cake Mania/logo.png" --boxart="/home/gaben/games/Cake Mania/boxart.png" --tenfoot="/home/gaben/games/Cake Mania/tenfoot.png" --copy --auto-artwork
+steamtinkerlaunch addnonsteamgame --appname="Cake Mania" --exepath="/home/gaben/games/Cake Mania/HorizonXI-Launcher.exe" --startdir="/home/gaben/games/Cake Mania" --iconpath="/home/gaben/games/Cake Mania/icon.png" --compatibilitytool="default" --hero="/home/gaben/games/Cake Mania/hero.png" --logo="/home/gaben/games/Cake Mania/logo.png" --boxart="/home/gaben/games/Cake Mania/boxart.png" --tenfoot="/home/gaben/games/Cake Mania/tenfoot.png" --copy --auto-artwork -sgid="7258"
 ```
 
 ### Compatibility Tools
@@ -65,6 +66,20 @@ If the checkbox is enabled on the GUI, or if `--auto-artwork` is passed to the c
 This artwork, if found, will take priority over the selected/entered artwork. So if you were to select a logo file, but there is a `logo.png` in the game EXE directory already, the selected one will be ignored in favour of the one in the EXE directory. If the artwork is not found, the selected file will be used.
 
 SteamTinkerLaunch will try to ensure that these files are image files, but will not check whether Steam will accept them. If in doubt, make sure you use standard image formats like `png`, `jpg`, or `gif`.
+
+### SteamGridDB Game ID
+*(See also [SteamGridDB wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB))*
+
+This option takes the [SteamGridDB](https://www.steamgriddb.com/) Game ID and searches for artwork using that. Each game on SteamGridDB has a Game ID, set by SteamGridDB. This is **NOT** equivalent to the Steam AppID or IDs used on any other platforms. To get this ID, you will need to search for your game on SteamGridDB, and click on the page for your game. The URL will look somtehing like `https://www.steamgriddb.com/game/7258`. The last part of the URL is the Game ID.
+
+The SteamGridDB configuration options on the Global Menu will also apply to this functionality as well. Therefore if you want grids of a certain category, or certain dimensions, you should configure this on the Global Menu first.
+
+Like with the regular SteamGridDB integration, this has a couple of gotchas that also apply to Non-Steam Games:
+- Only game boxart is fetched for now, which is what SteamGridDB calls a "grid". In future, this will be extended to include at least heroes, logos, and icons.
+- As with any service that downloads from SteamGridDB, some aanimated image files such as APNG files, can be unbelievably huge, and so take a very long time to download. One such file is a popular grid for "NieR:Automata", which is over 70mb and took 40 minutes to download.
+- This option requires a SteamGridDB API key. You will need to create one and set it in the SteamTinkerLaunch global config file. See the SteamGridDB wiki page for information on how to get one and how to supply it to SteamTinkerLaunch.
+
+**NOTE: Providing the Steam AppID will NOT work here!!** Make sure you are providing the **SteamGridDB Game ID**.
 
 ## Making Games Available
 When a Non-Steam Game is added, you must restart Steam to make the newly added shortcut available.
