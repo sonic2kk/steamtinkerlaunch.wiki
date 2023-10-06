@@ -76,6 +76,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
     - Add option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
+    - Add Artwork Fetching by SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
