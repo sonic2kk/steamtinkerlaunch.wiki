@@ -55,3 +55,6 @@ This is a known problem, particularly on Steam Deck. For ModOrganizer 2, follow 
 
 ## (SteamOS) Windowing Order/Input/Resolution is Broken With Forked Applications in Game Mode
 The SteamOS Game Mode runs inside of the GameScope compositor. This does not have very good support for multiple windows at the same time. Issues related to windowing inside of GameScope are not SteamTinkerLaunch bugs. SteamTinkerLaunch is only responsible for launching the applications, if they look bad on any compositor it isn't something SteamTinkerLaunch can do anything about.
+
+## SteamTinkerLaunch Proton Version List Isn't Updating
+When an update for a Valve Proton version comes through on Steam, or when you remove/update a Proton version (including downloading a GE-Proton variation), SteamTinkerLaunch will only update its Proton list to reflect this when `/dev/shm/steamtinkerlaunch` is cleared. You can do this yourself from your file manager or commandline, or restart your PC. On Steam Deck, you can do a reboot to accomplish this.
