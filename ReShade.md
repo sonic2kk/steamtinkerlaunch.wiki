@@ -126,5 +126,10 @@ Compatibility issues that you may encounter with ReShade and SpecialK include:
 - Games launching once but crashing on subsequent executions (sometimes caused by `ReShade.ini` needing to have Unix line endings with `dos2unix /path/to/ReShade.ini`, or a Proton version being unable to play the WAV files in `/path/to/steamapps/compatdata/<appid>/pfx/drive_c/users/steamuser/Documents/My Mods/SpecialK/Assets/Shared/Sound`)
 - Some Proton versions requiring `d3dcompiler_47.dll` to be set as an override (`WINEDLLOVERRIDES="d3dcompiler_47=n,b"` as a launch option, or selected from the Wine DLL Overrides dropdown with SteamTinkerLaunch under Wine options)
 
+#### ReShade SpecialK INI Tweaks
+In some games, it is required to manually edit the SpecialK INI file to get ReShade to load. Under the `[Import.ReShade64]` / `[Import.ReShade32]` sections (depending on the game architecture), you may need to tweak the `When` option. These can be `Early`, `PlugIn`, or `Lazy`. As an example, for "Monster Hunter: World", it was reported that `When=Early` was required for ReShade to load ([#894 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/894#issuecomment-1751751357)).
+
+This is also documented on the upstream [SpecialK wiki](https://wiki.special-k.info/en/SpecialK/ReShade), see that page for further information as well.
+
 ### Custom Commands
 By default, ReShade is not selected to work with custom commands. This can be toggle with the "Use ReShade with Custom Command" checkbox (or set `CUSTOMCMDRESHADE=1` in the Game Menu). Then any chosen custom command will have ReShade installed into its game files.
