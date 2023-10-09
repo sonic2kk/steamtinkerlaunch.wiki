@@ -114,6 +114,7 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
     - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
     - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Add toggle to disable d3dcompiler_47, which can help resolve crashes with some driver/SpecialK/ReShade versions ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
+    - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools (([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932)))
 - **Various menu fixes:**
     - Fix formatting for ProtonDB Trend Rating on Main Menu
     - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
