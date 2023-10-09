@@ -60,3 +60,12 @@ For more information, see the SteamTinkerLaunch ReShade Wiki Page section on [Us
 ## Caveats
 ### Older SpecialK Releases
 Older versions of SpecialK may require a Proton version which ships at least the `api-ms-win-crt-string-l1-1-0.dll`, which is typically older Proton 7.0 versions, or some games (i.e. XCOM 2) may ship this DLL in their game files. This used to be a requirement for using Special K on Linux but this has since changed.
+
+## Crashes with only GE-Proton/Valve Proton/etc
+When installing SpecialK, SteamTinkerLaunch will copy over `d3dcompiler_47.dll` (32bit or 64bit depending on game architecture, or the alternative selected EXEs architecture), but only if this DLL is not already present in the game files. Some games (such as XCOM 2) already have this DLL present in the game files, so it will be skipped in cases like this. Otherwise we copy it over and write it out to our tracked DLL files list.
+
+If a specific Proton version causes a crash, it could be related to `d3dcompiler_47.dll`. In my testing, I found that in the past, Valve Proton required this DLL and would crash without it, but GE-Proton did not require this DLL and would crash if it was present. As a result, there is a checkbox with the SpecialK options on the Game Menu to control whether this DLL should be used (defaults to **ON**).
+
+If you are having issues, you can try disabling this checkbox (`USESPEKD3D47` in per-game config file). When disabled, the DLL will be removed from the game files, and remove from the DLL tracking text file.
+
+Otherwise, it may just be that SpecialK is not compatible with this game under Wine.
