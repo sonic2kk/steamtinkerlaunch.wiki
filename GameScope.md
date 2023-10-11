@@ -106,7 +106,7 @@ There is currently no way to allow for setting/switching the active window with 
 ### Wayland-native Applications
 Newer releases of GameScope are beginning to implement support for Wayland clients, gated behind a flag. SteamTinkerLaunch exposes this setting using an "Expose Wayland" checkbox. Not all Wayland applications will work with GameScope (Firefox, `glxgears` have issues) and several tested games do not work correctly (Factorio, Terraria).
 
-In future, if/when Wayland support in GameScope matures and Wayland applications work correctly, this option can be used in conjunction with the SDL Wayland option on the Game Menu, to run applications within GameScope natively on Wayland.
+In future, if/when Wayland support in GameScope matures and Wayland applications work correctly, this option can be used in conjunction with the SDL Wayland option on the Game Menu, to run applications within GameScope natively on Wayland. Note that on newer versions of GameScope, if you are not using the Expose Wayland option, then GameScope will automatically override the `SDL_VIDEODRIVER=wayland` option and force it to X11 (see [ValveSoftware/gamescope@8ace192](https://github.com/ValveSoftware/gamescope/commit/8ace192f97075982fcb19aad60ebc2c6a7c6d160) and [ValveSoftware/gamescope@d1eb70b](https://github.com/ValveSoftware/gamescope/commit/d1eb70bb1a17072b48f7545af0fcf5f16d677aee)).
 
 There is also a GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
 
