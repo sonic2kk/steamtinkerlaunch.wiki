@@ -25,7 +25,7 @@ There was a massive overhaul to SteamGridDB integration in this release, primari
     - Add configuration options for each of the four main artwork types above ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Update SteamGridDB grid commands for `owned` and `installed` games to also download the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Allow Non-Steam Games to fetch the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Allow Non-Steam Games to fetch the four main artwork types, as well as icons ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
