@@ -40,8 +40,6 @@ You can also pass various game artworks to this command with any (or none) of th
 -	`--auto-artwork`		(Search for artwork in game EXE directory, to take place of any selected artwork, or fall back to it)
 -	`-sgid=|--steamgriddb-game-id=`	(Search SteamGridDB for grid based on its Game ID, requires SteamGridDB API key)
 
-You can do a search for the SteamGridDB Game ID using `steamtinkerlaunch sgdbid <title>`, which will return the best match for the name provided. This may not be perfect so you can double-check in the log to see which game name SteamGridDB returned the Game Name for. To get the exact name every time you'll have to search for and select the Game ID from [the SteamGridDB website](https://www.steamgriddb.com/).  
-
 ### Example Usage
 A working example for a bare minimum command line is:
 
@@ -72,13 +70,14 @@ SteamTinkerLaunch will try to ensure that these files are image files, but will 
 ### SteamGridDB Game ID
 *(See also [SteamGridDB wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB))*
 
-This option takes the [SteamGridDB](https://www.steamgriddb.com/) Game ID and searches for artwork using that. Each game on SteamGridDB has a Game ID, set by SteamGridDB. This is **NOT** equivalent to the Steam AppID or IDs used on any other platforms. To get this ID, you will need to search for your game on SteamGridDB, and click on the page for your game. The URL will look somtehing like `https://www.steamgriddb.com/game/7258`. The last part of the URL is the Game ID.
+This option takes the [SteamGridDB](https://www.steamgriddb.com/) Game ID and searches for artwork using that. It will download the hero (banner), logo, boxart (vertical grid), and tenfoot (horizontal grid). Each game on SteamGridDB has a Game ID, set by SteamGridDB. This is **NOT** equivalent to the Steam AppID or IDs used on any other platforms. To get this ID, you will need to search for your game on SteamGridDB, and click on the page for your game. The URL will look somtehing like `https://www.steamgriddb.com/game/7258`. The last part of the URL is the Game ID.
+
+You can do a search for the SteamGridDB Game ID using `steamtinkerlaunch sgdbid <title>`, which will return the best match for the name provided. This may not be perfect so you can double-check in the log to see which game name SteamGridDB returned the Game Name for. To get the exact name every time you'll have to search for and select the Game ID from [the SteamGridDB website](https://www.steamgriddb.com/).  
 
 The SteamGridDB configuration options on the Global Menu will also apply to this functionality as well. Therefore if you want grids of a certain category, or certain dimensions, you should configure this on the Global Menu first.
 
 Like with the regular SteamGridDB integration, this has a couple of gotchas that also apply to Non-Steam Games:
-- Only game boxart is fetched for now, which is what SteamGridDB calls a "grid". In future, this will be extended to include at least heroes, logos, and icons.
-- As with any service that downloads from SteamGridDB, some aanimated image files such as APNG files, can be unbelievably huge, and so take a very long time to download. One such file is a popular grid for "NieR:Automata", which is over 70mb and took 40 minutes to download.
+- As with any service that downloads from SteamGridDB, some animated image files such as APNG files, can be unbelievably huge, and so take a very long time to download. One such file is a popular grid for "NieR:Automata", which is over 70mb and took 40 minutes to download.
 - This option requires a SteamGridDB API key. You will need to create one and set it in the SteamTinkerLaunch global config file. See the SteamGridDB wiki page for information on how to get one and how to supply it to SteamTinkerLaunch.
 
 **NOTE: Providing the Steam AppID will NOT work here!!** Make sure you are providing the **SteamGridDB Game ID**.
