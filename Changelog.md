@@ -17,6 +17,8 @@ There were also some changes to allow ReShade and SpecialK to work together, tho
 ### [SteamGridDB](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB)
 There was a massive overhaul to SteamGridDB integration in this release, primarily to allow downloading more than just game boxart. Any pre-existing filters **will be reset**, so you will need to update any tags or dimensions that you have set before in the Global Menu. You can also update these settings for the other artwork types, so the filters will be applied consistently to all artwork downloaded.
 
+Please read the wiki to learn about usage of this integration, and dependencies, prerequisites, and configuration options.
+
 <hr>
 
 ### Features
