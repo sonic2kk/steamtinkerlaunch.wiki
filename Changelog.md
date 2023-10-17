@@ -20,6 +20,12 @@ There was a massive overhaul to SteamGridDB integration in this release, primari
 <hr>
 
 ### Features
+- **Significant SteamGridDB Integration Overhaul:**
+    - Add downloading of game hero, logo, and tenfoot artwork instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add configuration options for each of the four main artwork types above ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Update SteamGridDB grid commands for `owned` and `installed` games to also download the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Allow Non-Steam Games to fetch the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
@@ -82,12 +88,6 @@ There was a massive overhaul to SteamGridDB integration in this release, primari
     - Add option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
     - Add Artwork Fetching by SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
-- **SteamGridDB Overhaul:**
-    - Add downloading of game hero, logo, and tenfoot artwork instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Add configuration options for each of the four main artwork types above ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Add command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Update SteamGridDB grid commands for `owned` and `installed` games to also download the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Allow Non-Steam Games to fetch the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
     - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/sonic2kk/steamtinkerlaunch/pull/869))
