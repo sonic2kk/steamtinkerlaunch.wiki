@@ -14,7 +14,7 @@ SteamTinkerLaunch will now copy one DLL named `dxgi.dll` by default. You can cho
 
 There were also some changes to allow ReShade and SpecialK to work together, though with the caveat of inconsistent game support and ReShade v5.4.2 being the only tested compatible version. For more information, see the ReShade Wiki Page section on [using ReShade and SpecialK together](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade#using-reshade-and-specialk-together).
 
-### [SteamGridDB](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB)
+#### [SteamGridDB](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB)
 There was a massive overhaul to SteamGridDB integration in this release, primarily to allow downloading more than just game boxart. Any pre-existing filters **will be reset**, so you will need to update any tags or dimensions that you have set before in the Global Menu. You can also update these settings for the other artwork types, so the filters will be applied consistently to all artwork downloaded.
 
 Please read the wiki to learn about usage of this integration, and dependencies, prerequisites, and configuration options.
