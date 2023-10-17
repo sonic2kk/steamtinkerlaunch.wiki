@@ -49,7 +49,7 @@ To download artwork for a single game, you can use the `steamgriddb` command, or
 | Flag | Description | Example |
 |------|-------------|---------|
 | `--search-id` | The ID to search SteamGriDB with. Assumed to be a Steam Store AppID by default. | `--search-id="22330"` |
-| `--search-name` | Search SteamGridDB for a Game ID and return its best match using this name. This will automatically apply the --nonsteam option, however you **must** specify the `--filename-appid` when using this option since it will search using the SteamGridDB Game ID internally. | `--search-name="A Hat in Time"` |
+| `--search-name` | Search SteamGridDB for a Game ID and return its best match using this name. This will automatically apply the `--nonsteam` option, however you **must** specify the `--filename-appid` when using this option since it will search using the SteamGridDB Game ID internally. | `--search-name="A Hat in Time"` |
 | `--filename-appid` | The ID to use in the filename. If searching on SteamGridDB Game ID, you'll need to give the Steam AppID of a game (for Non-Steam Games, this is the AppID of the game in your library, **not** the store AppID). | `--filename-appid="402857602"` |
 | `--steam` | Tell SteamGridDB that you're searching on Steam Store AppID. This is set by default, but you may want to explicitly set this every so often. This flag takes no values. | N/A. |
 | `--nonsteam` | Tell SteamGridDB that you're searching on SteamGridDB Game ID. This needs to be set if, for example, you're setting artwork for a Non-Steam Game. This flag takes no values. | N/A. |
