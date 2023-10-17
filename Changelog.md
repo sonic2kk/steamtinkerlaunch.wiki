@@ -28,6 +28,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Update SteamGridDB grid commands for `owned` and `installed` games to also download the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Allow Non-Steam Games to fetch the four main artwork types, as well as icons ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
 - **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
