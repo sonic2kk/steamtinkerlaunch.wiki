@@ -8,7 +8,7 @@ When downloading artwork, SteamTinkerLaunch will search SteamGridDB for the **be
 
 If you make frequent use of SteamGridDB and enjoy their service, please consider supporting them! This integration would not be possible without their awesome endpoints and the community that submit artworks.
 
-Once artwork is downloaded, Steam will have to be restarted before it can pick up any new artwork to display in your library.
+Once artwork is downloaded, Steam will have to be restarted before it can pick up any new artwork to display in your library. Be sure to check the SteamTinkerLaunch log file beforehand to see if any artwork failed to download (for example, invalid API key, no artwork found, etc).
 
 ## Prerequisites
 ### API Key
@@ -96,6 +96,8 @@ steamtinkerlaunch sgdb --search-id="5258102" --filename-appid="12123123" --nonst
 When adding games from the SteamTinkerLaunch Add Non-Steam Game GUI, you can pass the SteamGridDB Game ID. When adding the game, SteamTinkerLaunch can search for the artwork and download it before adding the shortcut to Steam. When adding games using the `addnonsteamgame` command, you can pass the `--steamgriddb-game-id` option to give the SteamGridDB Game ID to search on.
 
 One distinction to make for Non-Steam games is that SteamTinkerLaunch will download icons from SteamGridDB. This is only possible for Non-Steam Games because Steam allows you to set icons for these, whereas there is no permanent way to set the icon for a Steam game.
+
+Any found artwork will always be applied to Non-Steam Games, even if this option is disabled on the Global Menu. So if you pass the SteamGridDB Game ID and artwork is found, it will always be put into the Steam grids folder so it will be applied automatically.
 
 ## Configuration
 The SteamGridDB API which SteamTinkerLaunch uses takes a number of options in order to find the best matching artwork.
