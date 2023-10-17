@@ -37,8 +37,10 @@ You can also pass various game artworks to this command with any (or none) of th
 -	`--copy`			(Copy files to artwork folder - This is the default if no option is passed)
 -	`--link`			(Symlink files to artwork folder)
 -	`--move`			(Move files to artwork folder)
--       `--auto-artwork`		(Search for artwork in game EXE directory, to take place of any selected artwork, or fall back to it)
--       `-sgid=|--steamgriddb-game-id=`	(Search SteamGridDB for grid based on its Game ID, requires SteamGridDB API key)
+-	`--auto-artwork`		(Search for artwork in game EXE directory, to take place of any selected artwork, or fall back to it)
+-	`-sgid=|--steamgriddb-game-id=`	(Search SteamGridDB for grid based on its Game ID, requires SteamGridDB API key)
+
+You can do a search for the SteamGridDB Game ID using `steamtinkerlaunch sgdbid <title>`, which will return the best match for the name provided. This may not be perfect so you can double-check in the log to see which game name SteamGridDB returned the Game Name for. To get the exact name every time you'll have to search for and select the Game ID from [the SteamGridDB website](https://www.steamgriddb.com/).  
 
 ### Example Usage
 A working example for a bare minimum command line is:
