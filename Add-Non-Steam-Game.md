@@ -67,7 +67,16 @@ This artwork, if found, will take priority over the selected/entered artwork. So
 
 SteamTinkerLaunch will try to ensure that these files are image files, but will not check whether Steam will accept them. If in doubt, make sure you use standard image formats like `png`, `jpg`, or `gif`.
 
-### SteamGridDB Game ID
+### Game Artwork
+When passing game artwork, any existing files will be preserved and will **not** be overwritten.
+
+When displaying artwork, Steam will prefer JPEG image files over PNG image files (including APNG) for hero/logo/banner/artwork, and ICO files over other icon files. If you are not seeing expected artwork you may want to check the Steam grids folder (can be easily done with `steamtinkerlaunch ogf`) and check which image files are there.
+
+It should also be noted that Steam does not display files other than JPEG and PNG files. They will not be read by the Steam Client if put in the grids folder, and Steam will tell you the file type is invalid if you try to set this manually.
+
+This preference is my own observation during tests, and is not documented by Steam as far as I know, so it is subject to change in the future. In general though, it's best to only have one set of artwork in a consistent format.
+
+### SteamGridDB
 *(See also [SteamGridDB wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SteamGridDB))*
 
 This option takes the [SteamGridDB](https://www.steamgriddb.com/) Game ID and searches for artwork using that. It will download the hero (banner), logo, boxart (vertical grid), and tenfoot (horizontal grid). Each game on SteamGridDB has a Game ID, set by SteamGridDB. This is **NOT** equivalent to the Steam AppID or IDs used on any other platforms. To get this ID, you will need to search for your game on SteamGridDB, and click on the page for your game. The URL will look somtehing like `https://www.steamgriddb.com/game/7258`. The last part of the URL is the Game ID.
