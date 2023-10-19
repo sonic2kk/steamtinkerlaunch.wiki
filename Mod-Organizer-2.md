@@ -124,6 +124,23 @@ There can be instances where the ModOrganizer 2 prefix gets borked, and by defau
 9. From the old prefix, copy/move the `ModOrganizer` folder - This will import your mods and your previous profiles
 10. (Optional) Import configuration from your previous MO2 install by copying the configuration files from the old prefix to the new prefix. The MO2 installation in the prefix is located at `pfx/drive_c/Modding/MO2`. Refer to the MO2 documentation for which files you need to copy over and where to find them.
 
+### ModOrganizer 2 Start Command Gives `kernel32.dll` error
+If you're getting an error along the lines of `wine: could not load kernel32.dll, status c0000135` it's likely because the Proton version changed and the prefix wasn't updated successfully. To resolve this, you should first back up your existing prefix somewhere, and then run a Proton command inside of that prefix. This has only been tested by me (sonic2kk) a couple of times to resolve the prefix errors. It's likely caused by MO2 running with Wine in its own prefix in Standalone Mode, but with Proton in a full Proton prefix when running in Game Mode. Proton can repair prefixes, but Wine cannot, which is likely why it gives the `kernel32.dll.
+
+You'll need to find values for the following variables (paths must be absolute):
+- `STEAM_COMPAT_CLIENT_INSTALL_PATH` - This is the path to the Steam installation, for example `/home/gaben/.local/share/Steam`
+- `STEAM_COMPAT_DATA_PATH` - This is the path to the MO2 compatdata folder, for example `/home/gaben/.config/steamtinkerlaunch/mo2/compatdata`
+
+After this, you'll need to get the path to a given Proton version's Proton script. For example, GE-Proton8-20 installed with ProtonUp-Qt would go to `/home/gaben/.local/share/Steam/compatibilitytools.d/GE-Proton8-20/proton`.
+
+Once you have all of these values, your command to repair the prefix should look like this. We're going to run Winecfg in the prefix using Proton as it's a quick and easy one:
+
+```bash
+STEAM_COMPAT_CLIENT_INSTALL_PATH="/home/gaben/.local/share/Steam" STEAM_COMPAT_DATA_PATH="/home/gaben/.config/steamtinkerlaunch/mo2/compatdata" "/home/gaben/.local/share/Steam/compatibilitytools.d/GE-Proton8-20/proton" run winecfg
+```
+
+Winecfg should start, once it does you can close the window and then run `steamtinkerlaunch mo2 start`, and it should work again.
+
 ### MO2 Won't Start
 For troubleshooting/reporting a bug you might want to do the following clean test:
 1.  Move/Rename your SteamTinkerLaunch configuration directory (typically `~/.config/steamtinkerlaunch`). Doing this "hides" all your SteamTinkerLaunch configuration files from SteamTinkerLaunch, so it will set itself up again like a fresh install. Doing this is better than deleting the folder because it means you can recover all your configuration information later!
