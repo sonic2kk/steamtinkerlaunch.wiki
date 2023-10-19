@@ -23,11 +23,11 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 
 ### Features
 - **Significant SteamGridDB Integration Overhaul:**
-    - Add downloading of game hero, logo, and tenfoot artwork instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Add configuration options for each of the four main artwork types above ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Expand SteamGridDB functionality to download hero, logo, and tenfoot artwork, instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Expand SteamGridDB configuration options to include hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934), [#938](https://github.com/sonic2kk/steamtinkerlaunch/pull/938))
-    - Update SteamGridDB grid commands for `owned` and `installed` games to also download the four main artwork types ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
-    - Allow Non-Steam Games to fetch the four main artwork types, as well as icons ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - SteamGridDB grid commands for `owned` and `installed` are now also able to download hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+    - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
 - **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
@@ -86,10 +86,10 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility ([#917](https://github.com/sonic2kk/steamtinkerlaunch/pull/917))
     - Add option to toggle whether ReShade is loaded by SpecialK or by the game ([#919](https://github.com/sonic2kk/steamtinkerlaunch/pull/919))
 - **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing)
-    - Add game artwork selection functionality to GUI and commandline options ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
-    - Add compatibility tool selection functionality to GUI and commandline options ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
-    - Add option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
-    - Add Artwork Fetching by SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927))
+    - Implement options to select game artwork files ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
+    - Implement option to select compatibility tool ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
+    - Implement option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
+    - Allow searching for game artwork on SteamGridDB by either App Name, a Custom Search Name, the Steam AppID, or the SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927), [#944](https://github.com/sonic2kk/steamtinkerlaunch/pull/944))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
@@ -99,7 +99,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
     - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))    
     - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
-- Main Menu: Add more tooltips to buttons
+    - Main Menu: Add more tooltips to buttons
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
