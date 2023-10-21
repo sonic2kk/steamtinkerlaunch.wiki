@@ -149,6 +149,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
+- Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/sonic2kk/steamtinkerlaunch/pull/952)) 
 - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Fix allowing game launch after x64dbg was closed ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
