@@ -90,6 +90,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Implement option to select compatibility tool ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
     - Implement option to search game EXE directory for game artwork based on their name ([#926](https://github.com/sonic2kk/steamtinkerlaunch/pull/926))
     - Allow searching for game artwork on SteamGridDB by either App Name, a Custom Search Name, the Steam AppID, or the SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927), [#944](https://github.com/sonic2kk/steamtinkerlaunch/pull/944))
+    - Minor tweaks to more closely match how Steam formats entries in `shortcuts.vdf` ([#951](https://github.com/sonic2kk/steamtinkerlaunch/pull/951))   
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
@@ -142,14 +143,15 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix Add Non-Steam Game GUI defaulting "Start In" to `""` instead of the Game EXE directory ([#942](https://github.com/sonic2kk/steamtinkerlaunch/pull/942))
 - Fix SteamTinkerLaunch game picture always using the Steam Grid folder artwork even when Steam artwork was available ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - Fix SteamTinkerLaunch game picture converting Steam Grid folder artwork to PNG instead of JPEG ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
+- Fix SteamTinkerLaunch game picture not replacing zero bytes artwork with grid artwork if replacement artwork was not JPEG ([#948](https://github.com/sonic2kk/steamtinkerlaunch/pull/948))
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
 - Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
-- Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Fix allowing game launch after x64dbg was closed ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
+- Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
 - Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
 - Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
