@@ -106,6 +106,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - ModOrganizer 2: Add experimental `steamtinkerlaunch mo2 repairpfx` command, which may help resolve `kernel32.dll` ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
 - ModOrganizer 2: Add "Starfield" to `mo2games.txt`
+- x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
