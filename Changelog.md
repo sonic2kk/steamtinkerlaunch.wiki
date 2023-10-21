@@ -130,6 +130,10 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Add toggle to disable d3dcompiler_47, which can help resolve crashes with some driver/SpecialK/ReShade versions ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
     - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools (([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932)))
+- **Various x64dbg fixes:**
+    - Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/sonic2kk/steamtinkerlaunch/pull/952)) 
+    - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
+    - Fix allowing game launch after x64dbg was closed ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - **Various menu fixes:**
     - Fix formatting for ProtonDB Trend Rating on Main Menu
     - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
@@ -149,9 +153,6 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
-- Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/sonic2kk/steamtinkerlaunch/pull/952)) 
-- Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
-- Fix allowing game launch after x64dbg was closed ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
 - Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
