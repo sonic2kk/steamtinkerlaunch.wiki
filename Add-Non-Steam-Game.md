@@ -9,6 +9,8 @@ In the majority of cases, SteamTinkerLaunch's Non-Steam Game defaults will attem
 
 Non-Steam Games by default will not use *any* compatibility tool, including SteamTinkerLaunch. In fact, once added, these tools don't need to use SteamTinkerLaunch at all. You can use any compatibility tool you like to run your game.
 
+If you modify the "Start In" path (or `StartDir` field in `shortcuts.vdf`), please make sure that it has quotes around it, otherwise some tools including SteamTinkerLaunch may fail to start the game in the correct directory.
+
 ## Add Non-Steam Game GUI
 The GUI can either be started via commandline `steamtinkerlaunch addnonsteamgame` or `steamtinkerlaunch ansg` without any further arguments, or with the additional `-ep=|--exepath=` parameter **plus** a `gui` parameter.
 
