@@ -1,4 +1,6 @@
 # [SteamGridDB](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamGridDB)
+*([Project Website](https://www.steamgriddb.com/))* *([Project API Documentation](https://www.steamgriddb.com/api/v2))*
+
 ## Overview
 SteamTinkerLaunch v14.0.20231018-1 and above offers significant integration with [SteamGridDB](https://www.steamgriddb.com), a service that hosts artwork for many games. This artwork includes hero (banner) artwork, logos, icons, boxart, and tenfoot (horizontal grid), and is not limited to Steam games.
 
