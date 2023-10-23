@@ -29,6 +29,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - SteamGridDB grid commands for `owned` and `installed` are now also able to download hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
+    - Add `cleargamegrids` command to clear downloaded artwork for a specific game or for all Steam grids ([#957](https://github.com/sonic2kk/steamtinkerlaunch/pull/957))
 - **Various command-line usage improvements:**
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for games never launched with SteamTinkerLaunch
