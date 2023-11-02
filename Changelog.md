@@ -93,6 +93,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Allow searching for game artwork on SteamGridDB by either App Name, a Custom Search Name, the Steam AppID, or the SteamGridDB Game ID ([#927](https://github.com/sonic2kk/steamtinkerlaunch/pull/927), [#944](https://github.com/sonic2kk/steamtinkerlaunch/pull/944))
     - Add logging, terminal output, and notifier when EXE is not provided or when it does not exist ([#959](https://github.com/sonic2kk/steamtinkerlaunch/pull/959/))
     - Minor tweaks to more closely match how Steam formats entries in `shortcuts.vdf` ([#951](https://github.com/sonic2kk/steamtinkerlaunch/pull/951))   
+    - Clean up shortcut entry creation code ([#965](https://github.com/sonic2kk/steamtinkerlaunch/pull/965))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
