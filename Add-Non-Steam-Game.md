@@ -2,6 +2,8 @@
 
 Adding a Non-Steam Game to Steam using SteamTinkerLaunch can be done either completely via [Command Line](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Command-Line) or via GUI.
 
+Ensure that the Steam Client is closed before attempting to add any shortcuts.
+
 ## Overview
 SteamTinkerLaunch takes in information about the shortcut you want to add, and writes it out to the `shortcuts.vdf` file. This is a binary file using Valve's proprietary Valve Data Format (VDF), and is not easily editable. You can find this file by running `steamtinkerlaunch opengridfolder` and going one directory up.
 
