@@ -93,6 +93,26 @@ steamtinkerlaunch sgdb --search-id="22330" --filename-appid="12123123" --steam -
 steamtinkerlaunch sgdb --search-id="5258102" --filename-appid="12123123" --nonsteam --apply --skip-existing
 ```
 
+#### All Owned/Installed/Non-Steam Games
+You can bulk-download grids for three different types of games: All owned games, all installed games, or all Non-Steam Games. The distinction for Non-Steam Games may seem odd at first, but they are tracked separately by Steam, so the command differentiates between them accordingly.
+
+```bash
+# Note that all of this usage is also documented on the help screen, `steamtinkerlaunch help`
+#
+## Download grids for all owned games
+steamtinkerlaunch sgdb update grid owned
+
+## Download grids for all installed games
+steamtinkerlaunch sgdb update grid installed
+
+## Download grids for all Non-Steam Games
+steamtinkerlaunch sgdb update grid nonsteam  # alternatively, you can use "shortcuts" instead of "nonsteam"
+```
+
+When bulk-adding for Non-Steam Games, SteamTinkerLaunch will also download and update the icon for Non-Steam Games, something which is not possible to update for Steam games.
+
+Keep in mind that for many games, you may be rate-limited by the SteamGridDB API. Please keep API usage in mind and be considerate of bandwidth!
+
 ### Non-Steam Game
 *(See also the [Add Non-Steam Game wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Add-Non-Steam-Game))*
 
