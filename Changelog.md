@@ -30,20 +30,23 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
     - Add `cleargamegrids` command to clear downloaded artwork for a specific game or for all Steam grids ([#957](https://github.com/sonic2kk/steamtinkerlaunch/pull/957))
+    - Add new argument to `update grid` command to artwork for all Non-Steam Games: `update grid nonsteam` ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963)) 
 - **Various command-line usage improvements:**
-    - `getcompatdata` now works for games never launched with SteamTinkerLaunch
-    - `getid` now works for games never launched with SteamTinkerLaunch
-    - `getid` now has a new alias: `gid`
-    - `getid` is no longer case-sensitive
-    - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
-    - `getexe` can now search with game name as well as AppID
     - Add `listproton` command to list known Proton version names and paths in the format `Proton Name -> /path/to/proton` - Can optionally take `name` or `path` arguments as well to only print the name or path
     - Add `winetricks` command for ModOrganizer 2 and Vortex to run Winetricks in their prefixes ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
     - Add `getprefix` command for ModOrganizer 2 and Vortex to get their prefix paths ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
-    - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
     - Add `cleardeckdeps` command which will remove installed dependencies, allowing them to be updated on next launch ([#854](https://github.com/sonic2kk/steamtinkerlaunch/pull/854))
     - Add `getslr` command to fetch the required Steam Linux Runtime for a given game's Proton version ([#861](https://github.com/sonic2kk/steamtinkerlaunch/pull/861))
     - Add note that all paths on commandline should be absolute
+    - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
+    - `getcompatdata` now works for games never launched with SteamTinkerLaunch
+    - `getid` now works for games never launched with SteamTinkerLaunch
+    - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
+    - `getexe` can now search with game name as well as AppID
+    - `getid` now has a new alias: `gid`
+    - `getid` is no longer case-sensitive
+    - `getid` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963))
+    - `gettitle` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963))
 - **Various One-Time Run improvements:** (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788))
     - Implement command-line usage for One-Time Run ([#786](https://github.com/sonic2kk/steamtinkerlaunch/pull/786))
     - Add support for native Linux games and running native Linux executables ([#801](https://github.com/sonic2kk/steamtinkerlaunch/pull/801))
@@ -115,7 +118,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
 - Update [CONTRIBUTING.md](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/CONTRIBUTING.md) to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
-- Various internal function changes and additions, primarily around VDF parsing ([#967](https://github.com/sonic2kk/steamtinkerlaunch/pull/967))
+- Various internal function changes and additions, primarily around VDF parsing ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963), [#967](https://github.com/sonic2kk/steamtinkerlaunch/pull/967))
 - Various wiki updates
 
 ### Fixes
