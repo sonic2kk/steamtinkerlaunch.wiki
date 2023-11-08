@@ -40,12 +40,13 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add note that all paths on commandline should be absolute
     - Allow the `set` command to take a `global` option to set values in the global config ([#840](https://github.com/sonic2kk/steamtinkerlaunch/pull/840))
     - `getcompatdata` now works for games never launched with SteamTinkerLaunch
-    - `getid` now works for games never launched with SteamTinkerLaunch
     - `getexe` now returns the full exe path, and returns in the format `Game Name (AppID) -> /path/to/exe`
     - `getexe` can now search with game name as well as AppID
-    - `getexe` now works with Non-Steam Games ([#969](https://github.com/sonic2kk/steamtinkerlaunch/pull/969))
+    - `getexe` now works for Non-Steam Games ([#969](https://github.com/sonic2kk/steamtinkerlaunch/pull/969))
+    - `getgamedir` now works for Non-Steam Games ([#970](https://github.com/sonic2kk/steamtinkerlaunch/pull/970))
     - `getid` now has a new alias: `gid`
     - `getid` is no longer case-sensitive
+    - `getid` now works for games never launched with SteamTinkerLaunch
     - `getid` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963))
     - `gettitle` now works for Non-Steam Games ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963))
 - **Various One-Time Run improvements:** (see also [#788](https://github.com/sonic2kk/steamtinkerlaunch/issues/788))
