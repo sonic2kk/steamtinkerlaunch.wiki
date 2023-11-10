@@ -168,6 +168,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix incorrect Discord IPC Bridge (`WDIB`) launch order when using custom commands with "Only custom command"
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
+- ModOrganizer 2: Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. 
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956)) 
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
