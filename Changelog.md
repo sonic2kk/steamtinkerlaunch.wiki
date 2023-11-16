@@ -92,6 +92,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
     - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility ([#917](https://github.com/sonic2kk/steamtinkerlaunch/pull/917))
     - Add option to toggle whether ReShade is loaded by SpecialK or by the game ([#919](https://github.com/sonic2kk/steamtinkerlaunch/pull/919))
+    - Add option to download SpecialK Nightly releases ([#977](https://github.com/sonic2kk/steamtinkerlaunch/pull/977))
 - **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing)
     - Implement options to select game artwork files ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Implement option to select compatibility tool ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
@@ -107,6 +108,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Global Menu: Add option to set Wine DPI scale factor Per-Game or Globally for every game ([#915](https://github.com/sonic2kk/steamtinkerlaunch/pull/915)) ([wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/HiDPI-Scaling))
     - Game Menu: Add option to only create redirect compatdata folders for major Proton versions ([#867](https://github.com/sonic2kk/steamtinkerlaunch/pull/867))
     - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
+    - Game Menu: Move Discord Rich Presence checkbox to be with the Luxtorpeda tool options
     - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))    
     - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
     - Main Menu: Add more tooltips to buttons
