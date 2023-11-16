@@ -12,6 +12,7 @@ When SpecialK is enabled for a game, SteamTinkerLaunch will perform the followin
 - Download and extract the corresponding Special K version (stored in `SPEKVERS` variable internally) if not downloaded before
     - **NOTE**: This requires a package that provides 7zip to be installed on your system 
     - You can also download Special K from the [SteamTinkerLaunch Command Line options](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))
+    - SpecialK Nightly option will download directly from GitHub Actions and may have improvements over the stable channel releases.
 - Checkbox option to automatically download and use the latest SpecialK
 - Determine the architecture of the game executable to know what SpecialK DLL to use
 - Download/update the [SpecialK Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to know which rendering API to use
