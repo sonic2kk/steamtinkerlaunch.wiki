@@ -116,7 +116,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
-- ModOrganizer 2: Add experimental `steamtinkerlaunch mo2 repairpfx` command, which may help resolve `kernel32.dll` ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
+- ModOrganizer 2: Add experimental `steamtinkerlaunch mo2 repairpfx` command, which may help resolve `kernel32.dll` related errors ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
 - ModOrganizer 2: Add "Starfield" to `mo2games.txt`
 - x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
@@ -141,7 +141,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Remove `api-ms-win-crt-string-11-1-0.dll` check, which could prevent SpecialK from installing ([#896](https://github.com/sonic2kk/steamtinkerlaunch/pull/896))
     - Remove `vcrun2022` and `dxsetup` package installation, as this could cause SpecialK to crash with some games (i.e. NieR:Automata) ([#898](https://github.com/sonic2kk/steamtinkerlaunch/pull/898))
     - Add toggle to disable d3dcompiler_47, which can help resolve crashes with some driver/SpecialK/ReShade versions ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
-    - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools (([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932)))
+    - Fix DLLs sometimes not being exported correctly for SpecialK when used in combination with other tools ([#932](https://github.com/sonic2kk/steamtinkerlaunch/pull/932))
 - **Various x64dbg fixes:**
     - Fix x64dbg download broken after GitHub release asset loading changes ([#952](https://github.com/sonic2kk/steamtinkerlaunch/pull/952)) 
     - Fix x64dbg not receiving game process path correctly ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
