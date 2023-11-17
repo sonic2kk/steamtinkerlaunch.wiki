@@ -105,7 +105,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - **Various ModOrganizer 2 support changes:**
     - Add "Starfield" to `mo2games.txt`
     - Add experimental `steamtinkerlaunch mo2 repairpfx` command, which may help resolve `kernel32.dll` related errors ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
-    - Update `innoextract` dependency to allow installation on SteamOS 3.5
+    - Update to `innoextract-1.9-8` to allow installation on SteamOS 3.5
 - **Various New Menu Options:**
     - Global Menu: Add toggle for fetching Steam Deck compatibility information ([#782](https://github.com/sonic2kk/steamtinkerlaunch/pull/782))
     - Global Menu: Add option to force XWayland for Yad ([#869](https://github.com/sonic2kk/steamtinkerlaunch/pull/869))
