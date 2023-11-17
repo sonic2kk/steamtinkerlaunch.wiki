@@ -11,6 +11,8 @@ SteamTinkerLaunch also has built-in support for [Vortex Mod Manager](https://git
 
 Refer to the [ModOrganizer 2 documentation](https://www.modorganizer.org/) for general guidance on how to get started.
 
+**NOTE**: On Steam Deck, you should be using the most up-to-date SteamOS Stable release, and the most recent SteamTinkerLaunch-git release. After each SteamOS version update, you should run `steamtinkerlaunch cleardeckdeps` to remove outdated dependencies, and SteamTinkerLaunch will download the most up-to-date dependencies on its next run (including Yad, which may take time to download again).
+
 ## Features
 ModOrganizer 2 is only officially available for Windows (though the developers do try to improve compatibility with Linux), but SteamTinkerLaunch tries to close this gap through seamless integration with [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) and automating a lot of the configuration required to get ModOrganizer 2 running on Linux. All processes are **fully automated** and should not require user intervention!
 
