@@ -5,7 +5,7 @@ I give very little time to my Steam Deck in general these days, and even moreso,
 
 SteamTinkerLaunch on Steam Deck has only been tested against Valve's official SteamOS, in particular it sees the most testing against the SteamOS Beta channel. It has not been tested against third-party distributions that can run on Steam Deck. Though there should not be issues, support may be limited on Steam Deck when running a distribution other than Valve's official SteamOS.
 
-After each major SteamOS update, if you plan to install tools like ModOrganizer 2 you should run `steamtinkerlaunch cleardeckdeps` and then re-run SteamTinkerLaunch, in order to refresh any required dependencies.
+After each major SteamOS update, if you plan to install tools like [ModOrganizer 2](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Mod-Organizer-2) you should run `steamtinkerlaunch cleardeckdeps` and then re-run SteamTinkerLaunch, in order to refresh any required dependencies.
 
 ## Table of Contents
 - [Installation](#installation)
