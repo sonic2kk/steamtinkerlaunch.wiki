@@ -25,7 +25,7 @@ After each major SteamOS update, if you plan to install tools like [ModOrganizer
   - [Contributing](#contributing)
 
 ## Installation
-See the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-deck) for detailed installation instructions. You can also install SteamTinkerLaunch via [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) v2.7.3 or higher.
+See the [Installation wiki](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-deck) for detailed installation instructions. You can also install SteamTinkerLaunch via [ProtonUp-Qt](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#protonup-qt) v2.7.3 or higher. Once again, make sure you are using the very latest SteamTinkerLaunch-git release and NOT a stable release.
 
 In some rare instances, some networks may prevent SteamTinkerLaunch from correctly downloading Yad, the UI toolkit used by SteamTinkerLaunch (see [#707](https://github.com/sonic2kk/steamtinkerlaunch/issues/707)). In such an instance, you may need to manually download the Yad AppImage from [the SteamTinkerLaunch-Tweaks releases page](https://github.com/frostworx/steamtinkerlaunch-tweaks/releases/tag/Yad-8418e37-x86_64.AppImage), and save it to `~/stl/deps/usr/bin` (you are also free to provide your own AppImage if you'd like). Once downloaded, you'll want to create a symlink in that folder to the Yad AppImage file and name that symlink `yad`. You can do this from the command line **or** from the Dolphin file manager by dragging the downloaded AppImage to an empty part of the same folder it is downloaded in and choosing the "Link Here" option.
 
