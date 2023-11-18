@@ -13,6 +13,7 @@ When SpecialK is enabled for a game, SteamTinkerLaunch will perform the followin
     - **NOTE**: This requires a package that provides 7zip to be installed on your system 
     - You can also download Special K from the [SteamTinkerLaunch Command Line options](https://github.com/frostworx/steamtinkerlaunch/wiki/Command-Line))
     - SpecialK Nightly option will download directly from GitHub Actions and may have improvements over the stable channel releases.
+- Use `custom` SpecialK version which can pick up custom `SpecialK32.dll` and `SpecialK64.dll` files, or extract them from a given SpecialK installer executable, from the `~/.config/steamtinkerlaunch/downloads/specialk/custom` folder (or Flatpak equivalent).
 - Checkbox option to automatically download and use the latest SpecialK
 - Determine the architecture of the game executable to know what SpecialK DLL to use
 - Download/update the [SpecialK Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) to know which rendering API to use
@@ -43,11 +44,10 @@ Below is a list of tested games, with the approximate date they were tested on
 However, there is no fundamental reason why a game from the [Compatibility List](https://www.pcgamingwiki.com/wiki/List_of_games_compatible_with_Special_K) should not work, as the install process is generic.
 
 ## Versions
-**steamtinkerlaunch** distinguishes between two different SpecialK versions (tracked in `SPEKVERS`):
-- `default` - The default version available from the [project page](https://wiki.special-k.info/)
-- `latest` - The latest version from the [github project page](https://github.com/SpecialKO/SpecialK/releases)
-
-The list of versions available for the menu dropdown is only automatically downloaded if `USESPECIALK` is enabled.
+**steamtinkerlaunch** distinguishes between three different SpecialK versions (tracked in `SPEKVERS`):
+- `stable` - The default version available from the [project page](https://wiki.special-k.info/)
+- `nightly` - The latest GitHub Actions build from the [GitHub Actions Builds workflow](https://github.com/SpecialKO/SpecialK/actions/workflows/build-windows.yml)
+- `custom` - A custom version can be placed in the `~/.config/steamtinkerlaunch/downloads/specialk/custom` (or Flatpak equivalent path), either by placing BOTH the `SpecialK32.dll` and `SpecialK64.dll` files, or an executable that contains these files (such as a Discord Beta executable). You may have to create this folder if it doesn't exist.
 
 ## [ReShade](https://github.com/sonic2kk/steamtinkerlaunch/wiki/ReShade) and [SpecialK](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK)
 *(See also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894) and [#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))*
