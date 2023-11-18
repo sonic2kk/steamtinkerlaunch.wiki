@@ -82,7 +82,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Rename any existing DLLs in the game folder to include `.bak` when there is a naming conflict between an existing DLL and a ReShade DLL ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Combine ReShade Enable and ReShade Install into one option ([#888](https://github.com/sonic2kk/steamtinkerlaunch/pull/888))
     - Bump default ReShade version to 5.9.1
-- **Various Special K support improvements:** (see also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894), thanks to @CartoonFan for investigation work and testing)
+- **Various Special K support improvements:** (see also [#894](https://github.com/sonic2kk/steamtinkerlaunch/issues/894), thanks to @CartoonFan and @zany130 for investigation work and testing)
     - Add support for using Special K and ReShade together (**defaults to ReShade 5.4.2**, can be adjusted with Global Menu option) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Add support for using Special K with Direct3D 12 games ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
     - Refactor how Special K DLL names are mapped, primarily using `d3d11.dll` by default for Direct3D 11 games and for unknown games (known games with unknown rendering APIs will default to `dxgi.dll`) ([#897](https://github.com/sonic2kk/steamtinkerlaunch/pull/897))
@@ -92,7 +92,9 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Move SpecialK settings under Proton options ([#899](https://github.com/sonic2kk/steamtinkerlaunch/pull/899))
     - Add Global Menu option to specify Global SpecialK ReShade Version Override, enabled by default and currently set to 5.4.2 for compatibility ([#917](https://github.com/sonic2kk/steamtinkerlaunch/pull/917))
     - Add option to toggle whether ReShade is loaded by SpecialK or by the game ([#919](https://github.com/sonic2kk/steamtinkerlaunch/pull/919))
+    - Replace `default` and `latest` SpecialK versions with `stable`, which points to the latest website release ([#979](https://github.com/sonic2kk/steamtinkerlaunch/pull/979))
     - Add option to download SpecialK Nightly releases ([#977](https://github.com/sonic2kk/steamtinkerlaunch/pull/977))
+    - Add option to use `custom` SpecialK version which can use manually placed SpecialK DLLs ([#979](https://github.com/sonic2kk/steamtinkerlaunch/pull/979)) ([Wiki Link](https://github.com/sonic2kk/steamtinkerlaunch/wiki/SpecialK#versions))
 - **Various Add Non-Steam Game improvements:** (thanks to @trentondyck for review and testing)
     - Implement options to select game artwork files ([#903](https://github.com/sonic2kk/steamtinkerlaunch/pull/903))
     - Implement option to select compatibility tool ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
