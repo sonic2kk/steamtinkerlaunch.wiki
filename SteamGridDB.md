@@ -100,13 +100,13 @@ You can bulk-download grids for three different types of games: All owned games,
 # Note that all of this usage is also documented on the help screen, `steamtinkerlaunch help`
 #
 ## Download grids for all owned games
-steamtinkerlaunch sgdb update grid owned
+steamtinkerlaunch update grid owned
 
 ## Download grids for all installed games
-steamtinkerlaunch sgdb update grid installed
+steamtinkerlaunch update grid installed
 
 ## Download grids for all Non-Steam Games
-steamtinkerlaunch sgdb update grid nonsteam  # alternatively, you can use "shortcuts" instead of "nonsteam"
+steamtinkerlaunch update grid nonsteam  # alternatively, you can use "shortcuts" instead of "nonsteam"
 ```
 
 When bulk-adding for Non-Steam Games, SteamTinkerLaunch will also download and update the icon for Non-Steam Games, something which is not possible to update for Steam games.
