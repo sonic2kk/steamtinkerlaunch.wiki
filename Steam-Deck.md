@@ -132,6 +132,7 @@ Given its previously mention early development stages, there are a handful of kn
 - In **Game Mode**, sometimes (rarely) a subwindow is opened behind the main SteamTinkerLaunch window. This appears to be random, and as GameScope can have issues with multiple application windows, you may need to restart your game to fix this issue.
 - In **Game Mode**, sometimes the Steam touchpad misbehaves around screen borders, making it difficult or impossible to interact with buttons along the bottom of the window with the touchpad. In this case you should use the touchscreen to navigate.
 - In **Game Mode**, some native Linux games may skip the SteamTinkerLaunch UI and run anyway
+- In **Game Mode**, HDR on Steam Deck OLED probably doesn't work without enabling the DXVK HDR option (either the checkbox, or `DXVK_HDR` in the per-game config file).
 
 Most of the Known Issues relate to running SteamTinkerLaunch in **Game Mode**. Therefore, for a smooth experience, it might be a good idea to do most of your tinkering from **Desktop Mode**. You can connect an external display, a keyboard and a mouse for an even smoother time tinkering, as this can make it easier to interact with the user interface which was originally designed with larger screens, and a keyboard and mouse in mind.
 
