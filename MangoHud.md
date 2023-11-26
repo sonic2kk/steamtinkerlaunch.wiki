@@ -11,7 +11,9 @@ For specifics on installing MangoHud on your distribution, as well as how and wh
 ## Enabling MangoHud
 *(in [Game Menu](https://github.com/frostworx/steamtinkerlaunch/wiki/Main-Menu) and [Game Config](https://github.com/frostworx/steamtinkerlaunch/wiki/Configuration-Files#Game-Config), under **Tool Options**)*
 
-There are two ways of enabling MangoHud: The MangoHud binary (`USEMANGOHUD`), or the MangoHud environment variable (`MAHUVAR`). If you've used MangoHud before, this should be familiar to you.
+To use MangoHud, `USEMANGOHUD` must be enabled. If the option for the MangoHud variable (`MAHUVAR`) is also enabled, then the [MangoHud variable](https://github.com/sonic2kk/steamtinkerlaunch/wiki/MangoHud#mangohud-variable) is used. By default, the [regular MangoHud invocation](https://github.com/sonic2kk/steamtinkerlaunch/wiki/MangoHud#mangohud-1) is used by appending the path to the MangoHud binary to the game launch options. SteamTinkerLaunch automatically detects the binary path, but you can override this by setting `MAHUBIN` either per-game or on the Default game configuration.
+
+In some cases, you may need to use the MangoHud environment variable for some games. To use this, `USEMANGOHUD` must still be enabled, but if the option for the MangoHud variable (`MAHUVAR`) is also enabled, then the [MangoHud variable](https://github.com/sonic2kk/steamtinkerlaunch/wiki/MangoHud#mangohud-variable) is used in place of the MangoHud binary path (since the environment variable is then responsible for locating the binary).
 
 ### MangoHud
 This uses the installed MangoHud binary on your system, pointing directly to it. Steam Tinker Launch lets you choose a custom location for the binary (`MAHUBIN`), if you have a preferred location. This method supports OpenGL **and** Vulkan games.
