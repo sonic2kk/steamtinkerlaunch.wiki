@@ -21,7 +21,7 @@ This uses the installed MangoHud binary on your system, pointing directly to it.
 ### MangoHud Variable
 This sets an environment variable to use MangoHud. It only supports Vulkan games. It will usually use the path to the installed MangoHud binary path, meaning if you have a preferred binary, the variable will likely ignore it. **Please note that this option does not work for OpenGL games**, MangoHud requires you to use the binary in this instance and this is not a Steam Tinker Launch limitation.
 
-It is the equivalent of launching a Steam game with `MANGOHUD=1 %command%`.
+**Note**: You must still have `USEMANGOHUD` enabled to use this option, but the environment variable will take the place of the MangoHud binary in the game launch command. It is the equivalent of launching a Steam game with `MANGOHUD=1 %command%`.
 
 ## Usage
 Steam Tinker Launch offers configuration for pretty much all of MangoHud's functionality.
