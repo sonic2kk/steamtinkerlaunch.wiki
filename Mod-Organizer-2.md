@@ -13,6 +13,13 @@ Refer to the [ModOrganizer 2 documentation](https://www.modorganizer.org/) for g
 
 **NOTE**: On Steam Deck, you should be using the most up-to-date SteamOS Stable release, and the most recent SteamTinkerLaunch-git release. After each SteamOS version update, **before installing ModOrganizer 2 for the first time** you should run `steamtinkerlaunch cleardeckdeps` to remove outdated dependencies, and SteamTinkerLaunch will download the most up-to-date dependencies on its next run (including Yad, which may take time to download again). This does not apply to existing ModOrganizer 2 installs, only existing SteamTinkerLaunch installs without ModOrganizer 2.
 
+## ModOrganizer 2 v2.5.0
+As of writing (28/11/2023) ModOrganizer 2 v2.5.0 does not work under Proton. It requires a patch that is only available in Wine 8.21 or above, and currently no GE-Proton or Valve Proton version is available with this. It may be possible to use a custom Proton-tkg build to run ModOrganizer 2 v2.5.0, but game compatibility has not been confirmed. For now, **SteamTinkerLaunch is hard-coded to use ModOrganizer 2 v2.4.4.**
+
+It should also be noted that ModOrganizer 2 has many major and **breaking changes** for existing setups, although for good reason. These changes are not related to Wine usage, but general changes within the project. You should either do a complete ModOrganizer 2 re-install by clearing the prefix and installing fresh once v2.5.0 is working under Wine, or follow their migration steps on the [ModOrganizer 2 v2.5.0 release notes](https://github.com/ModOrganizer2/modorganizer/releases/tag/v2.5.0).
+
+SteamTinkerLaunch is not a modding tool, so please do not ask for support with this on the issue tracker or your issue will be closed. Anything Wine-specific that you have found a solution to, however, can be opened as an issue so that it can be documented as a useful tip on the general [SteamTinkerLaunch modding wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding).
+
 ## Features
 ModOrganizer 2 is only officially available for Windows (though the developers do try to improve compatibility with Linux), but SteamTinkerLaunch tries to close this gap through seamless integration with [Wine](https://github.com/frostworx/steamtinkerlaunch/wiki/Wine)/[Proton](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton) and automating a lot of the configuration required to get ModOrganizer 2 running on Linux. All processes are **fully automated** and should not require user intervention!
 
