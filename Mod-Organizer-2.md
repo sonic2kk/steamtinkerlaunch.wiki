@@ -47,10 +47,15 @@ ModOrganizer 2 can be installed either from the command line or from the SteamTi
 ### Command Line
 To install from the command line, you can install SteamTinkerLaunch with `steamtinkerlaunch mo2 start`. This will download, install and start ModOrganizer 2.
 
-If you only want to download the ModOrganizer 2 executable, you can run `steamtinkerlaunch mo2 download`. If you want to download and install ModOrganizer 2 but you don't want it to run, you can run `steamtinkerlaunch mo2 install`.
+If you only want to download the ModOrganizer 2 executable, you can run `steamtinkerlaunch mo2 download`. If you want to download and install ModOrganizer 2 but you don't want it to run, you can run `steamtinkerlaunch mo2 install`. If you want to install a custom ModOrganizer 2 executable version that you have downloaded locally (such as a fork or a custom build you have made, or to install MO2 offline), you can pass that path to the install command. For example: `steamtinkerlaunch mo2 install '/path/to/mo2setup.exe'`. This will take priority over the default ModOrganizer 2 executable that SteamTinkerLaunch will download from GitHub (by default the latest non-pre-release version) as well as any custom executable selected on the Global Menu. You do not have to enable the Custom MO2 executable option on the Global Menu beforehand (`USEMO2CUSTOMINSTALLER`), if a valid executable path is passed to `install`, SteamTinkerLaunch will use it automatically.
+
+If you have already selected a custom ModOrganizer 2 installer executable on the Global Menu, assuming it is enabled, `steamtinkerlaunch mo2 install` will automatically pick up that executable. The order of priority is: `Installer path given to install command -> Installer path on Global Menu -> Installer will be downloaded from GitHub if neither are found`.
 
 ### Main Menu
 You can install ModOrganizer 2 from the Main Menu by pressing the "ModOrganizer 2" button. This will download, install and start ModOrganizer 2.
+
+### Global Menu
+You can tweak how SteamTinkerLaunch will set up the Wine environment for ModOrganizer 2 from the Global Menu, such as changing the ModOrganizer 2 Proton version (`USEMO2PROTON`), the prefix location (`MO2COMPDATA`), or if you have one, you can select a custom ModOrganizer 2 executable to use (`MO2CUSTOMINSTALLER`). Make sure to enable the checkbox to use the custom MO2 executable (`USEMO2CUSTOMINSTALLER`). This will take priority over the default behaviour to download ModOrganizer 2 from GitHub, and `steamtinkerlaunch mo2 install` will use this executable by default if the option is enabled and a valid executable is given (though passing a custom executable to `steamtinkerlaunch mo2 install` will still take priority over this Global Menu option).
 
 ## Usage
 You can start ModOrganizer 2 either in [Standalone Mode](#Standalone-Mode) or [Game Mode](#Game-Mode).
