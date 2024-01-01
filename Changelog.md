@@ -184,6 +184,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - FlawlessWidescreen: Increase startup delay from `2` seconds to `5` seconds, giving more time to detect game process
 - HMM: Fix `.desktop` files not being correctly removed
 - Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
+- Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
 
 ## Changes in "12.12 - Gate of Steiner"
 
