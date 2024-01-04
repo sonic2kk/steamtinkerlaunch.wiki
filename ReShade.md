@@ -131,5 +131,8 @@ In some games, it is required to manually edit the SpecialK INI file to get ReSh
 
 This is also documented on the upstream [SpecialK wiki](https://wiki.special-k.info/en/SpecialK/ReShade), see that page for further information as well.
 
+#### Disabling ReShade INI Creation
+By default, SteamTinkerLaunch will create a default ReShade INI when installing ReShade for the first time. However there may be cases where you want to disable this, notably for some SpecialK features which will complain when an existing ReShade INI is present ([#894 (comment)](https://github.com/sonic2kk/steamtinkerlaunch/issues/894#issuecomment-1868302949)). You can disable the "Create ReShade INI" checkbox (`CREATERESHINI`, enabled by default) to stop SteamTinkerLaunch from creating the INI file. Do note however that **some SpecialK versions may create this INI anyway**, and also that **disabling this option** will **NOT** remove an existing ReShade INI file; if one already exists in your game files, you will have to manually remove it.
+
 ### Custom Commands
 By default, ReShade is not selected to work with custom commands. This can be toggle with the "Use ReShade with Custom Command" checkbox (or set `CUSTOMCMDRESHADE=1` in the Game Menu). Then any chosen custom command will have ReShade installed into its game files.
