@@ -26,6 +26,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Expand SteamGridDB functionality to download hero, logo, and tenfoot artwork, instead of just boxart ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Expand SteamGridDB configuration options to include hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `steamgriddb` (or `sgdb` shorthand) command to fetch artwork for a single game from SteamGridDB ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934), [#938](https://github.com/sonic2kk/steamtinkerlaunch/pull/938))
+    - Add `steamgriddb <appid>` command to open a GUI for downloading Per-Game SteamGridDB Artwork ([#1007](https://github.com/sonic2kk/steamtinkerlaunch/pull/1007))
     - SteamGridDB grid commands for `owned` and `installed` are now also able to download hero, logo, and tenfoot artwork ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add SteamGridDB integration for Non-Steam Games ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
     - Add `sgdbid` command to fetch the SteamGridDB Game ID by Game Name ([#937](https://github.com/sonic2kk/steamtinkerlaunch/pull/937))
