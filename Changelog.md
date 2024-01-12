@@ -179,6 +179,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
 - Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/sonic2kk/steamtinkerlaunch/pull/999))
+- Fix `setGameArt` GUI not displaying title for Non-Steam Games
 - ModOrganizer 2: Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. **ModOrganizer 2 is currently pinned at 2.4.4 until 2.5.0 is broadly compatible with Valve Wine**. 
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956)) 
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
