@@ -38,6 +38,13 @@ You can also tell SteamTinkerLaunch how to manage gams which already have grids 
 
 **NOTE**: When SteamTinkerLaunch sets its own *internal* game picture (seen on the Main Menu, Game Menu, and other places), this is downloaded directly from Steam. However, for Non-Steam Games, it will use the game's hero artwork in the Steam grid folder if it exists.
 
+### Per-Game GUI
+There is a command to open a GUI to download SteamGridDB artwork for a given game. Running `steamtinkerlaunch sgdb <appid>` will open a GUI.
+
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/f8eb4b62-6c38-4e99-b0f2-aef7fa09c3b6)
+
+This GUI is a frontend for the below commandline usage, the information entered here is automatically passed as parameters to the command. It functions identically to the commandline usage.
+
 ### Commandline Usage
 You can download artwork from SteamGridDB for all owned games, all installed games, or on a per-game basis from the commandline.
 
