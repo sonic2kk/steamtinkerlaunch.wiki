@@ -9,14 +9,16 @@ When enabled you can start custom programs easily with the following per-game co
 - `CUSTOMCMD`: start this custom command
 - `CUSTOMCMD_ARGS`: start `CUSTOMCMD` command with those args
 - `ONLY_CUSTOMCMD`: set to 1 to only start `CUSTOMCMD` and not the game command itself
-- `FORK_CUSTOMCMD`: set to 1 to fork the custom `CUSTOMCMD` into the background and continue with starting `%command%`
+- `FORK_CUSTOMCMD`: set to 1 to fork the custom `CUSTOMCMD` into the background and continue with starting `%command%`. You can optionally configure how long SteamTinkerLaunch should wait (in seconds) until it starts the main game process, after launching the custom program with the `WAITFORCUSTOMCMD` optio  (Sequence is Custom Command -> Optional Wait Time -> Game Start). This allows you to start a custom command and then have STL wait a certain length of time before it starts the game, in case there are cases where the custom command needs to be started *first*.
+    - **NOTE**: It has been reported several times that this no longer works on SteamOS. Configuring the `WAITFORCUSTOMCMD` may help in some cases, but this is inconsistent. This feature continues to work fine on the Linux Desktop as of 12/01/2024.
+- `EXTPROGS_CUSTOMCMD`: Use tools like GameScope, MangoHud, GameMode, etc with the custom command. This is useful if you are using the custom command option to launch a game combined with "Only custom command", such as using an alternative game launcher, and you want configuration options like MangoHud to apply to that process.
 - `CUSTOMCMDFORCEWIN`: set to 1 to force the program to run with Wine/Proton and ignore SteamTinkerLaunch's platform detection
-- `INJECT_CUSTOMCMD`: set to 1 start the custom `CUSTOMCMD` after the game exe has started *(optionally starting another `INJECTWAIT` seconds)*
-
 `INJECT_CUSTOMCMD` overrides both `ONLY_CUSTOMCMD` and `FORK_CUSTOMCMD`.
-For injecting dlls into a game exe the [IGCSInjector](https://github.com/sonic2kk/steamtinkerlaunch/wiki/IGCSInjector) function can be used instead of `INJECT_CUSTOMCMD`
+- `INJECT_CUSTOMCMD`: set to 1 start the custom `CUSTOMCMD` after the game exe has started *(optionally starting another `INJECTWAIT` seconds)*
+    - **NOTE**: It has been reported several times that this no longer works on SteamOS. Configuring the `INJECTWAIT` may help in some cases, but this is inconsistent. This feature continues to work fine on the Linux Desktop as of 12/01/2024.
+    - For injecting dlls into a game exe the [IGCSInjector](https://github.com/sonic2kk/steamtinkerlaunch/wiki/IGCSInjector) function can be used instead of `INJECT_CUSTOMCMD`
 
-![Install Vortex Gui](https://github.com/frostworx/repo-assets/blob/master/pics/custom-program.jpg)
+![Custom Command Options](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/232272b8-907b-4ea7-8944-920c8161701d)
 
 If only `USECUSTOMCMD` is enabled, but `CUSTOMCMD` is empty, a requester will open where a executable file can be selected. The selected file will then be automatically written into the [Game Config](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Configuration-Files#Game-Config).
 
