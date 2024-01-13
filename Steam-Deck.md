@@ -1,4 +1,7 @@
 # [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck)
+
+## Official Steam Deck support for SteamTinkerLaunch may be dropped if no one comes forward to help maintain it. If you would like to help, check [#859](https://github.com/sonic2kk/steamtinkerlaunch/issues/859) for a starting point, and please open PRs for anything you can help with maintaining.
+
 SteamTinkerLaunch support for Steam Deck is still in early stages. User testing and feedback is therefore vital for improvements. Feel free to report issues and suggest ideas in the [Steam Deck issue](https://github.com/frostworx/steamtinkerlaunch/issues/272). **As a result, it is best to use the latest git release of SteamTinkerLaunc**!! It is discouraged to use the latest release from the Releases section, as this typically will not include the latest features and fixes, which may hurt functionality on Steam Deck.
 
 I give very little time to my Steam Deck in general these days, and even moreso, I have no use-case for SteamTinkerLaunch on SteamOS. As a result, virtually no testing is performed by me on SteamOS these days. The vast majority of improvements will have to come from community contributions to the project.
