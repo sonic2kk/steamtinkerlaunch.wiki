@@ -21,7 +21,9 @@ If you have previously tried to install ModOrganizer 2 v2.5 or above while it is
     a. If you do not know the AppID for your game, you can get it from the store page, or with `steamtinkerlaunch gi <Game Name>`.
 2. Once you have found the prefix, go to `pfx/drive_c` and rename the `MO2` folder to something else (or remove it entirely, if you're brave)
     a. Repeat this for as many games as you tried to launch with ModOrganizer 2
-3. 
+3. Re-run your game in MO2 GUI mode, it should re-install MO2 into the game prefix. 
+4. When opening MO2 again, it will say that this is a first-time launch (since it is a fresh install into the prefix), this is fine.
+5. MO2 should start up successfully, if you use profiles you can easily manually select them again as MO2 will select "Default" by default.
 
 It should also be noted that ModOrganizer 2 has many major and **breaking changes** for existing setups, although for good reason. These changes are not related to Wine usage, but general changes within the project. You should either do a complete ModOrganizer 2 re-install by clearing the prefix and installing fresh once v2.5.0 is working under Wine, or follow their migration steps on the [ModOrganizer 2 v2.5.0 release notes](https://github.com/ModOrganizer2/modorganizer/releases/tag/v2.5.0).
 
