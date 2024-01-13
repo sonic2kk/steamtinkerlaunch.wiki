@@ -16,6 +16,13 @@ Refer to the [ModOrganizer 2 documentation](https://www.modorganizer.org/) for g
 ## ModOrganizer 2 v2.5.0
 As of writing (28/11/2023) ModOrganizer 2 v2.5.0 does not work under Proton. It requires a patch that is only available in Wine 8.21 or above, and currently no GE-Proton or Valve Proton version is available with this. It may be possible to use a custom Proton-tkg build to run ModOrganizer 2 v2.5.0, but game compatibility has not been confirmed. For now, **SteamTinkerLaunch is hard-coded to use ModOrganizer 2 v2.4.4.**
 
+If you have previously tried to install ModOrganizer 2 v2.5 or above while it is incompatible, you will need to remove the ModOrganizer 2 installation at `~/.config/steamtinkerlaunch/mo2/compatdata`, and if you attempted to start ModOrganizer 2 with a game, you will need to remove it from that game's prefix. Below are some instructions if you find yourself in such a situation, you only need to follow these instructions if you tried to install ModOrganizer 2 v2.5.0 and now MO2 won't start with your game.
+1. Locate the game prefix with `steamtinkerlaunch gc <appid>`, or alternatively go to the `steamapps` folder for the library folder where the game is installed, and go to `compatdata/<appid>`. 
+    a. If you do not know the AppID for your game, you can get it from the store page, or with `steamtinkerlaunch gi <Game Name>`.
+2. Once you have found the prefix, go to `pfx/drive_c` and rename the `MO2` folder to something else (or remove it entirely, if you're brave)
+    a. Repeat this for as many games as you tried to launch with ModOrganizer 2
+3. 
+
 It should also be noted that ModOrganizer 2 has many major and **breaking changes** for existing setups, although for good reason. These changes are not related to Wine usage, but general changes within the project. You should either do a complete ModOrganizer 2 re-install by clearing the prefix and installing fresh once v2.5.0 is working under Wine, or follow their migration steps on the [ModOrganizer 2 v2.5.0 release notes](https://github.com/ModOrganizer2/modorganizer/releases/tag/v2.5.0).
 
 SteamTinkerLaunch is not a modding tool, so please do not ask for support with this on the issue tracker or your issue will be closed. Anything Wine-specific that you have found a solution to, however, can be opened as an issue so that it can be documented as a useful tip on the general [SteamTinkerLaunch modding wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding).
