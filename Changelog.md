@@ -141,6 +141,12 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Remove `LC_ALL="C"` from Vortex start command, which can fix issues with Vortex and files containing special characters ([#784](https://github.com/sonic2kk/steamtinkerlaunch/pull/784))
     - Fix spelling mistake in "hollowknight" in `vortexgames.txt` by @CharlesGameDev ([#800](https://github.com/sonic2kk/steamtinkerlaunch/pull/800))
     - Fix staging folders not being set properly if the mount point name has a space 
+    - Fix `vortex winecfg` commands failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
+- **Various ModOrganizer 2 fixes**:
+    - Workaround SteamOS bug setting by forcing `MO2MODE` to `disabled` if it is `none` -- Should fix cases of ModOrganizer 2 always trying to install on SteamOS ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/1017))
+    - Only run `checkMO2` if `MO2MODE` is `GUI` to prevent cases of invalid `MO2MODE` values attempting to use ModOrganizer 2 ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/11017))
+    - Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. **ModOrganizer 2 is currently pinned at 2.4.4 until 2.5.0 is broadly compatible with Valve Wine**. 
+    - Fix `mo2 winecfg` command failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
 - **Various command-line usage fixes:**
     - Fix `getcompatdata` not working if a game had a semicolon in the name, i.e. `ROBOTICS;NOTES ELITE`
     - Fix incorrect logging for ModOrganizer 2 prefix with `steamtinkerlaunch mo2 winecfg`; other related logging improvements ([#811](https://github.com/sonic2kk/steamtinkerlaunch/pull/811))
@@ -180,8 +186,6 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
 - Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/sonic2kk/steamtinkerlaunch/pull/999))
 - Fix `setGameArt` GUI not displaying title for Non-Steam Games
-- Fix `mo2 winecfg` and `vortex winecfg` commands failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
-- ModOrganizer 2: Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. **ModOrganizer 2 is currently pinned at 2.4.4 until 2.5.0 is broadly compatible with Valve Wine**. 
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956)) 
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
