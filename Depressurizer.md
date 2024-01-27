@@ -1,5 +1,7 @@
 # [Depressurizer](https://github.com/frostworx/steamtinkerlaunch/wiki/Depressurizer)
 
+## DEPRESSURIZER IS DEPRECATED AND MAY BE REMOVED IN FUTURE, SEE [#1030](https://github.com/sonic2kk/steamtinkerlaunch/issues/1030) FOR DETAILS
+
 Depressurizer is a windows "Steam library categorizing tool" *(see [Project Page](https://github.com/Depressurizer/Depressurizer) for details)*
 
 **steamtinkerlaunch** automates the whole *(download/install/configuration/start)* processes
