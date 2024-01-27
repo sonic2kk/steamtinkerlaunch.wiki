@@ -77,6 +77,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add support for `ENABLE_GAMESCOPE_WSI` environment variable under the Advanced options ([#895](https://github.com/sonic2kk/steamtinkerlaunch/pull/895))
     - Add support for selecting ReShade Effects file for GameScope to load ([#918](https://github.com/sonic2kk/steamtinkerlaunch/pull/918))
     - Add support for new "Pixel" Filtering option in new Filtering dropdown
+    - Add support for the new Mouse Sensitivity multiplier option ([#1026](https://github.com/sonic2kk/steamtinkerlaunch/pull/1026))
 - **Various ReShade support improvements:** (special thanks to @zany130 and @CartoonFan for suggestions and testing)
     - Add support for using ReShade with OpenGL games ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
     - Add support for choosing the ReShade DLL name, including entering a custom name or a comma-separated list of names ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
