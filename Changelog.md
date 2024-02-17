@@ -124,10 +124,10 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
     - Main Menu: Add more tooltips to buttons
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
+- x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
-- x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
@@ -190,7 +190,8 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
 - Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/sonic2kk/steamtinkerlaunch/pull/999))
 - Fix `setGameArt` GUI not displaying title for Non-Steam Games
-- Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956)) 
+- Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/sonic2kk/steamtinkerlaunch/pull/1041))
+- Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
 - Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
