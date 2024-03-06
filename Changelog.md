@@ -172,6 +172,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix language files in config folder missing write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
 - Fix GameScope incorrectly parsing values for flag names that contained other flag names (i.e. `--rt` matching as `-r`) ([#1027](https://github.com/sonic2kk/steamtinkerlaunch/pull/1027))
+- Fix GameScope args not appending `--` if they are blank when manually edited outside of the GameScope GUI ([#1049](https://github.com/sonic2kk/steamtinkerlaunch/pull/1049))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 - Fix Yad sometimes not being defined in the Global Config even if it is on PATH
 - Fix Add Non-Steam Game GUI defaulting "Start In" to `""` instead of the Game EXE directory ([#942](https://github.com/sonic2kk/steamtinkerlaunch/pull/942))
