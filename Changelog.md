@@ -135,6 +135,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Update [CONTRIBUTING.md](https://github.com/sonic2kk/steamtinkerlaunch/blob/master/CONTRIBUTING.md) to mention @tetoNidan's [STLFind.py](https://gist.github.com/tetoNidan/27223269c35cb922988b6b05858d0f37) script
 - Various internal function changes and additions, primarily around VDF parsing ([#963](https://github.com/sonic2kk/steamtinkerlaunch/pull/963), [#967](https://github.com/sonic2kk/steamtinkerlaunch/pull/967), [#1034](https://github.com/sonic2kk/steamtinkerlaunch/pull/1034))
 - Various cleanup and refactors of commandline functions ([#1031](https://github.com/sonic2kk/steamtinkerlaunch/pull/1031), [#1032](https://github.com/sonic2kk/steamtinkerlaunch/pull/1032), [#1033](https://github.com/sonic2kk/steamtinkerlaunch/pull/1033), [#1035](https://github.com/sonic2kk/steamtinkerlaunch/pull/1035), [#1036](https://github.com/sonic2kk/steamtinkerlaunch/pull/1036))
+- URLs: Update initial steamtinkerlaunch-tweaks URL ([#1063](https://github.com/sonic2kk/steamtinkerlaunch/pull/1063))
 - Various wiki updates
 
 ### Fixes
