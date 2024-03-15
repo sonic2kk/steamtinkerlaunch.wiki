@@ -204,6 +204,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Langfiles: Remove remaining mentions of Cheat Engine ([#1008](https://github.com/sonic2kk/steamtinkerlaunch/pull/1008))
 - Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
 - Update issue templates to use new repository link
+- ShellCheck: Set directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
 
 ## Changes in "12.12 - Gate of Steiner"
 
