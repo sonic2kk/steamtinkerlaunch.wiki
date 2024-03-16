@@ -206,6 +206,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
 - Update issue templates to use new repository link
 - ShellCheck: Set directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
+- ShellCheck: Fix errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
 - Contributing: Update CONTRIBUTING.md with More Up-To-Date Contributing Information ([#1062](https://github.com/sonic2kk/steamtinkerlaunch/pull/1062))
 
 ## Changes in "12.12 - Gate of Steiner"
