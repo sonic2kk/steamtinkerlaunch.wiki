@@ -129,6 +129,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
+- Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
 - Update language files to include localised Steam Deck Compatibility strings where they were missing  ([#887](https://github.com/sonic2kk/steamtinkerlaunch/pull/887))  
