@@ -66,6 +66,8 @@ If SteamTinkerLaunch is not available via your package manager yet, you can inst
 There are several [Hard Dependencies](#Hard-Dependencies) which are required to use SteamTinkerLaunch. When installing manually you will need to manage and install these yourself. There are some [Optional Dependencies](#Optional-Dependencies) (e.g., *Feral GameMode*) which are needed for extra functionality, but not required for SteamTinkerLaunch to build and install.
 
 ### Dependencies
+Please note that a Steam installation of some kind is required before using SteamTinkerLaunch.
+
 #### Hard Dependencies
 The following packages are required to build and install SteamTinkerLaunch:
 
