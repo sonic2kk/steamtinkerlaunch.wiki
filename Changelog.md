@@ -173,6 +173,8 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Fix showing Steam Deck compatibility information on Wait Requester if no information was available
     - Fix "=Auto Update Special K" typo on Game Menu
     - Fix infinite "Metacritic" score text duplication on Help URL button when navigating between menus
+    - Fix paths with backslashes being escaped on save, mangling the string ([#1074](https://github.com/sonic2kk/steamtinkerlaunch/pull/107)) 
+    - Fix games with incoming Steam Arguments containing backslashes not displaying properly on the Main Menu ([#1074](https://github.com/sonic2kk/steamtinkerlaunch/pull/107))  
 - Fix `setFullGameExePath` logging typo by @Welld1s ([#769](https://github.com/sonic2kk/steamtinkerlaunch/pull/769))
 - Fix language files in config folder missing write permissions by @garaiza-93 ([#824](https://github.com/sonic2kk/steamtinkerlaunch/pull/824))
 - Fix regression which caused `IGCSInjector` download to fail ([#795](https://github.com/sonic2kk/steamtinkerlaunch/issues/795))
