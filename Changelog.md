@@ -128,6 +128,8 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
+- Exit early if a valid Steam installation is not found by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
+- Improve logging for missing Yad by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
 - Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
