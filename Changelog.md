@@ -193,6 +193,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
+- Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces ([#1073](https://github.com/sonic2kk/steamtinkerlaunch/pull/1073))
 - Fix PulseAudio latency export order when using custom commands with "Only custom command"
 - Fix incorrect Discord IPC Bridge (`WDIB`) launch order when using custom commands with "Only custom command"
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
