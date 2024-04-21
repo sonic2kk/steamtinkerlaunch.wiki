@@ -121,6 +121,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Game Menu: Add option to pass `--dlsym` flag for MangoHud ([#771](https://github.com/sonic2kk/steamtinkerlaunch/pull/771))
     - Game Menu: Move Discord Rich Presence checkbox to be with the Luxtorpeda tool options
     - Game Menu: Replace vkBasalt checkbox with generic Vulkan Post Processing dropdown ([#910](https://github.com/sonic2kk/steamtinkerlaunch/pull/910))    
+    - Game Menu: Add option to disable Native Linux Steam Linux Runtime coming from Compatibility Tool ([#1090](https://github.com/sonic2kk/steamtinkerlaunch/pull/1090))
     - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
     - Main Menu: Add more tooltips to buttons
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
