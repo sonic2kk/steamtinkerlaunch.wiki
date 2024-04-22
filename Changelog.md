@@ -194,6 +194,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
+- Fix ReShade with Custom Command not installing DLLs to Alternative EXE Path (`ALTEXEPATH`) ([#1092](https://github.com/sonic2kk/steamtinkerlaunch/pull/1092))
 - Fix SteamTinkerLaunch closing before `EADesktop.exe` PID could be found
 - Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces when sending them to the launch command ([#1073](https://github.com/sonic2kk/steamtinkerlaunch/pull/1073))
 - Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/sonic2kk/steamtinkerlaunch/pull/1076))
