@@ -2,7 +2,7 @@
 
 [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt) is a graphical tool for managing Steam compatibility tools including SteamTinkerLaunch created by [DavidoTek](https://github.com/DavidoTek). It allows you to easily install, update and uninstall SteamTinkerLaunch with ease on the Linux desktop and on Steam Deck. It does not install SteamTinkerLaunch system-wide so no need for any root access.
 
-Please report any issues you experience with SteamTinkerLaunch installed via ProtonUp-Qt to either the [SteamTinkerLaunch issue](https://github.com/frostworx/steamtinkerlaunch/issues/585) or the [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt/issues/86) issue, whichever you feel is the most relevant place to post your issue.
+Please report any issues you experience with SteamTinkerLaunch installed via ProtonUp-Qt to either the [SteamTinkerLaunch issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/585) or the [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt/issues/86) issue, whichever you feel is the most relevant place to post your issue.
 
 ## Features
 ProtonUp-Qt does a lot of the heavy-lifting for you when installing SteamTinkerLaunch, giving you almost all of the features you would get by installing SteamTinkerLaunch from a package manager. Below is an overview of the key installation points.
@@ -19,9 +19,11 @@ ProtonUp-Qt does a lot of the heavy-lifting for you when installing SteamTinkerL
 There **shouldn't** be any real limitations of installing via ProtonUp-Qt
 
 ## Installation
-If you are using the ProtonUp-Qt AppImage or a build from source, it will tell you if you are missing any of SteamTinkerLaunch's hard dependencies. If you are using the ProtonUp-Qt Flatpak, **please ensure that you have all of the [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) installed for SteamTinkerLaunch** as due to limitations with Flatpak it cannot warn you if you are missing any.
+On SteamOS, ProtonUp-Qt will not check for missing dependencies as these are managed for you, so the check is not applicable.
 
-See the [ProtonUp-Qt section](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#dependencies) of the Installation wiki for further installation details, but once you have the relevant hard dependencies it is simply as straightforward as installing SteamTinkerLaunch like any other compatibility tool. To install a Git release of SteamTinkerLaunch, make sure "Advanced Mode" is enabled in the About menu of ProtonUp-Qt.
+Outside of SteamOS, ProtonUp-Qt should tell you if you are missing any of SteamTinkerLaunch's [hard dependencies](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Installation#hard-dependencies).
+
+See the [ProtonUp-Qt section](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Installation#dependencies) of the Installation wiki for further installation details, but once you have the relevant hard dependencies it is simply as straightforward as installing SteamTinkerLaunch like any other compatibility tool. To install a Git release of SteamTinkerLaunch, make sure "Advanced Mode" is enabled in the About menu of ProtonUp-Qt.
 
 ## Version Management
 You can only install one version of SteamTinkerLaunch at any given time, this is true with and without ProtonUp-Qt (unless you set up a more complex manual installation yourself!) so to switch versions, simply press the "Add version" button in ProtonUp-Qt and install a new version of SteamTinkerLaunch. The old version will be automatically overwritten **without** compromising your configuration folder.
