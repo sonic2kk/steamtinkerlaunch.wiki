@@ -206,6 +206,9 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix Native Games not using Steam Linux Runtime specified incoming start command, such as when games are selected by the user or Valve Testing to use a specific Steam Linux Runtime version (notably fixes Counter-Strike 2) ([#1086](https://github.com/sonic2kk/steamtinkerlaunch/pull/1086))
 - Fix `setGameArt` GUI not displaying title for Non-Steam Games
 - Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/sonic2kk/steamtinkerlaunch/pull/1041))
+- Fix incorrect icon and `.desktop` paths in Makefile by @koppchen ([#1095](https://github.com/sonic2kk/steamtinkerlaunch/pull/1095))
+- Fix ShellCheck errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
+- Set ShellCheck directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
@@ -217,8 +220,6 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Langfiles: Remove remaining mentions of Cheat Engine ([#1008](https://github.com/sonic2kk/steamtinkerlaunch/pull/1008))
 - Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
 - Update issue templates to use new repository link
-- ShellCheck: Set directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
-- ShellCheck: Fix errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
 - Contributing: Update CONTRIBUTING.md with More Up-To-Date Contributing Information ([#1062](https://github.com/sonic2kk/steamtinkerlaunch/pull/1062))
 
 ## Changes in "12.12 - Gate of Steiner"
