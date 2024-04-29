@@ -80,7 +80,20 @@ To use ModOrganizer 2 with [Steam Collections](https://github.com/frostworx/stea
 
 It should be fine to install and configure mods from Game Mode, but **only** for the game you are trying to launch. It is not adviseable to switch instances and mod other games when running ModOrganizer 2 from Game Mode.
 
-_(Note: There is also a currently not implemented [`MO2 SKIP` Silent  Mode](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Modes), which aims to eventually start your game with your mods via MO2 without showing the MO2 GUI.)_
+You can configure how you want ModOrganizer 2 to start from the SteamTinkerLaunch Game Menu or Per-Game Config File. There are three main modes: `gui`, `silent`, and `disabled.`
+
+#### GUI
+The standard "`gui`" ModOrganizer 2 (`MO2MODE`) option will allow you to open the ModOrganizer 2 application and run and configure your mods. This is the mode you want to choose if you want to view your ModOrganizer 2 configuration or set anything up.
+
+#### Silent
+There is a "`silent`" mode, which you can select in order to start your game with all of your mods as configured with ModOrganizer 2, but the ModOrganizer 2 application will not be shown. If you have configured all of your mods and this won't change, you can start your game with "`silent`".
+
+Technically behind the scenes, ModOrganizer 2 is still running, but you won't see the application itself. This allows for a more "seamless" ModOrganizer 2 startup experience.
+
+There may still be a ModOrganizer 2 dialog that appears, telling you that mod configuration is locked. This is a ModOrganizer 2 limitation and cannot be turned off; this is standard behaviour that SteamTinkerLaunch cannot alter.
+
+#### Disabled
+This option will turn ModOrganizer 2 off, allowing you to start your game as though it were launched from Steam without ModOrganizer 2. Your installation will be preserved, and thus any mods and/or configuration that modify game files _will persist_, so this option _will not necessarily disable mods_. As ModOrganizer 2 uses a virtual filesystem, usually your game files are relatively clean, but some mods may still alter game files or some methods of installing mods will not be able to respect ModOrganizer 2's virtual filesystem!
 
 ### Standalone Mode
 In Standalone Mode, ModOrganizer 2 is launched in its own [Wineprefix](https://github.com/frostworx/steamtinkerlaunch/wiki/Wineprefix)/[Compatdata](https://github.com/frostworx/steamtinkerlaunch/wiki/Compatdata), which can optionally use its own [Proton version](https://github.com/frostworx/steamtinkerlaunch/wiki/Proton-Versions). I can be used to configure mods for multiple games. However, it is **not** meant to be used to launch games. If you wish to run your games, you should use [Game Mode](#Game-Mode).
