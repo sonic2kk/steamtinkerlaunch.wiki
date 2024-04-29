@@ -109,6 +109,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Clean up shortcut entry creation code ([#965](https://github.com/sonic2kk/steamtinkerlaunch/pull/965))
     - Update warnings on Add Non-Steam Game GUI ([#908](https://github.com/sonic2kk/steamtinkerlaunch/pull/908))
 - **Various ModOrganizer 2 support improvements:**
+    - Implemented MO2 silent mode by @zerodogg (#1097)
     - Add "Starfield" to `mo2games.txt`
     - Add experimental `steamtinkerlaunch mo2 repairpfx` command, which may help resolve `kernel32.dll` related errors ([#945](https://github.com/sonic2kk/steamtinkerlaunch/pull/945))
     - Update to `innoextract-1.9-8` to allow installation on SteamOS 3.5 ([#931](https://github.com/sonic2kk/steamtinkerlaunch/pull/931))
