@@ -42,6 +42,7 @@ Below is an overview of some of the features SteamTinkerLaunch offers when insta
 - Creation and automatic updating of game configuration symlinks pointing to all supported installed games within the [SteamUser](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamUser) directory.
 - Support for handling NXM links to download mods from Nexus Mods with the "Mod Manager" button, if your Nexus account has been linked with ModOrganizer 2. You will need to have launched your game from Gmae Mode to do this (see below).
 - Support for launching ModOrganizer 2 from the Main Menu or from the command line, called "Standalone Mode", or when you press the "Play" button, called "Game Mode" (See [Usage](#Usage) section).
+- Option to start ModOrganizer 2 in Silent Mode, which will not load the main ModOrganizer 2 application GUI but will load your game with the default executable selected by ModOrganizer 2 and with all of your mod configuration in-tact.
 
 There may be some hiccups from time to time, so if anything does not work correctly feel free to [open an issue](https://github.com/frostworx/steamtinkerlaunch/issues).
 
@@ -83,7 +84,9 @@ It should be fine to install and configure mods from Game Mode, but **only** for
 You can configure how you want ModOrganizer 2 to start from the SteamTinkerLaunch Game Menu or Per-Game Config File. There are three main modes: `gui`, `silent`, and `disabled.`
 
 #### GUI
-The standard "`gui`" ModOrganizer 2 (`MO2MODE`) option will allow you to open the ModOrganizer 2 application and run and configure your mods. This is the mode you want to choose if you want to view your ModOrganizer 2 configuration or set anything up.
+The standard "`gui`" ModOrganizer 2 (`MO2MODE`) option will allow you to open the ModOrganizer 2 application and run and configure your mods. This is the mode you want to choose if you want to view your ModOrganizer 2 configuration or set anything up. It will show the ModOrganizer 2 Wait Requester dialog and ask if you want to open ModOrganizer 2 GUI, Silent, Skip ModOrganizer 2.
+
+If you want to disable the Wait Requester, you can set the ModOrganizer 2 timeout value (`WAITMO2`) to `0` in the Game Menu or the Per-Game Config File. When this is zero, SteamTinkerLaunch will use the selected ModOrganizer 2 mode without showing the Wait Requester.
 
 #### Silent
 There is a "`silent`" mode, which you can select in order to start your game with all of your mods as configured with ModOrganizer 2, but the ModOrganizer 2 application will not be shown. If you have configured all of your mods and this won't change, you can start your game with "`silent`".
@@ -117,13 +120,15 @@ Although SteamTinkerLaunch automatically configures much of ModOrganizer 2 for y
 - You can enable/disable ModOrganizer per-game, allowing you to disable it with games you no longer wish to use it with. You can set MO2 to either "`disabled`" or "`gui`". This can also be useful for troubleshooting games to ensure they work without ModOrganizer 2.
 - The timeout (in seconds) of the requester dialog asking how to start ModOrganizer (see [MO2 Requester](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2#MO2-Requester)).
 
-### MO2 Requester
+### MO2 Wait Requester
 
 ![image](https://user-images.githubusercontent.com/7917345/191867304-7903fbe1-c00d-4226-80a3-bfe55106992b.png)
 
 The timeout value (`WAITMO2`) for the ModOrganizer 2 wait requester dialog is `2`. If the configured value is greather than `0`  and `MO2MODE` is not `disabled`, a requester dialog will open when you start your game. The default action is to start ModOrganizer 2 in `gui` mode, which you can select by either pressing spacebar or letting the requester time out.
 
-(Note: There is a not-yet-implemented `MO2 SILENT` option, which when added aims to allow you to start your game with mods enabled without showing ModOrganizer 2). 
+If you want to disable the Wait Requester, you can set the ModOrganizer 2 timeout value (`WAITMO2`) to `0` in the Game Menu or the Per-Game Config File. When this is zero, SteamTinkerLaunch will use the selected ModOrganizer 2 mode without showing the Wait Requester.
+
+For example, if you configured `MO2MODE` as `silent`, if `MO2WAIT` was set to `0` then SteamTinkerLaunch would always start ModOrganizer 2 in silent mode.
 
 ### Files
 As there is no _(?)_ official way to list all games supported by ModOrganizer 2 with each name and [SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID) SteamTinkerLaunch ships and utilizes an own _hardcoded_ list of supported games in an attempt to improve further automation. SteamTinkerLaunch can list the **name**, **[SteamAppID](https://github.com/frostworx/steamtinkerlaunch/wiki/SteamAppID)** and the **Nexus Mods `gamename`** (used to categorize the Nexus Mods downloads) for each supported game.
