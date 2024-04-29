@@ -88,6 +88,8 @@ The standard "`gui`" ModOrganizer 2 (`MO2MODE`) option will allow you to open th
 
 If you want to disable the Wait Requester, you can set the ModOrganizer 2 timeout value (`WAITMO2`) to `0` in the Game Menu or the Per-Game Config File. When this is zero, SteamTinkerLaunch will use the selected ModOrganizer 2 mode without showing the Wait Requester.
 
+See the [Wait Requester](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Mod-Organizer-2#mo2-wait-requester) section of this page for more context.
+
 #### Silent
 There is a "`silent`" mode, which you can select in order to start your game with all of your mods as configured with ModOrganizer 2, but the ModOrganizer 2 application will not be shown. If you have configured all of your mods and this won't change, you can start your game with "`silent`".
 
