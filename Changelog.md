@@ -153,7 +153,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Fix staging folders not being set properly if the mount point name has a space 
     - Fix `vortex winecfg` commands failing if Winecfg is not on PATH and if `RUNPROTON` was not defined
 - **Various ModOrganizer 2 fixes**:
-    - Fix handling of `nxm://` URLs by @zerodogg ([#1082](https://github.com/sonic2kk/steamtinkerlaunch/pull/1082))
+    - Fix handling of `nxm://` URLs by @zerodogg ([#1082](https://github.com/sonic2kk/steamtinkerlaunch/pull/1082), [#1096](https://github.com/sonic2kk/steamtinkerlaunch/pull/1096))
     - Workaround SteamOS bug setting by forcing `MO2MODE` to `disabled` if it is `none` -- Should fix cases of ModOrganizer 2 always trying to install on SteamOS ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/1017))
     - Only run `checkMO2` if `MO2MODE` is `GUI` to prevent cases of invalid `MO2MODE` values attempting to use ModOrganizer 2 ([#1017](https://github.com/sonic2kk/steamtinkerlaunch/pull/11017))
     - Fix downloading pre-release versions, resolves an incompatibility with 2.5.0rc1 failing to run under Wine due to a missing Wine feature. **ModOrganizer 2 is currently pinned at 2.4.4 until 2.5.0 is broadly compatible with Valve Wine**. 
