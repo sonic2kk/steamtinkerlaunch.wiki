@@ -209,6 +209,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/sonic2kk/steamtinkerlaunch/pull/1041))
 - Fix incorrect uninstall paths for icon and `.desktop` in Makefile by @koppchen ([#1095](https://github.com/sonic2kk/steamtinkerlaunch/pull/1095))
 - Fix ShellCheck errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
+- Fix Major Proton Redirect compatdata names including `-rc` and `-beta` versioning by @VoodooHillbilly (#[1101](https://github.com/sonic2kk/steamtinkerlaunch/pull/1101)) 
 - Set ShellCheck directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
