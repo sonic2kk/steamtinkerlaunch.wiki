@@ -48,11 +48,6 @@ SteamTinkerLaunch offers the ability to install and use [ModOrganizer 2](https:/
 
 If you have a mod that does work on Linux with your mod tool and *only* does not work when you use SteamTinkerLaunch, feel free to [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose). If you have resolved it, please document how and we can add it to the [Modding wiki page](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Modding).
 
-## NXM Link Handlers are not working
-This is a known problem, particularly on Steam Deck. For ModOrganizer 2, follow the guidance on our [ModOrganizer 2 wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Mod-Organizer-2) and ensure you are running in ModOrganizer 2 GameMode. Otherwise you may be out of luck and you will have to install your mods manually.
-
-*(See also [#637](https://github.com/sonic2kk/steamtinkerlaunch/issues/637))*
-
 ## (SteamOS) Windowing Order/Input/Resolution is Broken With Forked Applications in Game Mode
 The SteamOS Game Mode runs inside of the GameScope compositor. This does not have very good support for multiple windows at the same time. Issues related to windowing inside of GameScope are not SteamTinkerLaunch bugs. SteamTinkerLaunch is only responsible for launching the applications, if they look bad on any compositor it isn't something SteamTinkerLaunch can do anything about.
 
