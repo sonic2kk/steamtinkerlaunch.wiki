@@ -7,7 +7,7 @@ Ensure that you have met all of SteamTinkerLaunch's [hard dependencies](https://
 
 The most common missing our outdated dependency is Yad, particularly on Ubuntu-based distributions. Take care to ensure you have met all of SteamTinkerLaunch's relevant hard dependencies. If issues still persist, please [open an issue](https://github.com/sonic2kk/steamtinkerlaunch/issues/choose).
 
-## SteamTinkerLaunch starts my game does not show the Wait Requester
+## SteamTinkerLaunch starts my game but does not show the Wait Requester
 The primary cause of this is a misconfigured locale. When SteamTinkerLaunch tries to show a game's name, if it has unicode characters in its name (such as "NieR:Automata™") it may be unable to on systems with a misconfigured locale. One of the most common instances of this locale issue is on Arch Linux with KDE Plasma. You can see if this is your problem by running `steamtinkerlaunch` from the command line and seeing if it gives you any warnings about your "locale being unsupported by the C library".
 
 To fix your locale, run `env | grep LC_` and examine the output. If any of these come back with an unusual or unfamiliar locale such as `en_150` in their name, you'll want to overwrite this. If this does not return anything, you can run `locale` and take note of any locales that do not look set correctly. Commonly, this is `LC_MEASUREMENT`, but it may be different on your system and even `LC_ALL` may not be correctly configured.
