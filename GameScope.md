@@ -90,6 +90,14 @@ Joshua Ashton, a core contributor to many Linux gaming projects including GameSc
 
 GameScope is looking for contributors to extend the ReShade functionality, so consider helping out or spreading the word!
 
+### HDR (Wayland Only)
+On a Wayland session, GameScope allows you to play games via Proton with HDR support. Newer releases of GameScope will also set the `DXVK_HDR` environment variable to `1`.
+
+#### `DXVK_HDR`, GameScope HDR, and SteamTinkerLaunch
+*(See also: [#1103](https://github.com/sonic2kk/steamtinkerlaunch/issues/1103))*
+
+Note that SteamTinkerLaunch allows you to set `DXVK_HDR=1` from the Game Menu, **but this will be ignored and force-enabled when using GameScope HDR**. This means if you enable the GameScope HDR option from SteamTinkerLaunch, you will *always** have `DXVK_HDR=1`. Without this, GameScope itself would broadcast support for HDR and enable the relevant layers, but DXVK/vkd3d-proton would not, meaning you would be unable to use HDR. So for convenience we always ensure this environment variable is forced on when using GameScope HDR
+
 ## Limitations/Bugs
 There are some limitations with using GameScope currently. These are not specific to SteamTinkerLaunch but are still worth watching out for.
 
