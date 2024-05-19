@@ -9,6 +9,8 @@ Vortex Mod Manager _(Vortex)_ is a mod manager for multiple games on [Nexus Mods
 
 The current minimum recommended Proton version for Vortex is GE-Proton8-2. Make sure you follow Vortex's instructions to install .NET 6, and once installation completes, restart Vortex.
 
+If .NET 6 fails to install, try uninstalling Vortex, enabling "Install Vortex with the Steam Linux Runtime" on the Global Menu, and re-installing Vortex.
+
 Notes for Steam Deck users:
 - **Do not** attempt to install Vortex from Steam Deck Game Mode, ever.
 - Use SteamTinkerLaunch-git for the most up-to-date Vortex fixes
