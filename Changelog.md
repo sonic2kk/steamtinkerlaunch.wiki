@@ -67,6 +67,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Use Steam Linux Runtime to install Vortex by default ([#807](https://github.com/sonic2kk/steamtinkerlaunch/pull/807), [#816](https://github.com/sonic2kk/steamtinkerlaunch/pull/816), [#829](https://github.com/sonic2kk/steamtinkerlaunch/pull/829)) - This can be disabled from the Global Menu
         - This specific issue was discussed at length in [#806](https://github.com/sonic2kk/steamtinkerlaunch/issues/806), [#823](https://github.com/sonic2kk/steamtinkerlaunch/issues/823), and [#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828).
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
+    - Add textbox to set the Vortex GUI Scale Factor (passed to Vortex with `--device-scale-factor`), which can be useful for setting Vortex to match your scale factor on Wayland (for example for `150%` scaling you can set this value to `1.5`) ([#1113](https://github.com/sonic2kk/steamtinkerlaunch/pull/1113)) 
 - **Various GameScope improvements:**
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
