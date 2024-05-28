@@ -31,10 +31,9 @@ The built yad has built-in support for WebKit, so the appimage is pretty big.
 I won't be able to support and/or maintain custom appimages, so you're welcome to help here!**
   
 ## AppImage
-
 The `ai` or `appimage` command line option accepts multiple options:
 
-`steamtinkerlaunch yad ai` 									→ **current default AppImage is downloaded/used from [here](https://github.com/frostworx/steamtinkerlaunch-tweaks/tags)**
+`steamtinkerlaunch yad ai` 	 								→ **current default AppImage is downloaded/used from [here](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/tags)** (built using GitHub CI)
 `steamtinkerlaunch yad ai /path/to/a/local/yad-appimage`  	→ **sets the absolute path as `yad` command**
 `steamtinkerlaunch yad ai http/s/url`						→ **multiple options:**
   - valid URL
