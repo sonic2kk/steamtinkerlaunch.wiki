@@ -191,12 +191,13 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix GameScope args not working if they did not end in `--` by forcing `--` onto the end of the GameScope args string if it is missing ([#1050](https://github.com/sonic2kk/steamtinkerlaunch/pull/1050))
 - Fix Reaper toggle not working for Proton games ([#820](https://github.com/sonic2kk/steamtinkerlaunch/pull/820))
 - Fix Yad sometimes not being defined in the Global Config even if it is on PATH
+- Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
 - Fix Add Non-Steam Game GUI defaulting "Start In" to `""` instead of the Game EXE directory ([#942](https://github.com/sonic2kk/steamtinkerlaunch/pull/942))
+- Fix Add Non-Steam Non-Steam Game "Allow Overlay" and "OpenVR" options by writing them to `localconfig.vdf` ([#1119](https://github.com/sonic2kk/steamtinkerlaunch/pull/1119))
 - Fix SteamTinkerLaunch game picture always using the Steam Grid folder artwork even when Steam artwork was available ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - Fix SteamTinkerLaunch game picture converting Steam Grid folder artwork to PNG instead of JPEG ([#934](https://github.com/sonic2kk/steamtinkerlaunch/pull/934))
 - Fix SteamTinkerLaunch game picture not replacing zero bytes artwork with grid artwork if replacement artwork was not JPEG ([#948](https://github.com/sonic2kk/steamtinkerlaunch/pull/948))
 - Fix rare bug where GameScope arguments with blank dropdown values would incorrectly pass the flag with a blank argument instead of ignoring it ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
-- Fix Non-Steam Game generating incorrect AppID which would get overwritten by Steam ([#902](https://github.com/sonic2kk/steamtinkerlaunch/pull/902))
 - Fix fetching Steam Deck Compatibility Information for Placeholder AppID
 - Fix ReShade version check when using ReShade Addon
 - Fix ReShade with Custom Command not installing DLLs to Alternative EXE Path (`ALTEXEPATH`) ([#1092](https://github.com/sonic2kk/steamtinkerlaunch/pull/1092))
