@@ -237,3 +237,6 @@ As a result, if you try to add a game in future with the same name and path, the
 
 ### Making Games Available
 When a Non-Steam Game is added, you must restart Steam to make the newly added shortcut available. This is because Steam does not re-check the contents of various VDF files (including `shortcuts.vdf`) until after the Steam Client is restarted.
+
+### Listing All Non-Steam Games
+You can list all Non-Steam Games in your `shortcuts.vdf` file with `steamtinkerlaunch list non-steam`. This will print the games in the format `Game Name (AppID) -> /path/to/game/folder`.
