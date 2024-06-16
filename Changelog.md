@@ -133,6 +133,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
 - Enable Steam Linux Runtime option for Non-Steam Games ([#773](https://github.com/sonic2kk/steamtinkerlaunch/pull/773))
+- Enable Steam Linux Runtime option for Custom Commands by default ([#1124](https://github.com/sonic2kk/steamtinkerlaunch/pull/1124))
 - Show notifier when requested Steam Linux Runtime is unavailable ([#832](https://github.com/sonic2kk/steamtinkerlaunch/pull/832))
 - Exit early if a valid Steam installation is not found by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
 - Improve logging for missing Yad by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
