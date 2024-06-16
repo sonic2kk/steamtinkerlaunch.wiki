@@ -70,6 +70,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
         - There is also an option to force Vortex to run with the Steam Linux Runtime, but this may break mod deployment ([#828](https://github.com/sonic2kk/steamtinkerlaunch/issues/828))
     - Add textbox to set the Vortex GUI Scale Factor (passed to Vortex with `--device-scale-factor`), which can be useful for setting Vortex to match your scale factor on Wayland (for example for `150%` scaling you can set this value to `1.5`) ([#1113](https://github.com/sonic2kk/steamtinkerlaunch/pull/1113)) 
     - Add various games to `vortexgames.txt` to improve auto-detection ([#1114](https://github.com/sonic2kk/steamtinkerlaunch/pull/1114))
+    - Add logging for Vortex start command ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
 - **Various GameScope improvements:**
     - Add Defaults button ([#844](https://github.com/sonic2kk/steamtinkerlaunch/pull/844))
     - Add `--headless` option ([#843](https://github.com/sonic2kk/steamtinkerlaunch/pull/843))
@@ -138,6 +139,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - GameScope: Force `DXVK_HDR=1` if GameScope HDR (`GSHDR`) is also enabled ([#1104](https://github.com/sonic2kk/steamtinkerlaunch/pull/1104))
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
 - Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
+- Add various log paths to Game Files menu ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
 - Misc: Bump Yad AppImage to use new release ([#1077](https://github.com/sonic2kk/steamtinkerlaunch/pull/1077)) = Thanks @AtomHare for testing and providing GitHub Actions CI to build Yad AppImage ([sonic2kk/steamtinkerlaunch-tweaks#2](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/pull/2))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
