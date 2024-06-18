@@ -141,6 +141,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
 - Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
 - Add various log paths to Game Files menu ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
+- Add logging for Native Linux Custom Commands ([#1128](https://github.com/sonic2kk/steamtinkerlaunch/pull/1128))
 - Misc: Bump Yad AppImage to use new release ([#1077](https://github.com/sonic2kk/steamtinkerlaunch/pull/1077)) = Thanks @AtomHare for testing and providing GitHub Actions CI to build Yad AppImage ([sonic2kk/steamtinkerlaunch-tweaks#2](https://github.com/sonic2kk/steamtinkerlaunch-tweaks/pull/2))
 - Update Chinese translation by @Juijote ([#856](https://github.com/sonic2kk/steamtinkerlaunch/pull/856))
 - Update language files to include new Steam Deck Compatibility strings ([#886](https://github.com/sonic2kk/steamtinkerlaunch/pull/886))
