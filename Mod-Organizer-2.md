@@ -99,6 +99,19 @@ If you want to always start ModOrganizer 2 in Silent Mode, first confirm you hav
 
 Technically behind the scenes, ModOrganizer 2 is still running, but you won't see the application itself. This allows for a more "seamless" ModOrganizer 2 startup experience. There may still be a ModOrganizer 2 dialog that appears, telling you that mod configuration is locked. This is a ModOrganizer 2 limitation and cannot be turned off; this is standard behaviour that SteamTinkerLaunch cannot alter.
 
+##### Silent Mode Executable
+In order to launch in Silent Mode, SteamTinkerLaunch passes the `moshortcut://:` argument to the MO2 executable. You can configure the executables in ModOrganizer 2 from its UI. These are **NOT** game EXEs, but rather executables here refers to a "launch configuration," where you define the name, path, working directory, and other options. This is ModOrganizer 2 functionality and not defined by SteamTinkerLaunch.
+
+By default this contains the internal name of the game for ModOrganizer 2. This can be seen in `mo2games.txt` but generally speaking it is things like `Oblivion`, `Fallout New Vegas`, or `Skyrim Special Edition`. A shortened version of the game name without any punctuation. The name matching the INI is typically the one that points to the "real" game executable, bypassing any launchers, and is created by default for you when you create a ModOrganizer 2 instance. So in silent mode the launch command is going to be something like `moshortcut://:Skyrim Special Edition`.
+
+However, executable names can be changed. So if SteamTinkerLaunch tries to use `moshortcut://:Skyrim Special Edition` but this name has been changed, ModOrganizer 2 will fail to launch in Silent Mode. Similarly, some games might need you to launch a custom executable in order to load mods, such as `SKSE64`. In this case, the game may still launch but it may launch without mods. 
+
+If you need to, you can choose to override the default select executable that ModOrganizer 2 uses in Silent Mode. This can be configured on the Game Menu, where there is a dropdown that contains the executable profiles for that game's instance. However, you can also enter your own custom value, if you know what you're doing.
+
+![image](https://github.com/sonic2kk/steamtinkerlaunch/assets/7917345/1cc0392a-36b6-4ce6-9ec9-77f14a93a0d5)
+
+If you enter a custom value that does not exist, ModOrganizer 2 will show an error dialog and the game will close. It will not open its UI to prompt you to make any changes. If in doubt, use the values listed in the dropdown, and only select one of these values if you absolutely need to!
+
 #### Disabled
 This option will turn ModOrganizer 2 off, allowing you to start your game as though it were launched from Steam without ModOrganizer 2. Your installation will be preserved, and thus any mods and/or configuration that modify game files _will persist_, so this option _will not necessarily disable mods_. As ModOrganizer 2 uses a virtual filesystem, usually your game files are relatively clean, but some mods may still alter game files or some methods of installing mods will not be able to respect ModOrganizer 2's virtual filesystem!
 
