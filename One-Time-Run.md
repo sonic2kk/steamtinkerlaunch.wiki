@@ -37,7 +37,7 @@ The "DEFAULT" button on the menu resets all the One-Time Run values for this gam
 ### Command Line Usage
 Newer versions of SteamTinkerLaunch offer the ability to use One-Time Run entirely from the commandline. You can use `steamtinkerlaunch otr <appid>` to launch the One-Time Run GUI menu for a given game, or pass the various menu parameters via the commandline to avoid the GUI entirely.
 - `--exe="<path>"` - Absolute Path to the game executable. If you use STL with your game, and it is a Proton game, this option is the only hard requirement as STL will use the same Proton version as the game does.
-- `--proton="<name>"` - Name of the Proton version, which you can find with `steamtinkerlaunch lp name`.
+- `--proton="<name>"` - Name of the Proton version, which you can find with `steamtinkerlaunch lp name`. If not provided, One-Time Run will use the Per-Game Proton Version (`USEPROTON`)
 - `--args="<args>"` - Arguments to append to the executable launch. 
 - `--workingdir="<path>"` - Absolute path for the executable working directory. By default, SteamTinkerLaunch will use the directory it was launched from as the working directory. Some executables require a custom working directory, such as a specific nested directory to access some files.
 - `--useexedir` - This is a simple switch that takes no parameters which uses **the passed `exe`cutable's directory as the working directory**. This is required for some executables, such as the Committee of Zero patches.
