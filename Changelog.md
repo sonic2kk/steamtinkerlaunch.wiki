@@ -216,6 +216,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix incorrect Strace (`stracerun`) launching order when using custom commands with "Only custom command"
 - Fix Native Game Crash When Steam Linux Runtime 1.0 is Missing ([#999](https://github.com/sonic2kk/steamtinkerlaunch/pull/999))
 - Fix Native Games not using Steam Linux Runtime specified incoming start command, such as when games are selected by the user or Valve Testing to use a specific Steam Linux Runtime version (notably fixes Counter-Strike 2) ([#1086](https://github.com/sonic2kk/steamtinkerlaunch/pull/1086))
+- Fix wrong userdata folder being selected if there are multiple Steam Users logged into the Steam Client ([#1141](https://github.com/sonic2kk/steamtinkerlaunch/pull/1141))
 - Fix `setGameArt` GUI not displaying title for Non-Steam Games
 - Fix Zink not enabling when Primerun is enabled ([#1041](https://github.com/sonic2kk/steamtinkerlaunch/pull/1041))
 - Fix incorrect uninstall paths for icon and `.desktop` in Makefile by @koppchen ([#1095](https://github.com/sonic2kk/steamtinkerlaunch/pull/1095))
