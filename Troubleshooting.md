@@ -21,6 +21,22 @@ This issue could also be caused because you've pressed the "Cancel" button sever
 ## SteamTinkerLaunch gives warnings about "Locale Not Supported By C Library"
 Same issue as above.
 
+## New/Updated Proton Versions Aren't Showing Up
+When the Steam configuration changes, such as when new Proton versions are added, the cached SteamTinkerLaunch information at `/dev/shm/steamtinkerlaunch` needs to be cleared. Deleting this folder and re-running SteamTinkerLaunch will get it to fetch all this information again.
+
+Fetching this can take a long time, which is why SteamTinkerLaunch caches it.
+
+## SteamTinkerLaunch is Choosing the Wrong Userdata Folder
+Steam Shortcut information and Game Grids are stored per-user in a Steam userdata folder, using the user's Short UserID (i.e. `123456`). SteamTinkerLaunch will first try to determine this path using the last logged in user. This is the user marked `MostRecent` in Steam's internal `loginusers.vdf` file. It then stores a cached list of users in `/dev/shm/steamtinkerlaunch/LoginUsersCSV.txt`.
+
+When SteamTinkerLaunch cannot find this user, either because this file for some reason does not exist, or if SteamTinkerLaunch otherwise cannot parse it, the fallback is to pick the first folder with only a numeric name and only numbers 1-9 in its name.
+
+If you have changed users recently and SteamTinkerLaunch is still using the old user, you can try removing `/dev/shm/steamtinkerlaunch` to remove all of SteamTinkerLaunch's cached information and force update the list of users, so SteamTinkerLaunch will re-fetch which user is the Most Recent.
+
+If you have multiple Steam accounts and SteamTinkerLaunch cannot parse the `loginusers.vdf` file, it is unable to determine the `MostRecent` user and will fall back to picking the first Userdata directory which may be incorrect.
+
+Failing everything else, you can force a Steam UserID in the `global.conf` file by specifying `STEAMUSERID="your_steam_user_id"`. For example if your Steam UserID is `12345`, you would set `STEAMUSERID="12345"` in the `global.conf` file. This option will take priority over all other methods of determining the UserID, so make sure it is correct, and remove it if you want SteamTinkerLaunch to prefer the auto-detection.
+
 ## Yad is Missing From My System
 Many distributions either do not have Yad installed or have a very outdated version. It is available via package manager for several distributions, but if you are still having difficulties it is possible to install Yad via an AppImage with `steamtinkerlaunch yad ai`. You can either provide the path to your own AppImage for Yad, or by default SteamTinkerLaunch will fetch one.
 
