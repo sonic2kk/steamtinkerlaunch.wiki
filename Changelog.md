@@ -210,6 +210,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces when sending them to the launch command ([#1073](https://github.com/sonic2kk/steamtinkerlaunch/pull/1073))
 - Fix `.lnk` Custom Commands not launching with Proton by default ([#1107](https://github.com/sonic2kk/steamtinkerlaunch/pull/1107))
 - Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/sonic2kk/steamtinkerlaunch/pull/1076))
+- Fix Flatpak installation trying to add compatibility tool by @HanPrower ([#1152](https://github.com/sonic2kk/steamtinkerlaunch/pull/1152))
 - Fix PulseAudio latency export order when using custom commands with "Only custom command"
 - Fix incorrect Discord IPC Bridge (`WDIB`) launch order when using custom commands with "Only custom command"
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
