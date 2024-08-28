@@ -211,6 +211,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix `.lnk` Custom Commands not launching with Proton by default ([#1107](https://github.com/sonic2kk/steamtinkerlaunch/pull/1107))
 - Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/sonic2kk/steamtinkerlaunch/pull/1076))
 - Fix Flatpak installation trying to add compatibility tool by @HanPrower ([#1152](https://github.com/sonic2kk/steamtinkerlaunch/pull/1152))
+- Fix `compat del` command failing if ProtonUp-Qt `VERSION.txt` or other text files were present in the compatibility tool directory ([#1151](https://github.com/sonic2kk/steamtinkerlaunch/pull/1151))
 - Fix PulseAudio latency export order when using custom commands with "Only custom command"
 - Fix incorrect Discord IPC Bridge (`WDIB`) launch order when using custom commands with "Only custom command"
 - Fix incorrect Network Monitor (`netrun`) launching order when using custom commands with "Only custom command"
