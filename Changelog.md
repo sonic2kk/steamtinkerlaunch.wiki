@@ -129,6 +129,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Game Menu: Add option to disable Native Linux Steam Linux Runtime coming from Compatibility Tool ([#1090](https://github.com/sonic2kk/steamtinkerlaunch/pull/1090))
     - Main Menu: Replace Wiki button with Button to install Steam Linux Runtime required by currently selected Proton version (or the native Linux Steam Linux Runtime) ([#870](https://github.com/sonic2kk/steamtinkerlaunch/pull/870))
     - Main Menu: Add more tooltips to buttons
+    - Editor Menu: Move `GLOBCUSTVARS` in to `EDITORCFGLIST` section to show in EDITOR menu by @HanPrower ([#1159](https://github.com/sonic2kk/steamtinkerlaunch/pull/1159))
 - Folder Symlinking: Automatically symlink the Public user folder global/per game by @diegoortizmatajira ([#883](https://github.com/sonic2kk/steamtinkerlaunch/pull/883))
 - x64dbg: Add toggle for starting with/without game process attached ([#950](https://github.com/sonic2kk/steamtinkerlaunch/pull/950))
 - Download Custom Wine: Add Lutris Wine and Wine-GE ([#783](https://github.com/sonic2kk/steamtinkerlaunch/pull/783))
