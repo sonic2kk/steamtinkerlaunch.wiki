@@ -139,6 +139,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Exit early if a valid Steam installation is not found by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
 - Improve logging for missing Yad by @Mte90 ([#1059](https://github.com/sonic2kk/steamtinkerlaunch/pull/1059))
 - GameScope: Force `DXVK_HDR=1` if GameScope HDR (`GSHDR`) is also enabled ([#1104](https://github.com/sonic2kk/steamtinkerlaunch/pull/1104))
+- GameScope: Fix blank `GSSHWRES` and `GSINTRES` displaying '`x`' on GameScope ([#1154](https://github.com/sonic2kk/steamtinkerlaunch/pull/1154))
 - Steam Deck: Force enable `DXVK_HDR=1` in Steam Deck Game Mode ([#983](https://github.com/sonic2kk/steamtinkerlaunch/pull/983))
 - Steam Deck: Check Integrity of Steam Deck Dependencies by @Mte90 ([#1054](https://github.com/sonic2kk/steamtinkerlaunch/pull/1054))
 - Add various log paths to Game Files menu ([#1123](https://github.com/sonic2kk/steamtinkerlaunch/pull/1123))
