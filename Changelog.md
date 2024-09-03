@@ -82,6 +82,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
     - Add support for selecting ReShade Effects file for GameScope to load ([#918](https://github.com/sonic2kk/steamtinkerlaunch/pull/918))
     - Add support for new "Pixel" Filtering option in new Filtering dropdown
     - Add support for the new Mouse Sensitivity multiplier option ([#1026](https://github.com/sonic2kk/steamtinkerlaunch/pull/1026))
+    - Add support for the new `--backend` option ([#1162](https://github.com/sonic2kk/steamtinkerlaunch/pull/1162))
     - Refactor to make it easier to add/reposition GUI elements ([#1028](https://github.com/sonic2kk/steamtinkerlaunch/pull/1028)) 
 - **Various ReShade support improvements:** (special thanks to @zany130 and @CartoonFan for suggestions and testing)
     - Add support for using ReShade with OpenGL games ([#881](https://github.com/sonic2kk/steamtinkerlaunch/pull/881))
