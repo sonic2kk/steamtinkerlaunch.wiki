@@ -30,9 +30,7 @@ GameScope has various useful features:
 There are other, more technical options that can be passed to GameScope manually. In the Game Menu, the GameScope arguments can be manually adjusted. Refer to the GameScope help screen by running `gamescope --help` from a Terminal for specifics on these options.
 
 ### Spoofing Resolution
-Using the Game Internal Resolution box, the resolution that the game will run at can be increased. This can be any reasonable resolution including (and especially usefully) one higher than your monitor's resolution.
-
-On Wayland with a scaled display, GameScope can be used to force games to see your monitor's native resolution, *f.e.,* on a 4k display with 150% scaling, games will report a maximum resolution of `2560x1440`. GameScope can be used to force games to run at `3840x2160`.
+Using the Game Internal Resolution box, the resolution that the game will run at can be increased. This can be any reasonable resolution including (usefully) one higher than your monitor's resolution.
 
 The actual game window size can be set with the Game Show Resolution box. The default game window size and game internal resolution size is `1280x720`. The effect has virtually no effect when running fullscreen.
 
@@ -98,6 +96,18 @@ On a Wayland session, GameScope allows you to play games via Proton with HDR sup
 
 Note that SteamTinkerLaunch allows you to set `DXVK_HDR=1` from the Game Menu, **but this will be ignored and force-enabled when using GameScope HDR**. This means if you enable the GameScope HDR option from SteamTinkerLaunch, you will *always** have `DXVK_HDR=1`. Without this, GameScope itself would broadcast support for HDR and enable the relevant layers, but DXVK/vkd3d-proton would not, meaning you would be unable to use HDR. So for convenience we always ensure this environment variable is forced on when using GameScope HDR
 
+### Multiple Backends
+GameScope allows you to select a rendering backend with the `--backend` flag. This can be configured under "Advanced Options" from the SteamTinkerLaunch GameScope GUI. The available backends are:
+- `auto` - This is the default option and is not passed to GameScope if selected from the SteamTinkerLaunch GUI.
+    - Selects `sdl` on X11, `wayland` on compatible Wayland compositors.
+    - Untested, but I assume it picks `drm` in Embedded Mode, `openvr` in SteamVR environments or similar, and `headless` in CI.
+- `sdl` - Uses SDL for rendering, which was traditionally how GameScope rendered windows.
+- `wayland` - Uses a native Wayland surface, which may improve latency.
+- `openvr` - Uses a VR backend.
+- `headless` - Will run the application with GameScope but will not display anything.
+
+Typical usage of this in GameScope is shown as `--backend=<choice>`, but it is possible to use the option without the equals sign, as `--backend <choice>`. SteamTinkerLaunch currently chooses the latter usage.
+
 ## Limitations/Bugs
 There are some limitations with using GameScope currently. These are not specific to SteamTinkerLaunch but are still worth watching out for.
 
@@ -115,6 +125,8 @@ There is currently no way to allow for setting/switching the active window with 
 Newer releases of GameScope are beginning to implement support for Wayland clients, gated behind a flag. SteamTinkerLaunch exposes this setting using an "Expose Wayland" checkbox. Not all Wayland applications will work with GameScope (Firefox, `glxgears` have issues) and several tested games do not work correctly (Factorio, Terraria).
 
 In future, if/when Wayland support in GameScope matures and Wayland applications work correctly, this option can be used in conjunction with the SDL Wayland option on the Game Menu, to run applications within GameScope natively on Wayland. Note that on newer versions of GameScope, if you are not using the Expose Wayland option, then GameScope will automatically override the `SDL_VIDEODRIVER=wayland` option and force it to X11 (see [ValveSoftware/gamescope@8ace192](https://github.com/ValveSoftware/gamescope/commit/8ace192f97075982fcb19aad60ebc2c6a7c6d160) and [ValveSoftware/gamescope@d1eb70b](https://github.com/ValveSoftware/gamescope/commit/d1eb70bb1a17072b48f7545af0fcf5f16d677aee)).
+
+You can choose the Wayland backend with GameScope under the "Advanced Options", which may generally improve performance and improve compatibility with Wayland applications. 
 
 There is also a GameScope issue for supporting Wayland ([Plagman/gamescope#543](https://github.com/Plagman/gamescope/issues/543)).
 
