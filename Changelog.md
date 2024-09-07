@@ -213,6 +213,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix parsing custom command arguments (`CUSTOMCMD_ARGS`) containing Windows paths with spaces when sending them to the launch command ([#1073](https://github.com/sonic2kk/steamtinkerlaunch/pull/1073))
 - Fix `.lnk` Custom Commands not launching with Proton by default ([#1107](https://github.com/sonic2kk/steamtinkerlaunch/pull/1107))
 - Fix `updateConfigEntry` expanding escape sequences in config values instead of saving them as string literals ([#1076](https://github.com/sonic2kk/steamtinkerlaunch/pull/1076))
+- Fix overriding `LD_PRELOAD`, `LD_LIBRARY_PATH`, `LC_ALL`, and `PATH` with their original values even if they were defined in the Per-Game or Global custom varibles file by  @HanPrower ([#1161](https://github.com/sonic2kk/steamtinkerlaunch/pull/1161))
 - Fix Flatpak installation trying to add compatibility tool by @HanPrower ([#1152](https://github.com/sonic2kk/steamtinkerlaunch/pull/1152))
 - Fix `compat del` command failing if ProtonUp-Qt `VERSION.txt` or other text files were present in the compatibility tool directory ([#1151](https://github.com/sonic2kk/steamtinkerlaunch/pull/1151))
 - Fix PulseAudio latency export order when using custom commands with "Only custom command"
