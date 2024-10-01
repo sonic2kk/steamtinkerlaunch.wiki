@@ -19,6 +19,7 @@ All required ReShade files are [downloaded](https://github.com/frostworx/steamti
 
 A good way to know if ReShade is working is to load up your game and see if it shows the ReShade menu. This is a small menu that typically appears on the top, left, or right side of the screen, displaying the ReShade version and offering some general first-start advice.
 
+# **NOTE**: On top of enabling reshade **YOU MUST ALSO specify what [shader repos](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Shader-Repositories) you want to use, AND what shaders you want to [install](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management) into your game (just like in the official reshade installer on Windows) Otherwise reshade WILL NOT find any shaders**
 ### Game Architecture
 The required architecture is auto-detected from the game executable (or an alternative selected executable), and the matching files are copied from the internal SteamTinkerLaunch ReShade downloads directory (`RESHADESRCDIR`) into the selected game directory.
 
