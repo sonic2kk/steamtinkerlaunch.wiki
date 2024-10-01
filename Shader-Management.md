@@ -1,11 +1,9 @@
 # [Shader-Management](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Management)
 
 **steamtinkerlaunch** has a built in shader management with the following features:
-- [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): (De-)select used Shader repositories
+- [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories): Global list of shader repos to use
 
-- Shader Selection Menu
-  - all available shaders repos are automatically listed
-  - all shaders repos already installed in the current game directory are checked
+- Shader Selection Menu ( controls what shaders are installed per game)
   - all checked shaders repos will be installed into the current game directory using symlinks
   - all unchecked shaders repos will be removed from the current game directory using symlinks
   - all installed shaders repos which belong to a blocked repo *(see [Shader Repos](https://github.com/frostworx/steamtinkerlaunch/wiki/Shader-Repositories))* are removed automatically
