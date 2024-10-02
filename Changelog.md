@@ -229,6 +229,8 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Fix ShellCheck errors appearing with ShellCheck v0.10.0 ([#1064](https://github.com/sonic2kk/steamtinkerlaunch/pull/1064))
 - Fix Major Proton Redirect compatdata names including `-rc` and `-beta` versioning by @VoodooHillbilly ([#1101](https://github.com/sonic2kk/steamtinkerlaunch/pull/1101))
 - Fix commands being interpreted as game launch if command included `steamapps/common` (#1125)Fix commands being interpreted as game launch if command included `steamapps/common` ([#1125](https://github.com/sonic2kk/steamtinkerlaunch/pull/1125))
+- Fix `LUXTORPEDACMD` path missing Steam compatibility tools path prefix ([#1178](https://github.com/sonic2kk/steamtinkerlaunch/pull/1178))
+- Update default `LUXTORPEDACMD` path to use `luxtorpeda.sh` ([#1179](https://github.com/sonic2kk/steamtinkerlaunch/pull/1179))
 - Set ShellCheck directive 'extended-analysis=false' to allow ShellCheck v0.10.0 ([#1061](https://github.com/sonic2kk/steamtinkerlaunch/pull/1061))
 - Ensure `VK_ICD_FILENAMES` always has Nvidia ICD loader when Primerun is enabled ([#956](https://github.com/sonic2kk/steamtinkerlaunch/pull/956))
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
