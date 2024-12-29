@@ -2,7 +2,7 @@
 
 [Flatpak](https://flatpak.org/) is a utility for software deployment and package management. It offers a sandbox environment in which users can run applications in isolation from the rest of the system.
 
-SteamTinkerLaunch is available as a Flatpak and is **only for use with [Steam Flatpak](https://flathub.org/apps/details/com.valvesoftware.Steam)**. It will **not** work with regular Steam, and this includes [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck). The Flathub repository for SteamTinkerLaunch Flatpak is available [here](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch). It offers both Stable and Beta builds of SteamTinkerLaunch.
+SteamTinkerLaunch is available as a Flatpak and is **only for use with [Steam Flatpak](https://flathub.org/apps/details/com.valvesoftware.Steam)**. It will **not** work with regular Steam, and this includes [Steam Deck](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Deck). The Flathub repository for SteamTinkerLaunch Flatpak is available [here](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch).
 
 ## Caveats
 The nature of Flatpak is to run applications in sandbox - Meaning they are isolated from the rest of your computer. This is in the interest of security, but it comes with some limitations. 
@@ -19,12 +19,7 @@ The nature of Flatpak is to run applications in sandbox - Meaning they are isola
   * For more background, see [1148#issuecomment-2315092962](https://github.com/sonic2kk/steamtinkerlaunch/issues/1148#issuecomment-2315092962).
 
 ## Installation
-See [Flatpak installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-flatpak) section of the Installation wiki for guidance on how to install both the Stable and Beta releases of SteamTinkerLaunch Flatpak.
-
-### Beta release
-As mentioned there is a beta branch available for SteamTinkerLaunch. This should contain Flatpak-specific fixes only available in git releases, but may (or may not) also contain newer features only available in SteamTinkerLaunch git. As a result, Flatpak-specific issues may be fixed but other areas may be less stable.
-
-The Flatpak is **not** intended to be a git release of SteamTinkerLaunch in Flatpak form, so you won't always be getting the latest changes, but you should get any fixes currently available in SteamTinkerLaunch git that specifically address Flatpak support - and potentially any changes that happened up to that point.
+See [Flatpak installation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#steam-flatpak) section of the Installation wiki for guidance on how to install SteamTinkerLaunch Flatpak.
 
 ## Usage
 The tool is installed as a Steam Compatibility Tool by default, so all you have to do is either enable the tool globally in Steam's options, or on a per game basis as explained on the [Steam Compatibility Tool](https://github.com/frostworx/steamtinkerlaunch/wiki/Steam-Compatibility-Tool) page.
@@ -34,7 +29,7 @@ It should also work as a [Steam launch option](https://github.com/frostworx/stea
 ## Contributing
 Contributions for fixing or improving Flatpak support are always welcome! If you would like to contribute a fix for a Flatpak bug to SteamTinkerLaunch, please [open a pull request](https://github.com/frostworx/steamtinkerlaunch/pulls) on the regular SteamTinkerLaunch repository.
 
-If there are Flatpak fixes in SteamTinkerLaunch git that are not available in SteamTinkerLaunch Flatpak Beta, you may [open an issue](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/issues) on their issue tracker (noting that you are using the Beta and attaching the relevant SteamTinkerLaunch commit) or [open a pull request](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/pulls) on the SteamTinkerLaunch Flathub repository. For some guidance on opening a good PR, see [this comment](https://github.com/frostworx/steamtinkerlaunch/issues/27#issuecomment-1272974680) from the SteamTinkerLaunch Flatpak maintainer.
+If there are Flatpak fixes in SteamTinkerLaunch that are not available in SteamTinkerLaunch Flatpak, you may [open an issue](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/issues) on their issue tracker or [open a pull request](https://github.com/flathub/com.valvesoftware.Steam.Utility.steamtinkerlaunch/pulls) on the SteamTinkerLaunch Flathub repository. For some guidance on opening a good PR, see [this comment](https://github.com/frostworx/steamtinkerlaunch/issues/27#issuecomment-1272974680) from the SteamTinkerLaunch Flatpak maintainer.
 
 ## Uninstalling
 See [Flatpak Uninstallation](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#flatpak).
