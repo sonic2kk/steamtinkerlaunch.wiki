@@ -238,6 +238,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Disable `STEAMAPPIDFILE` option for Non-Steam Games, is not relevant for them and causes crashes if it creates `steam_appid.txt` ([#946](https://github.com/sonic2kk/steamtinkerlaunch/pull/946))
 - Refactor some logic for Set Game Artwork ([#904](https://github.com/sonic2kk/steamtinkerlaunch/pull/904))
 - Correctly set `STEAM_COMPAT_CLIENT_INSTALL_PATH` when using One-Time Run, which was required after a recent Steam update ([#833](https://github.com/sonic2kk/steamtinkerlaunch/pull/833))
+- Avoid error when CUPROTOCOMPAT is empty by @sparr (#1204)
 - FlawlessWidescreen: Increase startup delay from `2` seconds to `5` seconds, giving more time to detect game process
 - FlawlessWidescreen: Remove unnecessary `vcrun2010` installation
 - HMM: Fix `.desktop` files not being correctly removed
