@@ -2,6 +2,8 @@
 
 This section is intended to document some common problems that users face when using SteamTinkerLaunch and shed some light on their cause, and any potential solutions.
 
+When troubleshooting, it is usually also a good idea to inspect the SteamTinkerLaunch logs. In particular, `/dev/shm/steamtinkerlaunch/steamtinkerlaunch.log` may contain useful information for troubleshooting.
+
 ## SteamTinkerLaunch does not start
 Ensure that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/sonic2kk/steamtinkerlaunch/wiki/Installation#hard-dependencies). before installing. If you installed with a package manager, the packager should have taken care of installing all the relevant hard dependencies for you.
 
