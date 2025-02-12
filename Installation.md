@@ -6,7 +6,7 @@ There are a number of ways to install SteamTinkerLaunch. Please remember to rest
 - [Package Manager](#package-manager)
 - [ProtonUp-Qt](#protonup-qt)
   - [Dependencies](#dependencies)
-- [ProtonPlus][#protonplus]
+- [ProtonPlus](#protonplus)
 - [Manual Installation](#manual-installation)
   - [Dependencies](#dependencies-1)
     - [Hard Dependencies](#hard-dependencies)
