@@ -245,6 +245,7 @@ Please read the wiki to learn about usage of this integration, and dependencies,
 - Update Flatpak .desktop generation for mod tools by @outphase ([#880](https://github.com/sonic2kk/steamtinkerlaunch/pull/880))
 - Langfiles: Remove remaining mentions of Cheat Engine ([#1008](https://github.com/sonic2kk/steamtinkerlaunch/pull/1008))
 - Readme: Fix typo in ProtonUp-Qt Installation Section by @stiliajohny ([#1003](https://github.com/sonic2kk/steamtinkerlaunch/pull/1003))
+- Readme: Mention ProtonPlus as installation method (#1221)
 - Update issue templates to use new repository link
 - Contributing: Update CONTRIBUTING.md with More Up-To-Date Contributing Information ([#1062](https://github.com/sonic2kk/steamtinkerlaunch/pull/1062))
 
