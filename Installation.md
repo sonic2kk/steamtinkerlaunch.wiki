@@ -6,6 +6,7 @@ There are a number of ways to install SteamTinkerLaunch. Please remember to rest
 - [Package Manager](#package-manager)
 - [ProtonUp-Qt](#protonup-qt)
   - [Dependencies](#dependencies)
+- [ProtonPlus][#protonplus]
 - [Manual Installation](#manual-installation)
   - [Dependencies](#dependencies-1)
     - [Hard Dependencies](#hard-dependencies)
@@ -33,6 +34,7 @@ There are a number of ways to install SteamTinkerLaunch. Please remember to rest
 - [Uninstall](#uninstall)
   - [Package Manager](#package-manager-1)
   - [ProtonUp-Qt](#protonup-qt-1)
+  - [ProtonPlus](#protonplus-1)
   - [Manual Installation](#manual-installation-1)
     - [System-Wide](#system-wide-1)
     - [Local](#local)
@@ -56,6 +58,11 @@ It is possible to install SteamTinkerLaunch for **desktop and Steam Deck** via [
 On Steam Deck, SteamTinkerLaunch will automatically update to the latest Git, but you are free to enable this option and install SteamTinkerLaunch Git anyway.
 
 See the dedicated [ProtonUp-Qt wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/ProtonUp-Qt) for a list of features and how to use SteamTinkerLaunch as a launch option for native games when installed via ProtonUp-Qt.
+
+## ProtonPlus
+Recent versions of [ProtonPlus](https://github.com/Vysp3r/ProtonPlus), a graphical frontend for installing compatibility tools, also support installing and managing installations of SteamTinkerLaunch including on Steam Deck.
+
+As with other similar installation methods, ensure that you have met the relevant Hard Dependencies for SteamTinkerLaunch (unless you are on Steam Deck).
 
 ### Dependencies
 **Please ensure before attempting to install that you have met all of SteamTinkerLaunch's [hard dependencies](https://github.com/frostworx/steamtinkerlaunch/wiki/Installation#hard-dependencies) (listed below).** ProtonUp-Qt can warn you if you are running the AppImage or running a build from source, but **it cannot warn you if you are using the ProtonUp-Qt Flaptak**. The most common missing or outdated dependency is Yad, please ensure it is installed and that you are using **version 7.2** or higher. To check your Yad version you can run `yad --version` from the command line. If you get an error, Yad is most likely not installed. If you are a more advanced user and would like a way to use a custom Yad install, please see SteamTinkerLaunch's [Yad wiki page](https://github.com/frostworx/steamtinkerlaunch/wiki/Yad) further guidance.
@@ -305,6 +312,9 @@ Refer to your package manager's documentation for how to remove a package.
 Select SteamTinkerLaunch from the list compatibility tools and click "Remove selected". If any games are currently using SteamTinkerLaunch as a compatibility tool, it will prompt you.
 
 ProtonUp-Qt also lets you remove the SteamTinkerLaunch configuration folder. If you would like to do this, enable the checkbox when prompted for uninstallation.
+
+### ProtonPlus
+SteamTinkerLaunch can be uninstalled from the ProtonPlus interface by selecting it and removing it. This will also manage removing any residual installation files.
 
 ### Manual Installation
 #### System-Wide
